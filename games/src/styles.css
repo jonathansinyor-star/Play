@@ -801,6 +801,17 @@ dialog::backdrop {
   }
 }
 
+.text-link {
+  min-height: 44px;
+  margin-top: 8px;
+  color: var(--quiet);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.text-link:hover {
+  color: var(--text);
+}
+
 /* Rooms */
 .room .bar .leave {
   min-height: 44px;

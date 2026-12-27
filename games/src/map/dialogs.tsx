@@ -1,5 +1,6 @@
 import { useEffect, useRef, type ReactNode } from 'react'
 import { dateOfDay } from '../core/daily'
+import { roomsReady } from '../room/address'
 import { contentFor } from './content'
 import { loadGuesses, type Settings } from './progress'
 import { scoreGuess } from './scoring'
@@ -29,7 +30,7 @@ function Dialog({ title, onClose, children }: { title: string; onClose: () => vo
   )
 }
 
-export function HelpDialog({ onClose }: { onClose: () => void }) {
+export function HelpDialog({ onClose, onPrivacy }: { onClose: () => void; onPrivacy: () => void }) {
   return (
     <Dialog title="איך משחקים" onClose={onClose}>
       <p>בכל יום יש חמישה מקומות בישראל. בכל סיבוב מופיע שם, וצריך להקיש על המפה איפה שהוא נמצא. יש הקשה אחת לכל מקום.</p>
@@ -62,7 +63,28 @@ export function HelpDialog({ onClose }: { onClose: () => void }) {
         <bdi>Terrain Tiles (AWS Open Data)</bdi>. מחוזות: <bdi>© OpenStreetMap contributors, Overture Maps Foundation</bdi>,
         וגם <bdi>Natural Earth</bdi>.
       </p>
-      <p className="sources">הניחושים, הסטטיסטיקה וההגדרות נשמרים רק בדפדפן שלכם.</p>
+      <button className="text-link" onClick={onPrivacy}>
+        פרטיות
+      </button>
+    </Dialog>
+  )
+}
+
+/** Draft. Jonathan still has to check it and add a way to contact them. */
+export function PrivacyDialog({ onClose }: { onClose: () => void }) {
+  return (
+    <Dialog title="פרטיות" onClose={onClose}>
+      <p>במפה היומית, הניחושים, הסטטיסטיקה וההגדרות נשמרים רק בדפדפן שלכם. אין הרשמה, אין פרסומות ואין כלי מעקב.</p>
+      {roomsReady && (
+        <>
+          <p>
+            כשמשחקים עם חברים, השם שבחרתם, הניחושים וההודעות נשמרים בשרת של <bdi>Supabase</bdi> בגרמניה, ומי שנמצא
+            בחדר רואה אותם. אין צורך בשם אמיתי.
+          </p>
+          <p>חדר שלא היה בשימוש במשך יממה נמחק עם כל מה שבו, כשנפתח החדר הבא.</p>
+        </>
+      )}
+      <p>כמו בכל אתר, השרתים שמגישים את המשחק מקבלים את כתובת ה־IP שלכם, ועשויים לשמור אותה זמן מוגבל לצורכי אבטחה.</p>
     </Dialog>
   )
 }

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
 import { shareText } from '../core/share'
 import { load, save } from '../core/storage'
+import { PrivacyDialog } from '../map/dialogs'
 import { kmText, number } from '../map/format'
 import { districtAt, type LatLon } from '../map/geo'
 import { LoadFailed } from '../map/LoadFailed'
@@ -62,6 +63,7 @@ function Door(props: { code: string; problem: RoomProblem | null; onEnter: (toke
   const [code, setCode] = useState(props.code)
   const [problem, setProblem] = useState(props.problem)
   const [busy, setBusy] = useState(false)
+  const [privacy, setPrivacy] = useState(false)
 
   const go = async (action: () => Promise<{ token: string; state: RoomState }>) => {
     if (!name.trim()) return setProblem('no_name')
@@ -125,7 +127,11 @@ function Door(props: { code: string; problem: RoomProblem | null; onEnter: (toke
         <button className="secondary" onClick={closeRooms}>
           חזרה למפה היומית
         </button>
+        <button className="text-link" onClick={() => setPrivacy(true)}>
+          פרטיות
+        </button>
       </main>
+      {privacy && <PrivacyDialog onClose={() => setPrivacy(false)} />}
     </div>
   )
 }

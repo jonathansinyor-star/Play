@@ -26,7 +26,7 @@ and year game and word golf come next.
 
 To play without Supabase, run `npm run rooms` (needs a local Postgres) and set `VITE_SUPABASE_URL` to
 http://localhost:54321 and `VITE_SUPABASE_KEY` to anything. For the real one, copy `.env.example` to
-`.env`. A build without these two has only the daily map.
+`.env`. `npm run build` takes them from `.env.production`. Without them the game has only the daily map.
 
 ## Run it
 

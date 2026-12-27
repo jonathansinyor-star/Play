@@ -3,7 +3,7 @@ import { dateOfDay, dayNumber, formatCountdown, secondsToNextDay } from '../core
 import { shareText } from '../core/share'
 import { openRooms, roomsReady } from '../room/address'
 import { contentFor } from './content'
-import { ArchiveDialog, HelpDialog, SettingsDialog } from './dialogs'
+import { ArchiveDialog, HelpDialog, PrivacyDialog, SettingsDialog } from './dialogs'
 import { districtAt, type LatLon } from './geo'
 import { kmText, number } from './format'
 import type { Globe, Padding } from './globe'
@@ -23,7 +23,7 @@ import { useGlobe } from './useGlobe'
 import { emojiFor, MULTIPLIERS, reactionFor, scoreGuess, type Place } from './scoring'
 
 type Phase = 'loading' | 'failed' | 'tutorial' | 'guess' | 'result' | 'end'
-type DialogName = 'archive' | 'help' | 'settings' | null
+type DialogName = 'archive' | 'help' | 'privacy' | 'settings' | null
 
 const AUTO_NEXT_MS = 9000
 const LEVELS = ['קל', 'קל', 'בינוני', 'קשה', 'קשה']
@@ -440,7 +440,8 @@ export function MapGame() {
         תצלום: Copernicus Sentinel, NASA. נתוני מפה: <bdi>© OpenStreetMap</bdi>
       </p>
 
-      {dialog === 'help' && <HelpDialog onClose={() => setDialog(null)} />}
+      {dialog === 'help' && <HelpDialog onClose={() => setDialog(null)} onPrivacy={() => setDialog('privacy')} />}
+      {dialog === 'privacy' && <PrivacyDialog onClose={() => setDialog(null)} />}
       {dialog === 'archive' && <ArchiveDialog today={today} onPick={openDay} onClose={() => setDialog(null)} />}
       {dialog === 'settings' && (
         <SettingsDialog
