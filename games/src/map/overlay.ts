@@ -7,13 +7,22 @@ export interface Mark {
   label: string
 }
 
+export interface GroupGuess {
+  guess: LatLon
+  name: string
+  color: string
+}
+
 export interface OverlayState {
+  /** Everyone's pins in a room, around the place they looked for. */
+  group?: { place: LatLon; district: District | null; guesses: GroupGuess[] } | null
   /** Finished rounds, shown as small dots. */
   past: Mark[]
   /** The round being revealed. */
   current: { mark: Mark; km: string; district: District | null } | null
   /** A pin that waits to be confirmed. */
   pending: LatLon | null
+  pendingColor?: string
 }
 
 const NS = 'http://www.w3.org/2000/svg'
@@ -36,8 +45,8 @@ export class Overlay {
   set(state: OverlayState) {
     this.state = state
     this.svg.replaceChildren()
-    const { past, current, pending } = state
-    if (current?.district) {
+    const { past, current, pending, group } = state
+    if (current?.district || group?.district) {
       this.add('path', 'district')
     }
     for (const _ of past) {
@@ -54,7 +63,19 @@ export class Overlay {
       this.add('circle', 'place', { r: 4 })
       this.add('text', 'km').textContent = current.km
     }
-    if (pending) this.add('path', 'pin', { d: 'M0 0C-3-9-11-14-11-22a11 11 0 1 1 22 0C11-14 3-9 0 0Z' })
+    if (group) {
+      for (const { color, name } of group.guesses) {
+        this.add('path', 'rival-line').style.stroke = color
+        this.add('circle', 'rival', { r: 6.5 }).style.fill = color
+        this.add('text', 'rival-name').textContent = name
+      }
+      this.add('circle', 'ring', { r: 14 })
+      this.add('circle', 'place', { r: 4 })
+    }
+    if (pending) {
+      const pin = this.add('path', 'pin', { d: 'M0 0C-3-9-11-14-11-22a11 11 0 1 1 22 0C11-14 3-9 0 0Z' })
+      if (state.pendingColor) pin.style.fill = state.pendingColor
+    }
     this.update()
   }
 
@@ -84,11 +105,11 @@ export class Overlay {
 
     if (state.pending) place(pick('pin')[0], globe.project(state.pending))
 
-    const { current } = state
-    if (!current) return
+    const { current, group } = state
+    const lit = current?.district ?? group?.district
     const district = pick('district')[0]
-    if (district && current.district) {
-      const d = current.district.rings
+    if (district && lit) {
+      const d = lit.rings
         .map((ring) => {
           const points = ring.map(([lon, lat]) => {
             const p = globe.project({ lat, lon })
@@ -99,6 +120,22 @@ export class Overlay {
         .join('')
       district.setAttribute('d', d)
     }
+    if (group) {
+      const target = globe.project(group.place)
+      const rivalLines = pick('rival-line')
+      const rivals = pick('rival')
+      const names = pick('rival-name')
+      group.guesses.forEach(({ guess }, i) => {
+        const p = globe.project(guess)
+        rivalLines[i].setAttribute('d', `M${p.x} ${p.y}L${target.x} ${target.y}`)
+        place(rivals[i], p)
+        // Names stand on the far side of the pin, away from the place.
+        place(names[i], { x: p.x, y: p.y + (p.y > target.y ? 24 : -13) })
+      })
+      place(pick('ring')[0], target)
+      place(pick('place')[0], target)
+    }
+    if (!current) return
     const a = globe.project(current.mark.guess)
     const b = globe.project(current.mark.place)
     const length = Math.hypot(b.x - a.x, b.y - a.y)

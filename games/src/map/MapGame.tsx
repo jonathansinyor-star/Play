@@ -1,11 +1,14 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { dateOfDay, dayNumber, formatCountdown, secondsToNextDay } from '../core/daily'
 import { shareText } from '../core/share'
+import { openRooms, roomsReady } from '../room/address'
 import { contentFor } from './content'
 import { ArchiveDialog, HelpDialog, SettingsDialog } from './dialogs'
 import { districtAt, type LatLon } from './geo'
-import { Globe, type Padding } from './globe'
-import { Overlay, type Mark } from './overlay'
+import { kmText, number } from './format'
+import type { Globe, Padding } from './globe'
+import { LoadFailed } from './LoadFailed'
+import type { Mark } from './overlay'
 import {
   finishTutorial,
   loadGuesses,
@@ -16,6 +19,7 @@ import {
   saveSettings,
   tutorialDone,
 } from './progress'
+import { useGlobe } from './useGlobe'
 import { emojiFor, MULTIPLIERS, reactionFor, scoreGuess, type Place } from './scoring'
 
 type Phase = 'loading' | 'failed' | 'tutorial' | 'guess' | 'result' | 'end'
@@ -31,10 +35,6 @@ const TUTORIAL_PLACE: Place = {
   lon: 34.78,
   fact: 'זה הכול. עכשיו מתחילים באמת.',
 }
-
-const number = new Intl.NumberFormat('he-IL')
-const kmText = (km: number) =>
-  km < 1 ? 'פחות מקילומטר' : `${number.format(km < 10 ? Math.round(km * 10) / 10 : Math.round(km))} ק״מ`
 
 /** Room taken by the interface on every side of the map. */
 function paddingFor(phase: Phase, width: number, card: HTMLElement | null): Padding {
@@ -59,7 +59,6 @@ export function MapGame() {
   const content = contentFor(day)
   const [guesses, setGuesses] = useState<LatLon[]>(() => loadGuesses(today))
   const [phase, setPhase] = useState<Phase>('loading')
-  const [ready, setReady] = useState(false)
   const [touched, setTouched] = useState(false)
   /** The player is looking around, so the next place waits. */
   const [hold, setHold] = useState(false)
@@ -72,10 +71,10 @@ export function MapGame() {
   const [keyboard, setKeyboard] = useState(false)
   const [toast, setToast] = useState('')
 
-  const stage = useRef<HTMLDivElement>(null)
-  const card = useRef<HTMLDivElement>(null)
-  const globe = useRef<Globe | null>(null)
-  const overlay = useRef<Overlay | null>(null)
+  const { stage, card, globe, overlay, status } = useGlobe(() => {
+    setTouched(true)
+    setHold(true)
+  })
 
   const scores = useMemo(() => guesses.map((g, i) => scoreGuess(g, content.places[i], i)), [guesses, content])
   const total = scores.reduce((sum, s) => sum + s.points, 0)
@@ -96,38 +95,10 @@ export function MapGame() {
     setPhase(!tutorialDone() && played === 0 ? 'tutorial' : played >= 5 ? 'end' : 'guess')
   }, [])
 
-  // The globe lives as long as the page.
   useEffect(() => {
-    let instance: Globe
-    try {
-      instance = new Globe(stage.current!)
-    } catch {
-      setPhase('failed')
-      return
-    }
-    globe.current = instance
-    const marks = new Overlay(instance, stage.current!, () => card.current)
-    overlay.current = marks
-    instance.onFrame = () => marks.update()
-    instance.onMove = () => {
-      setTouched(true)
-      setHold(true)
-    }
-    let active = true
-    instance.load('./textures/').then(
-      () => active && setReady(true),
-      () => active && setPhase('failed'),
-    )
-    return () => {
-      active = false
-      marks.destroy()
-      instance.dispose()
-    }
-  }, [])
-
-  useEffect(() => {
-    if (ready) enter(loadGuesses(today).length)
-  }, [ready, enter, today])
+    if (status === 'ready') enter(loadGuesses(today).length)
+    if (status === 'failed') setPhase('failed')
+  }, [status, enter, today])
 
   // Keep the free part of the map in the middle, also when the window changes.
   useEffect(() => {
@@ -269,6 +240,7 @@ export function MapGame() {
       <button onClick={() => (setMenu(false), openDay(today))} aria-current={day === today || undefined}>
         המפה היומית
       </button>
+      {roomsReady && <button onClick={openRooms}>משחק עם חברים</button>}
       <button onClick={() => open('archive')}>ימים קודמים</button>
       <button onClick={() => open('help')}>איך משחקים</button>
       <button onClick={() => open('settings')}>הגדרות</button>
@@ -443,6 +415,11 @@ export function MapGame() {
               למפה של היום
             </button>
           )}
+          {roomsReady && (
+            <button className="secondary" onClick={openRooms}>
+              משחק עם חברים
+            </button>
+          )}
           <button className="secondary" onClick={() => setDialog('archive')}>
             שחקו ביום קודם
           </button>
@@ -454,15 +431,7 @@ export function MapGame() {
           טוענים את המפה…
         </p>
       )}
-      {phase === 'failed' && (
-        <div className="failed" role="alert">
-          <h2>המפה לא נטענה</h2>
-          <p>בדקו את החיבור לאינטרנט, או נסו דפדפן שתומך בתלת־ממד.</p>
-          <button className="primary" onClick={() => location.reload()}>
-            נסו שוב
-          </button>
-        </div>
-      )}
+      {phase === 'failed' && <LoadFailed />}
 
       <p className="toast" role="status">
         {toast && <span>{toast}</span>}

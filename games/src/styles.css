@@ -251,6 +251,7 @@ button {
   font-size: 14px;
   font-weight: 600;
   text-anchor: middle;
+  unicode-bidi: plaintext;
   paint-order: stroke;
   stroke: #05070fd9;
   stroke-width: 5px;
@@ -796,6 +797,523 @@ dialog::backdrop {
 
 @media (prefers-reduced-motion: reduce) {
   .result-body {
+    animation: none;
+  }
+}
+
+/* Rooms */
+.room .bar .leave {
+  min-height: 44px;
+  margin-inline-start: auto;
+  padding: 0 14px;
+  color: var(--quiet);
+}
+.room .bar .leave:hover {
+  color: var(--text);
+}
+.room-code {
+  color: var(--quiet);
+}
+.room-code bdi {
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--text);
+}
+.door {
+  overflow-y: auto;
+  background: var(--night);
+}
+.panel {
+  position: absolute;
+  top: 56px;
+  bottom: 0;
+  left: 50%;
+  z-index: 4;
+  width: min(560px, 100%);
+  padding: 32px 32px 40px;
+  overflow-y: auto;
+  background: #080d1cf2;
+  border-inline: 1px solid var(--edge);
+  transform: translateX(-50%);
+}
+.panel h1 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.panel h1 bdi {
+  letter-spacing: 0.1em;
+  color: var(--cyan);
+}
+.panel h1 + p {
+  margin-top: 8px;
+  line-height: 1.55;
+  color: var(--quiet);
+}
+.panel h2 {
+  margin-top: 24px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.panel h2 small {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--quiet);
+}
+.panel form label {
+  display: block;
+  margin-top: 18px;
+  font-weight: 500;
+}
+.game input:not([type='checkbox']) {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 6px;
+  padding: 0 14px;
+  font: inherit;
+  font-size: 17px;
+  color: var(--text);
+  background: #ffffff12;
+  border: 1px solid #ffffff52;
+  border-radius: 10px;
+}
+.game .code-input:not([type='checkbox']) {
+  letter-spacing: 0.2em;
+}
+.problem {
+  min-height: 24px;
+  margin: 12px 0 4px;
+  color: #ffb199;
+}
+.panel > .primary,
+.panel > .secondary,
+.panel form .primary {
+  width: 100%;
+}
+.primary:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.invite {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+.invite > * {
+  flex: 1 1 130px;
+  min-height: 50px;
+  margin-top: 0;
+  padding: 0 14px;
+}
+a.primary {
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+}
+.copied {
+  min-height: 22px;
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--quiet);
+}
+.dot {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border: 1px solid #000a;
+  border-radius: 50%;
+}
+.who {
+  overflow: hidden;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  unicode-bidi: plaintext;
+}
+.seats,
+.ranking,
+.round-card ol {
+  margin-top: 8px;
+  list-style: none;
+}
+.seats li,
+.ranking li,
+.round-card li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  border-bottom: 1px solid var(--edge);
+}
+.seats .who,
+.ranking .who,
+.round-card .who {
+  flex: 1;
+  min-width: 0;
+}
+.seats small,
+.round-card small {
+  color: var(--quiet);
+}
+.away {
+  opacity: 0.55;
+}
+.seats .empty {
+  color: var(--quiet);
+}
+.hint {
+  margin-top: 14px;
+  color: var(--quiet);
+}
+.panel > .primary,
+.panel > .waiting {
+  margin-top: 18px;
+}
+.waiting {
+  min-height: 50px;
+  line-height: 1.3;
+}
+/* In a full room the list is longer than a phone. The button stays in reach. */
+.panel > .primary,
+.panel > .waiting {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+}
+.panel > .waiting {
+  background: #1b2030;
+}
+
+.countdown-card {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  font-size: 24px;
+  font-weight: 600;
+  text-shadow: 0 1px 12px #000;
+  background: #05070f8c;
+}
+.countdown-card strong {
+  font-size: 128px;
+  line-height: 1;
+  animation: pop 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(1.25);
+  }
+}
+
+.strip {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 560px;
+  gap: 6px;
+  margin-bottom: 12px;
+  list-style: none;
+  text-shadow: none;
+}
+.strip li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 190px;
+  height: 30px;
+  padding: 0 11px;
+  font-size: 14px;
+  background: #0b1120d9;
+  border: 1px solid var(--edge);
+  border-radius: 15px;
+}
+.strip b {
+  font-variant-numeric: tabular-nums;
+}
+.strip small {
+  color: var(--easy);
+}
+.clock {
+  font-variant-numeric: tabular-nums;
+}
+.late {
+  color: #ff9d7a;
+}
+.round-card {
+  position: absolute;
+  top: 84px;
+  left: 20px;
+  z-index: 4;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100% - 170px);
+  padding: 16px 18px 18px;
+  background: #080d1cf0;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  animation: appear 260ms 700ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+.round-card .fact {
+  margin: 0;
+}
+.round-card ol {
+  min-height: 0;
+  overflow-y: auto;
+}
+.round-card button {
+  flex: none;
+  width: 100%;
+  margin-top: 14px;
+  padding: 0 12px;
+}
+.rival-line {
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.rival {
+  stroke: #05070f;
+  stroke-width: 2;
+}
+.rival-name {
+  fill: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-anchor: middle;
+  unicode-bidi: plaintext;
+  paint-order: stroke;
+  stroke: #05070fd9;
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+
+.drawer {
+  position: absolute;
+  bottom: 28px;
+  inset-inline-start: 28px;
+  z-index: 6;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 8px;
+}
+.chat-button {
+  min-height: 44px;
+  padding: 0 18px;
+  font-weight: 500;
+  background: #0b1120e6;
+  border: 1px solid #ffffff52;
+  border-radius: 22px;
+}
+.unread {
+  margin-inline-start: 8px;
+  color: var(--medium);
+}
+.drawer .chat {
+  width: 320px;
+  padding: 12px 14px 14px;
+  background: #080d1cf5;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+}
+.panel .chat {
+  margin-top: 26px;
+  padding-top: 16px;
+  border-top: 1px solid var(--edge);
+}
+.chat ol {
+  height: 128px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  list-style: none;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.chat .empty {
+  color: var(--quiet);
+}
+.quick {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.quick button {
+  flex: none;
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 14px;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+}
+.quick button:hover,
+.send:hover {
+  background: #ffffff1c;
+}
+.chat form {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+.game .chat input:not([type='checkbox']) {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+.send {
+  flex: none;
+  min-height: 48px;
+  padding: 0 16px;
+  background: #ffffff14;
+  border-radius: 10px;
+}
+
+.rank {
+  width: 20px;
+  font-weight: 600;
+  color: var(--quiet);
+}
+.ranking li {
+  min-height: 50px;
+  font-size: 18px;
+}
+.ranking b {
+  font-variant-numeric: tabular-nums;
+}
+.scores {
+  margin-top: 8px;
+  overflow-x: auto;
+}
+.scores table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.scores th,
+.scores td {
+  max-width: 110px;
+  padding: 9px 0 9px 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: start;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--edge);
+  font-weight: 400;
+}
+.scores thead th {
+  color: var(--quiet);
+}
+.offline {
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  z-index: 9;
+  padding: 10px 18px;
+  color: #101522;
+  background: var(--text);
+  border-radius: 10px;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 719px) {
+  .panel {
+    top: 48px;
+    padding: 22px 20px 36px;
+    border: 0;
+  }
+  .panel h1 {
+    font-size: 27px;
+  }
+  .strip {
+    flex-wrap: nowrap;
+    max-width: none;
+    justify-content: safe center;
+    margin: 0 -16px 8px;
+    padding: 0 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    pointer-events: auto;
+  }
+  .strip li {
+    flex: none;
+    max-width: 150px;
+  }
+  .round-card {
+    top: auto;
+    right: 10px;
+    bottom: 10px;
+    left: 10px;
+    width: auto;
+    max-height: 46%;
+    padding: 12px 16px 14px;
+  }
+  .round-card li {
+    min-height: 34px;
+  }
+  .drawer {
+    bottom: auto;
+    top: 172px;
+    inset-inline: 10px;
+    flex-direction: column;
+    align-items: flex-end;
+    pointer-events: none;
+  }
+  .drawer > * {
+    pointer-events: auto;
+  }
+  .drawer .chat {
+    width: 100%;
+  }
+}
+/* A phone held sideways. */
+@media (max-height: 499px) and (min-width: 720px) {
+  .panel {
+    top: 44px;
+    padding-block: 20px 28px;
+  }
+  .room .strip {
+    flex-wrap: nowrap;
+    max-width: 340px;
+    margin-bottom: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    pointer-events: auto;
+  }
+  .strip li {
+    flex: none;
+    max-width: 140px;
+  }
+  .round-card {
+    top: 54px;
+    left: 10px;
+    width: 300px;
+    max-height: calc(100% - 64px);
+    padding: 10px 14px 12px;
+  }
+  .round-card li {
+    min-height: 34px;
+  }
+  .round-card button {
+    min-height: 44px;
+    margin-top: 8px;
+  }
+  .drawer {
+    bottom: 12px;
+  }
+  .drawer .chat ol {
+    height: 84px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .countdown-card strong,
+  .round-card {
     animation: none;
   }
 }

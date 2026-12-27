@@ -1,11 +1,11 @@
 import '@fontsource-variable/rubik'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { MapGame } from './map/MapGame'
+import { App } from './App'
 import './styles.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <MapGame />
+    <App />
   </StrictMode>,
 )

@@ -1,0 +1,162 @@
+// Runs the rooms against a throwaway Postgres: npm run test:rooms
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { after, before, test } from 'node:test'
+import { createServer } from 'vite'
+import { startServer } from './local-server.mjs'
+
+const PLACES = JSON.parse(readFileSync(new URL('../supabase/places.json', import.meta.url), 'utf8'))
+let server
+let vite
+before(async () => {
+  server = await startServer({ port: 54331, dbPort: 54339 })
+  vite = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' })
+})
+after(async () => {
+  await vite?.close()
+  await server?.stop()
+})
+
+const as = (player, name, args = {}) => server.rpc(`room_${name}`, { p_code: player.code, p_token: player.token, ...args })
+async function room(...names) {
+  const first = await server.rpc('room_create', { p_name: names[0] })
+  const code = first.state.code
+  const players = [{ code, token: first.token }]
+  for (const name of names.slice(1)) players.push({ code, token: (await server.rpc('room_join', { p_code: code, p_name: name })).token })
+  return players
+}
+const ready = (player) => as(player, 'ready', { p_ready: true })
+const pin = (player, round, at, lock = true) => as(player, 'pin', { p_round: round, p_lat: at.lat, p_lon: at.lon, p_lock: lock })
+const pass = (player, seconds) =>
+  server.admin.query(`update game.room set ends_at = ends_at - make_interval(secs => $2) where code = $1`, [player.code, seconds])
+const vanish = (player) => server.admin.query(`update game.player set seen_at = now() - interval '46 seconds' where token = $1`, [player.token])
+async function start(...players) {
+  for (const player of players) await ready(player)
+  await pass(players[0], 4)
+  return as(players[0], 'state')
+}
+
+test('a full game: five hidden places, scores on the server, and another game', async () => {
+  const [a, b] = await room('נועה', 'איתי')
+  let state = await ready(a)
+  assert.equal(state.phase, 'lobby')
+  state = await ready(b)
+  assert.equal(state.phase, 'countdown')
+  assert.deepEqual(state.rounds, [], 'nothing about the places before the start')
+  await pass(a, 4)
+  const seen = []
+  for (let round = 1; round <= 5; round++) {
+    state = await as(a, 'state')
+    assert.equal(state.phase, 'guess')
+    assert.equal(state.round, round)
+    const hidden = state.rounds.at(-1)
+    assert.deepEqual(Object.keys(hidden).sort(), ['area', 'name'], 'the answer stays on the server')
+    const place = PLACES.find((p) => p.name === hidden.name)
+    assert.equal(place.level, [1, 1, 2, 3, 3][round - 1])
+    seen.push(place.name)
+    state = await pin(a, round, place)
+    assert.equal(state.phase, 'guess')
+    const other = await as(b, 'state')
+    assert.equal(other.players[0].locked, true)
+    assert.ok(!JSON.stringify(other).includes(String(place.lat)), 'the other pin is hidden')
+    state = await pin(b, round, { lat: 29.55, lon: 34.95 })
+    assert.equal(state.phase, 'reveal')
+    assert.equal(state.rounds.at(-1).guesses[0].percent, 100)
+    await ready(a)
+    state = await ready(b)
+  }
+  assert.equal(new Set(seen).size, 5)
+  assert.equal(state.phase, 'final')
+  assert.equal(state.players[0].total, 1000)
+  assert.equal(state.rounds.length, 5)
+  state = await start(a, b)
+  assert.equal(state.game, 2)
+  assert.equal(state.players[0].total, 0)
+  assert.ok(!seen.includes(state.rounds[0].name), 'no place comes back')
+})
+
+test('when time runs out a placed pin counts, and no pin scores 0', async () => {
+  const [a, b] = await room('א', 'ב')
+  const { rounds } = await start(a, b)
+  await pin(a, 1, PLACES.find((p) => p.name === rounds[0].name), false)
+  await pass(a, 25.5)
+  assert.equal((await as(a, 'state')).phase, 'guess', 'one second for late pins')
+  await pass(a, 1)
+  const state = await as(a, 'state')
+  assert.equal(state.phase, 'reveal')
+  assert.deepEqual(state.players.map((p) => p.total), [100, 0])
+})
+
+test('a locked pin cannot move, and a late pin is ignored', async () => {
+  const [a, b] = await room('א', 'ב')
+  await start(a, b)
+  await pin(a, 1, { lat: 32, lon: 35 })
+  const { myPin } = await pin(a, 1, { lat: 31, lon: 35 })
+  assert.equal(myPin.lat, 32)
+  await pin(b, 1, { lat: 32, lon: 35 })
+  const state = await pin(b, 1, { lat: 31, lon: 35 })
+  assert.equal(state.phase, 'reveal')
+  assert.ok(state.rounds[0].guesses.every((g) => g.lat === 32))
+})
+
+test('someone away for 45 seconds does not hold the others, and can come back', async () => {
+  const [a, b, c] = await room('א', 'ב', 'ג')
+  await start(a, b, c)
+  await vanish(c)
+  await pin(a, 1, { lat: 32, lon: 35 })
+  assert.equal((await pin(b, 1, { lat: 32, lon: 35 })).phase, 'reveal')
+  await ready(a)
+  assert.equal((await ready(b)).round, 2)
+  const back = await as(c, 'state')
+  assert.equal(back.mySeat, 3)
+  assert.equal(back.players[2].here, true)
+})
+
+test('leaving lets the others go on', async () => {
+  const [a, b, c] = await room('א', 'ב', 'ג')
+  await start(a, b, c)
+  await pin(a, 1, { lat: 32, lon: 35 })
+  await pin(b, 1, { lat: 32, lon: 35 })
+  await as(c, 'leave')
+  assert.equal((await as(a, 'state')).phase, 'reveal')
+})
+
+test('seats, names, chat and strangers', async () => {
+  const [a, ...rest] = await room('1', '2', '3', '4', '5', '6', '7', '8')
+  await assert.rejects(server.rpc('room_join', { p_code: a.code, p_name: '9' }), /full/)
+  await as(rest[0], 'leave')
+  await server.rpc('room_join', { p_code: a.code.toLowerCase(), p_name: '  שם   ארוך מאוד מאוד מאוד  ' })
+  const state = await as(a, 'say', { p_body: ' שלום \n לכולם ' })
+  assert.equal(state.players[1].name, 'שם ארוך מאוד מאו')
+  assert.equal(state.messages.at(-1).body, 'שלום לכולם')
+  await assert.rejects(as(a, 'say', { p_body: 'שוב' }), /too_fast/)
+  await assert.rejects(server.rpc('room_join', { p_code: 'ZZZZZ', p_name: 'א' }), /no_room/)
+  await assert.rejects(server.rpc('room_create', { p_name: '  ' }), /no_name/)
+  await assert.rejects(as({ code: a.code, token: crypto.randomUUID() }, 'state'), /no_seat/)
+  const [x, y] = await room('א', 'ב')
+  await start(x, y)
+  await assert.rejects(server.rpc('room_join', { p_code: x.code, p_name: 'ג' }), /playing/)
+})
+
+test('browsers cannot read the tables or the inner functions', async () => {
+  for (const sql of ['select * from game.place', 'select * from game.player', "select game.district_at(32, 35)"])
+    await assert.rejects(server.anon.query(sql), /permission denied/)
+})
+
+test('the server scores like the daily game', async () => {
+  const { scoreGuess } = await vite.ssrLoadModule('/src/map/scoring.ts')
+  const { rows: places } = await server.admin.query('select * from game.place order by id')
+  let seed = 7
+  const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647
+  for (let i = 0; i < 600; i++) {
+    const place = places[i % places.length]
+    const guess = { lat: 29 + random() * 5, lon: 33.8 + random() * 2.4 }
+    const round = i % 5
+    const { rows } = await server.admin.query(
+      'select s.* from game.place p, game.score($1, $2, p, $3) s where p.id = $4',
+      [guess.lat, guess.lon, round + 1, place.id],
+    )
+    const mine = scoreGuess(guess, place, round)
+    assert.deepEqual([rows[0].percent, rows[0].points, rows[0].boost, rows[0].boost_for], [mine.percent, mine.points, mine.boost, mine.boostFor], JSON.stringify({ guess, place }))
+  }
+})
