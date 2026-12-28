@@ -225,3 +225,68 @@ test('the server scores photos like the daily game', async () => {
     assert.deepEqual([rows[0].year_points, rows[0].place_points], [mine.yearPoints, mine.placePoints])
   }
 })
+
+const HOLED = { answer: 'תשובה', tier: 4, yards: 280, from: 0, to: 280, outcome: 'holed' }
+const LATE = { answer: '', tier: -1, yards: 0, from: 0, to: 0, outcome: 'clock' }
+const shoot = (player, round, n, shot) => as(player, 'shot', { p_round: round, p_n: n, p_shot: shot })
+
+test('golf room: four seats, own pace, five holes and another game', async () => {
+  const [a, b, c, d] = await open('golf', 'א', 'ב', 'ג', 'ד')
+  await assert.rejects(server.rpc('room_join', { p_code: a.code, p_name: 'ה' }), /full/)
+  await as(c, 'leave')
+  await as(d, 'leave')
+  let state = await start(a, b)
+  assert.equal(state.kind, 'golf')
+  assert.equal(state.phase, 'guess')
+  assert.equal(state.msLeft, null)
+  for (let round = 1; round <= 5; round++) {
+    state = await shoot(a, round, 1, HOLED)
+    assert.equal(state.phase, 'guess', 'the hole waits for the others')
+    assert.deepEqual(state.players.map((p) => p.locked), [true, false])
+    assert.equal((await shoot(a, round, 2, HOLED)).shots.filter((s) => s.seat === 1 && s.round === round).length, 1, 'no shots after the end')
+    const strokes = [4, 3, 5, 4, 4][round - 1] + 3
+    // Water costs two strokes. The same shot sent twice counts once.
+    await shoot(b, round, 1, { ...HOLED, outcome: 'water' })
+    await shoot(b, round, 1, { ...HOLED, outcome: 'water' })
+    for (let n = 2; n < strokes; n++) {
+      assert.equal(state.phase, 'guess')
+      state = await shoot(b, round, n, LATE)
+    }
+    assert.equal(state.phase, 'reveal')
+    await ready(a)
+    state = await ready(b)
+  }
+  assert.equal(state.phase, 'final')
+  assert.equal(state.shots.filter((s) => s.seat === 1).length, 5)
+  const { shots, ...rest } = await start(a, b)
+  assert.deepEqual([rest.game, rest.phase, shots], [2, 'guess', []])
+})
+
+test('golf room: someone who left does not hold the hole, and bad shots are refused', async () => {
+  const [a, b, c] = await open('golf', 'א', 'ב', 'ג')
+  await start(a, b, c)
+  await assert.rejects(shoot(a, 1, 1, { ...HOLED, outcome: 'magic' }))
+  await assert.rejects(shoot(a, 1, 1, { ...HOLED, tier: 9 }))
+  await shoot(a, 1, 1, HOLED)
+  await shoot(b, 1, 1, HOLED)
+  await as(c, 'leave')
+  assert.equal((await as(a, 'state')).phase, 'reveal')
+})
+
+test('the server ends a hole like the daily game', async () => {
+  const { holeScore, PARS } = await vite.ssrLoadModule('/src/golf/rules.ts')
+  let seed = 5
+  const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647
+  const [a, b] = await open('golf', 'א', 'ב')
+  await start(a, b)
+  for (let round = 1; round <= 5; round++) {
+    const shots = []
+    while (holeScore(shots, PARS[round - 1]) === null) {
+      shots.push({ ...HOLED, outcome: ['short', 'water', 'out', 'clock', 'green', 'long', 'holed'][Math.floor(random() * 7)] })
+      const state = await shoot(a, round, shots.length, shots.at(-1))
+      assert.equal(state.players[0].locked, holeScore(shots, PARS[round - 1]) !== null)
+    }
+    await shoot(b, round, 1, HOLED)
+    await ready(a), await ready(b)
+  }
+})

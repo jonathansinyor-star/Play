@@ -1,5 +1,6 @@
-import { createClient, type SupabaseClient } from '@supabase/supabase-js'
+import { createClient, type RealtimeChannel, type SupabaseClient } from '@supabase/supabase-js'
 import type { LatLon } from '../map/geo'
+import type { Shot } from '../golf/rules'
 import { server, type RoomKind } from './address'
 
 export interface RoomPlayer {
@@ -81,6 +82,8 @@ export interface RoomState {
   myPin: (Placed & { locked: boolean }) | null
   rounds: RoomRound[]
   messages: RoomMessage[]
+  /** Golf only: every shot of this game, by hole and in order. */
+  shots?: (Shot & { seat: number; round: number })[]
 }
 
 export type RoomProblem = 'no_room' | 'no_seat' | 'no_name' | 'playing' | 'full' | 'too_fast' | 'offline'
@@ -113,23 +116,41 @@ export const createRoom = (name: string, kind: RoomKind) =>
   call<Entry>('room_create', { p_name: name, p_kind: kind })
 export const joinRoom = (code: string, name: string) => call<Entry>('room_join', { p_code: code, p_name: name })
 
+/** What someone is writing at this moment. */
+export interface Typed {
+  seat: number
+  text: string
+}
+
 /** Calls made from one seat in one room. */
 export function seatIn(code: string, token: string) {
   const args = { p_code: code, p_token: token }
+  let channel: RealtimeChannel | null = null
   return {
     state: () => call<RoomState>('room_state', args),
     ready: (ready: boolean) => call<RoomState>('room_ready', { ...args, p_ready: ready }),
     pin: (round: number, { lat = null, lon = null, year = null }: Placed, lock: boolean) =>
       call<RoomState>('room_pin', { ...args, p_round: round, p_lat: lat, p_lon: lon, p_year: year, p_lock: lock }),
+    shot: (round: number, n: number, shot: Shot) =>
+      call<RoomState>('room_shot', { ...args, p_round: round, p_n: n, p_shot: shot }),
     say: (body: string) => call<RoomState>('room_say', { ...args, p_body: body }),
     leave: () => call<void>('room_leave', args),
     /** Calls back whenever something changes in the room. Returns a function that stops it. */
-    listen(onChange: () => void, onStatus: (live: boolean) => void) {
-      const channel = supabase()
+    listen(onChange: () => void, onStatus: (live: boolean) => void, onTyping: (typed: Typed) => void) {
+      channel = supabase()
         .channel(`room:${code}`)
         .on('broadcast', { event: 'changed' }, onChange)
+        .on('broadcast', { event: 'typing' }, ({ payload }) => onTyping(payload as Typed))
         .subscribe((status) => onStatus(status === 'SUBSCRIBED'))
-      return () => void supabase().removeChannel(channel)
+      const mine = channel
+      return () => {
+        if (channel === mine) channel = null
+        void supabase().removeChannel(mine)
+      }
+    },
+    /** Shows the others what is being written. It is not kept anywhere. */
+    type(typed: Typed) {
+      if (channel?.state === 'joined') void channel.send({ type: 'broadcast', event: 'typing', payload: typed })
     },
   }
 }

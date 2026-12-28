@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { dateOfDay, dayNumber } from './core/daily'
 import { loadStats, type GameName } from './core/stats'
+import { loadShots, scoresOf } from './golf/progress'
 import { load } from './core/storage'
 import { PrivacyDialog } from './core/dialogs'
 import { openDaily, openRooms, roomsReady } from './room/address'
@@ -18,7 +19,19 @@ const GAMES: { kind: GameName; name: string; about: string; picture: string }[] 
     about: 'חמישה צילומים מישראל. מסמנים איפה צולמו ובוחרים באיזו שנה.',
     picture: './home/photo.webp',
   },
+  {
+    kind: 'golf',
+    name: 'כמה רחוק?',
+    about: 'גולף של מילים, חמש גומות. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר.',
+    picture: './home/golf.webp',
+  },
 ]
+
+/** Finished holes. A hole that was only started counts as a start. */
+const golfHoles = (day: number) => {
+  const holes = loadShots(day)
+  return scoresOf(holes).length || Math.min(1, holes.length)
+}
 
 export function Home() {
   const today = dayNumber()
@@ -31,7 +44,7 @@ export function Home() {
       </header>
       <ul>
         {GAMES.map(({ kind, name, about, picture }) => {
-          const played = load<unknown[]>(`${kind}.day.${today}`, []).length
+          const played = kind === 'golf' ? golfHoles(today) : load<unknown[]>(`${kind}.day.${today}`, []).length
           const { streak, lastDay } = loadStats(kind)
           return (
             <li key={kind}>

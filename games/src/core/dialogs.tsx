@@ -32,7 +32,7 @@ export function Dialog({ title, onClose, children }: { title: string; onClose: (
 export function PrivacyDialog({ onClose }: { onClose: () => void }) {
   return (
     <Dialog title="פרטיות" onClose={onClose}>
-      <p>במפה היומית, הניחושים, הסטטיסטיקה וההגדרות נשמרים רק בדפדפן שלכם. אין הרשמה, אין פרסומות ואין כלי מעקב.</p>
+      <p>במשחקים היומיים, הניחושים, הסטטיסטיקה וההגדרות נשמרים רק בדפדפן שלכם. אין הרשמה, אין פרסומות ואין כלי מעקב.</p>
       {roomsReady && (
         <>
           <p>
@@ -50,6 +50,8 @@ export function PrivacyDialog({ onClose }: { onClose: () => void }) {
 export function DayList(props: {
   today: number
   empty: string
+  /** What a total counts. */
+  unit?: string
   stateOf: (day: number) => { played: number; total: number }
   onPick: (day: number) => void
   onClose: () => void
@@ -65,7 +67,7 @@ export function DayList(props: {
             <li key={day}>
               <button onClick={() => props.onPick(day)}>
                 <span>{dateOfDay(day)}</span>
-                <small>{played === 5 ? `${number.format(total)} נקודות` : played ? 'באמצע' : 'עוד לא שיחקתם'}</small>
+                <small>{played === 5 ? `${number.format(total)} ${props.unit ?? 'נקודות'}` : played ? 'באמצע' : 'עוד לא שיחקתם'}</small>
               </button>
             </li>
           )

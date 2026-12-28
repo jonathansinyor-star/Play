@@ -1,0 +1,851 @@
+.golf,
+.room.kind-golf,
+.door.kind-golf {
+  --glass: #0c1c20e0;
+  --line: #ffffff2e;
+  --teal: #45d3c0;
+  --red: #e23d3a;
+  font-family: 'Handjet Variable', 'Rubik Variable', monospace;
+  font-size: 21px;
+  font-weight: 450;
+  line-height: 1.15;
+  background: #0d2426;
+}
+.golf .hit,
+.kind-golf .hit {
+  min-height: 52px;
+  padding: 0 28px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+  background: #cf302d;
+  box-shadow: inset 0 -5px #8f1c1a;
+}
+.golf .hit:hover,
+.kind-golf .hit:hover {
+  background: #dd3a37;
+}
+.golf .hit:active,
+.kind-golf .hit:active {
+  box-shadow: inset 0 5px #8f1c1a;
+}
+.golf .plain,
+.kind-golf .plain {
+  min-height: 48px;
+  padding: 0 20px;
+  font-size: 23px;
+  background: var(--glass);
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+.golf .plain:hover,
+.kind-golf .plain:hover {
+  box-shadow: inset 0 0 0 2px var(--teal);
+}
+.golf :focus-visible {
+  outline-color: #fff;
+}
+
+/* Panels with cut corners, one step at a time */
+.golf .card,
+.golf-round .card,
+.hole .card {
+  background: var(--glass);
+  clip-path: polygon(
+    0 8px, 4px 8px, 4px 4px, 8px 4px, 8px 0,
+    calc(100% - 8px) 0, calc(100% - 8px) 4px, calc(100% - 4px) 4px, calc(100% - 4px) 8px, 100% 8px,
+    100% calc(100% - 8px), calc(100% - 4px) calc(100% - 8px), calc(100% - 4px) calc(100% - 4px), calc(100% - 8px) calc(100% - 4px), calc(100% - 8px) 100%,
+    8px 100%, 8px calc(100% - 4px), 4px calc(100% - 4px), 4px calc(100% - 8px), 0 calc(100% - 8px)
+  );
+}
+
+.golf-bar {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 6;
+  pointer-events: none;
+}
+.golf-bar > * {
+  pointer-events: auto;
+}
+.golf .menu-button {
+  position: absolute;
+  top: 14px;
+  inset-inline-end: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 16px;
+}
+.golf .menu-button:hover {
+  color: var(--teal);
+}
+.golf .menu-button:focus-visible,
+.hole .card button:focus-visible {
+  outline-offset: -5px;
+}
+#golf-menu {
+  position: absolute;
+  top: 66px;
+  inset-inline-end: 16px;
+  display: grid;
+  width: 230px;
+  padding: 8px;
+  background: #0c1c20f5;
+}
+#golf-menu button {
+  min-height: 46px;
+  padding: 0 14px;
+  text-align: start;
+}
+#golf-menu button:hover {
+  background: #ffffff14;
+}
+.holes {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 0 18px;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+.squares {
+  display: flex;
+  gap: 5px;
+}
+.squares i {
+  width: 13px;
+  height: 13px;
+  background: #ffffff33;
+}
+.squares .now {
+  background: #fff;
+}
+.squares .good {
+  background: var(--teal);
+}
+.squares .over {
+  background: #ffc93c;
+}
+
+/* The hole */
+.hole {
+  container-type: size;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.hole > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+/* Light lines, like an old screen */
+.hole::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: repeating-linear-gradient(#0000 0 3px, #0000001a 3px 4px);
+}
+.hole > :not(canvas) {
+  z-index: 2;
+}
+.skip {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding-top: 24vh;
+}
+.golf .skip:focus-visible,
+.kind-golf .skip:focus-visible {
+  outline-offset: -6px;
+}
+.skip .card {
+  display: grid;
+  gap: 4px;
+  min-width: 260px;
+  padding: 20px 28px;
+  text-align: center;
+}
+.skip small {
+  color: var(--teal);
+}
+.skip strong {
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1;
+}
+.skip em {
+  margin-top: 8px;
+  font-size: 18px;
+  font-style: normal;
+  color: var(--quiet);
+}
+.pin-tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.pin-tag bdi {
+  position: absolute;
+  left: 0;
+  bottom: 6px;
+  padding: 1px 9px 2px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #14211c;
+  background: #fffbe9;
+  transform: translateX(-50%);
+}
+.to-pin,
+.stroke {
+  position: absolute;
+  top: 14px;
+  inset-inline-start: 16px;
+  padding: 8px 18px 10px;
+}
+.to-pin strong,
+.stroke strong {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 0.9;
+}
+.stroke {
+  top: 76px;
+}
+.stroke small {
+  display: block;
+  font-size: 18px;
+  color: var(--quiet);
+}
+.side-map {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 16px;
+  width: 122px;
+  height: min(300px, 42vh);
+  padding: 5px;
+  transform: translateY(-50%);
+}
+.overview {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.no-3d > .overview {
+  position: absolute;
+  inset: 0;
+}
+.question {
+  position: absolute;
+  top: 74px;
+  left: 50%;
+  width: min(560px, calc(100vw - 480px));
+  padding: 14px 24px 16px;
+  text-align: center;
+  transform: translateX(-50%);
+}
+.question h2 {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.question p {
+  margin-top: 8px;
+  color: #cfe3df;
+  text-wrap: balance;
+}
+.clubs {
+  position: absolute;
+  top: 50%;
+  inset-inline-start: 16px;
+  display: grid;
+  width: 212px;
+  padding: 8px;
+  list-style: none;
+  transform: translateY(-50%);
+}
+.clubs li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 6px 10px;
+  opacity: 0.66;
+}
+.clubs li b {
+  font-weight: 700;
+  color: var(--tier);
+}
+.clubs li span {
+  order: 1;
+  font-size: 18px;
+}
+.clubs li small {
+  order: 2;
+  font-size: 18px;
+  text-align: end;
+  color: var(--tier);
+}
+.clubs .useful {
+  opacity: 1;
+  box-shadow: inset 0 0 0 2px var(--tier);
+}
+.stamp {
+  position: absolute;
+  inset: 34% 16px auto;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  text-align: center;
+  pointer-events: none;
+  text-shadow: 2px 2px #0a1a1c, -1px -1px #0a1a1c, 1px -1px #0a1a1c, -1px 1px #0a1a1c;
+  animation: stamp 180ms steps(3) backwards;
+}
+@keyframes stamp {
+  from {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+.stamp strong {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1;
+}
+.stamp span {
+  font-size: 28px;
+  font-weight: 700;
+}
+.stamp small {
+  font-size: 23px;
+}
+.swing {
+  position: absolute;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  left: 50%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  width: min(680px, calc(100vw - 32px));
+  transform: translateX(-50%);
+}
+.feedback {
+  grid-column: 1 / -1;
+  min-height: 38px;
+  text-align: center;
+}
+.feedback span {
+  display: inline-block;
+  padding: 6px 16px 8px;
+  background: var(--glass);
+}
+.feedback .note {
+  color: #14211c;
+  background: #ffe9a8;
+}
+.hole .swing input:not([type='checkbox']) {
+  width: 100%;
+  min-width: 0;
+  min-height: 56px;
+  padding: 0 18px;
+  font: inherit;
+  font-size: 27px;
+  font-weight: 600;
+  color: #fff;
+  background: #0c1c20f0;
+  border: 2px solid var(--teal);
+  border-radius: 0;
+}
+.swing input::placeholder {
+  color: #a9c2be;
+}
+.golf .swing .hit,
+.kind-golf .swing .hit {
+  min-height: 56px;
+}
+.shot-clock {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  background: var(--glass);
+  border-radius: 50%;
+}
+.shot-clock svg {
+  position: absolute;
+  inset: 0;
+  transform: rotate(-90deg) scaleY(-1);
+}
+.shot-clock circle {
+  fill: none;
+  stroke: #ffffff2b;
+  stroke-width: 5;
+}
+.shot-clock circle + circle {
+  stroke: var(--teal);
+}
+.shot-clock.late circle + circle {
+  stroke: #ff6b6b;
+}
+.shot-clock b {
+  font-size: 25px;
+}
+.shot-clock.late b {
+  color: #ff9d9d;
+}
+.hole-over {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  gap: 12px;
+  width: min(460px, calc(100vw - 32px));
+  max-height: calc(100% - 100px);
+  padding: 24px 28px 28px;
+  overflow-y: auto;
+  text-align: center;
+  background: #0c1c20f2;
+  transform: translate(-50%, -50%);
+}
+.hole-over h2 {
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1;
+}
+.shot-list {
+  display: grid;
+  list-style: none;
+  text-align: start;
+}
+.shot-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  padding: 7px 0;
+  border-top: 2px solid #ffffff1f;
+}
+.shot-list i {
+  width: 14px;
+  height: 14px;
+  box-shadow: 0 0 0 2px #ffffff40;
+}
+.shot-list small {
+  margin-inline-start: auto;
+  font-size: 18px;
+  color: var(--quiet);
+}
+
+/* Title and end */
+.golf-title {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: stretch;
+  gap: 12px;
+  padding: 80px 24px 24px;
+  text-align: center;
+  background: linear-gradient(#0a1c1ecc, #0a1c1e59 55%, #0a1c1eb3), url('/home/golf.webp') center / cover;
+  image-rendering: pixelated;
+}
+.golf-title h1 {
+  font-size: clamp(64px, 12vw, 112px);
+  font-weight: 800;
+  line-height: 0.95;
+  text-shadow: 4px 4px #0a1c1e;
+}
+.golf-title p {
+  max-width: 24em;
+  margin: 0 auto 10px;
+  font-size: 25px;
+  text-wrap: balance;
+}
+.golf-title button,
+.golf-title small {
+  width: min(320px, 100%);
+  margin-inline: auto;
+}
+.golf-end {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 420px) minmax(0, 620px);
+  justify-content: center;
+  align-items: start;
+  gap: 32px;
+  padding: 78px 24px 48px;
+  overflow-y: auto;
+}
+.golf-end > .card {
+  padding: 24px 28px 28px;
+  background: #12302f;
+}
+.golf-end h1 {
+  margin: 4px 0 14px;
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1;
+}
+.golf-end h1 bdi {
+  color: var(--teal);
+}
+.card-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.card-table th,
+.card-table td {
+  padding: 6px 0;
+  font-weight: 500;
+  text-align: start;
+  border-bottom: 2px solid #ffffff1f;
+}
+.card-table thead {
+  font-size: 18px;
+  color: var(--quiet);
+}
+.actions {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+.golf .stats {
+  justify-content: space-between;
+}
+.golf .stats dt {
+  font-size: 18px;
+}
+.scorecard h2 {
+  font-size: 32px;
+}
+.scorecard h3 {
+  margin: 18px 0 8px;
+  color: var(--teal);
+}
+.golf .scorecard details {
+  margin-bottom: 8px;
+  background: #12302f;
+}
+.scorecard summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.scorecard summary:hover span {
+  text-decoration: underline;
+}
+.golf .scorecard summary:focus-visible {
+  outline-offset: -4px;
+}
+.scorecard summary b {
+  text-align: end;
+}
+.scorecard dl {
+  padding: 0 16px 14px;
+}
+.scorecard dl div {
+  padding: 8px 0;
+  border-top: 2px solid #ffffff1f;
+}
+.scorecard dt {
+  font-weight: 700;
+}
+.golf dialog,
+.kind-golf dialog {
+  font-family: 'Rubik Variable', system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* A phone on its side */
+@media (max-height: 520px) and (min-width: 561px) {
+  .question {
+    top: 66px;
+    width: calc(100vw - 420px);
+    padding: 8px 16px 10px;
+  }
+  .question h2 {
+    font-size: 26px;
+  }
+  .clubs {
+    display: none;
+  }
+  .skip {
+    padding-top: 40px;
+  }
+  .stamp {
+    top: 28%;
+  }
+  .side-map {
+    top: 70px;
+    width: 76px;
+    height: 150px;
+    transform: none;
+  }
+  .swing {
+    bottom: 8px;
+  }
+}
+@media (max-width: 1080px) {
+  .clubs {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .golf,
+  .room.kind-golf,
+  .door.kind-golf {
+    font-size: 19px;
+  }
+  .menu-word {
+    display: none;
+  }
+  .golf .menu-button {
+    top: 8px;
+    inset-inline-end: 8px;
+    width: 46px;
+    padding: 0;
+    justify-content: center;
+  }
+  #golf-menu {
+    top: 60px;
+    inset-inline-end: 8px;
+  }
+  .holes {
+    top: 8px;
+    gap: 0;
+    padding: 0 12px;
+    font-size: 0;
+  }
+  .squares i {
+    width: 11px;
+    height: 11px;
+  }
+  .to-pin span {
+    display: none;
+  }
+  .to-pin {
+    top: 8px;
+    inset-inline-start: 8px;
+    padding: 6px 12px 8px;
+  }
+  .stroke {
+    top: 62px;
+    inset-inline-start: 8px;
+    padding: 6px 12px 8px;
+  }
+  .to-pin strong,
+  .stroke strong {
+    font-size: 27px;
+  }
+  .stroke small {
+    display: none;
+  }
+  .question {
+    top: 116px;
+    width: calc(100vw - 16px);
+    padding: 10px 16px 12px;
+  }
+  .question h2 {
+    font-size: 27px;
+  }
+  .question p {
+    margin-top: 4px;
+    font-size: 18px;
+  }
+  .side-map {
+    top: 226px;
+    inset-inline-end: 8px;
+    width: 66px;
+    height: 136px;
+    transform: none;
+  }
+  .stamp strong {
+    font-size: 42px;
+  }
+  .swing {
+    grid-template-columns: auto 1fr;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    width: calc(100vw - 16px);
+    gap: 8px;
+  }
+  .swing .hit {
+    grid-column: 1 / -1;
+  }
+  .golf-end {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 64px 8px 32px;
+  }
+}
+/* A phone with its keyboard open */
+@container (max-height: 600px) and (max-width: 560px) {
+  .side-map,
+  .stroke {
+    display: none;
+  }
+  .question {
+    top: 62px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stamp {
+    animation: none;
+  }
+}
+.golf .lines {
+  width: 20px;
+  height: 14px;
+  border-block: 3px solid;
+  background: linear-gradient(currentColor 0 0) center / 100% 3px no-repeat;
+}
+
+/* In a room */
+.room.kind-golf .golf-round {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.kind-golf .golf-round .hole {
+  top: 56px;
+}
+.kind-golf .holes {
+  top: 70px;
+}
+.kind-golf .card {
+  background: var(--glass);
+}
+.rivals {
+  position: absolute;
+  top: 128px;
+  inset-inline-end: 16px;
+  z-index: 3;
+  display: grid;
+  gap: 6px;
+  width: 230px;
+  list-style: none;
+  pointer-events: none;
+}
+.rivals li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0 9px;
+  padding: 6px 14px 8px;
+}
+.rivals small {
+  grid-column: 2;
+  overflow: hidden;
+  font-size: 18px;
+  color: #cfe3df;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.kind-golf .side-map {
+  top: 60%;
+}
+.golf-players {
+  display: grid;
+  list-style: none;
+  text-align: start;
+}
+.golf-players li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  border-top: 2px solid #ffffff1f;
+}
+.golf-players .who {
+  flex: 1;
+  min-width: 0;
+}
+.golf-players small {
+  overflow: hidden;
+  font-size: 18px;
+  color: var(--quiet);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.kind-golf .hole-over > button {
+  min-height: 52px;
+  margin: 0;
+  font-size: 23px;
+  border-radius: 0;
+}
+.kind-golf .drawer {
+  top: 70px;
+  bottom: auto;
+  inset-inline: auto 16px;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.kind-golf .chat-button {
+  font-size: 21px;
+  border-radius: 0;
+}
+.kind-golf .drawer .chat {
+  width: min(320px, calc(100vw - 16px));
+}
+@media (max-width: 760px) {
+  .kind-golf .golf-round .hole {
+    top: 48px;
+  }
+  .kind-golf .holes {
+    top: 56px;
+  }
+  .kind-golf .drawer {
+    top: 56px;
+    inset-inline: auto 8px;
+  }
+  .rivals {
+    top: 272px;
+    inset-inline: 8px auto;
+    width: 172px;
+    gap: 4px;
+  }
+  .rivals li {
+    padding: 4px 10px 6px;
+    font-size: 18px;
+    line-height: 1;
+  }
+  .rivals small {
+    font-size: 16px;
+  }
+  .kind-golf .side-map {
+    top: 226px;
+  }
+}
+@media (max-height: 520px) and (min-width: 561px) {
+  .rivals {
+    top: 210px;
+    inset-inline: 8px auto;
+    width: 180px;
+  }
+  .kind-golf .side-map {
+    top: 70px;
+  }
+}
+
+/* The card of a finished hole lists everyone already. */
+.is-over ~ .rivals {
+  display: none;
+}

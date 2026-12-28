@@ -7,6 +7,7 @@ export function useRoom(code: string, token: string, first: RoomState | null) {
   const [problem, setProblem] = useState<RoomProblem | null>(null)
   const [live, setLive] = useState(false)
   const [deadline, setDeadline] = useState<number | null>(null)
+  const [typing, setTyping] = useState<Record<number, string>>({})
   const sent = useRef(0)
   const shown = useRef(0)
   const seat = useRef<Seat>(null!)
@@ -33,7 +34,9 @@ export function useRoom(code: string, token: string, first: RoomState | null) {
   useEffect(() => {
     if (lost) return
     void refresh()
-    const stop = seat.current.listen(refresh, setLive)
+    const stop = seat.current.listen(refresh, setLive, ({ seat, text }) =>
+      setTyping((all) => ({ ...all, [seat]: String(text).slice(0, 40) })),
+    )
     const wake = () => document.visibilityState === 'visible' && void refresh()
     document.addEventListener('visibilitychange', wake)
     addEventListener('online', wake)
@@ -60,7 +63,21 @@ export function useRoom(code: string, token: string, first: RoomState | null) {
     return () => clearTimeout(timer)
   }, [deadline, phase, refresh])
 
-  return { state, problem, deadline, send }
+  const mySeat = state?.mySeat
+  const typed = useRef({ text: '', timer: 0 })
+  const type = useCallback(
+    (text: string) => {
+      typed.current.text = text
+      // A few times a second is enough, and the last one always goes.
+      typed.current.timer ||= window.setTimeout(() => {
+        typed.current.timer = 0
+        if (mySeat) seat.current.type({ seat: mySeat, text: typed.current.text })
+      }, 250)
+    },
+    [mySeat],
+  )
+
+  return { state, problem, deadline, send, typing, type }
 }
 
 /** Whole seconds left, counted on this device. */

@@ -11,6 +11,9 @@ export interface RoundProps {
   seconds: number | null
   send: (request: (seat: Seat) => Promise<RoomState>) => Promise<void>
   onReady: () => void
+  /** What each seat is writing now. */
+  typing: Record<number, string>
+  onType: (text: string) => void
 }
 
 export function Dot({ seat }: { seat: number }) {

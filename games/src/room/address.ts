@@ -5,25 +5,26 @@ const key: string | undefined = import.meta.env.VITE_SUPABASE_KEY
 export const server = url && key ? { url, key } : null
 export const roomsReady = server !== null
 
-export type RoomKind = 'map' | 'photo'
+export type RoomKind = 'map' | 'photo' | 'golf'
 export type Address =
-  | { page: 'home' | 'map' | 'photo' }
+  | { page: 'home' | RoomKind }
   /** Without a code it opens a new room of this kind. */
   | { page: 'room'; code: string; kind: RoomKind }
 
 export function readAddress(): Address {
   const hash = location.hash.slice(1)
   const room = hash.match(/^room(?:-([A-Za-z0-9]{5}))?$/)
-  if (roomsReady && hash === 'room-new-photo') return { page: 'room', code: '', kind: 'photo' }
+  const fresh = hash.match(/^room-new-(photo|golf)$/)
+  if (roomsReady && fresh) return { page: 'room', code: '', kind: fresh[1] as RoomKind }
   if (roomsReady && room) return { page: 'room', code: (room[1] ?? '').toUpperCase(), kind: 'map' }
-  return { page: hash === 'photo' ? 'photo' : hash === 'today' ? 'map' : 'home' }
+  return { page: hash === 'photo' || hash === 'golf' ? hash : hash === 'today' ? 'map' : 'home' }
 }
 
 const go = (hash: string) => {
   location.hash = hash
 }
 export const goHome = () => go('')
-export const openDaily = (kind: RoomKind) => go(kind === 'map' ? 'today' : 'photo')
-export const openRooms = (kind: RoomKind) => go(kind === 'map' ? 'room' : 'room-new-photo')
+export const openDaily = (kind: RoomKind) => go(kind === 'map' ? 'today' : kind)
+export const openRooms = (kind: RoomKind) => go(kind === 'map' ? 'room' : `room-new-${kind}`)
 export const openRoom = (code: string) => go(`room-${code}`)
 export const inviteLink = (code: string) => `${location.origin}${location.pathname}#room-${code}`

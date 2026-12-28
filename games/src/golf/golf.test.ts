@@ -81,11 +81,11 @@ describe('golf questions', () => {
   })
   it('does not repeat a question within a round, or on the two days after', () => {
     for (let day = 1; day <= 4 * CYCLE; day++) {
-      const texts = questionsFor(`day ${day}`, day).flat().map((q) => q.text)
+      const texts = questionsFor(`day ${day}`, 'daily', day).flat().map((q) => q.text)
       expect(new Set(texts).size).toBe(35)
     }
     const own = (day: number) =>
-      questionsFor(`day ${day}`, day).flatMap((hole, h) => hole.slice(0, PARS[h]).map((q) => q.text))
+      questionsFor(`day ${day}`, 'daily', day).flatMap((hole, h) => hole.slice(0, PARS[h]).map((q) => q.text))
     for (let day = 1; day <= 4 * CYCLE; day++)
       for (const later of [...own(day + 1), ...own(day + 2)]) expect(own(day)).not.toContain(later)
   })

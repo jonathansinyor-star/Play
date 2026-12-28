@@ -1,4 +1,6 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { golfScores, sum } from '../golf/progress'
+import { PARS } from '../golf/rules'
 import { PrivacyDialog } from '../core/dialogs'
 import { number } from '../core/format'
 import { shareText } from '../core/share'
@@ -11,6 +13,8 @@ import { useRoom, useSecondsLeft } from './useRoom'
 
 const MapRound = lazy(() => import('./MapRound'))
 const PhotoRound = lazy(() => import('./PhotoRound'))
+const GolfRound = lazy(() => import('./GolfRound'))
+const ROUNDS = { map: MapRound, photo: PhotoRound, golf: GolfRound }
 
 const GAMES: Record<RoomKind, { name: string; icon: string; about: string; rules: string }> = {
   map: {
@@ -25,15 +29,21 @@ const GAMES: Record<RoomKind, { name: string; icon: string; about: string; rules
     about: 'חמישה צילומים מישראל, כולם מנחשים ביחד איפה ומתי, ומי שצובר הכי הרבה נקודות מנצח.',
     rules: 'חמישה צילומים, 60 שניות לכל אחד. עד 5,000 נקודות על המקום ועד 5,000 על השנה.',
   },
+  golf: {
+    name: 'כמה רחוק?',
+    icon: './golf.svg',
+    about: 'חמש גומות עם אותן שאלות לכולם. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר. מי שמסיים בהכי מעט חבטות מנצח.',
+    rules: 'חמש גומות, 25 שניות לכל חבטה. כל אחד משחק בקצב שלו ורואה את החבטות של האחרים.',
+  },
 }
-const SEATS = COLORS.length
+const seatsOf = (kind: RoomKind) => (kind === 'golf' ? 4 : COLORS.length)
 
 const PROBLEMS: Record<RoomProblem, string> = {
   no_room: 'החדר לא נמצא. אולי הקוד שגוי, או שהחדר נסגר.',
   no_seat: 'המקום שלכם בחדר התפנה. אפשר להצטרף שוב.',
   no_name: 'צריך לכתוב שם.',
   playing: 'כבר משחקים בחדר הזה. נסו שוב כשהמשחק ייגמר.',
-  full: 'החדר מלא. יש בו כבר שמונה שחקנים.',
+  full: 'החדר מלא.',
   too_fast: 'רגע, לאט יותר.',
   offline: 'אין חיבור לשרת. בדקו את האינטרנט ונסו שוב.',
 }
@@ -101,11 +111,13 @@ function Door(props: {
   }
 
   return (
-    <div className="game door">
+    <div className={`game door ${props.code ? '' : `kind-${props.kind}`}`}>
       <RoomBar kind={props.code ? undefined : props.kind} />
       <main className="panel">
         <h1>{props.code ? `הוזמנתם לחדר ${props.code}` : 'משחק עם חברים'}</h1>
-        <p>{props.code ? 'כתבו שם ומצטרפים.' : GAMES[props.kind].about} עד שמונה שחקנים, בלי הרשמה.</p>
+        <p>{props.code
+            ? 'כתבו שם ומצטרפים, בלי הרשמה.'
+            : `${GAMES[props.kind].about} עד ${props.kind === 'golf' ? 'ארבעה' : 'שמונה'} שחקנים, בלי הרשמה.`}</p>
         <form onSubmit={submit}>
           <label htmlFor="room-name">השם שלכם</label>
           <input
@@ -175,7 +187,7 @@ function RoomBar({ kind, code, onLeave }: { kind?: RoomKind; code?: string; onLe
 }
 
 function Room({ code, token, state: first, onLost }: Ticket & { onLost: (reason: RoomProblem) => void }) {
-  const { state, problem, deadline, send } = useRoom(code, token, first)
+  const { state, problem, deadline, send, typing, type } = useRoom(code, token, first)
   const seconds = useSecondsLeft(deadline)
   const [chat, setChat] = useState(false)
 
@@ -197,13 +209,13 @@ function Room({ code, token, state: first, onLost }: Ticket & { onLost: (reason:
   const talk = state && (
     <Chat messages={state.messages} mySeat={state.mySeat} onSay={(body) => void send((seat) => seat.say(body))} />
   )
-  const Round = state?.kind === 'photo' ? PhotoRound : MapRound
+  const Round = ROUNDS[state?.kind ?? 'map']
 
   return (
     <div className={`game room room-${phase ?? 'loading'} kind-${state?.kind}`}>
       {state && (
         <Suspense fallback={null}>
-          <Round state={state} me={me} seconds={seconds} send={send} onReady={ready} />
+          <Round state={state} me={me} seconds={seconds} send={send} onReady={ready} typing={typing} onType={type} />
         </Suspense>
       )}
       <RoomBar kind={state?.kind} code={code} onLeave={leave} />
@@ -285,7 +297,7 @@ function Lobby({ state, me, onReady }: { state: RoomState; me?: RoomPlayer; onRe
         {copied}
       </p>
       <h2>
-        שחקנים <small dir="ltr">{state.players.length}/{SEATS}</small>
+        שחקנים <small dir="ltr">{state.players.length}/{seatsOf(state.kind)}</small>
       </h2>
       <ul className="seats">
         {state.players.map((p) => (
@@ -335,10 +347,16 @@ function ChatDrawer(props: {
 
 function Final(props: { state: RoomState; me?: RoomPlayer; onReady: () => void; onLeave: () => void }) {
   const { state } = props
-  const ranking = useMemo(
-    () => state.players.filter((p) => p.playing).sort((a, b) => b.total - a.total || a.seat - b.seat),
-    [state.players],
-  )
+  const golf = state.kind === 'golf'
+  const { ranking, holes } = useMemo(() => {
+    const holes = state.kind === 'golf' ? golfScores(state) : null
+    const ranking = state.players
+      .filter((p) => p.playing)
+      .map((p) => (holes ? { ...p, total: sum(holes[p.seat]) } : p))
+      .sort((a, b) => (holes ? a.total - b.total : b.total - a.total) || a.seat - b.seat)
+    return { ranking, holes }
+  }, [state])
+  const unit = golf ? 'חבטות' : 'נקודות'
   const [first, second] = ranking
   const winners = ranking.filter((p) => p.total === first?.total)
   const enough = state.players.filter((p) => p.here).length >= 2
@@ -347,8 +365,8 @@ function Final(props: { state: RoomState; me?: RoomPlayer; onReady: () => void; 
       <h1>{winners.length > 1 ? `תיקו בין ${list.format(winners.map((p) => p.name))}` : `ניצחון ל${first?.name}`}</h1>
       <p>
         {winners.length > 1 || !second
-          ? `${number.format(first?.total ?? 0)} נקודות`
-          : `בהפרש של ${number.format(first.total - second.total)} נקודות`}
+          ? `${number.format(first?.total ?? 0)} ${unit}`
+          : `בהפרש של ${golf && second.total - first.total === 1 ? 'חבטה אחת' : `${number.format(Math.abs(first.total - second.total))} ${unit}`}`}
       </p>
       <ol className="ranking">
         {ranking.map((p) => (
@@ -368,12 +386,12 @@ function Final(props: { state: RoomState; me?: RoomPlayer; onReady: () => void; 
       <button className="secondary" onClick={props.onLeave}>
         חזרה למשחק היומי
       </button>
-      <h2>סיבוב אחר סיבוב</h2>
+      <h2>{golf ? 'גומה אחר גומה' : 'סיבוב אחר סיבוב'}</h2>
       <div className="scores" tabIndex={0} role="region" aria-label="ניקוד לפי סיבוב">
         <table>
           <thead>
             <tr>
-              <th scope="col">{state.kind === 'photo' ? 'צילום' : 'מקום'}</th>
+              <th scope="col">{golf ? 'גומה' : state.kind === 'photo' ? 'צילום' : 'מקום'}</th>
               {ranking.map((p) => (
                 <th scope="col" key={p.seat}>
                   {p.name}
@@ -382,6 +400,17 @@ function Final(props: { state: RoomState; me?: RoomPlayer; onReady: () => void; 
             </tr>
           </thead>
           <tbody>
+            {holes &&
+              PARS.map((par, i) => (
+                <tr key={i}>
+                  <th scope="row">
+                    {i + 1}, פאר {par}
+                  </th>
+                  {ranking.map((p) => (
+                    <td key={p.seat}>{holes[p.seat][i]}</td>
+                  ))}
+                </tr>
+              ))}
             {state.rounds.map((r, i) => (
               <tr key={i}>
                 <th scope="row">{r.year ? `${r.name}, ${r.year}` : r.name}</th>
