@@ -16,6 +16,17 @@ import sea from './sea.json'
 
 setWorkerUrl(workerUrl)
 
+/** For hosts that refuse files of an unknown type: the map as a JSON list of base64 pieces (see README). */
+const AS_TEXT = import.meta.env.VITE_MAP_AS_TEXT === 'yes'
+
+async function readText(url: string) {
+  const answer = await fetch(url)
+  if (!answer.ok) throw new Error(`Map file: ${answer.status}`)
+  const pieces: string[] = await answer.json()
+  const parts = pieces.map((piece) => Uint8Array.from(atob(piece), (letter) => letter.charCodeAt(0)))
+  return new Blob(parts).arrayBuffer()
+}
+
 /** Reads parts of the map file. Where a server only sends whole files, it is read once and kept. */
 class MapFile implements Source {
   private whole: Promise<ArrayBuffer> | null = null
@@ -24,6 +35,7 @@ class MapFile implements Source {
   getKey = () => this.url
 
   async getBytes(offset: number, length: number, signal?: AbortSignal): Promise<RangeResponse> {
+    if (AS_TEXT) this.whole ??= readText(this.url)
     if (!this.whole) {
       const answer = await fetch(this.url, { signal, headers: { range: `bytes=${offset}-${offset + length - 1}` } })
       if (!answer.ok) throw new Error(`Map file: ${answer.status}`)
@@ -34,7 +46,7 @@ class MapFile implements Source {
   }
 }
 
-const FILE = new URL('./map/israel.pmtiles', document.baseURI).href
+const FILE = new URL(AS_TEXT ? './map/israel.json' : './map/israel.pmtiles', document.baseURI).href
 const protocol = new Protocol()
 protocol.add(new PMTiles(new MapFile(FILE)))
 addProtocol('pmtiles', protocol.tile)

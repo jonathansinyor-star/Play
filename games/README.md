@@ -21,7 +21,9 @@ or in a room with friends. Word golf comes next.
   to 1946: five days, and nine for the rooms. After day five they repeat. Later years are still missing.
 - To change the photos, edit that list, then run `python3 tools/photos.py FOLDER` with the cropped
   originals, and `node tools/room-data.mjs`.
-- The street map is one file (`public/map/israel.pmtiles`), made by `tools/map_tiles.py`.
+- The street map is one file (`public/map/israel.pmtiles`), made by `tools/map_tiles.py`. A host that refuses
+  that file type (a claude.ai page does) needs a build with `VITE_MAP_AS_TEXT=yes` and `map/israel.json`:
+  a list of base64 pieces, each made from a multiple of 3 bytes.
 
 ## Rooms
 
