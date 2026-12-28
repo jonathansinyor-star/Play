@@ -6,8 +6,9 @@ const MapGame = lazy(() => import('./map/MapGame').then((m) => ({ default: m.Map
 const PhotoGame = lazy(() => import('./photo/PhotoGame').then((m) => ({ default: m.PhotoGame })))
 const GolfGame = lazy(() => import('./golf/GolfGame').then((m) => ({ default: m.GolfGame })))
 const RoomGame = lazy(() => import('./room/RoomGame').then((m) => ({ default: m.RoomGame })))
+const Cup = lazy(() => import('./cup/Cup').then((m) => ({ default: m.Cup })))
 
-const TITLES = { home: 'משחקי היום', map: 'איפה בארץ?', photo: 'איפה ומתי?', golf: 'כמה רחוק?', room: 'משחק עם חברים' }
+const TITLES = { home: 'משחקי היום', map: 'איפה בארץ?', photo: 'איפה ומתי?', golf: 'כמה רחוק?', room: 'משחק עם חברים', cup: 'תחרות יומית' }
 
 export function App() {
   const [address, setAddress] = useState(readAddress)
@@ -27,6 +28,7 @@ export function App() {
       {address.page === 'photo' && <PhotoGame />}
       {address.page === 'golf' && <GolfGame />}
       {address.page === 'room' && <RoomGame address={address.code} kind={address.kind} />}
+      {address.page === 'cup' && <Cup key={address.code} code={address.code} />}
     </Suspense>
   )
 }

@@ -7,6 +7,7 @@ import { loadStats, recordDaily } from '../core/stats'
 import { PrivacyDialog } from '../core/dialogs'
 import { kmText, number } from '../core/format'
 import type { LatLon } from '../map/geo'
+import { CupLinks } from '../cup/CupLinks'
 import { goHome, openRooms, roomsReady } from '../room/address'
 import { photosFor, photoUrl } from './content'
 import { PhotoArchive, PhotoHelp } from './dialogs'
@@ -218,6 +219,7 @@ export function PhotoGame() {
                 לצילומים של היום
               </button>
             )}
+            {day === today && <CupLinks />}
             {roomsReady && (
               <button className="secondary" onClick={() => openRooms('photo')}>
                 משחק עם חברים

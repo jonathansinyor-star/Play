@@ -1,3 +1,4 @@
+import { keepResult } from '../cup/cups'
 import { load, save } from './storage'
 
 export interface Stats {
@@ -16,6 +17,7 @@ export const loadStats = (game: GameName) => load<Stats>(`${game}.stats`, EMPTY)
 
 /** Counts a finished daily once. Older days do not change the streak. */
 export function recordDaily(game: GameName, day: number, total: number, best: 'highest' | 'lowest' = 'highest'): Stats {
+  keepResult(game, day, total)
   const stats = loadStats(game)
   if (day <= stats.lastDay) return stats
   const streak = stats.lastDay === day - 1 ? stats.streak + 1 : 1

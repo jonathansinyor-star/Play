@@ -1,7 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { dateOfDay, dayNumber } from './core/daily'
 import { loadStats, type GameName } from './core/stats'
 import { loadShots, scoresOf } from './golf/progress'
+import { CupLinks } from './cup/CupLinks'
+import { myCups, sendResults } from './cup/cups'
 import { load } from './core/storage'
 import { loadGuesses } from './map/progress'
 import { PrivacyDialog } from './core/dialogs'
@@ -37,6 +39,7 @@ const golfHoles = (day: number) => {
 export function Home() {
   const today = dayNumber()
   const [privacy, setPrivacy] = useState(false)
+  useEffect(() => void sendResults(), [])
   return (
     <main className="home">
       <header>
@@ -67,6 +70,15 @@ export function Home() {
           )
         })}
       </ul>
+      {roomsReady && (
+        <section className="home-cup">
+          <div>
+            <h2>{myCups().length ? 'התחרות היומית שלכם' : 'להתחרות עם חברים, כל יום'}</h2>
+            <p>כל אחד משחק לבד מתי שנוח, והתוצאות מצטברות בטבלה אחת. מצטרפים בקישור.</p>
+          </div>
+          <CupLinks />
+        </section>
+      )}
       <footer>
         <button className="text-link" onClick={() => setPrivacy(true)}>
           פרטיות

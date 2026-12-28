@@ -101,7 +101,7 @@ function supabase() {
   return client
 }
 
-async function call<T>(name: string, args: Record<string, unknown>): Promise<T> {
+export async function call<T>(name: string, args: Record<string, unknown>): Promise<T> {
   const { data, error } = await supabase().rpc(name, args)
   if (error) throw new RoomError(PROBLEMS.find((p) => p === error.message) ?? 'offline')
   return data as T

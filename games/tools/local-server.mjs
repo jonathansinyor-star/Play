@@ -55,10 +55,10 @@ export async function startServer({ port = 54321, dbPort = 54329 } = {}) {
   // Browsers get the rights of the anon role, as on Supabase.
   const anon = new pg.Pool({ ...config, max: 10, options: '-c role=anon' })
   async function rpc(name, args) {
-    if (!/^room_[a-z]+$/.test(name)) throw Object.assign(new Error('unknown function'), { code: '42883' })
+    if (!/^(room|cup)_[a-z]+$/.test(name)) throw Object.assign(new Error('unknown function'), { code: '42883' })
     const keys = Object.keys(args).filter((key) => /^p_[a-z]+$/.test(key))
     const list = keys.map((key, i) => `${key} => $${i + 1}`).join(', ')
-    const { rows } = await anon.query(`select public.${name}(${list}) as result`, keys.map((key) => args[key]))
+    const { rows } = await anon.query(`select public.${name}(${list}) as result`, keys.map((key) => (Array.isArray(args[key]) ? JSON.stringify(args[key]) : args[key])))
     return rows[0].result
   }
 

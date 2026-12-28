@@ -290,3 +290,30 @@ test('the server ends a hole like the daily game', async () => {
     await ready(a), await ready(b)
   }
 })
+
+test('a daily competition: join by link, first result counts, points against the others', async () => {
+  const today = (await server.admin.query('select game.today() as day')).rows[0].day
+  const a = await server.rpc('cup_create', { p_title: ' המשפחה ', p_name: 'נועה' })
+  const code = a.state.code
+  assert.equal(a.state.name, 'המשפחה')
+  assert.equal(code.length, 8)
+  const b = await server.rpc('cup_join', { p_code: code.toLowerCase(), p_name: 'איתי' })
+  const c = await server.rpc('cup_join', { p_code: code, p_name: 'דנה' })
+  const send = (who, ...results) => server.rpc('cup_send', { p_code: code, p_token: who.token, p_results: results.map(([kind, day, total]) => ({ kind, day, total })) })
+  await send(a, ['map', today, 700], ['golf', today, 12])
+  await send(b, ['map', today, 500], ['golf', today, 15])
+  await send(b, ['map', today, 999])
+  // Not from these days, or not a possible result.
+  await send(c, ['map', today - 3, 800], ['map', today + 1, 800], ['photo', today, 60000], ['golf', today, 1], ['chess', today, 5])
+  const state = await send(c, ['map', today, 500])
+  const points = Object.fromEntries(state.members.map((m) => [m.name, m.total]))
+  assert.deepEqual(points, { נועה: 3 + 2, איתי: 1 + 1, דנה: 1 })
+  assert.equal(state.members.find((m) => m.me).name, 'דנה')
+  assert.equal(state.members[1].recent.find((r) => r.kind === 'map').total, 500)
+  const seen = await server.rpc('cup_state', { p_code: code })
+  assert.ok(seen.members.every((m) => !m.me))
+  assert.ok(!JSON.stringify(seen).includes(a.token), 'the table never shows a token')
+  await assert.rejects(server.rpc('cup_send', { p_code: code, p_token: '00000000-0000-0000-0000-000000000000', p_results: [] }), /no_seat/)
+  for (const who of [a, b, c]) await server.rpc('cup_leave', { p_code: code, p_token: who.token })
+  await assert.rejects(server.rpc('cup_state', { p_code: code }), /no_room/)
+})

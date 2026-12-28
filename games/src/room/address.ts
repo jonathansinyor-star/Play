@@ -10,6 +10,8 @@ export type Address =
   | { page: 'home' | RoomKind }
   /** Without a code it opens a new room of this kind. */
   | { page: 'room'; code: string; kind: RoomKind }
+  /** Without a code it opens a new daily competition. */
+  | { page: 'cup'; code: string }
 
 export function readAddress(): Address {
   const hash = location.hash.slice(1)
@@ -17,6 +19,8 @@ export function readAddress(): Address {
   const fresh = hash.match(/^room-new-(photo|golf)$/)
   if (roomsReady && fresh) return { page: 'room', code: '', kind: fresh[1] as RoomKind }
   if (roomsReady && room) return { page: 'room', code: (room[1] ?? '').toUpperCase(), kind: 'map' }
+  const cup = hash.match(/^cup(?:-([A-Za-z0-9]{8}))?$/)
+  if (roomsReady && cup) return { page: 'cup', code: (cup[1] ?? '').toUpperCase() }
   return { page: hash === 'photo' || hash === 'golf' ? hash : hash === 'today' ? 'map' : 'home' }
 }
 
@@ -27,4 +31,7 @@ export const goHome = () => go('')
 export const openDaily = (kind: RoomKind) => go(kind === 'map' ? 'today' : kind)
 export const openRooms = (kind: RoomKind) => go(kind === 'map' ? 'room' : `room-new-${kind}`)
 export const openRoom = (code: string) => go(`room-${code}`)
-export const inviteLink = (code: string) => `${location.origin}${location.pathname}#room-${code}`
+export const openCup = (code = '') => go(code ? `cup-${code}` : 'cup')
+const here = () => `${location.origin}${location.pathname}`
+export const inviteLink = (code: string) => `${here()}#room-${code}`
+export const cupLink = (code: string) => `${here()}#cup-${code}`

@@ -3,6 +3,7 @@ import { Countdown } from '../core/Countdown'
 import { dateOfDay, dayNumber } from '../core/daily'
 import { shareText } from '../core/share'
 import { loadStats, recordDaily } from '../core/stats'
+import { CupLinks } from '../cup/CupLinks'
 import { goHome, openRooms, roomsReady } from '../room/address'
 import { contentFor } from './content'
 import { PrivacyDialog } from '../core/dialogs'
@@ -420,6 +421,7 @@ export function MapGame() {
               למפה של היום
             </button>
           )}
+          {day === today && <CupLinks />}
           {roomsReady && (
             <button className="secondary" onClick={() => openRooms('map')}>
               משחק עם חברים

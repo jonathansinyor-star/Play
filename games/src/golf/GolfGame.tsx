@@ -5,6 +5,7 @@ import { PrivacyDialog } from '../core/dialogs'
 import { shareText } from '../core/share'
 import { loadStats, recordDaily } from '../core/stats'
 import { useVisibleHeight } from '../core/useVisibleHeight'
+import { CupLinks } from '../cup/CupLinks'
 import { goHome, openRooms, roomsReady } from '../room/address'
 import { questionsFor } from './content'
 import { GolfArchive, GolfHelp } from './dialogs'
@@ -209,6 +210,7 @@ export function GolfGame() {
               <button className="plain" onClick={() => start(free())}>
                 {round.day === null ? 'עוד משחק חופשי' : 'משחק חופשי'}
               </button>
+              {round.day === today && <CupLinks className="plain" />}
               {roomsReady && (
                 <button className="plain" onClick={() => openRooms('golf')}>
                   משחק עם חברים

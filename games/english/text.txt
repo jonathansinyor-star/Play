@@ -37,9 +37,13 @@
 Three daily games in Hebrew about Israel. => Three daily games about Israel, in English.
 
 # src/App.tsx
+תחרות יומית => Daily competition
 טוענים… => Loading…
 
 # src/Home.tsx
+התחרות היומית שלכם => Your daily competition
+להתחרות עם חברים, כל יום => Compete with friends, every day
+כל אחד משחק לבד מתי שנוח, והתוצאות מצטברות בטבלה אחת. מצטרפים בקישור. => Everyone plays alone when it suits them, and the results add up in one table. Friends join with a link.
 חמישה מקומות בישראל, הקשה אחת לכל אחד, על מפת לוויין בלי שמות. => Five places in Israel, one tap each, on a satellite map without names.
 חמישה צילומים מישראל. מסמנים איפה צולמו ובוחרים באיזו שנה. => Five photos from Israel. Pin where each was taken and pick the year.
 גולף של מילים, חמש גומות. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר. => Golf with words, five holes. The rarer your answer, the farther the ball flies.
@@ -54,6 +58,8 @@ href="./en/" lang="en" dir="ltr" => href="../" lang="he" dir="rtl"
 English => {'\u05e2\u05d1\u05e8\u05d9\u05ea'}
 
 # src/core/dialogs.tsx
+            בתחרות היומית נשמרים השם שבחרתם והתוצאות של משחקי היום, וכל מי שיש לו את הקישור רואה אותם. יציאה מהתחרות =>             The daily competition keeps the name you chose and your daily results, and anyone with the link can see them. Leaving
+            מוחקת אותם, ותחרות שאיש לא פתח במשך 90 יום נמחקת כולה. =>             deletes them, and a competition nobody has opened for 90 days is deleted whole.
 סגירה => Close
 במשחקים היומיים, הניחושים, הסטטיסטיקה וההגדרות נשמרים רק בדפדפן שלכם. אין הרשמה, אין פרסומות ואין כלי מעקב. => In the daily games, your guesses, statistics and settings are kept only in your browser. There is no sign-up, no advertising and no tracking.
 כשמשחקים עם חברים, השם שבחרתם, הניחושים וההודעות נשמרים בשרת של <bdi>Supabase</bdi> בגרמניה, ומי שנמצא => When you play with friends, the name you chose, your guesses and your messages are kept on a <bdi>Supabase</bdi> server in Germany, and
@@ -412,3 +418,57 @@ ListFormat('he' => ListFormat('en'
 שחקנים => Players
 נעל => locked
 נשארו {seconds} שנ׳ => {seconds} s left
+
+# src/cup/CupLinks.tsx
+תחרות יומית עם חברים => Daily competition with friends
+לטבלה של {cup.name || 'התחרות היומית'} => Table: {cup.name || 'Daily competition'}
+
+# src/cup/Cup.tsx
+מפה => Map
+צילום => Photo
+גולף => Golf
+איפה בארץ? => Where in Israel?
+איפה ומתי? => Where and When?
+כמה רחוק? => How Far?
+'היום' => 'Today'
+אתמול => Yesterday
+השבוע => This week
+מההתחלה => All time
+התחרות לא נמצאה. אולי הקישור נקטע בדרך. => This competition was not found. Part of the link may be missing.
+צריך לכתוב שם. => Please write a name.
+התחרות מלאה. => This competition is full.
+אין חיבור לשרת. בדקו את האינטרנט ונסו שוב. => Cannot reach the server. Check your connection and try again.
+התחרות היומית => The Daily Competition
+כל המשחקים => All games
+פרטיות => Privacy
+תחרות יומית עם חברים => Daily competition with friends
+כל אחד משחק את משחקי היום מתי שנוח, והתוצאות מצטברות בטבלה אחת. מצטרפים בקישור, בלי קוד ובלי הרשמה. => Everyone plays the daily games when it suits them, and the results add up in one table. Friends join with a link, with no code and no sign-up.
+פתיחת התחרות => Start the competition
+שם לתחרות, אם רוצים => Competition name, if you like
+השם שלכם => Your name
+רגע… => One moment…
+<h1>תחרות יומית</h1> => <h1>Daily competition</h1>
+פתיחת תחרות חדשה => Start a new one
+לנסות שוב => Try again
+טוענים את הטבלה => Loading the table
+הוזמנתם לתחרות יומית. כתבו שם, שחקו מתי שנוח, והתוצאות שלכם ייכנסו לטבלה. => You are invited to a daily competition. Write a name, play when it suits you, and your results go into the table.
+הצטרפות לתחרות => Join the competition
+רק לשחק לבד => Just play alone
+שיחקתם היום => Played today
+לשחק עכשיו => Play now
+איזו טבלה להציג => Which table to show
+בכל משחק ובכל יום: נקודה אחת על ההשתתפות, ועוד נקודה על כל מי שעקפתם. => In each game, every day: one point for playing, and one more for every person you beat.
+עוד לא => not yet
+>שם< => >Name<
+ימי משחק => Days played
+נקודות => Points
+בואו להתחרות איתי כל יום ב״${titleOf(state)}״ ${link} => Compete with me every day in “${titleOf(state)}” ${link}
+הקישור הועתק => Link copied
+להזמין חברים => Invite friends
+הזמנה בוואטסאפ => Invite on WhatsApp
+העתקת קישור => Copy link
+שיתוף => Share
+יציאה מהתחרות => Leave the competition
+השם והתוצאות שלכם יימחקו מהטבלה. אי אפשר לשחזר אותם. => Your name and results will be deleted from the table. This cannot be undone.
+למחוק ולצאת => Delete and leave
+להישאר => Stay
