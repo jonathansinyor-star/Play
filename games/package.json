@@ -12,6 +12,7 @@
     "rooms": "node tools/local-server.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/handjet": "^6.0.1",
     "@fontsource-variable/rubik": "^6.0.0",
     "@supabase/supabase-js": "^2.121.0",
     "maplibre-gl": "^6.23.1",
