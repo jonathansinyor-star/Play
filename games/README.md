@@ -30,7 +30,7 @@ with English at `/en/`.
 
 - Five holes a day. The rarer the answer, the farther the ball flies. The questions and answers are in
   `src/golf/questions.txt`, and the rarities in it are estimates, not measurements.
-- 100 questions, 20 days. Most are general and about a fifth are about Israel.
+- 100 questions, back after five days. Most are general and about a fifth are about Israel.
 
 ## English
 
