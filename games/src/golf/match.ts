@@ -28,6 +28,9 @@ const KINDS = new Set(
   ),
 )
 
+/** Words that may stand after a name: "דוד המלך". */
+const TITLES = new Set(words('המלך המלכה הנביא הנשיא הקטן הקטנה הגדול הגדולה'))
+
 /** Full and short spelling meet here: אומץ and אמץ, ג'ירפה and גירפה. */
 const loose = (key: string) => key[0] + key.slice(1).replace(/[וי]/g, '')
 const stem = (key: string) => {
@@ -41,8 +44,11 @@ export function keysOf(text: string): string[][] {
   if (!all.length) return []
   const exact = [all.join('')]
   if (all.length > 1 && KINDS.has(all[0])) exact.push(all.slice(1).join(''))
+  if (all.length > 1 && TITLES.has(all.at(-1)!)) exact.push(all.slice(0, -1).join(''))
   const levels = [exact.slice(0, 1), exact, exact.map(stem), exact.map(loose), exact.map((key) => loose(stem(key)))]
-  return levels.map((keys) => [...new Set(keys)].filter((key) => key.length > 1 || key === exact[0]))
+  // What is left of a short word fits too many others.
+  const shortest = [1, 2, 2, 3, 3]
+  return levels.map((keys, level) => [...new Set(keys)].filter((key) => key.length >= shortest[level] || key === exact[0]))
 }
 
 export function typedKeys(text: string): string[][] {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { readQuestions } from '../src/golf/content'
+import { readQuestions } from '../src/golf/questions'
 import { find, indexOf } from './match'
 import text from './questions.txt?raw'
 
@@ -18,7 +18,7 @@ describe('English answer matching', () => {
     expect(find('Tsfat', index)).toEqual({ kind: 'found', answer: 2 })
     expect(find('strawberries', index)).toEqual({ kind: 'found', answer: 3 })
   })
-  it('asks about a typo and refuses the rest', () => {
+  it('asks about a bigger typo and refuses the rest', () => {
     expect(find('strawbery', index).kind).not.toBe('none')
     expect(find('strwaberry', index)).toEqual({ kind: 'maybe', answer: 3 })
     expect(find('elephant', index)).toEqual({ kind: 'none' })

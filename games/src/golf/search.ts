@@ -22,46 +22,75 @@ export function editDistance(a: string, b: string): number {
 }
 
 type Keys = (text: string) => string[][]
+export type Index = Map<string, number>[]
+
+const PARTS = 5
 
 /** "typedKeys" may add keys that only count for what a player typed. */
 export function searchWith(keysOf: Keys, typedKeys: Keys = keysOf) {
-  /** For each level, which answer a key belongs to. A key that fits two answers belongs to none. */
-  function indexOf(answers: Answer[]): Map<string, number>[] {
-    const levels = Array.from({ length: 5 }, () => new Map<string, number>())
+  /** The words of a name, without endings. */
+  const partsOf = (text: string) =>
+    text
+      .split(/[\s,/\-\u05be]+/)
+      .filter((part) => part.replace(/[^\p{L}]/gu, '').length > 2)
+      .map((part) => keysOf(part)[2]?.[0] ?? '')
+
+  /**
+   * For each level, which answer a key belongs to. A key that fits two answers belongs to the more common one.
+   * The last level has the single words of longer names.
+   */
+  function indexOf(answers: Answer[]): Index {
+    const levels = Array.from({ length: PARTS + 1 }, () => new Map<string, number>())
     answers.forEach((answer, n) => {
-      for (const name of [answer.name, ...answer.also])
-        keysOf(name).forEach((keys, level) => {
-          for (const key of keys) {
-            const owner = levels[level].get(key)
-            levels[level].set(key, owner === undefined || owner === n ? n : -1)
-          }
-        })
+      const add = (level: number, key: string) => {
+        const owner = levels[level].get(key)
+        if (owner === undefined || answer.tier < answers[owner].tier) levels[level].set(key, n)
+      }
+      for (const name of [answer.name, ...answer.also]) {
+        keysOf(name).forEach((keys, level) => keys.forEach((key) => add(level, key)))
+        const parts = partsOf(name)
+        if (parts.length > 1) for (const key of parts) if (key.length > 3) add(PARTS, key)
+      }
     })
     return levels
   }
 
-  function find(text: string, index: Map<string, number>[]): Match {
+  /** The answer this text names, or -1. */
+  function lookUp(text: string, index: Index): number {
     const typed = typedKeys(text)
     for (let level = 0; level < typed.length; level++)
       for (const key of typed[level]) {
         const answer = index[level].get(key)
-        if (answer !== undefined && answer >= 0) return { kind: 'found', answer }
+        if (answer !== undefined) return answer
       }
+    return -1
+  }
 
-    let best = 3
+  /** "known" tells real words from typos, so that one word is never taken for another. */
+  function find(text: string, index: Index, known: (key: string) => boolean = () => false): Match {
+    const exact = lookUp(text, index)
+    if (exact >= 0) return { kind: 'found', answer: exact }
+
+    // "Black olives" for olives, and "Weizmann" for Chaim Weizmann.
+    const parts = partsOf(text)
+    const part = parts.length > 1 ? parts.map((key) => index[2].get(key)).find((n) => n !== undefined) : index[PARTS].get(parts[0])
+    if (part !== undefined) return { kind: 'maybe', answer: part }
+
+    let best = 4
     let answer = -1
-    for (const key of typed[1] ?? []) {
-      if (key.length < 3) continue
-      const limit = key.length < 5 ? 1 : key.length < 9 ? 2 : 3
+    for (const key of typedKeys(text)[1] ?? []) {
+      if (key.length < 3 || known(key)) continue
+      const limit = key.length < 7 ? 1 : key.length < 10 ? 2 : 3
       for (const [other, owner] of index[1]) {
-        if (owner < 0 || other.length < 3) continue
+        if (other.length < 3) continue
         const distance = editDistance(key, other)
         if (distance > limit || distance > best || distance >= other.length - 1) continue
         if (distance < best) [best, answer] = [distance, owner]
         else if (owner !== answer) answer = -1
       }
+      if (answer >= 0) return { kind: best === 1 && key.length > 4 ? 'found' : 'maybe', answer }
     }
-    return answer >= 0 ? { kind: 'maybe', answer } : { kind: 'none' }
+    return { kind: 'none' }
   }
 
   return { indexOf, find }

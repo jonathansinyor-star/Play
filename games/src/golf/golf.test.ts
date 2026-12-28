@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { CYCLE, indexFor, QUESTIONS, questionsFor } from './content'
+import { CYCLE, indexFor, QUESTIONS, questionsFor, read } from './content'
 import { find, indexOf } from './match'
 import { advice, ballAt, holeScore, lateShot, lengthOf, PARS, play, strokesOf, TIERS, yardsOf } from './rules'
 
@@ -61,9 +61,25 @@ describe('answer matching', () => {
     expect(find('חמוצים ', index)).toEqual({ kind: 'found', answer: 2 })
     expect(find(',nbui', index)).toEqual({ kind: 'found', answer: 3 })
   })
-  it('asks about a typo and refuses the rest', () => {
-    expect(find('תמנוט', index)).toEqual({ kind: 'maybe', answer: 3 })
+  it('forgives one wrong letter, asks about more, and refuses the rest', () => {
+    expect(find('תמנוט', index)).toEqual({ kind: 'found', answer: 3 })
+    expect(find('תמנוט', index, () => true)).toEqual({ kind: 'none' })
+    expect(find('תמנון ענק', index)).toEqual({ kind: 'maybe', answer: 3 })
     expect(find('מכונית', index)).toEqual({ kind: 'none' })
+  })
+})
+
+describe('reading an answer', () => {
+  const about = (text: string) => QUESTIONS.find((q) => q.text.includes(text))!
+  it('takes English words too', () => {
+    expect(read(about('חיה שגרה במים'), 'dolphin').sure).toMatchObject({ name: 'Dolphin' })
+  })
+  it('offers to count an answer that is not listed, unless the list is complete', () => {
+    expect(read(about('משהו שיש במטבח'), 'קוקוריקו')).toEqual({ maybe: undefined, own: { name: 'קוקוריקו', tier: 1 } })
+    expect(read(about('משהו שיש במטבח'), 'אאאא').own).toBeUndefined()
+    expect(read(about('שבט משבטי'), 'קוקוריקו')).toEqual({})
+    expect(read(about('להתחלה'), 'שולחן').own).toBeUndefined()
+    expect(read(about('להתחלה'), 'רדאדר').own).toBeDefined()
   })
 })
 

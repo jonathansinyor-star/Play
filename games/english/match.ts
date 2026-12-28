@@ -14,7 +14,7 @@ function words(text: string): string[] {
 
 const SMALL = new Set(['the', 'a', 'an', 'some', 'my'])
 /** Words that may stand before or after a name: "Kibbutz Degania" is the same as "Degania". */
-const BEFORE = new Set(words('mount mt har kibbutz moshav city lake river nahal wadi ministry department tribe book rabbi fc'))
+const BEFORE = new Set(words('mount mt har kibbutz moshav city lake river nahal wadi ministry department tribe book rabbi fc king queen president'))
 const AFTER = new Set(
   words(
     'river stream street road boulevard junction interchange station neighbourhood neighborhood museum university college ' +

@@ -1,10 +1,9 @@
 import '@fontsource-variable/handjet'
 import './golf.css'
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type FormEvent, type ReactNode } from 'react'
-import { indexFor, type Question } from './content'
+import { read, type Question, type Reading } from './content'
 import { createCourse, type Course } from './course'
 import { BEFORE, drawGround, holeOf, PAST, WIDTH, type Region } from './land'
-import { find } from './match'
 import { play as playSound } from './sound'
 import {
   advice,
@@ -93,7 +92,8 @@ export function HoleView(props: {
   const [stamp, setStamp] = useState<Shot | null>(null)
   const [text, setText] = useState('')
   const [note, setNote] = useState('')
-  const [maybe, setMaybe] = useState<string | null>(null)
+  /** What the last answer can still count as, when it was not on the list. */
+  const [offer, setOffer] = useState<Reading | null>(null)
   const question = questions[Math.min(shots.length, questions.length - 1)]
 
   // The course is made once and shows one hole after another.
@@ -138,7 +138,7 @@ export function HoleView(props: {
     setStamp(null)
     setNote('')
     setText('')
-    setMaybe(null)
+    setOffer(null)
     if (over) setPhase('over')
     else if (shots.length) setPhase('aim')
     else {
@@ -177,7 +177,7 @@ export function HoleView(props: {
     props.onType?.('')
     setText('')
     setNote('')
-    setMaybe(null)
+    setOffer(null)
     setStamp(null)
     setPhase('fly')
     playSound(shot.outcome === 'clock' ? 'late' : Math.abs(length - shot.from) <= GREEN ? 'putt' : 'hit')
@@ -192,29 +192,24 @@ export function HoleView(props: {
     void course.current?.aim(ballAt(next))
   }
 
-  const answer = (typed: string) => {
-    if (phase !== 'aim' || props.paused || !typed.trim()) return
-    const match = find(typed, indexFor(question))
-    if (match.kind === 'found') {
-      const { name, tier } = question.answers[match.answer]
-      void swing(play(length, at, name, tier, yardsOf(question.text, name, tier), rollOf(question.text, name, tier)))
-      return
-    }
+  const hit = ({ name, tier }: { name: string; tier: number }) =>
+    void swing(play(length, at, name, tier, yardsOf(question.text, name, tier), rollOf(question.text, name, tier)))
+  const submit = (e: FormEvent) => {
+    e.preventDefault()
+    if (phase !== 'aim' || props.paused || !text.trim()) return
+    const again = offer?.maybe ?? offer?.own
+    if (again) return hit(again)
+    const reading = read(question, text)
+    if (reading.sure) return hit(reading.sure)
     playSound('no')
-    if (match.kind === 'maybe') {
-      const { name } = question.answers[match.answer]
-      setMaybe(name)
-      setNote(`התכוונתם ל״${name}״? לחצו שוב על ״חבטה״.`)
-    } else {
-      setMaybe(null)
-      setNote(`״${typed.trim()}״ לא ברשימה. נסו תשובה אחרת.`)
+    setOffer(reading)
+    if (reading.maybe) setNote(`התכוונתם ל״${reading.maybe.name}״? לחצו שוב על ״חבטה״.`)
+    else if (reading.own) setNote(`״${reading.own.name}״ לא ברשימה שלנו. בטוחים שזו תשובה נכונה? לחצו שוב על ״חבטה״ והיא תיחשב.`)
+    else {
+      setNote(`״${text.trim()}״ לא מתאימה לשאלה הזאת. נסו תשובה אחרת.`)
       input.current?.select()
     }
     input.current?.focus({ preventScroll: true })
-  }
-  const submit = (e: FormEvent) => {
-    e.preventDefault()
-    answer(maybe ?? text)
   }
 
   const shown = phase === 'fly' && stamp === null ? shots.slice(0, -1) : shots
@@ -296,7 +291,18 @@ export function HoleView(props: {
       {phase === 'aim' && (
         <form className="swing" onSubmit={submit}>
           <p className="feedback" role="status">
-            {note ? <span className="note">{note}</span> : stamp && <span>{after(stamp, length)}</span>}
+            {note ? (
+              <span className="note">
+                {note}
+                {offer?.maybe && offer.own && (
+                  <button type="button" onClick={() => hit(offer.own!)}>
+                    לא, ספרו את ״{offer.own.name}״
+                  </button>
+                )}
+              </span>
+            ) : (
+              stamp && <span>{after(stamp, length)}</span>
+            )}
           </p>
           <ShotClock
             key={`${hole}.${shots.length}`}
@@ -316,7 +322,7 @@ export function HoleView(props: {
             placeholder="כתבו תשובה אחת…"
             onChange={(e) => {
               setText(e.target.value)
-              setMaybe(null)
+              setOffer(null)
               setNote('')
               props.onType?.(e.target.value)
             }}

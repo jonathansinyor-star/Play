@@ -14,8 +14,13 @@ const SWAPS: Record<string, string> = {
   'src/photo/photos.json': 'english/photos.json',
   'src/golf/questions.txt': 'english/questions.txt',
   'src/golf/match.ts': 'english/match.ts',
+  'src/golf/other.ts': 'english/other.ts',
   'src/room/names.ts': 'english/names.ts',
 }
+
+/** Takes answers typed in Hebrew, so it needs the Hebrew files as they are. */
+const HEBREW_READER = 'english/other.ts'
+const HEBREW_FILES = ['src/golf/match.ts', 'src/golf/questions.txt']
 
 /** Reads english/text.txt. */
 function readTexts() {
@@ -54,11 +59,12 @@ export function english(): Plugin {
       const found = await this.resolve(source, importer, { ...options, skipSelf: true })
       if (!found?.id.startsWith(ROOT)) return null
       const [path, query] = found.id.slice(ROOT.length).split('?')
+      if (importer?.split('?')[0] === `${ROOT}${HEBREW_READER}`) return null
       return SWAPS[path] ? `${ROOT}${SWAPS[path]}${query ? `?${query}` : ''}` : null
     },
     transform(code, id) {
       const file = id.split('?')[0].slice(ROOT.length)
-      if (!id.startsWith(`${ROOT}src/`) || !/\.tsx?$/.test(file)) return null
+      if (!id.startsWith(`${ROOT}src/`) || !/\.tsx?$/.test(file) || HEBREW_FILES.includes(file)) return null
       return { code: translate(file, code), map: null }
     },
     transformIndexHtml: { order: 'pre', handler: (html) => translate('index.html', html) },

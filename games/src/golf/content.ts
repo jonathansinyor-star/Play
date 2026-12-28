@@ -1,37 +1,59 @@
-import { indexOf } from './match'
+import { find, indexOf, keysOf } from './match'
+import { findOther } from './other'
 import { hash, PAR, PARS, PICK_UP } from './rules'
-import type { Answer } from './search'
+import { readQuestions, type Question } from './questions'
+import type { Index } from './search'
 import text from './questions.txt?raw'
 
-export interface Question {
-  text: string
-  answers: Answer[]
-}
-
-/** Reads questions.txt. The top of that file explains how it is written. */
-export function readQuestions(source: string): Question[] {
-  const list: Question[] = []
-  for (const line of source.split('\n').map((l) => l.trim())) {
-    if (!line || line.startsWith('//')) continue
-    if (line.startsWith('? ')) list.push({ text: line.slice(2), answers: [] })
-    else {
-      const tier = Number(line[0]) - 1
-      for (const entry of line.slice(2).split(',')) {
-        const [name, ...also] = entry.split('=').map((part) => part.trim())
-        list.at(-1)!.answers.push({ name, tier, also })
-      }
-    }
-  }
-  return list
-}
+export type { Question }
 
 export const QUESTIONS = readQuestions(text)
 
-const indexes = new Map<string, Map<string, number>[]>()
+const indexes = new Map<string, Index>()
 export function indexFor(question: Question) {
   let index = indexes.get(question.text)
   if (!index) indexes.set(question.text, (index = indexOf(question.answers)))
   return index
+}
+
+/** Every word in the answers of all questions. */
+let words: Set<string> | undefined
+function known(key: string) {
+  words ??= new Set(QUESTIONS.flatMap((q) => q.answers.flatMap((a) => [a.name, ...a.also])).flatMap((name) => keysOf(name)[0] ?? []))
+  return words.has(key)
+}
+
+/** The rarity of a good answer that nobody listed. */
+export const OWN_TIER = 1
+
+function canBeOwn(question: Question, typed: string): boolean {
+  const letters = typed.toLowerCase().replace(/[^\p{L}]/gu, '')
+  if (question.closed || letters.length < 2 || new Set(letters).size < 2) return false
+  if (!question.form) return true
+  if (question.form !== 'palindrome') return new RegExp(question.form).test(letters)
+  const key = keysOf(typed)[0]?.[0] ?? ''
+  return key.length > 2 && key === [...key].reverse().join('')
+}
+
+export type Reading = {
+  /** The answer that was meant for sure, or the one that was probably meant. */
+  sure?: { name: string; tier: number }
+  maybe?: { name: string; tier: number }
+  /** The player's own words, when they can count without being listed. */
+  own?: { name: string; tier: number }
+}
+
+/** What a typed answer can count as. */
+export function read(question: Question, typed: string): Reading {
+  const match = find(typed, indexFor(question), known)
+  if (match.kind === 'found') return { sure: question.answers[match.answer] }
+  const other = findOther(QUESTIONS.indexOf(question), typed)
+  if (other) return { sure: other }
+  const name = typed.trim().replace(/\s+/g, ' ')
+  return {
+    maybe: match.kind === 'maybe' ? question.answers[match.answer] : undefined,
+    own: canBeOwn(question, name) ? { name, tier: OWN_TIER } : undefined,
+  }
 }
 
 const shuffled = (questions: Question[], seed: string) =>
