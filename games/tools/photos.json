@@ -200,6 +200,66 @@
   }
  },
  {
+  "key": "pick-07",
+  "day": 3,
+  "year": 1950,
+  "lat": 32.0686,
+  "lon": 34.7685,
+  "place": "שוק הכרמל, תל אביב",
+  "caption": "רחוב השוק מלמעלה, וסחורה פרושה על הקרקע.",
+  "credit": "Boris Carmi, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv-Yafo_997009323486305171.jpg",
+  "title": "Tel Aviv-Yafo 997009323486305171.jpg",
+  "en": {
+   "place": "Carmel Market, Tel Aviv",
+   "caption": "The market street from above, with goods laid out on the ground.",
+   "credit": "Boris Carmi, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-36",
+  "day": 3,
+  "year": 1995,
+  "lat": 31.7767,
+  "lon": 35.2277,
+  "place": "שער יפו, ירושלים",
+  "caption": "חומת העיר ומגדל דוד מהשביל שבחוץ, בנובמבר.",
+  "credit": "Eric Van Hensbergen, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Israel_17-11-1995_6.jpg",
+  "title": "Israel 17-11-1995 6.jpg",
+  "en": {
+   "place": "Jaffa Gate, Jerusalem",
+   "caption": "The city wall and the Tower of David from the path outside, in November.",
+   "credit": "Eric Van Hensbergen, Wikimedia Commons",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "key": "gap-08",
+  "day": 3,
+  "year": 1979,
+  "lat": 29.548,
+  "lon": 34.956,
+  "place": "חוף אילת",
+  "caption": "גמל ליד סיטרואן דה שבו, ומאחוריהם המפרץ.",
+  "credit": "Willy Pragher, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat-_Kamel_und_2CV_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113456b.jpg",
+  "title": "Eilat- Kamel und 2CV - LABW - Staatsarchiv Freiburg W 134 Nr. 113456b.jpg",
+  "en": {
+   "place": "Eilat shore",
+   "caption": "A camel next to a Citroen 2CV, with the bay behind.",
+   "credit": "Willy Pragher, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
   "key": "a43",
   "day": 3,
   "year": 1927,
@@ -220,8 +280,48 @@
   }
  },
  {
-  "key": "a166",
+  "key": "pick-61",
   "day": 3,
+  "year": 2015,
+  "lat": 31.245,
+  "lon": 34.841,
+  "place": "תל באר שבע",
+  "caption": "שרידי העיר העתיקה בקצה המדבר.",
+  "credit": "Mboesch, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel-beer-sheva-uebersicht.JPG",
+  "title": "Tel-beer-sheva-uebersicht.JPG",
+  "en": {
+   "place": "Tel Beer Sheva",
+   "caption": "The remains of the ancient town on the edge of the desert.",
+   "credit": "Mboesch, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "gap-13",
+  "day": 4,
+  "year": 1979,
+  "lat": 32.701,
+  "lon": 35.2975,
+  "place": "נצרת",
+  "caption": "רחוב עמוס במרכז העיר.",
+  "credit": "Willy Pragher, נחתך, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nazareth-_Stra%C3%9Fenbilder_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113413a.jpg",
+  "title": "Nazareth- Straßenbilder - LABW - Staatsarchiv Freiburg W 134 Nr. 113413a.jpg",
+  "en": {
+   "place": "Nazareth",
+   "caption": "A busy street in the town centre.",
+   "credit": "Willy Pragher, cropped, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "a166",
+  "day": 4,
   "year": 1937,
   "lat": 31.7805,
   "lon": 35.2215,
@@ -240,8 +340,148 @@
   }
  },
  {
+  "key": "pick-29",
+  "day": 4,
+  "year": 2004,
+  "lat": 32.074,
+  "lon": 34.7915,
+  "place": "מגדלי עזריאלי, תל אביב",
+  "caption": "המגדל העגול והמשולש, לפני שנבנה המגדל המרובע.",
+  "credit": "Justin McIntosh, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Azrieli_Towers.jpg",
+  "title": "Azrieli Towers.jpg",
+  "en": {
+   "place": "Azrieli Center, Tel Aviv",
+   "caption": "The round and triangular towers, before the square one was built.",
+   "credit": "Justin McIntosh, Wikimedia Commons",
+   "license": "CC BY 2.0"
+  }
+ },
+ {
+  "key": "gap-56",
+  "day": 4,
+  "year": 1966,
+  "lat": 32.165,
+  "lon": 34.797,
+  "place": "חוף הרצליה",
+  "caption": "חוף מלא סככות ומתרחצים.",
+  "credit": "צילום עיתונות, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:123617_herzliya_PikiWiki_Israel.jpg",
+  "title": "123617 herzliya PikiWiki Israel.jpg",
+  "en": {
+   "place": "Herzliya beach",
+   "caption": "A beach full of sunshades and bathers.",
+   "credit": "Press photo, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "pick-70",
+  "day": 4,
+  "year": 2019,
+  "lat": 33.024,
+  "lon": 35.446,
+  "place": "ג׳ש (גוש חלב)",
+  "caption": "כנסיית מאר מארון בכפר שבגליל.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jish-Gush-Halav-614.jpg",
+  "title": "Jish-Gush-Halav-614.jpg",
+  "en": {
+   "place": "Jish (Gush Halav)",
+   "caption": "St Maroun Church in the Galilee village.",
+   "credit": "Bukvoed, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-12",
+  "day": 5,
+  "year": 1979,
+  "lat": 32.8115,
+  "lon": 34.9985,
+  "place": "רחוב הנביאים, חיפה",
+  "caption": "דוכן עיתונים, קונים ואוטובוס כחול.",
+  "credit": "Willy Pragher, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Haifa-_Gesch%C3%A4ftsstra%C3%9Fe_mit_Bus,_Ha-Nevi%27im,_Prophetenstra%C3%9Fe_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113021b.jpg",
+  "title": "Haifa- Geschäftsstraße mit Bus, Ha-Nevi'im, Prophetenstraße - LABW - Staatsarchiv Freiburg W 134 Nr. 113021b.jpg",
+  "en": {
+   "place": "HaNevi'im Street, Haifa",
+   "caption": "A newspaper stand, shoppers and a blue bus.",
+   "credit": "Willy Pragher, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-35",
+  "day": 5,
+  "year": 1995,
+  "lat": 29.5485,
+  "lon": 34.963,
+  "place": "חוף המלונות, אילת",
+  "caption": "המלונות הגדולים לאורך החוף, מהאוויר.",
+  "credit": "Moshe Milner, Government Press Office, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_General_View_of_Eilat.jpg",
+  "title": "Flickr - Government Press Office (GPO) - General View of Eilat.jpg",
+  "en": {
+   "place": "Hotel beach, Eilat",
+   "caption": "The large hotels along the shore, from the air.",
+   "credit": "Moshe Milner, Government Press Office, cropped, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-16",
+  "day": 5,
+  "year": 1957,
+  "lat": 31.7742,
+  "lon": 35.2213,
+  "place": "בניין ימק״א, ירושלים",
+  "caption": "כיפות הבניין מאחורי ברושים, ברחוב המלך דוד.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997009157507105171.jpg",
+  "title": "Jerusalem (997009157507105171.jpg",
+  "en": {
+   "place": "YMCA building, Jerusalem",
+   "caption": "The domes behind cypress trees, on King David Street.",
+   "credit": "Benno Rothenberg, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-84",
+  "day": 5,
+  "year": 2023,
+  "lat": 32.049,
+  "lon": 34.7575,
+  "place": "קולנוע אלהמברה, יפו",
+  "caption": "הבניין הלבן בשדרות ירושלים, ומאחוריו הרכבת הקלה החדשה.",
+  "credit": "ברוך ניב, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:97602_the_light_rail_on_yerushalayim_boulevard_in_jaffa_PikiWiki_Israel.jpg",
+  "title": "97602 the light rail on yerushalayim boulevard in jaffa PikiWiki Israel.jpg",
+  "en": {
+   "place": "Alhambra Cinema, Jaffa",
+   "caption": "The white building on Jerusalem Boulevard, with the new light rail behind.",
+   "credit": "Baruch Niv, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
   "key": "a70",
-  "day": 3,
+  "day": 5,
   "year": 1930,
   "lat": 31.931,
   "lon": 34.734,
@@ -260,8 +500,68 @@
   }
  },
  {
+  "key": "pick-48",
+  "day": 6,
+  "year": 2012,
+  "lat": 31.1956,
+  "lon": 35.3635,
+  "place": "עין בוקק, ים המלח",
+  "caption": "מלון גבוה מתחת למצוקים.",
+  "credit": "Staselnik, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ein_Bokek._Dead_Sea._Israel._03.jpg",
+  "title": "Ein Bokek. Dead Sea. Israel. 03.jpg",
+  "en": {
+   "place": "Ein Bokek, Dead Sea",
+   "caption": "A tall hotel under the cliffs.",
+   "credit": "Staselnik, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-05",
+  "day": 6,
+  "year": 1971,
+  "lat": 31.2375,
+  "lon": 34.793,
+  "place": "השוק הבדואי, באר שבע",
+  "caption": "קהל וסחורה פרושה על הקרקע, באפריל.",
+  "credit": "Guus Gorter, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1971-04-26_Beer-Sheva_-_Markt_foto_3.jpg",
+  "title": "1971-04-26 Beer-Sheva - Markt foto 3.jpg",
+  "en": {
+   "place": "Bedouin market, Beersheba",
+   "caption": "A crowd and goods laid out on the ground, in April.",
+   "credit": "Guus Gorter, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-02",
+  "day": 6,
+  "year": 1948,
+  "lat": 31.7793,
+  "lon": 35.2266,
+  "place": "השער החדש, ירושלים",
+  "caption": "אנשים בין ההריסות ליד חומת העיר העתיקה, במלחמת העצמאות.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1948_Arab-Israeli_War_(997008136512805171).jpg",
+  "title": "1948 Arab-Israeli War (997008136512805171).jpg",
+  "en": {
+   "place": "New Gate, Jerusalem",
+   "caption": "People in the rubble by the Old City wall, during the 1948 war.",
+   "credit": "Benno Rothenberg, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
   "key": "a113",
-  "day": 3,
+  "day": 6,
   "year": 1934,
   "lat": 32.068,
   "lon": 34.77,
@@ -280,8 +580,68 @@
   }
  },
  {
+  "key": "gap-30",
+  "day": 6,
+  "year": 1990,
+  "lat": 32.8315,
+  "lon": 34.9815,
+  "place": "התחנה המרכזית בת גלים, חיפה",
+  "caption": "שורות של אוטובוסים באדום ולבן ליד התחנה והמגדל.",
+  "credit": "דני גולדשמידט, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:114752_egged_ofer_station_bat_galim_haifa_PikiWiki_Israel.jpg",
+  "title": "114752 egged ofer station bat galim haifa PikiWiki Israel.jpg",
+  "en": {
+   "place": "Bat Galim Central Bus Station, Haifa",
+   "caption": "Rows of red and white buses by the station and its tower.",
+   "credit": "Dani Goldschmidt, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "gap-33",
+  "day": 7,
+  "year": 1993,
+  "lat": 31.8053,
+  "lon": 34.6433,
+  "place": "רחוב רוגוזין, אשדוד",
+  "caption": "בית קפה על המדרכה.",
+  "credit": "Municipality of Ashdod, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%A7%D7%A4%D7%94_%D7%91%D7%A8%D7%97%D7%95%D7%91_%D7%A8%D7%95%D7%92%D7%95%D7%96%D7%99%D7%9F,_1993.jpg",
+  "title": "בית קפה ברחוב רוגוזין, 1993.jpg",
+  "en": {
+   "place": "Rogozin Street, Ashdod",
+   "caption": "A pavement cafe.",
+   "credit": "Municipality of Ashdod, cropped, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-15",
+  "day": 7,
+  "year": 1980,
+  "lat": 31.7722,
+  "lon": 35.2044,
+  "place": "מוזיאון ישראל, ירושלים",
+  "caption": "היכל הספר עם הכיפה הלבנה, ומאחוריו בנייני המוזיאון.",
+  "credit": "Nino Herman, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Israel_Museum_in_Jerusalem.jpg",
+  "title": "Flickr - Government Press Office (GPO) - Israel Museum in Jerusalem.jpg",
+  "en": {
+   "place": "Israel Museum, Jerusalem",
+   "caption": "The white dome of the Shrine of the Book and the museum buildings.",
+   "credit": "Nino Herman, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
   "key": "a160",
-  "day": 3,
+  "day": 7,
   "year": 1937,
   "lat": 32.789,
   "lon": 35.541,
@@ -300,8 +660,88 @@
   }
  },
  {
+  "key": "pick-53",
+  "day": 7,
+  "year": 2013,
+  "lat": 32.8188,
+  "lon": 34.9952,
+  "place": "קתדרלת מר אליאס, חיפה",
+  "caption": "הכנסייה ברחוב משופע בהדר הכרמל.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%9B%D7%A0%D7%A1%D7%99%D7%AA_%D7%9E%D7%A8_%D7%90%D7%9C%D7%99%D7%90%D7%A1_-_%D7%94%D7%93%D7%A8_%D7%94%D7%9B%D7%A8%D7%9E%D7%9C_(20).JPG",
+  "title": "כנסית מר אליאס - הדר הכרמל (20).JPG",
+  "en": {
+   "place": "St Elias Cathedral, Haifa",
+   "caption": "The church on a sloping street in Hadar HaCarmel.",
+   "credit": "Chenspec, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-03",
+  "day": 7,
+  "year": 1949,
+  "lat": 32.0734,
+  "lon": 34.7662,
+  "place": "קולנוע קסם, תל אביב",
+  "caption": "מכוניות ליד הבניין שבו ישבה הכנסת הראשונה, ליד הים בסוף רחוב אלנבי.",
+  "credit": "Willem van de Poll, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv,_1949._Demonstrerende_gedemobiliseerde_militairen_voor_het_gebouw_van_d,_Bestanddeelnr_255-1325.jpg",
+  "title": "Tel Aviv, 1949. Demonstrerende gedemobiliseerde militairen voor het gebouw van d, Bestanddeelnr 255-1325.jpg",
+  "en": {
+   "place": "Kessem Cinema, Tel Aviv",
+   "caption": "Cars by the building where the first Knesset sat, by the sea at the end of Allenby Street.",
+   "credit": "Willem van de Poll, Wikimedia Commons",
+   "license": "CC0"
+  }
+ },
+ {
+  "key": "pick-19",
+  "day": 8,
+  "year": 1958,
+  "lat": 29.547,
+  "lon": 34.9525,
+  "place": "בסיס חיל הים, אילת",
+  "caption": "ספינת טורפדו בנמל קטן מתחת להרים.",
+  "credit": "ניר מאור, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:T-151EilatNBase.jpg",
+  "title": "T-151EilatNBase.jpg",
+  "en": {
+   "place": "Naval base, Eilat",
+   "caption": "A torpedo boat in a small harbour below the mountains.",
+   "credit": "Nir Maor, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-63",
+  "day": 8,
+  "year": 1970,
+  "lat": 31.0689,
+  "lon": 35.0117,
+  "place": "תחנת הרכבת, דימונה",
+  "caption": "נוסעים מחכים לרכבת שנכנסת לתחנה.",
+  "credit": "משה מילנר לעמ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:114237_dimona_train_PikiWiki_Israel.jpg",
+  "title": "114237 dimona train PikiWiki Israel.jpg",
+  "en": {
+   "place": "Railway station, Dimona",
+   "caption": "Passengers waiting as the train comes in.",
+   "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
   "key": "b65",
-  "day": 4,
+  "day": 8,
   "year": 1936,
   "lat": 32.0535,
   "lon": 34.75,
@@ -320,8 +760,108 @@
   }
  },
  {
+  "key": "pick-86",
+  "day": 8,
+  "year": 2023,
+  "lat": 32.0827,
+  "lon": 34.7963,
+  "place": "תחנת ארלוזורוב, תל אביב",
+  "caption": "הכניסה לתחנת הרכבת הקלה, מתחת למגדלים חדשים.",
+  "credit": "Assaf Yekuel, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_B_to_Arlosoroff_Light_Rail_Station_01.jpg",
+  "title": "Entrance B to Arlosoroff Light Rail Station 01.jpg",
+  "en": {
+   "place": "Arlozorov station, Tel Aviv",
+   "caption": "The entrance to the light rail station, under new towers.",
+   "credit": "Assaf Yekuel, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "gap-32",
+  "day": 8,
+  "year": 1992,
+  "lat": 31.7722,
+  "lon": 35.2044,
+  "place": "מוזיאון ישראל, ירושלים",
+  "caption": "המוזיאון בשלג, מהאוויר.",
+  "credit": "Moshe Milner, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_The_Israel_Museum_in_Jerusalem.jpg",
+  "title": "Flickr - Government Press Office (GPO) - The Israel Museum in Jerusalem.jpg",
+  "en": {
+   "place": "Israel Museum, Jerusalem",
+   "caption": "The museum in the snow, from the air.",
+   "credit": "Moshe Milner, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-42",
+  "day": 9,
+  "year": 2002,
+  "lat": 32.0695,
+  "lon": 34.77,
+  "place": "כיכר מגן דוד, תל אביב",
+  "caption": "קהל בכניסה לשוק הכרמל, לפני שיפוץ הכיכר.",
+  "credit": "Sambach, ויקישיתוף",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Kikar_magen_david_before_renovation.jpg",
+  "title": "Kikar magen david before renovation.jpg",
+  "en": {
+   "place": "Magen David Square, Tel Aviv",
+   "caption": "A crowd at the entrance to Carmel Market, before the square was rebuilt.",
+   "credit": "Sambach, Wikimedia Commons",
+   "license": "CC BY-SA 2.5"
+  }
+ },
+ {
+  "key": "pick-50",
+  "day": 9,
+  "year": 2013,
+  "lat": 30.8527,
+  "lon": 34.782,
+  "place": "מדרשת בן־גוריון, הנגב",
+  "caption": "בית מלבני בוץ וגינה מדברית.",
+  "credit": "Xmidrashnik, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%27adobe_house%27_at_Midreshet_Ben-Gurion.jpg",
+  "title": "'adobe house' at Midreshet Ben-Gurion.jpg",
+  "en": {
+   "place": "Midreshet Ben-Gurion, Negev",
+   "caption": "A mud-brick house with a desert garden.",
+   "credit": "Xmidrashnik, Wikimedia Commons",
+   "license": "CC0"
+  }
+ },
+ {
+  "key": "gap-18",
+  "day": 9,
+  "year": 1982,
+  "lat": 32.9195,
+  "lon": 35.0672,
+  "place": "חומת הים, עכו",
+  "caption": "קפיצה לים מחומת העיר העתיקה.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:115840_acre_-_jumping_off_the_wall_PikiWiki_Israel.jpg",
+  "title": "115840 acre - jumping off the wall PikiWiki Israel.jpg",
+  "en": {
+   "place": "Sea wall, Acre",
+   "caption": "A jump into the sea from the Old City wall.",
+   "credit": "Shlomo Roded, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
   "key": "a20",
-  "day": 4,
+  "day": 9,
   "year": 1921,
   "lat": 31.7795,
   "lon": 35.2305,
@@ -340,8 +880,68 @@
   }
  },
  {
+  "key": "gap-52",
+  "day": 9,
+  "year": 1964,
+  "lat": 31.6717,
+  "lon": 34.559,
+  "place": "מגדל השעון, אשקלון",
+  "caption": "המגדל בכיכר שבמרכז העיר.",
+  "credit": "Moshe Pridan, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ashkelon_clock_tower_1964.jpg",
+  "title": "Ashkelon clock tower 1964.jpg",
+  "en": {
+   "place": "Clock tower, Ashkelon",
+   "caption": "The tower in the square in the town centre.",
+   "credit": "Moshe Pridan, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "gap-07",
+  "day": 10,
+  "year": 1979,
+  "lat": 29.55,
+  "lon": 34.959,
+  "place": "אילת",
+  "caption": "שדרת דקלים, אוטובוס וסירות, ממלון מוריה.",
+  "credit": "Willy Pragher, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat-_Blick_vom_Hotel_Moriah_auf_Palmenallee_und_das_Meer_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113449b.jpg",
+  "title": "Eilat- Blick vom Hotel Moriah auf Palmenallee und das Meer - LABW - Staatsarchiv Freiburg W 134 Nr. 113449b.jpg",
+  "en": {
+   "place": "Eilat",
+   "caption": "A palm avenue, a bus and boats, from the Moriah Hotel.",
+   "credit": "Willy Pragher, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-41",
+  "day": 10,
+  "year": 2002,
+  "lat": 31.772,
+  "lon": 35.213,
+  "place": "רחוב עזה, ירושלים",
+  "caption": "עצים ומכונית מכוסים שלג ברחביה.",
+  "credit": "Orrling, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rehavia.jpg",
+  "title": "Rehavia.jpg",
+  "en": {
+   "place": "Aza Road, Jerusalem",
+   "caption": "Trees and a car covered in snow in Rehavia.",
+   "credit": "Orrling, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
   "key": "a230",
-  "day": 4,
+  "day": 10,
   "year": 1939,
   "lat": 31.961,
   "lon": 34.805,
@@ -360,8 +960,88 @@
   }
  },
  {
+  "key": "pick-08",
+  "day": 10,
+  "year": 1952,
+  "lat": 32.975,
+  "lon": 35.514,
+  "place": "הר כנען, צפת",
+  "caption": "הרי הגליל ממרפסת של מלון.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Canaan_(997008136013005171).jpg",
+  "title": "Mount Canaan (997008136013005171).jpg",
+  "en": {
+   "place": "Mount Canaan, Safed",
+   "caption": "The hills of Galilee from a hotel terrace.",
+   "credit": "Benno Rothenberg, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-97",
+  "day": 10,
+  "year": 2024,
+  "lat": 31.8049,
+  "lon": 34.6379,
+  "place": "כיכר הדייגים, אשדוד",
+  "caption": "פסל בכיכר ומגדל בבנייה, באוקטובר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%9B%D7%99%D7%9B%D7%A8_%D7%94%D7%93%D7%99%D7%99%D7%92%D7%99%D7%9D_%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93,_%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8_2024_02.jpg",
+  "title": "כיכר הדייגים באשדוד, אוקטובר 2024 02.jpg",
+  "en": {
+   "place": "Fishermen Square, Ashdod",
+   "caption": "A sculpture on the roundabout and a tower being built, in October.",
+   "credit": "Makaf-Ivri, Wikimedia Commons",
+   "license": "CC0"
+  }
+ },
+ {
+  "key": "pick-11",
+  "day": 11,
+  "year": 1953,
+  "lat": 30.8808,
+  "lon": 34.6308,
+  "place": "שבטה, הנגב",
+  "caption": "הכנסייה הצפונית בחורבות העיר הביזנטית.",
+  "credit": "Benno Rothenberg, נחתך, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beersheba_(997008136289405171).jpg",
+  "title": "Beersheba (997008136289405171).jpg",
+  "en": {
+   "place": "Shivta, Negev",
+   "caption": "The northern church in the ruins of the Byzantine town.",
+   "credit": "Benno Rothenberg, cropped, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-93",
+  "day": 11,
+  "year": 2024,
+  "lat": 31.862,
+  "lon": 34.822,
+  "place": "קריית עקרון",
+  "caption": "מגדל המים הישן בכיכר קטנה.",
+  "credit": "זלר זלמנסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:115686_kiryat_ekron_the_water_tower_PikiWiki_Israel.jpg",
+  "title": "115686 kiryat ekron the water tower PikiWiki Israel.jpg",
+  "en": {
+   "place": "Kiryat Ekron",
+   "caption": "The old water tower in a small square.",
+   "credit": "Zeller Zalmanson, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
   "key": "a91",
-  "day": 4,
+  "day": 11,
   "year": 1934,
   "lat": 32.0975,
   "lon": 34.777,
@@ -380,8 +1060,68 @@
   }
  },
  {
+  "key": "gap-44",
+  "day": 11,
+  "year": 2003,
+  "lat": 32.813,
+  "lon": 34.9868,
+  "place": "הגנים הבהאיים, חיפה",
+  "caption": "כיפת הזהב, העיר והנמל מהכרמל.",
+  "credit": "Michael Paul Gollmer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Haifa_Shrine_and_Port.jpg",
+  "title": "Haifa Shrine and Port.jpg",
+  "en": {
+   "place": "Bahai Gardens, Haifa",
+   "caption": "The golden dome, the city and the port from Mount Carmel.",
+   "credit": "Michael Paul Gollmer, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-66",
+  "day": 11,
+  "year": 1974,
+  "lat": 31.793,
+  "lon": 35.244,
+  "place": "הר הצופים, ירושלים",
+  "caption": "מגדל האוניברסיטה העברית בזמן הבנייה.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:146229_jerusalem_university_tower_PikiWiki_Israel.jpg",
+  "title": "146229 jerusalem university tower PikiWiki Israel.jpg",
+  "en": {
+   "place": "Mount Scopus, Jerusalem",
+   "caption": "The Hebrew University tower being built.",
+   "credit": "Dror Feitelson, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "gap-67",
+  "day": 12,
+  "year": 1975,
+  "lat": 31.165,
+  "lon": 35.364,
+  "place": "חוף עין זוהר, ים המלח",
+  "caption": "מתרחצים במים, ומאחוריהם מלון ומצוקים.",
+  "credit": "Moshe Milner, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_EIN_ZOHAR_BEACH.jpg",
+  "title": "Flickr - Government Press Office (GPO) - EIN ZOHAR BEACH.jpg",
+  "en": {
+   "place": "Ein Zohar beach, Dead Sea",
+   "caption": "Bathers in the water, with a hotel and cliffs behind.",
+   "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
   "key": "a271",
-  "day": 4,
+  "day": 12,
   "year": 1946,
   "lat": 32.822,
   "lon": 34.997,
@@ -400,8 +1140,128 @@
   }
  },
  {
+  "key": "gap-47",
+  "day": 12,
+  "year": 1960,
+  "lat": 32.078,
+  "lon": 34.774,
+  "place": "רחוב דיזנגוף, תל אביב",
+  "caption": "קונים ליד דוכן של כרטיסי ברכה לראש השנה.",
+  "credit": "Fritz Cohen, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Rosh_Hashanah_Greeting_Cards_(1).jpg",
+  "title": "Flickr - Government Press Office (GPO) - Rosh Hashanah Greeting Cards (1).jpg",
+  "en": {
+   "place": "Dizengoff Street, Tel Aviv",
+   "caption": "Shoppers at a stand selling Rosh Hashanah cards.",
+   "credit": "Fritz Cohen, Government Press Office, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-62",
+  "day": 12,
+  "year": 2015,
+  "lat": 31.2733,
+  "lon": 34.7795,
+  "place": "אצטדיון טרנר, באר שבע",
+  "caption": "אצטדיון הכדורגל החדש, ריק.",
+  "credit": "Little Savage, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turner_Stadium_02.jpg",
+  "title": "Turner Stadium 02.jpg",
+  "en": {
+   "place": "Turner Stadium, Beersheba",
+   "caption": "The new football stadium, empty.",
+   "credit": "Little Savage, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-36",
+  "day": 12,
+  "year": 2009,
+  "lat": 31.7768,
+  "lon": 35.2255,
+  "place": "ממילא, ירושלים",
+  "caption": "השכונה בלילה, ומעליה מנוף.",
+  "credit": "Adiel lo, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mamila_area_by_night.JPG",
+  "title": "Mamila area by night.JPG",
+  "en": {
+   "place": "Mamilla, Jerusalem",
+   "caption": "The area at night, with a crane above it.",
+   "credit": "Adiel lo, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-02",
+  "day": 13,
+  "year": 1965,
+  "lat": 33.2075,
+  "lon": 35.57,
+  "place": "קריית שמונה",
+  "caption": "משחק כדורגל על גבעה בעיר הצעירה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:101998_kiryat_shmona_PikiWiki_Israel.jpg",
+  "title": "101998 kiryat shmona PikiWiki Israel.jpg",
+  "en": {
+   "place": "Kiryat Shmona",
+   "caption": "A football game on a hillside in the young town.",
+   "credit": "Unknown photographer, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "pick-60",
+  "day": 13,
+  "year": 2015,
+  "lat": 32.029,
+  "lon": 34.822,
+  "place": "פארק אריאל שרון",
+  "caption": "פארק ירוק על הר הזבל לשעבר בחירייה.",
+  "credit": "arie tennbaum, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_45208_Park-Ariel_Sharon.JPG",
+  "title": "PikiWiki Israel 45208 Park-Ariel Sharon.JPG",
+  "en": {
+   "place": "Ariel Sharon Park",
+   "caption": "A green park on the former rubbish mountain at Hiriya.",
+   "credit": "arie tennbaum, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "gap-37",
+  "day": 13,
+  "year": 1996,
+  "lat": 31.04,
+  "lon": 35.37,
+  "place": "מפעלי ים המלח, סדום",
+  "caption": "עשן מעל המפעל במדבר.",
+  "credit": "Yaakov Saar, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_The_Dead_Sea_works_in_Sodom.jpg",
+  "title": "Flickr - Government Press Office (GPO) - The Dead Sea works in Sodom.jpg",
+  "en": {
+   "place": "Dead Sea Works, Sodom",
+   "caption": "Smoke above the factory in the desert.",
+   "credit": "Yaakov Saar, Government Press Office, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
   "key": "a168",
-  "day": 5,
+  "day": 13,
   "year": 1938,
   "lat": 31.7766,
   "lon": 35.2272,
@@ -420,8 +1280,108 @@
   }
  },
  {
+  "key": "gap-14",
+  "day": 13,
+  "year": 1980,
+  "lat": 32.1045,
+  "lon": 34.808,
+  "place": "לונה פארק, תל אביב",
+  "caption": "הגלגל הענק מעל דוכני הפלאפל והגלידה.",
+  "credit": "Moshe Milner, Government Press Office, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Ferris_Wheel.jpg",
+  "title": "Flickr - Government Press Office (GPO) - Ferris Wheel.jpg",
+  "en": {
+   "place": "Luna Park, Tel Aviv",
+   "caption": "The Ferris wheel above the falafel and ice cream stands.",
+   "credit": "Moshe Milner, Government Press Office, cropped, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-73",
+  "day": 14,
+  "year": 2019,
+  "lat": 32.9082,
+  "lon": 35.6059,
+  "place": "תל מוטילה, ליד אלמגור",
+  "caption": "האנדרטה מעל הכינרת.",
+  "credit": "YoavR, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:YR-TMM-08072019-8.jpg",
+  "title": "YR-TMM-08072019-8.jpg",
+  "en": {
+   "place": "Tel Mutila, near Almagor",
+   "caption": "The memorial above the Sea of Galilee.",
+   "credit": "YoavR, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "gap-34",
+  "day": 14,
+  "year": 1994,
+  "lat": 29.577,
+  "lon": 34.9795,
+  "place": "מעבר הערבה, צפונית לאילת",
+  "caption": "בלונים בטקס החתימה על הסכם השלום עם ירדן.",
+  "credit": "Yaakov Saar, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Balloons_released_into_the_air_during_the_Israel-Jordan_Peace_Treaty.jpg",
+  "title": "Flickr - Government Press Office (GPO) - Balloons released into the air during the Israel-Jordan Peace Treaty.jpg",
+  "en": {
+   "place": "Arava crossing, north of Eilat",
+   "caption": "Balloons at the signing of the peace treaty with Jordan.",
+   "credit": "Yaakov Saar, Government Press Office, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-05",
+  "day": 14,
+  "year": 1950,
+  "lat": 31.7803,
+  "lon": 35.2167,
+  "place": "בית פרומין, ירושלים",
+  "caption": "הבניין ברחוב המלך ג׳ורג׳ ששימש את הכנסת.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997008136561705171).jpg",
+  "title": "Jerusalem (997008136561705171).jpg",
+  "en": {
+   "place": "Frumin House, Jerusalem",
+   "caption": "The building on King George Street that the Knesset used.",
+   "credit": "Benno Rothenberg, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-10",
+  "day": 14,
+  "year": 1979,
+  "lat": 32.0888,
+  "lon": 34.7707,
+  "place": "מלון הילטון, תל אביב",
+  "caption": "המלון מעל גן העצמאות.",
+  "credit": "Willy Pragher, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv-_Hilton_Hotel,_Au%C3%9Fenansichten_von_Westen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113078a.jpg",
+  "title": "Tel Aviv- Hilton Hotel, Außenansichten von Westen - LABW - Staatsarchiv Freiburg W 134 Nr. 113078a.jpg",
+  "en": {
+   "place": "Hilton Hotel, Tel Aviv",
+   "caption": "The hotel above Independence Park.",
+   "credit": "Willy Pragher, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
   "key": "a48",
-  "day": 5,
+  "day": 14,
   "year": 1927,
   "lat": 32.808,
   "lon": 34.989,
@@ -440,8 +1400,48 @@
   }
  },
  {
+  "key": "gap-50",
+  "day": 15,
+  "year": 1964,
+  "lat": 32.0188,
+  "lon": 34.743,
+  "place": "מגדל המים, בת ים",
+  "caption": "המגדל ליד הבניין העגול והחדש של מוזיאון בת ים.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:116351_mermaid_PikiWiki_Israel.jpg",
+  "title": "116351 mermaid PikiWiki Israel.jpg",
+  "en": {
+   "place": "Water tower, Bat Yam",
+   "caption": "The tower next to the new round building of the Bat Yam Museum.",
+   "credit": "Moshe Pridan, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "pick-80",
+  "day": 15,
+  "year": 2022,
+  "lat": 31.201,
+  "lon": 35.364,
+  "place": "עין בוקק, ים המלח",
+  "caption": "המלונות והמים הירוקים, מהאוויר.",
+  "credit": "דוידי ורדי, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:94540_ein_bokek_hotels_PikiWiki_Israel.jpg",
+  "title": "94540 ein bokek hotels PikiWiki Israel.jpg",
+  "en": {
+   "place": "Ein Bokek, Dead Sea",
+   "caption": "The hotels and the green water, from the air.",
+   "credit": "Davidi Vardi, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
   "key": "b57",
-  "day": 5,
+  "day": 15,
   "year": 1933,
   "lat": 31.774,
   "lon": 35.222,
@@ -460,8 +1460,88 @@
   }
  },
  {
+  "key": "gap-29",
+  "day": 15,
+  "year": 1990,
+  "lat": 32.782,
+  "lon": 35.638,
+  "place": "חוף עין גב, הכינרת",
+  "caption": "מתרחצים במקום שבו קו המים נסוג.",
+  "credit": "Nathan Alpert, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Bathers_at_Ein_Gev_Beach.jpg",
+  "title": "Flickr - Government Press Office (GPO) - Bathers at Ein Gev Beach.jpg",
+  "en": {
+   "place": "Ein Gev beach, Sea of Galilee",
+   "caption": "Bathers where the shoreline has pulled back.",
+   "credit": "Nathan Alpert, Government Press Office, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-17",
+  "day": 15,
+  "year": 1982,
+  "lat": 32.769,
+  "lon": 35.041,
+  "place": "בית הדואר הישן, נשר",
+  "caption": "בניין קטן מימי המנדט, שהיה סניף הדואר של נשר.",
+  "credit": "שלמה פרקש, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%94%D7%93%D7%95%D7%90%D7%A8_%D7%91%D7%A0%D7%A9%D7%A8_%D7%91%D7%A7%D7%A6%D7%94_%D7%9B%D7%99%D7%9B%D7%A8_%D7%94%D7%94%D7%A1%D7%AA%D7%93%D7%A8%D7%95%D7%AA_%D7%91%D7%AA%D7%97%D7%99%D7%9C%D7%AA_%D7%A8%D7%97%D7%95%D7%91_%D7%94%D7%9B%D7%9C%D7%A0%D7%99%D7%95%D7%AA_%D7%91-1982.jpg",
+  "title": "בית הדואר בנשר בקצה כיכר ההסתדרות בתחילת רחוב הכלניות ב-1982.jpg",
+  "en": {
+   "place": "Old post office, Nesher",
+   "caption": "A small building from the Mandate years that was Nesher's post office.",
+   "credit": "Shlomo Farkash, cropped, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "gap-54",
+  "day": 16,
+  "year": 1964,
+  "lat": 32.9226,
+  "lon": 35.0706,
+  "place": "מסגד אל־ג׳זאר, עכו",
+  "caption": "ילדים משחקים ליד הסביל, המזרקה העות׳מאנית המעוטרת.",
+  "credit": "Willem van de Poll, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Akko._Spelende_kinderen_bij_de_rijk_geornamenteerde_ombouw_van_de_bron_bij_de_in,_Bestanddeelnr_255-2520.jpg",
+  "title": "Akko. Spelende kinderen bij de rijk geornamenteerde ombouw van de bron bij de in, Bestanddeelnr 255-2520.jpg",
+  "en": {
+   "place": "Al-Jazzar Mosque, Acre",
+   "caption": "Children playing by the ornate Ottoman fountain.",
+   "credit": "Willem van de Poll, Wikimedia Commons",
+   "license": "CC0"
+  }
+ },
+ {
+  "key": "pick-42",
+  "day": 16,
+  "year": 2011,
+  "lat": 31.7886,
+  "lon": 35.1999,
+  "place": "גשר המיתרים, ירושלים",
+  "caption": "הגשר ומסילת הרכבת הקלה.",
+  "credit": "Leinad, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_Chords_Bridge_09.jpg",
+  "title": "Jerusalem Chords Bridge 09.jpg",
+  "en": {
+   "place": "Chords Bridge, Jerusalem",
+   "caption": "The bridge and the light rail tracks.",
+   "credit": "Leinad, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
   "key": "a114",
-  "day": 5,
+  "day": 16,
   "year": 1934,
   "lat": 32.068,
   "lon": 34.77,
@@ -480,8 +1560,68 @@
   }
  },
  {
+  "key": "gap-57",
+  "day": 16,
+  "year": 1968,
+  "lat": 29.542,
+  "lon": 34.95,
+  "place": "נמל אילת",
+  "caption": "הנמל ותעלת המרינה מהאוויר.",
+  "credit": "אוסף מוזיאון ההעפלה וחיל הים, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:PortEilat1968.jpg",
+  "title": "PortEilat1968.jpg",
+  "en": {
+   "place": "Port of Eilat",
+   "caption": "The port and the marina channel from the air.",
+   "credit": "Clandestine Immigration and Naval Museum, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-38",
+  "day": 16,
+  "year": 1998,
+  "lat": 32.088,
+  "lon": 34.816,
+  "place": "רחוב ז׳בוטינסקי, רמת גן",
+  "caption": "הצומת עם רחוב בנימין.",
+  "credit": "Rakoon, נחתך, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jabotinsky-st-from-binyamin-st-1998.jpg",
+  "title": "Jabotinsky-st-from-binyamin-st-1998.jpg",
+  "en": {
+   "place": "Jabotinsky Street, Ramat Gan",
+   "caption": "The junction with Binyamin Street.",
+   "credit": "Rakoon, cropped, Wikimedia Commons",
+   "license": "CC0"
+  }
+ },
+ {
+  "key": "gap-62",
+  "day": 17,
+  "year": 1970,
+  "lat": 32.4345,
+  "lon": 34.919,
+  "place": "רחוב הרברט סמואל, חדרה",
+  "caption": "בית קפה על המדרכה.",
+  "credit": "משה מילנר לעמ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:114081_hadera_PikiWiki_Israel.jpg",
+  "title": "114081 hadera PikiWiki Israel.jpg",
+  "en": {
+   "place": "Herbert Samuel Street, Hadera",
+   "caption": "A pavement cafe.",
+   "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
   "key": "a158",
-  "day": 5,
+  "day": 17,
   "year": 1937,
   "lat": 32.02,
   "lon": 34.748,
@@ -497,6 +1637,966 @@
    "caption": "View from the air over the dunes, the orange groves, Jaffa and Tel Aviv.",
    "credit": "Matson Collection, Library of Congress",
    "license": "No known restrictions on publication"
+  }
+ },
+ {
+  "key": "pick-95",
+  "day": 17,
+  "year": 2024,
+  "lat": 32.113,
+  "lon": 34.8051,
+  "place": "אוניברסיטת תל אביב",
+  "caption": "בית הכנסת צימבליסטה עם שני המגדלים העגולים.",
+  "credit": "israel zeller ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:145894_tel_aviv_university_zimbalista_building_PikiWiki_Israel.jpg",
+  "title": "145894 tel aviv university zimbalista building PikiWiki Israel.jpg",
+  "en": {
+   "place": "Tel Aviv University",
+   "caption": "The Cymbalista Synagogue with its two round towers.",
+   "credit": "Israel Zeller, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-33",
+  "day": 17,
+  "year": 2005,
+  "lat": 29.577,
+  "lon": 34.9795,
+  "place": "מעבר רבין, צפונית לאילת",
+  "caption": "מסוף הגבול עם ירדן, ומאחוריו הרי אדום.",
+  "credit": "NYC2TLV, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Wadi_Araba_Border_Terminal_(Israel).JPG",
+  "title": "Wadi Araba Border Terminal (Israel).JPG",
+  "en": {
+   "place": "Rabin crossing, north of Eilat",
+   "caption": "The border terminal with Jordan, with the mountains of Edom behind.",
+   "credit": "NYC2TLV, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-17",
+  "day": 17,
+  "year": 1957,
+  "lat": 32.687,
+  "lon": 35.275,
+  "place": "יפיע, ליד נצרת",
+  "caption": "גמלים עמוסים הולכים לאורך הכביש.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yafa_an-Naseriyye_997009157609505171.jpg",
+  "title": "Yafa an-Naseriyye 997009157609505171.jpg",
+  "en": {
+   "place": "Yafia, near Nazareth",
+   "caption": "Loaded camels walking along the road.",
+   "credit": "Benno Rothenberg, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-53",
+  "day": 18,
+  "year": 1964,
+  "lat": 32.0665,
+  "lon": 34.772,
+  "place": "רחוב אלנבי, תל אביב",
+  "caption": "מכוניות וחנויות לאורך הרחוב.",
+  "credit": "Van Der Poll, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_51204_allenby_street.jpg",
+  "title": "PikiWiki Israel 51204 allenby street.jpg",
+  "en": {
+   "place": "Allenby Street, Tel Aviv",
+   "caption": "Cars and shops along the street.",
+   "credit": "Van Der Poll, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "pick-68",
+  "day": 18,
+  "year": 2019,
+  "lat": 31.7883,
+  "lon": 35.203,
+  "place": "רחוב יפו, ירושלים",
+  "caption": "הרכבת הקלה ליד התחנה המרכזית, בפברואר.",
+  "credit": "Ilya Varlamov, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_-_20190205-DSC_0946.jpg",
+  "title": "Jerusalem - 20190205-DSC 0946.jpg",
+  "en": {
+   "place": "Jaffa Road, Jerusalem",
+   "caption": "The light rail by the Central Bus Station, in February.",
+   "credit": "Ilya Varlamov, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-15",
+  "day": 18,
+  "year": 1955,
+  "lat": 31.458,
+  "lon": 35.376,
+  "place": "נחל ערוגות",
+  "caption": "מטיילים מעל הקניון, ליד עין גדי וים המלח.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nachal_Arugot_(997009858310905171.jpg",
+  "title": "Nachal Arugot (997009858310905171.jpg",
+  "en": {
+   "place": "Nahal Arugot",
+   "caption": "Hikers above the canyon, near Ein Gedi and the Dead Sea.",
+   "credit": "Benno Rothenberg, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-16",
+  "day": 18,
+  "year": 1980,
+  "lat": 33.0235,
+  "lon": 35.259,
+  "place": "מבצר המלך, מעיליא",
+  "caption": "דירה מודרנית שנבנתה על מגדל צלבני.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:116091_the_christian_arab_village_of_meylia_in_the_wester_PikiWiki_Israel.jpg",
+  "title": "116091 the christian arab village of meylia in the wester PikiWiki Israel.jpg",
+  "en": {
+   "place": "King's Castle, Mi'ilya",
+   "caption": "A modern flat built onto a Crusader tower.",
+   "credit": "Shlomo Roded, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "gap-43",
+  "day": 18,
+  "year": 2003,
+  "lat": 31.7925,
+  "lon": 34.64,
+  "place": "המשכן לאמנויות הבמה, אשדוד",
+  "caption": "המשכן בזמן הבנייה.",
+  "credit": "אילן גיא, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:102955_ashdod_performing_arts_hall_PikiWiki_Israel.jpg",
+  "title": "102955 ashdod performing arts hall PikiWiki Israel.jpg",
+  "en": {
+   "place": "Performing Arts Center, Ashdod",
+   "caption": "The centre being built.",
+   "credit": "Ilan Guy, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-06",
+  "day": 19,
+  "year": 1950,
+  "lat": 31.8103,
+  "lon": 35.1197,
+  "place": "קריית ענבים",
+  "caption": "שביל בין אורנים בדרך לקיבוץ.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kiryat_Anavim_(997008136319705171).jpg",
+  "title": "Kiryat Anavim (997008136319705171).jpg",
+  "en": {
+   "place": "Kiryat Anavim",
+   "caption": "A path between pine trees on the way to the kibbutz.",
+   "credit": "Benno Rothenberg, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-52",
+  "day": 19,
+  "year": 2013,
+  "lat": 31.314,
+  "lon": 35.358,
+  "place": "מצדה",
+  "caption": "הרכבל מעל המדבר.",
+  "credit": "Sarah Murray from South Bend, IN, USA, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Masada_16292_(11819387653).jpg",
+  "title": "Masada 16292 (11819387653).jpg",
+  "en": {
+   "place": "Masada",
+   "caption": "The cable car above the desert.",
+   "credit": "Sarah Murray from South Bend, IN, USA, Wikimedia Commons",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "key": "gap-23",
+  "day": 19,
+  "year": 1985,
+  "lat": 32.9196,
+  "lon": 35.0704,
+  "place": "חאן אל־עומדאן, עכו",
+  "caption": "חצר העמודים ומגדל השעון.",
+  "credit": "Gerd Eichmann, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Akko-08-Khan_el-Umdan-Saeulenkarawanserei-1985-gje.jpg",
+  "title": "Akko-08-Khan el-Umdan-Saeulenkarawanserei-1985-gje.jpg",
+  "en": {
+   "place": "Khan al-Umdan, Acre",
+   "caption": "The arcaded courtyard and the clock tower.",
+   "credit": "Gerd Eichmann, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "gap-39",
+  "day": 19,
+  "year": 1999,
+  "lat": 32.054,
+  "lon": 34.749,
+  "place": "יפו",
+  "caption": "סירות מפרש קטנות מול העיר העתיקה.",
+  "credit": "ראובן אברמוביץ ציפס, נחתך, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_63577_port_of_jaffa.jpg",
+  "title": "PikiWiki Israel 63577 port of jaffa.jpg",
+  "en": {
+   "place": "Jaffa",
+   "caption": "Small sailing boats in front of the Old City.",
+   "credit": "Reuven Abramovich Tsips, cropped, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "gap-55",
+  "day": 19,
+  "year": 1965,
+  "lat": 31.6638,
+  "lon": 34.5665,
+  "place": "התחנה המרכזית, אשקלון",
+  "caption": "תחנת האוטובוסים החדשה, כמעט ריקה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:AshkelonCBS-1965.jpg",
+  "title": "AshkelonCBS-1965.jpg",
+  "en": {
+   "place": "Central Bus Station, Ashkelon",
+   "caption": "The new bus station, almost empty.",
+   "credit": "Unknown photographer, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "pick-58",
+  "day": 20,
+  "year": 2015,
+  "lat": 31.45,
+  "lon": 34.508,
+  "place": "בארות יצחק הישנה, הנגב",
+  "caption": "מגדל המים עם סימני הפגיעות, ליד קיבוץ עלומים.",
+  "credit": "Deror_avi, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beerot_Yitzhak_IMG_6948.JPG",
+  "title": "Beerot Yitzhak IMG 6948.JPG",
+  "en": {
+   "place": "Old Beerot Yitzhak, Negev",
+   "caption": "The shell-scarred water tower, near Kibbutz Alumim.",
+   "credit": "Deror_avi, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-64",
+  "day": 20,
+  "year": 1970,
+  "lat": 32.0605,
+  "lon": 34.7765,
+  "place": "התחנה המרכזית הישנה, תל אביב",
+  "caption": "שורות של אוטובוסים ורציפים מלמעלה.",
+  "credit": "משה מילנר לעמ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:114273_tel_aviv_PikiWiki_Israel.jpg",
+  "title": "114273 tel aviv PikiWiki Israel.jpg",
+  "en": {
+   "place": "Old Central Bus Station, Tel Aviv",
+   "caption": "Rows of buses and platforms from above.",
+   "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "gap-48",
+  "day": 20,
+  "year": 1960,
+  "lat": 31.7815,
+  "lon": 35.2172,
+  "place": "קולנוע תל אור, ירושלים",
+  "caption": "מוניות ומכוניות ליד הקולנוע ברחוב ההסתדרות.",
+  "credit": "Moshe Pridan, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Cinema_Tel-Or.jpg",
+  "title": "Flickr - Government Press Office (GPO) - Cinema Tel-Or.jpg",
+  "en": {
+   "place": "Tel-Or Cinema, Jerusalem",
+   "caption": "Taxis and cars by the cinema on Histadrut Street.",
+   "credit": "Moshe Pridan, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-13",
+  "day": 20,
+  "year": 1953,
+  "lat": 32.9806,
+  "lon": 35.4403,
+  "place": "הר מירון",
+  "caption": "קהל בל״ג בעומר ליד קבר רבי שמעון בר יוחאי.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Meron_(997008136857505171).jpg",
+  "title": "Mount Meron (997008136857505171).jpg",
+  "en": {
+   "place": "Mount Meron",
+   "caption": "The Lag BaOmer crowd by the tomb of Rabbi Shimon bar Yochai.",
+   "credit": "Benno Rothenberg, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-30",
+  "day": 20,
+  "year": 2005,
+  "lat": 29.551,
+  "lon": 34.961,
+  "place": "אילת",
+  "caption": "המלונות ליד הלגונה, ומאחוריהם הרי המדבר.",
+  "credit": "Tango7000, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat1.jpg",
+  "title": "Eilat1.jpg",
+  "en": {
+   "place": "Eilat",
+   "caption": "The hotels by the lagoon, with desert hills behind.",
+   "credit": "Tango7000, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "gap-06",
+  "day": 21,
+  "year": 1971,
+  "lat": 31.2395,
+  "lon": 34.79,
+  "place": "רחוב קק״ל, באר שבע",
+  "caption": "אדם בלבוש בדואי חוצה את הרחוב, באפריל.",
+  "credit": "Guus Gorter, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1971-04-26_Beer-Sheva_-_Straat_foto_2.jpg",
+  "title": "1971-04-26 Beer-Sheva - Straat foto 2.jpg",
+  "en": {
+   "place": "KKL Street, Beersheba",
+   "caption": "A person in Bedouin dress crossing the street, in April.",
+   "credit": "Guus Gorter, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "gap-51",
+  "day": 21,
+  "year": 1964,
+  "lat": 32.18,
+  "lon": 34.871,
+  "place": "רחוב אחוזה, רעננה",
+  "caption": "אנשים הולכים לאורך הרחוב הראשי.",
+  "credit": "Fritz Cohen, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ahuza_street_in_Raanana_1964.jpg",
+  "title": "Ahuza street in Raanana 1964.jpg",
+  "en": {
+   "place": "Ahuza Street, Raanana",
+   "caption": "People walking along the main road.",
+   "credit": "Fritz Cohen, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "gap-25",
+  "day": 21,
+  "year": 1987,
+  "lat": 32.501,
+  "lon": 34.892,
+  "place": "קיסריה",
+  "caption": "החפירות ליד הים, במאי.",
+  "credit": "Barbara Ann Spengler, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Israel_-_Caesarea_-_May_1987_-_19178967330.jpg",
+  "title": "Israel - Caesarea - May 1987 - 19178967330.jpg",
+  "en": {
+   "place": "Caesarea",
+   "caption": "The excavations by the sea, in May.",
+   "credit": "Barbara Ann Spengler, Wikimedia Commons",
+   "license": "CC BY 2.0"
+  }
+ },
+ {
+  "key": "pick-09",
+  "day": 21,
+  "year": 1952,
+  "lat": 32.658,
+  "lon": 35.104,
+  "place": "יקנעם המושבה",
+  "caption": "עבודה במעדרים על המדרון, מעל שורות של בתים קטנים וחדשים.",
+  "credit": "Benno Rothenberg, נחתך, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yokneam_(997008136584005171).jpg",
+  "title": "Yokneam (997008136584005171).jpg",
+  "en": {
+   "place": "Yokneam Moshava",
+   "caption": "Hoeing on the slope above rows of small new houses.",
+   "credit": "Benno Rothenberg, cropped, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-45",
+  "day": 21,
+  "year": 2011,
+  "lat": 31.7757,
+  "lon": 35.2277,
+  "place": "רחוב יצחק קריב, ירושלים",
+  "caption": "הכביש והגנים מחוץ לחומה, ממגדל דוד.",
+  "credit": "Ricardo Tulio Gandelman from Rio de Janeiro, Brazil, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:P1110096_(5884327136).jpg",
+  "title": "P1110096 (5884327136).jpg",
+  "en": {
+   "place": "Yitzhak Kariv Street, Jerusalem",
+   "caption": "The road and gardens outside the wall, from the Tower of David.",
+   "credit": "Ricardo Tulio Gandelman from Rio de Janeiro, Brazil, Wikimedia Commons",
+   "license": "CC BY 2.0"
+  }
+ },
+ {
+  "key": "gap-31",
+  "day": 22,
+  "year": 1991,
+  "lat": 32.783,
+  "lon": 35.544,
+  "place": "טבריה",
+  "caption": "המלונות שעל שפת הכינרת, מהאוויר.",
+  "credit": "Moshe Milner, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Aerial_View_of_Tiberias_Hotel_Strip.jpg",
+  "title": "Flickr - Government Press Office (GPO) - Aerial View of Tiberias Hotel Strip.jpg",
+  "en": {
+   "place": "Tiberias",
+   "caption": "The hotels on the shore of the Sea of Galilee, from the air.",
+   "credit": "Moshe Milner, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-68",
+  "day": 22,
+  "year": 1978,
+  "lat": 32.0779,
+  "lon": 34.7741,
+  "place": "כיכר דיזנגוף, תל אביב",
+  "caption": "הכיכר המוגבהת החדשה, ואוטובוס בכביש שמתחתיה.",
+  "credit": "Danny Gotfried, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Building_the_new_circle_on_Dizengoff_street_in_Tel_Aviv_(FL46002922).jpg",
+  "title": "Building the new circle on Dizengoff street in Tel Aviv (FL46002922).jpg",
+  "en": {
+   "place": "Dizengoff Square, Tel Aviv",
+   "caption": "The new raised square, with a bus on the road below.",
+   "credit": "Danny Gotfried, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-10",
+  "day": 22,
+  "year": 1953,
+  "lat": 31.3745,
+  "lon": 34.3989,
+  "place": "קיבוץ כיסופים",
+  "caption": "אוהלים וצריפים בקיבוץ חדש בנגב.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:100027_kissufim_-_kindergarden_1953_PikiWiki_Israel.jpg",
+  "title": "100027 kissufim - kindergarden 1953 PikiWiki Israel.jpg",
+  "en": {
+   "place": "Kibbutz Kissufim",
+   "caption": "Tents and huts in a new kibbutz in the Negev.",
+   "credit": "Unknown photographer, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "gap-45",
+  "day": 22,
+  "year": 1963,
+  "lat": 32.961,
+  "lon": 35.096,
+  "place": "קיבוץ לוחמי הגטאות",
+  "caption": "עצרת זיכרון מול אמת המים. התצלום המקורי בשחור לבן ונצבע מאוחר יותר.",
+  "credit": "הסוכנות היהודית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:121098_kibbutz_lohamei_hagetaot_PikiWiki_Israel.jpg",
+  "title": "121098 kibbutz lohamei hagetaot PikiWiki Israel.jpg",
+  "en": {
+   "place": "Kibbutz Lohamei HaGeta'ot",
+   "caption": "A memorial gathering by the old aqueduct. The original photo is black and white and was coloured later.",
+   "credit": "Jewish Agency, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "pick-46",
+  "day": 22,
+  "year": 2011,
+  "lat": 31.782,
+  "lon": 35.219,
+  "place": "כיכר ציון, ירושלים",
+  "caption": "מסילת הרכבת הקלה וחנות המשביר החדשה, באוקטובר.",
+  "credit": "Navot Miller, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zion_Square_Jerusalem_-_October_2011.jpg",
+  "title": "Zion Square Jerusalem - October 2011.jpg",
+  "en": {
+   "place": "Zion Square, Jerusalem",
+   "caption": "The light rail tracks and the new Hamashbir store, in October.",
+   "credit": "Navot Miller, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-63",
+  "day": 23,
+  "year": 2016,
+  "lat": 31.7855,
+  "lon": 35.2125,
+  "place": "שוק מחנה יהודה, ירושלים",
+  "caption": "ערב קיץ בבר בתוך השוק.",
+  "credit": "לליב גל, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_49786_summer_in_jerusalem,_2016.jpg",
+  "title": "PikiWiki Israel 49786 summer in jerusalem, 2016.jpg",
+  "en": {
+   "place": "Mahane Yehuda Market, Jerusalem",
+   "caption": "A summer evening at a bar inside the market.",
+   "credit": "Laliv Gal, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-35",
+  "day": 23,
+  "year": 2008,
+  "lat": 32.0734,
+  "lon": 34.7939,
+  "place": "תחנת השלום, תל אביב",
+  "caption": "שתי רכבות ליד נתיבי איילון.",
+  "credit": "David King from Haifa, Israel, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:HaShalom_Station_-_Tel_Aviv_Israel_(2593976981).jpg",
+  "title": "HaShalom Station - Tel Aviv Israel (2593976981).jpg",
+  "en": {
+   "place": "HaShalom station, Tel Aviv",
+   "caption": "Two trains beside the Ayalon highway.",
+   "credit": "David King from Haifa, Israel, Wikimedia Commons",
+   "license": "CC BY 2.0"
+  }
+ },
+ {
+  "key": "pick-76",
+  "day": 23,
+  "year": 2021,
+  "lat": 31.199,
+  "lon": 35.3635,
+  "place": "עין בוקק, ים המלח",
+  "caption": "הבריכה והחוף מחדר במלון, בנובמבר.",
+  "credit": "Anagoria, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20211119_Vert_Hotel_Ein_Bokek,_Israel,_Hotel_Room_View_anagoria.jpg",
+  "title": "20211119 Vert Hotel Ein Bokek, Israel, Hotel Room View anagoria.jpg",
+  "en": {
+   "place": "Ein Bokek, Dead Sea",
+   "caption": "The pool and the beach from a hotel room, in November.",
+   "credit": "Anagoria, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "gap-21",
+  "day": 23,
+  "year": 1985,
+  "lat": 29.548,
+  "lon": 34.96,
+  "place": "חוף אילת",
+  "caption": "חוף מלא, ומעבר למפרץ הרים אדומים.",
+  "credit": "Gerd Eichmann, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat-02-Strand-1985-gje.jpg",
+  "title": "Eilat-02-Strand-1985-gje.jpg",
+  "en": {
+   "place": "Eilat beach",
+   "caption": "A crowded beach, with red mountains across the bay.",
+   "credit": "Gerd Eichmann, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "gap-60",
+  "day": 23,
+  "year": 1969,
+  "lat": 31.799,
+  "lon": 34.644,
+  "place": "רחוב שבי ציון, אשדוד",
+  "caption": "אוטובוס ומכוניות חונות בעיר החדשה.",
+  "credit": "Boris Carmi, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Port_of_Ashdod_(997009452531905171.jpg",
+  "title": "Port of Ashdod (997009452531905171.jpg",
+  "en": {
+   "place": "Shavei Tzion Street, Ashdod",
+   "caption": "A bus and parked cars in the new town.",
+   "credit": "Boris Carmi, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-23",
+  "day": 24,
+  "year": 1969,
+  "lat": 32.701,
+  "lon": 34.982,
+  "place": "עין הוד",
+  "caption": "סמטה ובית אבן בכפר האמנים שעל הכרמל.",
+  "credit": "Israel Press and Photo Agency (I.P.P.A.) photographer, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_(990044491660205171).jpg",
+  "title": "Dan Hadani collection (990044491660205171).jpg",
+  "en": {
+   "place": "Ein Hod",
+   "caption": "A lane and a stone house in the artists' village on Mount Carmel.",
+   "credit": "Israel Press and Photo Agency (I.P.P.A.) photographer, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-69",
+  "day": 24,
+  "year": 1983,
+  "lat": 32.069,
+  "lon": 34.784,
+  "place": "השוק הסיטונאי, תל אביב",
+  "caption": "אולמות שוק הירקות ומשאיות חונות, מלמעלה.",
+  "credit": "Tsevi Goldfarb, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_central_vegetable_market_in_Tel_Aviv_(FL45835328).jpg",
+  "title": "The central vegetable market in Tel Aviv (FL45835328).jpg",
+  "en": {
+   "place": "Wholesale market, Tel Aviv",
+   "caption": "The vegetable market halls and parked trucks from above.",
+   "credit": "Tsevi Goldfarb, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-41",
+  "day": 24,
+  "year": 2011,
+  "lat": 31.7882,
+  "lon": 35.203,
+  "place": "התחנה המרכזית, ירושלים",
+  "caption": "אנשים חוצים את רחוב יפו מול התחנה.",
+  "credit": "User:Mattes, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Israel_Batch_2_(109).JPG",
+  "title": "Israel Batch 2 (109).JPG",
+  "en": {
+   "place": "Central Bus Station, Jerusalem",
+   "caption": "People crossing Jaffa Road in front of the station.",
+   "credit": "User:Mattes, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "gap-27",
+  "day": 24,
+  "year": 1989,
+  "lat": 31.2,
+  "lon": 35.3625,
+  "place": "המרכז המסחרי, עין בוקק",
+  "caption": "מרכז קניות עם גג לבן משונן, על שפת ים המלח.",
+  "credit": "מיכאל גלעד, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ein_Bokek_commercial_center.jpg",
+  "title": "Ein Bokek commercial center.jpg",
+  "en": {
+   "place": "Commercial centre, Ein Bokek",
+   "caption": "A shopping centre with a white zigzag roof, by the Dead Sea.",
+   "credit": "Michael Gilad, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-96",
+  "day": 24,
+  "year": 2024,
+  "lat": 32.0115,
+  "lon": 34.7516,
+  "place": "תחנת כ״ט בנובמבר, בת ים",
+  "caption": "תחנת הרכבת הקלה באמצע הרחוב.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kaf-Tet_b%27November_Station.jpg",
+  "title": "Kaf-Tet b'November Station.jpg",
+  "en": {
+   "place": "Kaf-Tet BeNovember station, Bat Yam",
+   "caption": "The light rail stop in the middle of the road.",
+   "credit": "Nizzan Cohen, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-49",
+  "day": 25,
+  "year": 2012,
+  "lat": 31.7755,
+  "lon": 35.2245,
+  "place": "כפר דוד, ירושלים",
+  "caption": "בתי אבן ליד העיר העתיקה.",
+  "credit": "deror_avi, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_from_the_Hebrew_Union_College_Campus,_Jerusalem_P1190219.JPG",
+  "title": "View from the Hebrew Union College Campus, Jerusalem P1190219.JPG",
+  "en": {
+   "place": "David's Village, Jerusalem",
+   "caption": "Stone houses near the Old City.",
+   "credit": "deror_avi, cropped, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-09",
+  "day": 25,
+  "year": 1979,
+  "lat": 29.556,
+  "lon": 34.952,
+  "place": "אילת",
+  "caption": "תור לטלפונים הציבוריים.",
+  "credit": "Willy Pragher, נחתך, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Keine_Beschreibung_(Eilat-_Telefonzellen)_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113454.jpg",
+  "title": "Keine Beschreibung (Eilat- Telefonzellen) - LABW - Staatsarchiv Freiburg W 134 Nr. 113454.jpg",
+  "en": {
+   "place": "Eilat",
+   "caption": "A queue for the public telephones.",
+   "credit": "Willy Pragher, cropped, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-37",
+  "day": 25,
+  "year": 2009,
+  "lat": 31.815,
+  "lon": 35.023,
+  "place": "שער הגיא",
+  "caption": "קבר עתיק עם כיפה ליד הכביש לירושלים.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shaar-ha-Gai-makam-49.jpg",
+  "title": "Shaar-ha-Gai-makam-49.jpg",
+  "en": {
+   "place": "Shaar HaGai",
+   "caption": "An old domed tomb beside the road to Jerusalem.",
+   "credit": "Bukvoed, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-65",
+  "day": 25,
+  "year": 1974,
+  "lat": 32.056,
+  "lon": 34.7795,
+  "place": "התחנה המרכזית החדשה, תל אביב",
+  "caption": "אתר הבנייה הענק ברחוב לוינסקי.",
+  "credit": "IPPA photographer, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_new_Tel_Aviv_Central_Bus_Station_is_under_construction_and_in_spite_of_the_many_dificulties,_some_progress_is_achieved_(FL45772528).jpg",
+  "title": "The new Tel Aviv Central Bus Station is under construction and in spite of the many dificulties, some progress is achieved (FL45772528).jpg",
+  "en": {
+   "place": "New Central Bus Station, Tel Aviv",
+   "caption": "The huge building site on Levinsky Street.",
+   "credit": "IPPA photographer, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "pick-72",
+  "day": 25,
+  "year": 2019,
+  "lat": 31.3072,
+  "lon": 34.4899,
+  "place": "פארק אשכול",
+  "caption": "מעיינות עין הבשור, מדשאות ודקלים.",
+  "credit": "ישראל פרקר Israel Preker, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_73870_the_springs_of_ein_besor.jpg",
+  "title": "PikiWiki Israel 73870 the springs of ein besor.jpg",
+  "en": {
+   "place": "Eshkol Park",
+   "caption": "The Ein Besor springs, lawns and palm trees.",
+   "credit": "Israel Preker, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-31",
+  "day": 26,
+  "year": 2005,
+  "lat": 29.551,
+  "lon": 34.959,
+  "place": "המרינה, אילת",
+  "caption": "לגונה מלאה סירות ומלונות מסביב.",
+  "credit": "Tango7000, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat2.jpg",
+  "title": "Eilat2.jpg",
+  "en": {
+   "place": "Marina, Eilat",
+   "caption": "A lagoon full of boats with hotels around it.",
+   "credit": "Tango7000, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "gap-59",
+  "day": 26,
+  "year": 1969,
+  "lat": 32.0975,
+  "lon": 34.7825,
+  "place": "גשר אבן גבירול, תל אביב",
+  "caption": "הגשר החדש מעל הירקון בזמן הבנייה, ולפניו סירות משוטים.",
+  "credit": "משה מילנר לעמ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:116045_tel_aviv_PikiWiki_Israel.jpg",
+  "title": "116045 tel aviv PikiWiki Israel.jpg",
+  "en": {
+   "place": "Ibn Gabirol bridge, Tel Aviv",
+   "caption": "The new bridge over the Yarkon being built, with rowing boats in front.",
+   "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "pick-94",
+  "day": 26,
+  "year": 2024,
+  "lat": 31.15,
+  "lon": 35.368,
+  "place": "חוף נווה זוהר, ים המלח",
+  "caption": "רחיפה מעל המים השטוחים, ומלונות ברקע.",
+  "credit": "ליזי שאנן, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:119600_paragliding_along_the_coast_of_the_dead_sea_PikiWiki_Israel.jpg",
+  "title": "119600 paragliding along the coast of the dead sea PikiWiki Israel.jpg",
+  "en": {
+   "place": "Neve Zohar beach, Dead Sea",
+   "caption": "Paragliding over the flat water, with hotels in the background.",
+   "credit": "Lizi Shaanan, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "gap-22",
+  "day": 26,
+  "year": 1985,
+  "lat": 32.9193,
+  "lon": 35.0713,
+  "place": "נמל הדייגים, עכו",
+  "caption": "סירות ויאכטות, ומאחוריהן העיר העתיקה.",
+  "credit": "Gerd Eichmann, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Akko-04-Hafen-Boote-1985-gje.jpg",
+  "title": "Akko-04-Hafen-Boote-1985-gje.jpg",
+  "en": {
+   "place": "Fishing port, Acre",
+   "caption": "Boats and yachts with the Old City behind.",
+   "credit": "Gerd Eichmann, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-71",
+  "day": 26,
+  "year": 2019,
+  "lat": 31.7858,
+  "lon": 35.2127,
+  "place": "רחוב יפו, ירושלים",
+  "caption": "הרכבת הקלה ליד שוק מחנה יהודה.",
+  "credit": "Bahnfrend, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:JLR_22,_Jaffa_Street,_2019_(02).jpg",
+  "title": "JLR 22, Jaffa Street, 2019 (02).jpg",
+  "en": {
+   "place": "Jaffa Road, Jerusalem",
+   "caption": "The light rail by Mahane Yehuda Market.",
+   "credit": "Bahnfrend, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
   }
  },
  {
@@ -668,6 +2768,443 @@
    "caption": "The water of the pool at the end of summer, in September.",
    "credit": "Matson Collection, Library of Congress",
    "license": "No known restrictions on publication"
+  }
+ },
+ {
+  "key": "pick-04",
+  "year": 1949,
+  "lat": 32.0734,
+  "lon": 34.7662,
+  "place": "קולנוע קסם, תל אביב",
+  "caption": "חיילים משוחררים מפגינים מול בניין הכנסת הראשונה.",
+  "credit": "Willem van de Poll, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Demonstratie_van_gedemobiliseerde_militairen_in_1949_voor_het_gebouw_van_de_kne%E2%80%A6,_Bestanddeelnr_255-1341.jpg",
+  "title": "Demonstratie van gedemobiliseerde militairen in 1949 voor het gebouw van de kne…, Bestanddeelnr 255-1341.jpg",
+  "en": {
+   "place": "Kessem Cinema, Tel Aviv",
+   "caption": "Demobilised soldiers demonstrate in front of the first Knesset building.",
+   "credit": "Willem van de Poll, Wikimedia Commons",
+   "license": "CC0"
+  }
+ },
+ {
+  "key": "pick-18",
+  "year": 1958,
+  "lat": 33.0173,
+  "lon": 35.568,
+  "place": "תל חצור, הגליל העליון",
+  "caption": "מסוק צבאי ואורחים רשמיים בחפירות.",
+  "credit": "Moshe Pridan, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:D512-110_Yadin,_Ben-Gurion_and_Peres.jpg",
+  "title": "D512-110 Yadin, Ben-Gurion and Peres.jpg",
+  "en": {
+   "place": "Tel Hazor, Upper Galilee",
+   "caption": "An army helicopter and official visitors at the excavations.",
+   "credit": "Moshe Pridan, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "gap-46",
+  "year": 1966,
+  "lat": 31.9643,
+  "lon": 34.8046,
+  "place": "כיכר המייסדים, ראשון לציון",
+  "caption": "בתים ישנים עם גגות אדומים, ומאחוריהם שיכונים חדשים. התצלום המקורי בשחור לבן ונצבע מאוחר יותר.",
+  "credit": "ניצה וולפנזון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:100232_rishon_lezion_-_old_buildings_PikiWiki_Israel.jpg",
+  "title": "100232 rishon lezion - old buildings PikiWiki Israel.jpg",
+  "en": {
+   "place": "Founders' Square, Rishon LeZion",
+   "caption": "Old red-roofed houses with new blocks behind them. The original photo is black and white and was coloured later.",
+   "credit": "Nitza Wolfenson, Wikimedia Commons",
+   "license": "Public domain"
+  }
+ },
+ {
+  "key": "pick-25",
+  "year": 1978,
+  "lat": 32.067,
+  "lon": 34.7675,
+  "place": "שוק הכרמל, תל אביב",
+  "caption": "דוכנים ריקים ואשפה בסוף יום השוק.",
+  "credit": "IPPA photographer, נחתך, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:On_the_evening_the_garbage_can_be_seen_at_the_Carmel_Market_(FL62605526).jpg",
+  "title": "On the evening the garbage can be seen at the Carmel Market (FL62605526).jpg",
+  "en": {
+   "place": "Carmel Market, Tel Aviv",
+   "caption": "Empty stalls and rubbish at the end of the market day.",
+   "credit": "IPPA photographer, cropped, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-19",
+  "year": 1984,
+  "lat": 32.059,
+  "lon": 34.7603,
+  "place": "מלון אסטוריה, תל אביב",
+  "caption": "המלון החדש ליד הים.",
+  "credit": "Dan Hadani, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Astoria_hotel_in_Tel_Aviv_(FL45856830).jpg",
+  "title": "The Astoria hotel in Tel Aviv (FL45856830).jpg",
+  "en": {
+   "place": "Astoria Hotel, Tel Aviv",
+   "caption": "The new hotel by the sea.",
+   "credit": "Dan Hadani, Wikimedia Commons",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "key": "gap-70",
+  "year": 1988,
+  "lat": 32.082,
+  "lon": 34.7812,
+  "place": "רחוב אבן גבירול, תל אביב",
+  "caption": "תהלוכת האחד במאי ממלאת את הרחוב.",
+  "credit": "Nati Harnik, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_May_Day_Parade_in_Tel_Aviv.jpg",
+  "title": "Flickr - Government Press Office (GPO) - May Day Parade in Tel Aviv.jpg",
+  "en": {
+   "place": "Ibn Gabirol Street, Tel Aviv",
+   "caption": "The May Day parade fills the street.",
+   "credit": "Nati Harnik, Government Press Office, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "gap-28",
+  "year": 1989,
+  "lat": 32.052,
+  "lon": 34.75,
+  "place": "נמל יפו",
+  "caption": "סירות מפרש ודגלים בנמל.",
+  "credit": "ראובן אברמוביץ ציפס, נחתך, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_63600_port_of_jaffa.jpg",
+  "title": "PikiWiki Israel 63600 port of jaffa.jpg",
+  "en": {
+   "place": "Jaffa Port",
+   "caption": "Sailing boats and flags in the harbour.",
+   "credit": "Reuven Abramovich Tsips, cropped, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-32",
+  "year": 2005,
+  "lat": 29.4925,
+  "lon": 34.905,
+  "place": "מעבר טאבה, אילת",
+  "caption": "הכביש והביתנים במסוף הגבול עם מצרים.",
+  "credit": "NYC2TLV, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Taba_Border_Terminal_(Israel).JPG",
+  "title": "Taba Border Terminal (Israel).JPG",
+  "en": {
+   "place": "Taba crossing, Eilat",
+   "caption": "The road and booths at the border terminal with Egypt.",
+   "credit": "NYC2TLV, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-38",
+  "year": 2010,
+  "lat": 31.313,
+  "lon": 35.362,
+  "place": "מצדה",
+  "caption": "מבט למעלה מתחנת הרכבל התחתונה.",
+  "credit": "Ana Paula Hirama, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Israel,_Masada_(5165448724).jpg",
+  "title": "Israel, Masada (5165448724).jpg",
+  "en": {
+   "place": "Masada",
+   "caption": "The view up from the lower cable car station.",
+   "credit": "Ana Paula Hirama, Wikimedia Commons",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "key": "pick-40",
+  "year": 2011,
+  "lat": 32.0537,
+  "lon": 34.7534,
+  "place": "יפו העתיקה",
+  "caption": "התיאטרון הערבי־עברי בבניין אבן ישן.",
+  "credit": "Deror_avi, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arab-Hebrew_theater_P1060500.JPG",
+  "title": "Arab-Hebrew theater P1060500.JPG",
+  "en": {
+   "place": "Old Jaffa",
+   "caption": "The Arab-Hebrew Theatre in an old stone building.",
+   "credit": "Deror_avi, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-43",
+  "year": 2011,
+  "lat": 31.7795,
+  "lon": 35.2245,
+  "place": "כיכר צה״ל, ירושלים",
+  "caption": "מסילת הרכבת הקלה ליד בניין העירייה הישן.",
+  "credit": "Leinad, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_Light_Rail_11.jpg",
+  "title": "Jerusalem Light Rail 11.jpg",
+  "en": {
+   "place": "Tzahal Square, Jerusalem",
+   "caption": "The light rail tracks by the old city hall building.",
+   "credit": "Leinad, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-47",
+  "year": 2012,
+  "lat": 32.0743,
+  "lon": 34.792,
+  "place": "מגדלי עזריאלי, תל אביב",
+  "caption": "גגות העיר והים מהמגדל העגול.",
+  "credit": "Deror_avi, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Azriely_Towers_View_P1150149.JPG",
+  "title": "Azriely Towers View P1150149.JPG",
+  "en": {
+   "place": "Azrieli Center, Tel Aviv",
+   "caption": "The city's roofs and the sea from the round tower.",
+   "credit": "Deror_avi, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-54",
+  "year": 2013,
+  "lat": 31.7855,
+  "lon": 35.2125,
+  "place": "שוק מחנה יהודה, ירושלים",
+  "caption": "רחוב מקורה בשוק.",
+  "credit": "יצחק זוהר, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%A9%D7%95%D7%A7_%D7%9E%D7%97%D7%A0%D7%94_%D7%99%D7%94%D7%95%D7%93%D7%94_-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D.JPG",
+  "title": "שוק מחנה יהודה -ירושלים.JPG",
+  "en": {
+   "place": "Mahane Yehuda Market, Jerusalem",
+   "caption": "A covered street in the market.",
+   "credit": "Yitzhak Zohar, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ {
+  "key": "pick-56",
+  "year": 2014,
+  "lat": 32.0683,
+  "lon": 34.7685,
+  "place": "שוק הכרמל, תל אביב",
+  "caption": "דוכנים וקונים ברחוב הראשי של השוק.",
+  "credit": "andynash, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Carmel_Market_Tel_Aviv_Yafo_-_1.jpg",
+  "title": "Carmel Market Tel Aviv Yafo - 1.jpg",
+  "en": {
+   "place": "Carmel Market, Tel Aviv",
+   "caption": "Stalls and shoppers in the main market street.",
+   "credit": "andynash, Wikimedia Commons",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ {
+  "key": "pick-59",
+  "year": 2015,
+  "lat": 32.0856,
+  "lon": 34.7953,
+  "place": "דרך נמיר, תל אביב",
+  "caption": "מגדלי מגורים חדשים ליד פארק צמרת.",
+  "credit": "Юкатан, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:New_buildings_on_Namir_bvrd_Tel_Aviv_-_02.jpg",
+  "title": "New buildings on Namir bvrd Tel Aviv - 02.jpg",
+  "en": {
+   "place": "Namir Road, Tel Aviv",
+   "caption": "New residential towers by Park Tzameret.",
+   "credit": "Юкатан, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-65",
+  "year": 2018,
+  "lat": 32.053,
+  "lon": 34.749,
+  "place": "נמל יפו",
+  "caption": "ים גבוה ליד שובר הגלים.",
+  "credit": "ראובן אברמוביץ, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_55516_a_view_of_the_harbor.jpg",
+  "title": "PikiWiki Israel 55516 a view of the harbor.jpg",
+  "en": {
+   "place": "Jaffa Port",
+   "caption": "A rough sea by the breakwater.",
+   "credit": "Reuven Abramovich, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-67",
+  "year": 2019,
+  "lat": 32.0734,
+  "lon": 34.7939,
+  "place": "תחנת השלום, תל אביב",
+  "caption": "גג התחנה מעל נתיבי איילון, מהאוויר.",
+  "credit": "(אלכסיי בוגוסלבסקי) Alexey Bogoslavsky, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hashalom_railway_station.jpg",
+  "title": "Hashalom railway station.jpg",
+  "en": {
+   "place": "HaShalom station, Tel Aviv",
+   "caption": "The station roof over the Ayalon highway, from the air.",
+   "credit": "Alexey Bogoslavsky, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-69",
+  "year": 2019,
+  "lat": 31.7775,
+  "lon": 35.2265,
+  "place": "שער יפו, ירושלים",
+  "caption": "מבט מחומת העיר העתיקה לכיוון רחוב יפו, באפריל.",
+  "credit": "TimeTravelRome, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_-_Ancient_remains_20190427_120340_(49110951242).jpg",
+  "title": "Jerusalem - Ancient remains 20190427 120340 (49110951242).jpg",
+  "en": {
+   "place": "Jaffa Gate, Jerusalem",
+   "caption": "The view from the Old City wall towards Jaffa Road, in April.",
+   "credit": "TimeTravelRome, Wikimedia Commons",
+   "license": "CC BY 2.0"
+  }
+ },
+ {
+  "key": "pick-74",
+  "year": 2020,
+  "lat": 32.1238,
+  "lon": 34.8063,
+  "place": "צפון תל אביב",
+  "caption": "גן שעשועים סגור בתקופת הקורונה.",
+  "credit": "יורם שורק, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Closed_playground_in_Tel_Aviv_durig_Corona_pandemic_2020.jpg",
+  "title": "Closed playground in Tel Aviv durig Corona pandemic 2020.jpg",
+  "en": {
+   "place": "North Tel Aviv",
+   "caption": "A playground closed during the Covid pandemic.",
+   "credit": "Yoram Shorek, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-77",
+  "year": 2021,
+  "lat": 32.0803,
+  "lon": 34.7806,
+  "place": "כיכר רבין, תל אביב",
+  "caption": "פסל שמניף דגל מול בניין העירייה.",
+  "credit": "Hanoch Saar (חנוך סער), ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%92%D7%99%D7%91%D7%95%D7%A8_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%91%D7%9B%D7%99%D7%9B%D7%A8_%D7%A8%D7%91%D7%99%D7%9F_-_%D7%97%D7%A0%D7%95%D7%9A_%D7%A1%D7%A2%D7%A8.jpg",
+  "title": "גיבור ישראל בכיכר רבין - חנוך סער.jpg",
+  "en": {
+   "place": "Rabin Square, Tel Aviv",
+   "caption": "A statue waving a flag in front of city hall.",
+   "credit": "Hanoch Saar, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-83",
+  "year": 2023,
+  "lat": 32.0985,
+  "lon": 34.7775,
+  "place": "גשר הירקון, תל אביב",
+  "caption": "גשר קשתות מעל נחל הירקון.",
+  "credit": "ברוך ניב, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:95610_tel_aviv_hayarkon_bridge_PikiWiki_Israel.jpg",
+  "title": "95610 tel aviv hayarkon bridge PikiWiki Israel.jpg",
+  "en": {
+   "place": "Yarkon Bridge, Tel Aviv",
+   "caption": "An arched bridge over the Yarkon river.",
+   "credit": "Baruch Niv, Wikimedia Commons",
+   "license": "CC BY 2.5"
+  }
+ },
+ {
+  "key": "pick-89",
+  "year": 2023,
+  "lat": 32.0487,
+  "lon": 34.7587,
+  "place": "שדרות ירושלים, יפו",
+  "caption": "הרכבת הקלה החדשה ביום הפתיחה.",
+  "credit": "Yossipik, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Light_Rail_1.jpg",
+  "title": "Tel Aviv Light Rail 1.jpg",
+  "en": {
+   "place": "Jerusalem Boulevard, Jaffa",
+   "caption": "The new light rail on its opening day.",
+   "credit": "Yossipik, Wikimedia Commons",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ {
+  "key": "pick-90",
+  "year": 2023,
+  "lat": 32.07,
+  "lon": 34.788,
+  "place": "תחנת יהודית, תל אביב",
+  "caption": "מדרגות נעות ונוסעים בתחנה החדשה שמתחת לאדמה.",
+  "credit": "Nehemia Gershuni-Aylho, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:TLV_LRT_Yehudit_Station_Platform.jpg",
+  "title": "TLV LRT Yehudit Station Platform.jpg",
+  "en": {
+   "place": "Yehudit station, Tel Aviv",
+   "caption": "Escalators and passengers in the new underground station.",
+   "credit": "Nehemia Gershuni-Aylho, Wikimedia Commons",
+   "license": "CC BY-SA 3.0"
   }
  }
 ]

@@ -18,8 +18,10 @@ with English at `/en/`.
 - Five photos of Israel a day. Pin the place on a street map and choose a year from 1900 to 2026.
 - Up to 5,000 points for the place and 5,000 for the year. The distances are shrunk from the world to
   Israel (340 km). See `src/photo/scoring.ts`.
-- The photos, places, years and captions are in `tools/photos.json`. So far there are 34, all from 1917
-  to 1946: five days, and nine for the rooms. After day five they repeat. Later years are still missing.
+- The photos, places, years and captions are in `tools/photos.json`. There are 162, from 1917 to
+  2024: 26 days, and 32 for the rooms. After day 26 they repeat. From day 3 on, every day mixes old and new
+  photos, colour and black and white. The spots were placed by hand from the named place, so a few can be
+  some hundred metres off.
 - To change the photos, edit that list, then run `python3 tools/photos.py FOLDER` with the cropped
   originals, and `node tools/room-data.mjs`.
 - The street map is one file (`public/map/israel.pmtiles`), made by `tools/map_tiles.py`. A host that refuses
@@ -82,8 +84,9 @@ The build is a folder of static files (`dist`) that works from any address.
 - World and colours around Israel: NASA Blue Marble. Hills: Terrain Tiles on AWS Open Data.
 - Districts: © OpenStreetMap contributors, Overture Maps Foundation (ODbL). Golan, coasts and lakes:
   Natural Earth.
-- Photos: Matson Collection, Library of Congress, no known restrictions on publication. Each photo
-  links to its source.
+- Photos: Matson Collection, Library of Congress, no known restrictions on publication, and
+  Wikimedia Commons under each photo's own licence. Each photo names its photographer and licence and links
+  to its source.
 - Font: Rubik (SIL Open Font License).
 
 `tools/` holds the scripts that made the pictures.
