@@ -1,11 +1,14 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { dateOfDay, dayNumber, formatCountdown, secondsToNextDay } from '../core/daily'
+import { Countdown } from '../core/Countdown'
+import { dateOfDay, dayNumber } from '../core/daily'
 import { shareText } from '../core/share'
-import { openRooms, roomsReady } from '../room/address'
+import { loadStats, recordDaily } from '../core/stats'
+import { goHome, openRooms, roomsReady } from '../room/address'
 import { contentFor } from './content'
-import { ArchiveDialog, HelpDialog, PrivacyDialog, SettingsDialog } from './dialogs'
+import { PrivacyDialog } from '../core/dialogs'
+import { ArchiveDialog, HelpDialog, SettingsDialog } from './dialogs'
 import { districtAt, type LatLon } from './geo'
-import { kmText, number } from './format'
+import { kmText, number } from '../core/format'
 import type { Globe, Padding } from './globe'
 import { LoadFailed } from './LoadFailed'
 import type { Mark } from './overlay'
@@ -13,8 +16,6 @@ import {
   finishTutorial,
   loadGuesses,
   loadSettings,
-  loadStats,
-  recordDaily,
   saveGuesses,
   saveSettings,
   tutorialDone,
@@ -65,7 +66,7 @@ export function MapGame() {
   const [practice, setPractice] = useState<LatLon | null>(null)
   const [pending, setPending] = useState<LatLon | null>(null)
   const [settings, setSettings] = useState(loadSettings)
-  const [stats, setStats] = useState(loadStats)
+  const [stats, setStats] = useState(() => loadStats('map'))
   const [dialog, setDialog] = useState<DialogName>(null)
   const [menu, setMenu] = useState(false)
   const [keyboard, setKeyboard] = useState(false)
@@ -148,7 +149,7 @@ export function MapGame() {
       saveGuesses(day, next)
       if (next.length === 5 && day === today) {
         const sum = next.reduce((s, g, i) => s + scoreGuess(g, content.places[i], i).points, 0)
-        setStats(recordDaily(day, sum))
+        setStats(recordDaily('map', day, sum))
       }
       setHold(false)
       setPhase('result')
@@ -240,10 +241,11 @@ export function MapGame() {
       <button onClick={() => (setMenu(false), openDay(today))} aria-current={day === today || undefined}>
         המפה היומית
       </button>
-      {roomsReady && <button onClick={openRooms}>משחק עם חברים</button>}
+      {roomsReady && <button onClick={() => openRooms('map')}>משחק עם חברים</button>}
       <button onClick={() => open('archive')}>ימים קודמים</button>
       <button onClick={() => open('help')}>איך משחקים</button>
       <button onClick={() => open('settings')}>הגדרות</button>
+      <button onClick={goHome}>כל המשחקים</button>
     </>
   )
 
@@ -409,14 +411,14 @@ export function MapGame() {
             </div>
           </dl>
           {day === today ? (
-            <Countdown />
+            <Countdown label="המפה הבאה בעוד" />
           ) : (
             <button className="secondary" onClick={() => openDay(today)}>
               למפה של היום
             </button>
           )}
           {roomsReady && (
-            <button className="secondary" onClick={openRooms}>
+            <button className="secondary" onClick={() => openRooms('map')}>
               משחק עם חברים
             </button>
           )}
@@ -455,25 +457,5 @@ export function MapGame() {
         />
       )}
     </div>
-  )
-}
-
-function Countdown() {
-  const [seconds, setSeconds] = useState(secondsToNextDay)
-  useEffect(() => {
-    const timer = setInterval(() => {
-      const left = secondsToNextDay()
-      setSeconds((before) => {
-        // The count jumps back up at midnight: a new map is ready.
-        if (left > before) location.reload()
-        return left
-      })
-    }, 1000)
-    return () => clearInterval(timer)
-  }, [])
-  return (
-    <p className="countdown">
-      המפה הבאה בעוד <time dir="ltr">{formatCountdown(seconds)}</time>
-    </p>
   )
 }

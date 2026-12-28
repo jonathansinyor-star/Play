@@ -1,6 +1,6 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
 import type { LatLon } from '../map/geo'
-import { server } from './address'
+import { server, type RoomKind } from './address'
 
 export interface RoomPlayer {
   seat: number
@@ -13,7 +13,7 @@ export interface RoomPlayer {
   total: number
 }
 
-export interface RoomGuess extends LatLon {
+export interface MapGuess extends LatLon {
   seat: number
   km: number
   percent: number
@@ -22,14 +22,44 @@ export interface RoomGuess extends LatLon {
   boostFor: 'district' | 'region' | null
 }
 
+/** What was not chosen before the time ran out is null. */
+export interface PhotoRoomGuess {
+  seat: number
+  lat: number | null
+  lon: number | null
+  year: number | null
+  km: number | null
+  yearPoints: number
+  placePoints: number
+  points: number
+}
+
 export interface RoomRound {
-  name: string
-  area: string
-  /** The rest comes only when the round is revealed. */
+  /** The place. In the photo game it comes only when the round is revealed. */
+  name?: string
+  /** Map game only. */
+  area?: string
+  fact?: string
+  /** Photo game only. */
+  photo?: string
+  ratio?: number
+  year?: number
+  caption?: string
+  credit?: string
+  license?: string
+  licenseUrl?: string
+  source?: string
+  /** Only when the round is revealed. */
   lat?: number
   lon?: number
-  fact?: string
-  guesses?: RoomGuess[]
+  guesses?: (MapGuess | PhotoRoomGuess)[]
+}
+
+/** A guess as it is sent: the photo game also has a year, and may send one part before the other. */
+export interface Placed {
+  lat?: number | null
+  lon?: number | null
+  year?: number | null
 }
 
 export interface RoomMessage {
@@ -41,13 +71,14 @@ export interface RoomMessage {
 
 export interface RoomState {
   code: string
+  kind: RoomKind
   phase: 'lobby' | 'countdown' | 'guess' | 'reveal' | 'final'
   game: number
   round: number
   msLeft: number | null
   mySeat: number
   players: RoomPlayer[]
-  myPin: (LatLon & { locked: boolean }) | null
+  myPin: (Placed & { locked: boolean }) | null
   rounds: RoomRound[]
   messages: RoomMessage[]
 }
@@ -78,7 +109,8 @@ interface Entry {
   state: RoomState
 }
 
-export const createRoom = (name: string) => call<Entry>('room_create', { p_name: name })
+export const createRoom = (name: string, kind: RoomKind) =>
+  call<Entry>('room_create', { p_name: name, p_kind: kind })
 export const joinRoom = (code: string, name: string) => call<Entry>('room_join', { p_code: code, p_name: name })
 
 /** Calls made from one seat in one room. */
@@ -87,8 +119,8 @@ export function seatIn(code: string, token: string) {
   return {
     state: () => call<RoomState>('room_state', args),
     ready: (ready: boolean) => call<RoomState>('room_ready', { ...args, p_ready: ready }),
-    pin: (round: number, at: LatLon, lock: boolean) =>
-      call<RoomState>('room_pin', { ...args, p_round: round, p_lat: at.lat, p_lon: at.lon, p_lock: lock }),
+    pin: (round: number, { lat = null, lon = null, year = null }: Placed, lock: boolean) =>
+      call<RoomState>('room_pin', { ...args, p_round: round, p_lat: lat, p_lon: lon, p_year: year, p_lock: lock }),
     say: (body: string) => call<RoomState>('room_say', { ...args, p_body: body }),
     leave: () => call<void>('room_leave', args),
     /** Calls back whenever something changes in the room. Returns a function that stops it. */

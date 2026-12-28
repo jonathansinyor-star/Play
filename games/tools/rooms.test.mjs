@@ -6,6 +6,7 @@ import { createServer } from 'vite'
 import { startServer } from './local-server.mjs'
 
 const PLACES = JSON.parse(readFileSync(new URL('../supabase/places.json', import.meta.url), 'utf8'))
+const PHOTOS = JSON.parse(readFileSync(new URL('../supabase/photos.json', import.meta.url), 'utf8'))
 let server
 let vite
 before(async () => {
@@ -19,7 +20,10 @@ after(async () => {
 
 const as = (player, name, args = {}) => server.rpc(`room_${name}`, { p_code: player.code, p_token: player.token, ...args })
 async function room(...names) {
-  const first = await server.rpc('room_create', { p_name: names[0] })
+  return open('map', ...names)
+}
+async function open(kind, ...names) {
+  const first = await server.rpc('room_create', { p_name: names[0], p_kind: kind })
   const code = first.state.code
   const players = [{ code, token: first.token }]
   for (const name of names.slice(1)) players.push({ code, token: (await server.rpc('room_join', { p_code: code, p_name: name })).token })
@@ -158,5 +162,66 @@ test('the server scores like the daily game', async () => {
     )
     const mine = scoreGuess(guess, place, round)
     assert.deepEqual([rows[0].percent, rows[0].points, rows[0].boost, rows[0].boost_for], [mine.percent, mine.points, mine.boost, mine.boostFor], JSON.stringify({ guess, place }))
+  }
+})
+
+const guess = (player, round, { lat = null, lon = null, year = null }, lock = true) =>
+  as(player, 'pin', { p_round: round, p_lat: lat, p_lon: lon, p_year: year, p_lock: lock })
+
+test('photo room: five hidden photos, 60 seconds, years and places scored', async () => {
+  const [a, b] = await open('photo', 'נועה', 'איתי')
+  let state = await start(a, b)
+  assert.equal(state.kind, 'photo')
+  assert.ok(state.msLeft > 55_000 && state.msLeft <= 60_000)
+  const seen = new Set()
+  for (let round = 1; round <= 5; round++) {
+    const hidden = state.rounds.at(-1)
+    assert.deepEqual(Object.keys(hidden).sort(), ['photo', 'ratio'], 'only the picture is sent')
+    const photo = PHOTOS.find((p) => p.id === hidden.photo)
+    seen.add(photo.id)
+    await guess(a, round, photo)
+    state = await guess(b, round, { lat: photo.lat, lon: photo.lon, year: photo.year > 1950 ? photo.year - 10 : photo.year + 10 })
+    assert.equal(state.phase, 'reveal')
+    assert.deepEqual(state.rounds.at(-1).guesses.map((g) => [g.yearPoints, g.placePoints]), [[5000, 5000], [2951, 5000]])
+    assert.equal(state.rounds.at(-1).credit, photo.credit)
+    await ready(a)
+    state = await ready(b)
+  }
+  assert.equal(seen.size, 5)
+  assert.equal(state.phase, 'final')
+  assert.deepEqual(state.players.map((p) => p.total), [50_000, 39_755])
+})
+
+test('photo room: when time runs out, a pin or a year alone still counts', async () => {
+  const [a, b, c] = await open('photo', 'א', 'ב', 'ג')
+  const { rounds } = await start(a, b, c)
+  const photo = PHOTOS.find((p) => p.id === rounds[0].photo)
+  await guess(a, 1, { lat: photo.lat, lon: photo.lon }, false)
+  await guess(b, 1, { year: photo.year }, false)
+  await pass(a, 61.5)
+  const state = await as(a, 'state')
+  assert.equal(state.phase, 'reveal')
+  assert.deepEqual(state.players.map((p) => p.total), [5000, 5000, 0])
+  assert.equal(state.rounds[0].guesses.find((g) => g.seat === 2).km, null)
+  await assert.rejects(guess(a, 1, { lat: 32 }), /no_pin/)
+  await ready(a), await ready(b), await ready(c)
+  await guess(a, 2, { lat: -80, lon: -170, year: 1900 })
+  await guess(b, 2, {})
+  assert.equal((await guess(c, 2, {})).phase, 'reveal', 'a pin on the other side of the world breaks nothing')
+})
+
+test('the server scores photos like the daily game', async () => {
+  const { scorePhoto } = await vite.ssrLoadModule('/src/photo/scoring.ts')
+  let seed = 11
+  const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647
+  for (let i = 0; i < 300; i++) {
+    const photo = PHOTOS[i % PHOTOS.length]
+    const at = { lat: 29.5 + random() * 4, lon: 34.2 + random() * 1.7, year: 1900 + Math.floor(random() * 127) }
+    const { rows } = await server.admin.query(
+      'select s.* from game.photo p, game.score_photo($1, $2, $3, p) s where p.code = $4',
+      [at.lat, at.lon, at.year, photo.id],
+    )
+    const mine = scorePhoto(at, photo)
+    assert.deepEqual([rows[0].year_points, rows[0].place_points], [mine.yearPoints, mine.placePoints])
   }
 })

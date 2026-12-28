@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
-import { COLORS } from './RoomGame'
+import { COLORS } from './parts'
 import type { RoomMessage } from './api'
 
 const QUICK = ['יאללה', 'כל הכבוד', 'איך ידעתם?', 'זה היה קרוב', 'עוד משחק?']
