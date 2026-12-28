@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { kmText } from '../core/format'
 import { districtAt, type LatLon } from '../map/geo'
 import { LoadFailed } from '../map/LoadFailed'
-import { MULTIPLIERS } from '../map/scoring'
+import { CLOSENESS, closenessOf, MULTIPLIERS } from '../map/scoring'
 import { useGlobe } from '../map/useGlobe'
 import type { MapGuess } from './api'
 import { Clock, COLORS, Dot, ReadyButton, Strip, waitingText, type RoundProps } from './parts'
@@ -169,7 +169,7 @@ export default function MapRound({ state, me, seconds, send, onReady }: RoundPro
                     <li key={p.seat}>
                       <Dot seat={p.seat} />
                       <span className="who">{p.name}</span>
-                      <small>{g ? kmText(g.km) : 'בלי סיכה'}</small>
+                      <small>{g ? `${CLOSENESS[closenessOf(g.km)]}, ${kmText(g.km)}` : 'בלי סיכה'}</small>
                       <b>
                         <bdi dir="ltr">+{g?.points ?? 0}</bdi>
                       </b>

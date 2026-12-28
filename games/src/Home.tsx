@@ -3,6 +3,7 @@ import { dateOfDay, dayNumber } from './core/daily'
 import { loadStats, type GameName } from './core/stats'
 import { loadShots, scoresOf } from './golf/progress'
 import { load } from './core/storage'
+import { loadGuesses } from './map/progress'
 import { PrivacyDialog } from './core/dialogs'
 import { openDaily, openRooms, roomsReady } from './room/address'
 
@@ -44,7 +45,7 @@ export function Home() {
       </header>
       <ul>
         {GAMES.map(({ kind, name, about, picture }) => {
-          const played = kind === 'golf' ? golfHoles(today) : load<unknown[]>(`${kind}.day.${today}`, []).length
+          const played = kind === 'golf' ? golfHoles(today) : (kind === 'map' ? loadGuesses(today) : load<unknown[]>(`photo.day.${today}`, [])).length
           const { streak, lastDay } = loadStats(kind)
           return (
             <li key={kind}>

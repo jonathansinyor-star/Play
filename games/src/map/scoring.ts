@@ -18,11 +18,13 @@ export interface RoundScore {
 }
 
 /**
- * MapTap's curve is 100·e^(−3.5·km/16250), for a whole globe. Israel is about 48 times
- * smaller, so the same curve is scaled to 340 km. Otherwise every tap would score over 90.
+ * Two curves together. 60 points are for the right area and fade over the length of the country.
+ * 40 are for the exact spot and are nearly gone after 15 km, so finding the town is not enough.
  */
-const SCALE_KM = 340
-const ZERO_KM = 350
+const AREA = { points: 60, km: 70 }
+const SPOT = { points: 40, km: 5 }
+/** A tap this close is on the spot. */
+const TOLERANCE_KM = 0.3
 const DISTRICT_FLOOR = 25
 const REGION_FLOOR = 10
 const BOOST_CAP = 80
@@ -31,13 +33,11 @@ export const MULTIPLIERS = [1, 1, 2, 3, 3]
 export const MAX_TOTAL = 1000
 
 export function basePercent(km: number): number {
-  if (km >= ZERO_KM) return 0
-  if (km >= SCALE_KM) return 1
-  return 100 * Math.exp((-3.5 * km) / SCALE_KM)
+  return AREA.points * Math.exp(-km / AREA.km) + SPOT.points * Math.exp(-km / SPOT.km)
 }
 
 export function scoreGuess(guess: LatLon, place: Place, round: number): RoundScore {
-  const km = Math.max(0, distanceKm(guess, place) - (place.radiusKm ?? 0))
+  const km = Math.max(0, distanceKm(guess, place) - (place.radiusKm ?? 0) - TOLERANCE_KM)
   const base = basePercent(km)
   const guessDistrict = districtAt(guess)
   const guessRegion = regionAt(guess)
@@ -57,6 +57,16 @@ export function scoreGuess(guess: LatLon, place: Place, round: number): RoundSco
     boost,
     boostFor: boost > 0 ? boostFor : null,
   }
+}
+
+/** How near a tap was, in words. */
+export type Closeness = 'spot' | 'near' | 'area' | 'far'
+export const closenessOf = (km: number): Closeness => (km <= 1 ? 'spot' : km <= 5 ? 'near' : km <= 25 ? 'area' : 'far')
+export const CLOSENESS: Record<Closeness, string> = {
+  spot: 'בדיוק בנקודה',
+  near: 'ממש ליד',
+  area: 'האזור הנכון, לא הנקודה',
+  far: 'לא האזור הזה',
 }
 
 export function emojiFor(percent: number): string {

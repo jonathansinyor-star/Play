@@ -5,7 +5,7 @@ export interface Settings {
   confirm: boolean
 }
 
-const roundKey = (day: number) => `map.day.${day}`
+const roundKey = (day: number) => `map.spots.${day}`
 
 export const loadGuesses = (day: number) => load<LatLon[]>(roundKey(day), [])
 export const saveGuesses = (day: number, guesses: LatLon[]) => save(roundKey(day), guesses)

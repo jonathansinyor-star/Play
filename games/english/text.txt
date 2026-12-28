@@ -188,7 +188,7 @@ ${score === 1 ? 'חבטה אחת' : `${score} חבטות`} בגומה עם פא�
 הגדרות => Settings
 מפת לוויין של ישראל. חצים מזיזים, פלוס ומינוס משנים מרחק, אנטר מסמן את מרכז המפה. => Satellite map of Israel. Arrows move it, plus and minus zoom, Enter marks the middle of the map.
 מפה מס׳ {day} => Map no. {day}
-מצאו את {place.name} => Find {place.name}
+מצאו את {place.name} => Find {place.name.replace(/^The /, 'the ')}
 , פי ${MULTIPLIERS[round]} => , ×${MULTIPLIERS[round]}
 עכשיו הקישו על תל אביב => Now tap on Tel Aviv
 ברוכים הבאים! גררו את המפה כדי לזוז => Welcome! Drag the map to move around
@@ -197,7 +197,7 @@ ${score === 1 ? 'חבטה אחת' : `${score} חבטות`} בגומה עם פא�
 הקישו איפה שזה לדעתכם => Tap where you think it is
 זה כאן => It’s here
 {reveal.score.points} נק׳ => {reveal.score.points} pts
-בדיוק במקום => Right on the spot
+'בול' => 'Bullseye'
 במרחק ${kmText(reveal.score.km)} => ${kmText(reveal.score.km)} away
 </bdi> על { => </bdi> for {
 המחוז הנכון => the right district
@@ -213,8 +213,8 @@ ${score === 1 ? 'חבטה אחת' : `${score} חבטות`} בגומה עם פא�
 נתוני מפה: => Map data:
 
 # src/map/dialogs.tsx
-בכל יום יש חמישה מקומות בישראל. בכל סיבוב מופיע שם, וצריך להקיש על המפה איפה שהוא נמצא. יש הקשה אחת לכל מקום. => Every day has five places in Israel. Each round shows a name, and you tap the map where you think it is. You get one tap for each place.
-ככל שההקשה קרובה יותר, הניקוד גבוה יותר, עד 100. מי שנמצא במחוז הנכון מקבל תוספת. => The closer your tap, the higher the score, up to 100. Landing in the right district earns a bonus.
+בכל יום יש חמש נקודות מדויקות בישראל, כמו כיכר, תחנה, חוף או תל. בכל סיבוב מופיע שם, וצריך להקיש על המפה איפה שהוא נמצא. יש הקשה אחת לכל מקום. => Every day has five exact spots in Israel, such as a square, a station, a beach or a tel. Each round shows a name, and you tap the map where you think it is. You get one tap for each place.
+עד 60 נקודות על האזור הנכון, ועוד עד 40 על הנקודה עצמה. לכן שווה להתקרב עם המפה לפני שמקישים. מי שנמצא במחוז הנכון מקבל תוספת. => Up to 60 points are for the right area, and up to 40 more for the exact spot, so it pays to zoom in before you tap. Landing in the right district earns a bonus.
 מרחק => Distance
 ניקוד => Score
 ק״מ => km
@@ -230,6 +230,10 @@ ${score === 1 ? 'חבטה אחת' : `${score} חבטות`} בגומה עם פא�
 ההקשה מניחה סיכה, ורק כפתור נועל אותה. שימושי בטלפון. => A tap drops a pin, and only the button locks it. Useful on a phone.
 
 # src/map/scoring.ts
+בדיוק בנקודה => Right on the spot
+ממש ליד => Very close
+האזור הנכון, לא הנקודה => Right area, not the exact spot
+לא האזור הזה => Not this area
 בול! מדריך טיולים מוסמך. => Bullseye! A licensed tour guide.
 בול! אתם גרים שם? => Bullseye! Do you live there?
 כמעט על השער. => Almost at the gate.
@@ -333,7 +337,7 @@ ${years} שנים הפרש => ${years} years off
 # src/room/MapRound.tsx
 מפת לוויין של ישראל. חצים מזיזים, פלוס ומינוס משנים מרחק, אנטר מניח סיכה במרכז. => Satellite map of Israel. Arrows move it, plus and minus zoom, Enter drops a pin in the middle.
 טוענים את המפה… => Loading the map…
-מצאו את {current.name} => Find {current.name}
+מצאו את {current.name} => Find {current.name?.replace(/^The /, 'the ')}
 ניקוד פי {MULTIPLIERS[round - 1]} => Score ×{MULTIPLIERS[round - 1]}
 זה כאן => It’s here
 הקישו איפה שזה לדעתכם => Tap where you think it is

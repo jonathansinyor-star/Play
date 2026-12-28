@@ -1,139 +1,9 @@
 {
  "places": {
-  "נתניה": {
-   "name": "Netanya",
-   "area": "Sharon",
-   "fact": "The city sits on high sandstone cliffs above the sea."
-  },
-  "הרצליה": {
-   "name": "Herzliya",
-   "area": "Sharon",
-   "fact": "Named after Theodor Herzl."
-  },
-  "אשקלון": {
-   "name": "Ashkelon",
-   "area": "Southern Coastal Plain",
-   "fact": "The scallion and the shallot both take their names from this city."
-  },
-  "רחובות": {
-   "name": "Rehovot",
-   "area": "Shephelah",
-   "fact": "Home of the Weizmann Institute of Science."
-  },
-  "חדרה": {
-   "name": "Hadera",
-   "area": "Northern Sharon",
-   "fact": "The four chimneys of its power station can be seen from far away."
-  },
-  "נהריה": {
-   "name": "Nahariya",
-   "area": "Western Galilee",
-   "fact": "The Ga’aton stream runs down the middle of the main street."
-  },
-  "כרמיאל": {
-   "name": "Karmiel",
-   "area": "Galilee",
-   "fact": "Hosts a dance festival every summer."
-  },
-  "בית שמש": {
-   "name": "Beit Shemesh",
-   "area": "Judean Hills",
-   "fact": "Close to the Stalactite Cave."
-  },
-  "מודיעין": {
-   "name": "Modi’in",
-   "area": "Shephelah",
-   "fact": "Named after the hometown of the Maccabees."
-  },
-  "קריית גת": {
-   "name": "Kiryat Gat",
-   "area": "Shephelah",
-   "fact": "Close to the remains of Tel Lachish."
-  },
-  "שדרות": {
-   "name": "Sderot",
-   "area": "Western Negev",
-   "fact": "Bands such as Tipex and Knesiyat Hasekhel started here."
-  },
   "רהט": {
    "name": "Rahat",
    "area": "Negev",
    "fact": "The largest Bedouin city in Israel."
-  },
-  "חולון": {
-   "name": "Holon",
-   "area": "Greater Tel Aviv",
-   "fact": "Home of the Children’s Museum and the Design Museum."
-  },
-  "רעננה": {
-   "name": "Ra’anana",
-   "area": "Sharon",
-   "fact": "Founded in 1922 by immigrants from New York."
-  },
-  "כפר סבא": {
-   "name": "Kfar Saba",
-   "area": "Sharon",
-   "fact": "The name already appears in the Talmud."
-  },
-  "יפו": {
-   "name": "Jaffa",
-   "area": "Coastal Plain",
-   "fact": "One of the oldest port cities in the world."
-  },
-  "רמלה": {
-   "name": "Ramla",
-   "area": "Shephelah",
-   "fact": "Founded in the early eighth century, in the Umayyad period."
-  },
-  "לוד": {
-   "name": "Lod",
-   "area": "Shephelah",
-   "fact": "Ben Gurion Airport is right next to it."
-  },
-  "אום אל־פחם": {
-   "name": "Umm al-Fahm",
-   "area": "Wadi Ara",
-   "fact": "A hilltop city above Route 65."
-  },
-  "יקנעם עילית": {
-   "name": "Yokneam Illit",
-   "area": "Menashe Heights",
-   "fact": "Close to ancient Tel Yokneam."
-  },
-  "עין הוד": {
-   "name": "Ein Hod",
-   "area": "Mount Carmel",
-   "fact": "An artists’ village founded by the painter Marcel Janco."
-  },
-  "דלית אל־כרמל": {
-   "name": "Daliyat al-Karmel",
-   "area": "Mount Carmel",
-   "fact": "A Druze town at the top of the Carmel."
-  },
-  "בית גוברין": {
-   "name": "Beit Guvrin",
-   "area": "Shephelah",
-   "fact": "The ground here is full of bell-shaped caves dug by hand."
-  },
-  "לטרון": {
-   "name": "Latrun",
-   "area": "Ayalon Valley",
-   "fact": "A well-known monastery, with the Armored Corps museum beside it."
-  },
-  "אבו גוש": {
-   "name": "Abu Ghosh",
-   "area": "Jerusalem Hills",
-   "fact": "Known for its hummus and its vocal music festival."
-  },
-  "עין כרם": {
-   "name": "Ein Karem",
-   "area": "Jerusalem Hills",
-   "fact": "In Christian tradition, the birthplace of John the Baptist."
-  },
-  "ראש העין": {
-   "name": "Rosh HaAyin",
-   "area": "Southern Sharon",
-   "fact": "Close to the springs of the Yarkon and the Antipatris fortress."
   },
   "מעגן מיכאל": {
    "name": "Ma’agan Michael",
@@ -180,25 +50,10 @@
    "area": "Negev",
    "fact": "A town right next to Beersheba."
   },
-  "להבים": {
-   "name": "Lehavim",
-   "area": "Negev",
-   "fact": "It shares a train station with Rahat."
-  },
-  "יבנה": {
-   "name": "Yavne",
-   "area": "Southern Coastal Plain",
-   "fact": "After the Second Temple fell, the center of the sages moved here."
-  },
   "גדרה": {
    "name": "Gedera",
    "area": "Shephelah",
    "fact": "A village founded by the Bilu pioneers."
-  },
-  "בנימינה": {
-   "name": "Binyamina",
-   "area": "Northern Sharon",
-   "fact": "Named for the Hebrew name of Baron Rothschild."
   },
   "מבצר נמרוד": {
    "name": "Nimrod Fortress",
@@ -275,20 +130,10 @@
    "area": "Negev",
    "fact": "A temple and letters written on pottery were found here."
   },
-  "רביבים": {
-   "name": "Revivim",
-   "area": "Negev",
-   "fact": "One of the three lookout settlements founded in the Negev in 1943."
-  },
   "ברעם": {
    "name": "Bar’am",
    "area": "Upper Galilee",
    "fact": "Has an ancient synagogue whose front still stands."
-  },
-  "פקיעין": {
-   "name": "Peki’in",
-   "area": "Upper Galilee",
-   "fact": "By tradition, Rabbi Shimon bar Yochai hid in a cave here."
   },
   "מזכרת בתיה": {
    "name": "Mazkeret Batya",
@@ -309,6 +154,161 @@
    "name": "Tel Be’er Sheva",
    "area": "Negev",
    "fact": "A biblical tel with a deep well, and a World Heritage Site."
+  },
+  "מעלית הים": {
+   "name": "The beach elevator",
+   "area": "Netanya",
+   "fact": "It runs from the top of the cliff straight down to the beach."
+  },
+  "המרינה": {
+   "name": "The marina",
+   "area": "Herzliya",
+   "fact": "The city is named after Theodor Herzl."
+  },
+  "גן לאומי אשקלון": {
+   "name": "Ashkelon National Park",
+   "area": "Ashkelon",
+   "fact": "It has an arched gate from the Bronze Age, one of the oldest in the world."
+  },
+  "מכון ויצמן": {
+   "name": "The Weizmann Institute",
+   "area": "Rehovot",
+   "fact": "Chaim Weizmann, the first president, lived here and is buried here."
+  },
+  "תחנת הכוח אורות רבין": {
+   "name": "The Orot Rabin power station",
+   "area": "Hadera",
+   "fact": "Its four chimneys can be seen from far away."
+  },
+  "המזח בקצה הגעתון": {
+   "name": "The pier at the end of the Ga’aton",
+   "area": "Nahariya",
+   "fact": "The Ga’aton stream runs down the main street and reaches the sea here."
+  },
+  "האמפיתיאטרון": {
+   "name": "The amphitheater",
+   "area": "Karmiel",
+   "fact": "The dance festival takes place here every summer."
+  },
+  "תל בית שמש": {
+   "name": "Tel Beit Shemesh",
+   "area": "near Beit Shemesh",
+   "fact": "In the Book of Samuel, the Ark of the Covenant came here on its way back from the Philistines."
+  },
+  "פארק ענבה": {
+   "name": "Anabe Park",
+   "area": "Modi’in",
+   "fact": "An artificial lake in a city named after the hometown of the Maccabees."
+  },
+  "מפעל אינטל": {
+   "name": "The Intel plant",
+   "area": "Kiryat Gat",
+   "fact": "Computer chips are made here."
+  },
+  "הסינמטק": {
+   "name": "The Cinematheque",
+   "area": "Sderot",
+   "fact": "Bands such as Tipex and Knesiyat Hasekhel started in this town."
+  },
+  "מוזיאון העיצוב": {
+   "name": "The Design Museum",
+   "area": "Holon",
+   "fact": "A building wrapped in bands of steel, designed by Ron Arad."
+  },
+  "פארק רעננה": {
+   "name": "Ra’anana Park",
+   "area": "Ra’anana",
+   "fact": "A park with a lake, in a city founded in 1922 by immigrants from New York."
+  },
+  "בית החולים מאיר": {
+   "name": "Meir Hospital",
+   "area": "Kfar Saba",
+   "fact": "The name Kfar Saba already appears in the Talmud."
+  },
+  "מגדל השעון": {
+   "name": "The Clock Tower",
+   "area": "Jaffa",
+   "fact": "Built to mark 25 years of rule by Sultan Abdul Hamid II."
+  },
+  "המגדל הלבן": {
+   "name": "The White Tower",
+   "area": "Ramla",
+   "fact": "The tower is from the 14th century. The mosque beside it is far older."
+  },
+  "נמל התעופה בן גוריון": {
+   "name": "Ben Gurion Airport",
+   "area": "near Lod",
+   "fact": "The airfield opened in 1936, under the British Mandate."
+  },
+  "הגלריה לאמנות": {
+   "name": "The Art Gallery",
+   "area": "Umm al-Fahm",
+   "fact": "A contemporary art gallery in a hilltop city above Route 65."
+  },
+  "תל יקנעם": {
+   "name": "Tel Yokneam",
+   "area": "Yokneam",
+   "fact": "The ancient city appears on the list of places taken by Pharaoh Thutmose III."
+  },
+  "מוזיאון ינקו דאדא": {
+   "name": "The Janco-Dada Museum",
+   "area": "Ein Hod",
+   "fact": "Marcel Janco, one of the founders of Dada, started an artists’ village here."
+  },
+  "המוחרקה": {
+   "name": "The Muhraqa monastery",
+   "area": "Mount Carmel",
+   "fact": "By tradition, Elijah faced the prophets of Baal here."
+  },
+  "גן לאומי בית גוברין": {
+   "name": "Beit Guvrin National Park",
+   "area": "Shephelah",
+   "fact": "The ground here is full of bell-shaped caves dug by hand."
+  },
+  "יד לשריון": {
+   "name": "The Armored Corps museum",
+   "area": "Latrun",
+   "fact": "A museum of tanks around a police fort from the Mandate period."
+  },
+  "המנזר הבנדיקטיני": {
+   "name": "The Benedictine abbey",
+   "area": "Abu Ghosh",
+   "fact": "It holds a Crusader church from the 12th century."
+  },
+  "מעיין מרים": {
+   "name": "Mary’s Spring",
+   "area": "Ein Karem",
+   "fact": "In Christian tradition, the birthplace of John the Baptist."
+  },
+  "מבצר אנטיפטרוס": {
+   "name": "Antipatris Fortress",
+   "area": "Tel Afek, near Rosh HaAyin",
+   "fact": "An Ottoman fortress on an ancient mound, close to the springs of the Yarkon."
+  },
+  "תל יבנה": {
+   "name": "Tel Yavne",
+   "area": "Yavne",
+   "fact": "After the Second Temple fell, the center of the sages moved here."
+  },
+  "תחנת הרכבת להבים־רהט": {
+   "name": "Lehavim-Rahat train station",
+   "area": "Northern Negev",
+   "fact": "One station for two towns, Lehavim and Rahat."
+  },
+  "תחנת הרכבת": {
+   "name": "The train station",
+   "area": "Binyamina",
+   "fact": "The village carries the Hebrew name of Baron Rothschild."
+  },
+  "מצפה רביבים": {
+   "name": "Mitzpe Revivim",
+   "area": "Negev",
+   "fact": "One of the three lookout settlements founded in the Negev in 1943."
+  },
+  "מערת הרשב״י": {
+   "name": "Rabbi Shimon’s cave",
+   "area": "Peki’in",
+   "fact": "By tradition, Rabbi Shimon bar Yochai hid here."
   }
  },
  "photos": {

@@ -5,13 +5,12 @@ import { distanceKm, districtAt } from './geo'
 import { basePercent, MAX_TOTAL, MULTIPLIERS, scoreGuess } from './scoring'
 
 describe('map scoring', () => {
-  it('follows the scaled curve', () => {
+  it('sets the right area apart from the right spot', () => {
     expect(basePercent(0)).toBe(100)
-    expect(Math.round(basePercent(10))).toBe(90)
-    expect(Math.round(basePercent(50))).toBe(60)
-    expect(Math.round(basePercent(100))).toBe(36)
-    expect(basePercent(345)).toBe(1)
-    expect(basePercent(350)).toBe(0)
+    expect(Math.round(basePercent(5))).toBe(71)
+    expect(Math.round(basePercent(15))).toBe(50)
+    expect(Math.round(basePercent(50))).toBe(29)
+    expect(Math.round(basePercent(400))).toBe(0)
   })
 
   const eilat = { name: '', area: '', fact: '', lat: 29.557, lon: 34.95 }

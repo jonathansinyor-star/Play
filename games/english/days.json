@@ -1,583 +1,578 @@
 [
-  {
-    "title": "The Israel Trail",
-    "intro": "The Israel National Trail runs the length of the country, about a thousand kilometres from Kibbutz Dan in the north to Eilat. It opened in 1995 and is marked in white, blue and orange.",
-    "places": [
-      {
-        "name": "Eilat",
-        "area": "Southern Arava",
-        "lat": 29.557,
-        "lon": 34.95,
-        "fact": "The end of the trail. Anyone who walks north to south finishes here, in the sea."
-      },
-      {
-        "name": "Tel Aviv",
-        "area": "Coastal Plain",
-        "lat": 32.075,
-        "lon": 34.78,
-        "fact": "The trail passes through the big city too, along the Yarkon River and the beach."
-      },
-      {
-        "name": "Mitzpe Ramon",
-        "area": "Negev Highlands",
-        "lat": 30.612,
-        "lon": 34.801,
-        "fact": "The town sits right on the rim of the crater. The pavement ends and the view begins."
-      },
-      {
-        "name": "Mount Tabor",
-        "area": "Lower Galilee",
-        "lat": 32.687,
-        "lon": 35.39,
-        "fact": "A round, lonely hill that is hard to miss on the ground. On a map it is another story."
-      },
-      {
-        "name": "Kibbutz Dan",
-        "area": "Hula Valley",
-        "lat": 33.24,
-        "lon": 35.653,
-        "fact": "The trail starts here, near the springs of the Dan River."
-      }
-    ]
-  },
-  {
-    "title": "The First Aliyah",
-    "intro": "At the end of the 19th century, immigrants from Eastern Europe founded a string of farming villages. Some became big cities, and others stayed small.",
-    "places": [
-      {
-        "name": "Rishon LeZion",
-        "area": "Coastal Plain",
-        "lat": 31.964,
-        "lon": 34.805,
-        "fact": "Founded in 1882. The Haviv school here taught in Hebrew as early as the 1880s."
-      },
-      {
-        "name": "Petah Tikva",
-        "area": "Gush Dan",
-        "lat": 32.088,
-        "lon": 34.886,
-        "fact": "Known as the mother of the villages, founded in 1878."
-      },
-      {
-        "name": "Zikhron Ya'akov",
-        "area": "Southern Carmel",
-        "lat": 32.571,
-        "lon": 34.953,
-        "fact": "Named after the father of Baron Rothschild, James Jacob."
-      },
-      {
-        "name": "Rosh Pina",
-        "area": "Upper Galilee",
-        "lat": 32.969,
-        "lon": 35.542,
-        "fact": "The name comes from Psalms: the stone the builders rejected has become the cornerstone."
-      },
-      {
-        "name": "Yesud HaMa'ala",
-        "area": "Hula Valley",
-        "lat": 33.058,
-        "lon": 35.607,
-        "fact": "The first settlers lived on the shore of Lake Hula and suffered badly from malaria."
-      }
-    ]
-  },
-  {
-    "title": "The Great Revolt",
-    "intro": "In the year 66 the Jews rebelled against the Roman Empire. Most of what we know about it was written by Josephus, a commander in the Galilee who surrendered to the Romans.",
-    "places": [
-      {
-        "name": "Jerusalem",
-        "area": "Judean Hills",
-        "lat": 31.778,
-        "lon": 35.226,
-        "fact": "The city and the Temple were destroyed in the year 70."
-      },
-      {
-        "name": "Masada",
-        "area": "Judean Desert",
-        "lat": 31.316,
-        "lon": 35.354,
-        "fact": "The last stronghold of the rebels. The ramp the Romans built can still be seen."
-      },
-      {
-        "name": "Tzippori",
-        "area": "Lower Galilee",
-        "lat": 32.752,
-        "lon": 35.279,
-        "fact": "The city chose not to join the revolt, and so it was spared."
-      },
-      {
-        "name": "Gamla",
-        "area": "Golan Heights",
-        "lat": 32.903,
-        "lon": 35.741,
-        "fact": "The city was built on a ridge shaped like a camel's hump, which gave it its name."
-      },
-      {
-        "name": "Yodfat",
-        "area": "Lower Galilee",
-        "lat": 32.832,
-        "lon": 35.277,
-        "fact": "Josephus was captured by the Romans here after a long siege."
-      }
-    ]
-  },
-  {
-    "title": "Port cities",
-    "intro": "The coast has few natural bays. For thousands of years people found ways to anchor here all the same.",
-    "places": [
-      {
-        "name": "Haifa",
-        "area": "The Carmel",
-        "lat": 32.815,
-        "lon": 34.999,
-        "fact": "The modern port opened in 1933, during the British Mandate."
-      },
-      {
-        "name": "Ashdod",
-        "area": "Coastal Plain",
-        "lat": 31.798,
-        "lon": 34.65,
-        "fact": "The port opened in 1965, and the city grew around it."
-      },
-      {
-        "name": "Acre",
-        "area": "Western Galilee",
-        "lat": 32.927,
-        "lon": 35.076,
-        "fact": "Napoleon laid siege to the city in 1799 and had to retreat."
-      },
-      {
-        "name": "Caesarea",
-        "area": "Carmel Coast",
-        "lat": 32.5,
-        "lon": 34.892,
-        "fact": "Herod built a harbour in the open sea here, with concrete that sets under water."
-      },
-      {
-        "name": "Atlit",
-        "area": "Carmel Coast",
-        "lat": 32.69,
-        "lon": 34.941,
-        "fact": "A Phoenician harbour lies under the water, next to the remains of a Crusader castle."
-      }
-    ]
-  },
-  {
-    "title": "People of the desert",
-    "intro": "The Negev is more than half of the country. The Nabataeans built cities and farms in it without rivers, using only the little rain that fell.",
-    "places": [
-      {
-        "name": "Beersheba",
-        "area": "Northern Negev",
-        "lat": 31.25,
-        "lon": 34.791,
-        "fact": "The Ottomans planned it at the start of the 20th century, with streets as straight as a chessboard."
-      },
-      {
-        "name": "Dimona",
-        "area": "Central Negev",
-        "lat": 31.069,
-        "lon": 35.033,
-        "fact": "Founded in 1955 for workers at the Dead Sea Works."
-      },
-      {
-        "name": "Sde Boker",
-        "area": "Negev Highlands",
-        "lat": 30.874,
-        "lon": 34.793,
-        "fact": "David Ben-Gurion moved to this kibbutz in 1953. His cabin is open to visitors."
-      },
-      {
-        "name": "Avdat",
-        "area": "Negev Highlands",
-        "lat": 30.794,
-        "lon": 34.773,
-        "fact": "A stop on the Nabataean incense route, and a World Heritage site since 2005."
-      },
-      {
-        "name": "Shivta",
-        "area": "Western Negev",
-        "lat": 30.881,
-        "lon": 34.631,
-        "fact": "An ancient city without a wall, with three churches and pools for collecting rainwater."
-      }
-    ]
-  },
-  {
-    "title": "Along the rift",
-    "intro": "The Great Rift makes a deep valley along the east of the country. Much of it lies below sea level.",
-    "places": [
-      {
-        "name": "The Sea of Galilee",
-        "area": "Galilee",
-        "lat": 32.82,
-        "lon": 35.59,
-        "radiusKm": 5,
-        "fact": "The lowest freshwater lake in the world. Israelis follow its water level like a football score."
-      },
-      {
-        "name": "The Dead Sea",
-        "area": "Judean Desert",
-        "lat": 31.48,
-        "lon": 35.475,
-        "radiusKm": 10,
-        "fact": "The lowest place on dry land, and still dropping every year."
-      },
-      {
-        "name": "Beit She'an",
-        "area": "Valley of Springs",
-        "lat": 32.5,
-        "lon": 35.499,
-        "fact": "An earthquake destroyed the ancient city in 749. The fallen columns are still there."
-      },
-      {
-        "name": "Ein Gedi",
-        "area": "Judean Desert",
-        "lat": 31.452,
-        "lon": 35.384,
-        "fact": "A desert oasis with waterfalls, ibexes, and hyraxes that do not care about hikers."
-      },
-      {
-        "name": "Hamat Gader",
-        "area": "Southern Golan",
-        "lat": 32.685,
-        "lon": 35.666,
-        "fact": "The Romans built baths around the hot springs. These days there are crocodiles too."
-      }
-    ]
-  },
-  {
-    "title": "The War of Independence",
-    "intro": "The war lasted from late 1947 to 1949. Some of its turning points took place in very small communities.",
-    "places": [
-      {
-        "name": "Eilat",
-        "area": "Southern Arava",
-        "lat": 29.557,
-        "lon": 34.95,
-        "fact": "In March 1949 a flag drawn in ink was raised at Umm Rashrash, because there was no other flag."
-      },
-      {
-        "name": "Safed",
-        "area": "Upper Galilee",
-        "lat": 32.966,
-        "lon": 35.496,
-        "fact": "The Davidka mortar made more noise than damage here. Its monument stands in the city."
-      },
-      {
-        "name": "Degania Alef",
-        "area": "Jordan Valley",
-        "lat": 32.708,
-        "lon": 35.575,
-        "fact": "A Syrian tank was stopped here in May 1948. It is still parked at the kibbutz gate."
-      },
-      {
-        "name": "Yad Mordechai",
-        "area": "Ashkelon Coast",
-        "lat": 31.589,
-        "lon": 34.558,
-        "fact": "The kibbutz held up the Egyptian army for days. It is named after Mordechai Anielewicz."
-      },
-      {
-        "name": "Negba",
-        "area": "Northern Negev",
-        "lat": 31.661,
-        "lon": 34.683,
-        "fact": "The kibbutz fought off repeated Egyptian attacks. Its shell-torn water tower was kept as a witness."
-      }
-    ]
-  },
-  {
-    "title": "High points",
-    "intro": "From the highest peak in the country to the shore of the Dead Sea is a drop of more than 2,600 metres.",
-    "places": [
-      {
-        "name": "Mount Hermon",
-        "area": "Northern Golan",
-        "lat": 33.306,
-        "lon": 35.785,
-        "radiusKm": 3,
-        "fact": "The only place in the country with a ski resort, when there is snow."
-      },
-      {
-        "name": "Mount Meron",
-        "area": "Upper Galilee",
-        "lat": 32.998,
-        "lon": 35.414,
-        "fact": "1,208 metres. The summit itself is closed, and a trail circles it."
-      },
-      {
-        "name": "Mount Tabor",
-        "area": "Lower Galilee",
-        "lat": 32.687,
-        "lon": 35.39,
-        "fact": "According to the Book of Judges, Barak came down from here to fight Sisera."
-      },
-      {
-        "name": "Mount Arbel",
-        "area": "Lower Galilee",
-        "lat": 32.825,
-        "lon": 35.5,
-        "fact": "Only 181 metres above sea level, but the cliff drops hundreds of metres towards the lake."
-      },
-      {
-        "name": "Mount Ramon",
-        "area": "Negev Highlands",
-        "lat": 30.5,
-        "lon": 34.634,
-        "fact": "The highest peak in the Negev, 1,037 metres."
-      }
-    ]
-  },
-  {
-    "title": "On the rails",
-    "intro": "The first train in the country left Jaffa for Jerusalem in 1892. Lines to the valley, the desert and the war front came after it.",
-    "places": [
-      {
-        "name": "Jerusalem",
-        "area": "Judean Hills",
-        "lat": 31.778,
-        "lon": 35.226,
-        "fact": "The first ride from Jaffa took almost four hours."
-      },
-      {
-        "name": "Haifa",
-        "area": "The Carmel",
-        "lat": 32.815,
-        "lon": 34.999,
-        "fact": "The Valley Railway left from here, a branch of the Hejaz line to Damascus."
-      },
-      {
-        "name": "Afula",
-        "area": "Jezreel Valley",
-        "lat": 32.608,
-        "lon": 35.289,
-        "fact": "A main stop on the Valley Railway, which came back to life in 2016."
-      },
-      {
-        "name": "Tzemah",
-        "area": "South of the Sea of Galilee",
-        "lat": 32.704,
-        "lon": 35.587,
-        "fact": "A station on the lake shore. A bloody battle was fought over it in September 1918."
-      },
-      {
-        "name": "Nitzana",
-        "area": "Western Negev",
-        "lat": 30.88,
-        "lon": 34.43,
-        "fact": "In the First World War the Ottomans laid tracks to here, on the way to Sinai."
-      }
-    ]
-  },
-  {
-    "title": "In the valley",
-    "intro": "The Jezreel Valley is the largest valley in the country. Armies, caravans and pioneers have all crossed it.",
-    "places": [
-      {
-        "name": "Nazareth",
-        "area": "Lower Galilee",
-        "lat": 32.702,
-        "lon": 35.297,
-        "fact": "The largest Arab city in Israel. The Church of the Annunciation holds mosaics from many countries."
-      },
-      {
-        "name": "Afula",
-        "area": "Jezreel Valley",
-        "lat": 32.608,
-        "lon": 35.289,
-        "fact": "Planned in 1925 as the capital of the valley. The sunflower seeds came later."
-      },
-      {
-        "name": "Megiddo",
-        "area": "Jezreel Valley",
-        "lat": 32.585,
-        "lon": 35.184,
-        "fact": "The name Har Megiddo, Mount Megiddo, gave the world the word Armageddon."
-      },
-      {
-        "name": "Ein Harod",
-        "area": "Harod Valley",
-        "lat": 32.559,
-        "lon": 35.393,
-        "fact": "In the 1950s the kibbutz split in two, Ihud and Meuhad, over politics."
-      },
-      {
-        "name": "Beit Alfa",
-        "area": "Harod Valley",
-        "lat": 32.516,
-        "lon": 35.431,
-        "fact": "People digging a water channel found the mosaic floor of a 6th-century synagogue near the kibbutz."
-      }
-    ]
-  },
-  {
-    "title": "Development towns",
-    "intro": "In the 1950s and 1960s dozens of new towns were built, many of them far from the centre, to take in large waves of immigration.",
-    "places": [
-      {
-        "name": "Kiryat Shmona",
-        "area": "Galilee Panhandle",
-        "lat": 33.208,
-        "lon": 35.571,
-        "fact": "The name means Town of the Eight, after the eight people killed at Tel Hai in 1920."
-      },
-      {
-        "name": "Dimona",
-        "area": "Central Negev",
-        "lat": 31.069,
-        "lon": 35.033,
-        "fact": "The first families arrived in 1955, most of them from Morocco."
-      },
-      {
-        "name": "Yeruham",
-        "area": "Central Negev",
-        "lat": 30.988,
-        "lon": 34.929,
-        "fact": "Founded in 1951. There is a lake next to the town, in the middle of the desert."
-      },
-      {
-        "name": "Netivot",
-        "area": "Western Negev",
-        "lat": 31.421,
-        "lon": 34.589,
-        "fact": "The name, meaning paths, comes from Proverbs: all her paths are peace."
-      },
-      {
-        "name": "Ma'alot-Tarshiha",
-        "area": "Western Galilee",
-        "lat": 33.016,
-        "lon": 35.274,
-        "fact": "A town of immigrants and an old Arab village, joined under one council in 1963."
-      }
-    ]
-  },
-  {
-    "title": "Secrets of the ground",
-    "intro": "A makhtesh is a valley that water carved inside a mountain, drained by a single stream. The Hebrew word is now used by scientists everywhere.",
-    "places": [
-      {
-        "name": "Ramon Crater",
-        "area": "Negev Highlands",
-        "lat": 30.59,
-        "lon": 34.85,
-        "radiusKm": 8,
-        "fact": "The largest makhtesh in the world, about 40 kilometres long."
-      },
-      {
-        "name": "Arad",
-        "area": "Northern Negev",
-        "lat": 31.261,
-        "lon": 35.213,
-        "fact": "The city was founded in 1962. The dry air drew people with asthma."
-      },
-      {
-        "name": "Timna",
-        "area": "Southern Arava",
-        "lat": 29.788,
-        "lon": 34.989,
-        "radiusKm": 2,
-        "fact": "Copper was mined here thousands of years ago, in the days of ancient Egypt too."
-      },
-      {
-        "name": "The Big Crater",
-        "area": "Central Negev",
-        "lat": 30.935,
-        "lon": 34.974,
-        "radiusKm": 3,
-        "fact": "Despite the name, it is only the second largest. It was named before anyone measured Ramon."
-      },
-      {
-        "name": "The Small Crater",
-        "area": "Eastern Negev",
-        "lat": 30.97,
-        "lon": 35.2,
-        "radiusKm": 2,
-        "fact": "Almost perfectly round, with the Hatzera stream breaking out of it to the east."
-      }
-    ]
-  },
-  {
-    "title": "Crusader castles",
-    "intro": "The Crusaders took Jerusalem in 1099. Their kingdom lasted, with changing borders, until the fall of Acre in 1291.",
-    "places": [
-      {
-        "name": "Acre",
-        "area": "Western Galilee",
-        "lat": 32.927,
-        "lon": 35.076,
-        "fact": "The Crusader capital in the 13th century. Its halls lie beneath the old city."
-      },
-      {
-        "name": "Tiberias",
-        "area": "Sea of Galilee",
-        "lat": 32.794,
-        "lon": 35.533,
-        "fact": "Saladin's siege of the city drew the Crusader army to its defeat at Hattin."
-      },
-      {
-        "name": "Montfort Castle",
-        "area": "Western Galilee",
-        "lat": 33.045,
-        "lon": 35.226,
-        "fact": "A castle of the Teutonic Knights, above the Kziv stream."
-      },
-      {
-        "name": "Horns of Hattin",
-        "area": "Lower Galilee",
-        "lat": 32.8,
-        "lon": 35.459,
-        "fact": "In July 1187 the Crusader army was beaten here, thirsty and exhausted."
-      },
-      {
-        "name": "Belvoir",
-        "area": "Lower Galilee",
-        "lat": 32.596,
-        "lon": 35.521,
-        "fact": "The castle's name means beautiful view. The view really is beautiful."
-      }
-    ]
-  },
-  {
-    "title": "To the edge",
-    "intro": "The country is small, but it has plenty of edges. Five places close to the end of the map.",
-    "places": [
-      {
-        "name": "Rosh HaNikra",
-        "area": "Western Galilee",
-        "lat": 33.093,
-        "lon": 35.105,
-        "fact": "The sea carved caves into the white rock here. A short, steep cable car goes down to them."
-      },
-      {
-        "name": "Metula",
-        "area": "Galilee Panhandle",
-        "lat": 33.279,
-        "lon": 35.578,
-        "fact": "The northernmost town in the country, founded in 1896. It even has an ice rink."
-      },
-      {
-        "name": "Katzrin",
-        "area": "Golan Heights",
-        "lat": 32.992,
-        "lon": 35.69,
-        "fact": "The first Israeli town in the Golan, founded in 1977. A village from Talmudic times was rebuilt beside it."
-      },
-      {
-        "name": "Hatzeva",
-        "area": "Central Arava",
-        "lat": 30.768,
-        "lon": 35.28,
-        "fact": "Vegetables grow in the desert here, with water from local wells."
-      },
-      {
-        "name": "Nitzana",
-        "area": "Western Negev",
-        "lat": 30.88,
-        "lon": 34.43,
-        "fact": "A Nabataean mound, a border crossing to Egypt and a youth village, all a short distance apart."
-      }
-    ]
-  }
+ {
+  "title": "The Israel Trail",
+  "intro": "The Israel National Trail runs the length of the country, about a thousand kilometres from Kibbutz Dan in the north to Eilat. It opened in 1995 and is marked in white, blue and orange.",
+  "places": [
+   {
+    "name": "Coral Beach Reserve",
+    "area": "Eilat",
+    "lat": 29.5072,
+    "lon": 34.9204,
+    "fact": "The end of the trail. Anyone who walks north to south finishes here, in the sea."
+   },
+   {
+    "name": "Tel Aviv Port",
+    "area": "Tel Aviv",
+    "lat": 32.0986,
+    "lon": 34.7741,
+    "fact": "The trail comes down along the Yarkon River and meets the sea here."
+   },
+   {
+    "name": "The crater visitor center",
+    "area": "Mitzpe Ramon",
+    "lat": 30.6086,
+    "lon": 34.8061,
+    "fact": "Named after the astronaut Ilan Ramon, it sits right on the rim of the crater."
+   },
+   {
+    "name": "The top of Mount Tabor",
+    "area": "Lower Galilee",
+    "lat": 32.6867,
+    "lon": 35.3895,
+    "fact": "A round, lonely hill that is hard to miss on the ground. On a map it is another story."
+   },
+   {
+    "name": "Beit Ussishkin",
+    "area": "Kibbutz Dan",
+    "lat": 33.2412,
+    "lon": 35.6555,
+    "fact": "The trail begins by the kibbutz nature museum, not far from the springs of the Dan."
+   }
+  ]
+ },
+ {
+  "title": "The First Aliyah",
+  "intro": "At the end of the 19th century, immigrants from Eastern Europe founded a string of farming villages. Some became big cities, and others stayed small.",
+  "places": [
+   {
+    "name": "The Haviv School",
+    "area": "Rishon LeZion",
+    "lat": 31.9638,
+    "lon": 34.8078,
+    "fact": "Classes here were taught in Hebrew as early as the 1880s."
+   },
+   {
+    "name": "Founders’ Square",
+    "area": "Petah Tikva",
+    "lat": 32.0898,
+    "lon": 34.8857,
+    "fact": "The heart of the “mother of the villages”, founded in 1878."
+   },
+   {
+    "name": "Ramat Hanadiv",
+    "area": "near Zikhron Ya’akov",
+    "lat": 32.5522,
+    "lon": 34.9453,
+    "fact": "Baron Rothschild and his wife are buried here, among gardens above the sea."
+   },
+   {
+    "name": "The old village",
+    "area": "Rosh Pina",
+    "lat": 32.9702,
+    "lon": 35.5344,
+    "fact": "The name comes from Psalms: the stone the builders rejected has become the cornerstone."
+   },
+   {
+    "name": "The Dubrovin Estate",
+    "area": "Yesud HaMa’ala",
+    "lat": 33.0598,
+    "lon": 35.6037,
+    "fact": "The Dubrovin family came from Russia and built a farm here, near Lake Hula. Today it is a museum."
+   }
+  ]
+ },
+ {
+  "title": "The Great Revolt",
+  "intro": "In the year 66 the Jews rebelled against the Roman Empire. Most of what we know about it was written by Josephus, a commander in the Galilee who surrendered to the Romans.",
+  "places": [
+   {
+    "name": "The Western Wall",
+    "area": "Jerusalem",
+    "lat": 31.7767,
+    "lon": 35.2343,
+    "fact": "A retaining wall of the Temple Mount, left standing after the destruction in the year 70."
+   },
+   {
+    "name": "The top of Masada",
+    "area": "Judean Desert",
+    "lat": 31.316,
+    "lon": 35.3537,
+    "fact": "The last stronghold of the rebels. The ramp the Romans built can still be seen."
+   },
+   {
+    "name": "Tzippori",
+    "area": "Lower Galilee",
+    "lat": 32.752,
+    "lon": 35.279,
+    "fact": "The city chose not to join the revolt, and so it was spared."
+   },
+   {
+    "name": "Gamla",
+    "area": "Golan Heights",
+    "lat": 32.903,
+    "lon": 35.741,
+    "fact": "The city was built on a ridge shaped like a camel's hump, which gave it its name."
+   },
+   {
+    "name": "Yodfat",
+    "area": "Lower Galilee",
+    "lat": 32.832,
+    "lon": 35.277,
+    "fact": "Josephus was captured by the Romans here after a long siege."
+   }
+  ]
+ },
+ {
+  "title": "Port cities",
+  "intro": "The coast has few natural bays. For thousands of years people found ways to anchor here all the same.",
+  "places": [
+   {
+    "name": "The Dagon grain silo",
+    "area": "Haifa Port",
+    "lat": 32.8222,
+    "lon": 34.997,
+    "fact": "Grain silos beside the port, which opened in 1933 under the British Mandate."
+   },
+   {
+    "name": "The passenger terminal",
+    "area": "Ashdod Port",
+    "lat": 31.8273,
+    "lon": 34.6437,
+    "fact": "The port opened in 1965, and the city grew up around it."
+   },
+   {
+    "name": "The fishing harbor",
+    "area": "Acre",
+    "lat": 32.9203,
+    "lon": 35.0696,
+    "fact": "Napoleon besieged the city in 1799 and had to withdraw."
+   },
+   {
+    "name": "The ancient harbor",
+    "area": "Caesarea",
+    "lat": 32.5018,
+    "lon": 34.8905,
+    "fact": "Herod built a harbour in the open sea here, with concrete that sets under water."
+   },
+   {
+    "name": "Atlit Castle",
+    "area": "Carmel Coast",
+    "lat": 32.7064,
+    "lon": 34.9345,
+    "fact": "A Crusader castle on a spit of land in the sea, with a sunken Phoenician harbor beside it."
+   }
+  ]
+ },
+ {
+  "title": "People of the desert",
+  "intro": "The Negev is more than half of the country. The Nabataeans built cities and farms in it without rivers, using only the little rain that fell.",
+  "places": [
+   {
+    "name": "The Turkish railway station",
+    "area": "Beersheba",
+    "lat": 31.2454,
+    "lon": 34.7849,
+    "fact": "The Ottomans opened it in 1915, during the First World War."
+   },
+   {
+    "name": "The Museum of Bedouin Culture",
+    "area": "Joe Alon Center, Lahav",
+    "lat": 31.3793,
+    "lon": 34.865,
+    "fact": "Tents, weaving and tools of the Bedouin of the Negev and Sinai."
+   },
+   {
+    "name": "Ben-Gurion’s hut",
+    "area": "Sde Boker",
+    "lat": 30.8738,
+    "lon": 34.7901,
+    "fact": "David Ben-Gurion moved to the kibbutz in 1953. His hut is open to visitors."
+   },
+   {
+    "name": "Avdat",
+    "area": "Negev Highlands",
+    "lat": 30.794,
+    "lon": 34.773,
+    "fact": "A stop on the Nabataean incense route, and a World Heritage site since 2005."
+   },
+   {
+    "name": "Shivta",
+    "area": "Western Negev",
+    "lat": 30.881,
+    "lon": 34.631,
+    "fact": "An ancient city without a wall, with three churches and pools for collecting rainwater."
+   }
+  ]
+ },
+ {
+  "title": "Along the rift",
+  "intro": "The Great Rift makes a deep valley along the east of the country. Much of it lies below sea level.",
+  "places": [
+   {
+    "name": "Kibbutz Ein Gev",
+    "area": "Sea of Galilee shore",
+    "lat": 32.7826,
+    "lon": 35.6395,
+    "fact": "Founded in 1937 on the eastern shore of the lake, across from Tiberias."
+   },
+   {
+    "name": "Ein Bokek",
+    "area": "Dead Sea",
+    "lat": 31.2002,
+    "lon": 35.3625,
+    "fact": "The hotels here sit on an evaporation pond, not on the sea itself."
+   },
+   {
+    "name": "Beit She’an National Park",
+    "area": "Valley of Springs",
+    "lat": 32.5008,
+    "lon": 35.501,
+    "fact": "An earthquake destroyed the ancient city in 749. The fallen columns are still there."
+   },
+   {
+    "name": "David’s Waterfall",
+    "area": "Ein Gedi",
+    "lat": 31.4706,
+    "lon": 35.3895,
+    "fact": "A desert oasis with ibex and hyraxes that pay no attention to hikers."
+   },
+   {
+    "name": "Hamat Gader",
+    "area": "Southern Golan",
+    "lat": 32.685,
+    "lon": 35.666,
+    "fact": "The Romans built baths around the hot springs. These days there are crocodiles too."
+   }
+  ]
+ },
+ {
+  "title": "The War of Independence",
+  "intro": "The war lasted from late 1947 to 1949. Some of its turning points took place in very small communities.",
+  "places": [
+   {
+    "name": "Umm Rashrash",
+    "area": "Eilat",
+    "lat": 29.5492,
+    "lon": 34.9534,
+    "fact": "In March 1949 a flag drawn in ink was raised at Umm Rashrash, because there was no other flag."
+   },
+   {
+    "name": "The Citadel park",
+    "area": "Safed",
+    "lat": 32.9685,
+    "lon": 35.4944,
+    "fact": "The top of the city, where a Crusader fortress stood. In 1948 people fought here for control of Safed."
+   },
+   {
+    "name": "Degania Alef",
+    "area": "Jordan Valley",
+    "lat": 32.708,
+    "lon": 35.575,
+    "fact": "A Syrian tank was stopped here in May 1948. It is still parked at the kibbutz gate."
+   },
+   {
+    "name": "Yad Mordechai",
+    "area": "Ashkelon Coast",
+    "lat": 31.589,
+    "lon": 34.558,
+    "fact": "The kibbutz held up the Egyptian army for days. It is named after Mordechai Anielewicz."
+   },
+   {
+    "name": "Negba",
+    "area": "Northern Negev",
+    "lat": 31.661,
+    "lon": 34.683,
+    "fact": "The kibbutz fought off repeated Egyptian attacks. Its shell-torn water tower was kept as a witness."
+   }
+  ]
+ },
+ {
+  "title": "High points",
+  "intro": "From the highest peak in the country to the shore of the Dead Sea is a drop of more than 2,600 metres.",
+  "places": [
+   {
+    "name": "The Hermon ski site",
+    "area": "Northern Golan",
+    "lat": 33.3136,
+    "lon": 35.7797,
+    "fact": "The only place in the country with a ski resort, when there is snow."
+   },
+   {
+    "name": "Mount Meron",
+    "area": "Upper Galilee",
+    "lat": 32.998,
+    "lon": 35.414,
+    "fact": "1,208 metres. The summit itself is closed, and a trail circles it."
+   },
+   {
+    "name": "Mount Tabor",
+    "area": "Lower Galilee",
+    "lat": 32.687,
+    "lon": 35.39,
+    "fact": "According to the Book of Judges, Barak came down from here to fight Sisera."
+   },
+   {
+    "name": "Mount Arbel",
+    "area": "Lower Galilee",
+    "lat": 32.825,
+    "lon": 35.5,
+    "fact": "Only 181 metres above sea level, but the cliff drops hundreds of metres towards the lake."
+   },
+   {
+    "name": "Mount Ramon",
+    "area": "Negev Highlands",
+    "lat": 30.5,
+    "lon": 34.634,
+    "fact": "The highest peak in the Negev, 1,037 metres."
+   }
+  ]
+ },
+ {
+  "title": "On the rails",
+  "intro": "The first train in the country left Jaffa for Jerusalem in 1892. Lines to the valley, the desert and the war front came after it.",
+  "places": [
+   {
+    "name": "The First Station",
+    "area": "Jerusalem",
+    "lat": 31.766,
+    "lon": 35.2248,
+    "fact": "The first ride from Jaffa took almost four hours."
+   },
+   {
+    "name": "Haifa Center train station",
+    "area": "Haifa",
+    "lat": 32.8222,
+    "lon": 34.9974,
+    "fact": "The station opened in 1937, under the British Mandate."
+   },
+   {
+    "name": "Afula",
+    "area": "Jezreel Valley",
+    "lat": 32.608,
+    "lon": 35.289,
+    "fact": "A main stop on the Valley Railway, which came back to life in 2016."
+   },
+   {
+    "name": "Tzemah",
+    "area": "South of the Sea of Galilee",
+    "lat": 32.704,
+    "lon": 35.587,
+    "fact": "A station on the lake shore. A bloody battle was fought over it in September 1918."
+   },
+   {
+    "name": "Nitzana",
+    "area": "Western Negev",
+    "lat": 30.88,
+    "lon": 34.43,
+    "fact": "In the First World War the Ottomans laid tracks to here, on the way to Sinai."
+   }
+  ]
+ },
+ {
+  "title": "In the valley",
+  "intro": "The Jezreel Valley is the largest valley in the country. Armies, caravans and pioneers have all crossed it.",
+  "places": [
+   {
+    "name": "Church of the Annunciation",
+    "area": "Nazareth",
+    "lat": 32.7022,
+    "lon": 35.2975,
+    "fact": "In Christian tradition Mary received the news here. The courtyard has mosaics from many countries."
+   },
+   {
+    "name": "Harod Spring",
+    "area": "at the foot of Mount Gilboa",
+    "lat": 32.5498,
+    "lon": 35.3565,
+    "fact": "In the Book of Judges, Gideon picked his fighters here by the way they drank."
+   },
+   {
+    "name": "Tel Megiddo",
+    "area": "Jezreel Valley",
+    "lat": 32.5852,
+    "lon": 35.1842,
+    "fact": "The name Har Megiddo, Mount Megiddo, gave the world the word Armageddon."
+   },
+   {
+    "name": "The Mishkan Museum of Art",
+    "area": "Ein Harod",
+    "lat": 32.5611,
+    "lon": 35.3931,
+    "fact": "One of the first art museums in the country, inside a kibbutz."
+   },
+   {
+    "name": "The ancient Beit Alpha synagogue",
+    "area": "Harod Valley",
+    "lat": 32.5187,
+    "lon": 35.427,
+    "fact": "People digging a water channel found a sixth-century mosaic floor here."
+   }
+  ]
+ },
+ {
+  "title": "Development towns",
+  "intro": "In the 1950s and 1960s dozens of new towns were built, many of them far from the centre, to take in large waves of immigration.",
+  "places": [
+   {
+    "name": "Tel Hai",
+    "area": "near Kiryat Shmona",
+    "lat": 33.2346,
+    "lon": 35.5775,
+    "fact": "Eight people fell here in 1920, and Kiryat Shmona, “town of the eight”, is named after them."
+   },
+   {
+    "name": "Dimona train station",
+    "area": "Dimona",
+    "lat": 31.0699,
+    "lon": 35.0107,
+    "fact": "The first families reached the town in 1955, most of them from Morocco."
+   },
+   {
+    "name": "Lake Yeruham",
+    "area": "Yeruham",
+    "lat": 30.9893,
+    "lon": 34.8988,
+    "fact": "An artificial lake in the middle of the desert, beside a town founded in 1951."
+   },
+   {
+    "name": "The Baba Sali’s tomb",
+    "area": "Netivot",
+    "lat": 31.4304,
+    "lon": 34.5858,
+    "fact": "Every winter thousands come here to mark the anniversary of Rabbi Israel Abuhatzeira’s death."
+   },
+   {
+    "name": "Monfort Lake",
+    "area": "Ma’alot-Tarshiha",
+    "lat": 33.0065,
+    "lon": 35.2905,
+    "fact": "A town of immigrants and an old Arab village, joined under one council in 1963."
+   }
+  ]
+ },
+ {
+  "title": "Secrets of the ground",
+  "intro": "A makhtesh is a valley that water carved inside a mountain, drained by a single stream. The Hebrew word is now used by scientists everywhere.",
+  "places": [
+   {
+    "name": "The Carpentry Shop (HaMinsara)",
+    "area": "Ramon Crater",
+    "lat": 30.6156,
+    "lon": 34.839,
+    "fact": "A hill of sandstone that heat split into columns, like a pile of wooden beams."
+   },
+   {
+    "name": "The Flour Cave",
+    "area": "near the Dead Sea",
+    "lat": 31.0845,
+    "lon": 35.3565,
+    "fact": "A narrow cave in soft white rock that leaves a flour-like dust on your clothes."
+   },
+   {
+    "name": "Solomon’s Pillars",
+    "area": "Timna",
+    "lat": 29.7688,
+    "lon": 34.9552,
+    "fact": "Columns of red sandstone. Copper was mined around here thousands of years ago."
+   },
+   {
+    "name": "The Big Crater",
+    "area": "Central Negev",
+    "lat": 30.935,
+    "lon": 34.974,
+    "radiusKm": 3,
+    "fact": "Despite the name, it is only the second largest. It was named before anyone measured Ramon."
+   },
+   {
+    "name": "The Small Crater",
+    "area": "Eastern Negev",
+    "lat": 30.97,
+    "lon": 35.2,
+    "radiusKm": 2,
+    "fact": "Almost perfectly round, with the Hatzera stream breaking out of it to the east."
+   }
+  ]
+ },
+ {
+  "title": "Crusader castles",
+  "intro": "The Crusaders took Jerusalem in 1099. Their kingdom lasted, with changing borders, until the fall of Acre in 1291.",
+  "places": [
+   {
+    "name": "The Knights’ Halls",
+    "area": "Acre",
+    "lat": 32.9236,
+    "lon": 35.0702,
+    "fact": "Acre was the capital of the Crusader kingdom in the 13th century. The halls lie beneath the old city."
+   },
+   {
+    "name": "The lakeside promenade",
+    "area": "Tiberias",
+    "lat": 32.7873,
+    "lon": 35.5427,
+    "fact": "Saladin's siege of the city drew the Crusader army to its defeat at Hattin."
+   },
+   {
+    "name": "Montfort Castle",
+    "area": "Western Galilee",
+    "lat": 33.045,
+    "lon": 35.226,
+    "fact": "A castle of the Teutonic Knights, above the Kziv stream."
+   },
+   {
+    "name": "Horns of Hattin",
+    "area": "Lower Galilee",
+    "lat": 32.8,
+    "lon": 35.459,
+    "fact": "In July 1187 the Crusader army was beaten here, thirsty and exhausted."
+   },
+   {
+    "name": "Belvoir",
+    "area": "Lower Galilee",
+    "lat": 32.596,
+    "lon": 35.521,
+    "fact": "The castle's name means beautiful view. The view really is beautiful."
+   }
+  ]
+ },
+ {
+  "title": "To the edge",
+  "intro": "The country is small, but it has plenty of edges. Five places close to the end of the map.",
+  "places": [
+   {
+    "name": "The Rosh HaNikra cable car",
+    "area": "Western Galilee",
+    "lat": 33.0933,
+    "lon": 35.1045,
+    "fact": "The sea carved caves into the white rock here. A short, steep cable car goes down to them."
+   },
+   {
+    "name": "Canada Centre",
+    "area": "Metula",
+    "lat": 33.2778,
+    "lon": 35.5795,
+    "fact": "The ice rink of the country’s northernmost village, founded in 1896."
+   },
+   {
+    "name": "Ancient Katzrin",
+    "area": "Katzrin",
+    "lat": 32.987,
+    "lon": 35.7041,
+    "fact": "A rebuilt village from the time of the Talmud, beside the first town in the Golan."
+   },
+   {
+    "name": "Hatzeva",
+    "area": "Central Arava",
+    "lat": 30.768,
+    "lon": 35.28,
+    "fact": "Vegetables grow in the desert here, with water from local wells."
+   },
+   {
+    "name": "Tel Nitzana",
+    "area": "Western Negev",
+    "lat": 30.8761,
+    "lon": 34.4329,
+    "fact": "A Nabataean city on a mound, close to the border crossing with Egypt."
+   }
+  ]
+ }
 ]

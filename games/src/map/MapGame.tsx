@@ -21,7 +21,7 @@ import {
   tutorialDone,
 } from './progress'
 import { useGlobe } from './useGlobe'
-import { emojiFor, MULTIPLIERS, reactionFor, scoreGuess, type Place } from './scoring'
+import { CLOSENESS, closenessOf, emojiFor, MULTIPLIERS, reactionFor, scoreGuess, type Place } from './scoring'
 
 type Phase = 'loading' | 'failed' | 'tutorial' | 'guess' | 'result' | 'end'
 type DialogName = 'archive' | 'help' | 'privacy' | 'settings' | null
@@ -340,9 +340,10 @@ export function MapGame() {
                 </span>
               )}
             </p>
+            <p className={`closeness is-${closenessOf(reveal.score.km)}`}>{CLOSENESS[closenessOf(reveal.score.km)]}</p>
             <h3>{reveal.place.name}</h3>
             <p className="away">
-              {reveal.score.km === 0 ? 'בדיוק במקום' : `במרחק ${kmText(reveal.score.km)}`}
+              {reveal.score.km === 0 ? 'בול' : `במרחק ${kmText(reveal.score.km)}`}
               {reveal.score.boostFor && (
                 <span>
                   {' '}

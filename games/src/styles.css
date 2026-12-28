@@ -315,6 +315,25 @@ button {
   font-size: 20px;
   font-weight: 600;
 }
+.closeness {
+  width: fit-content;
+  margin-bottom: 8px;
+  padding: 3px 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #04202b;
+  background: #ffb35c;
+  border-radius: 6px;
+}
+.closeness.is-spot {
+  background: #7cf0a4;
+}
+.closeness.is-near {
+  background: var(--cyan);
+}
+.closeness.is-area {
+  background: #ffe08a;
+}
 .away {
   margin-top: 2px;
   color: var(--quiet);
