@@ -5,7 +5,6 @@ const key: string | undefined = import.meta.env.VITE_SUPABASE_KEY
 export const server = url && key ? { url, key } : null
 export const roomsReady = server !== null
 
-
 export type RoomKind = 'map' | 'photo' | 'golf'
 export type Address =
   | { page: 'home' | RoomKind }
