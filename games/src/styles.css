@@ -806,6 +806,10 @@ dialog::backdrop {
   }
 }
 
+a.text-link {
+  display: grid;
+  align-items: center;
+}
 .text-link {
   min-height: 44px;
   margin-top: 8px;
@@ -1395,13 +1399,28 @@ a.primary {
   color: var(--quiet);
 }
 .home-text b {
-  font-weight: 600;
-  color: var(--cyan);
+  display: grid;
+  place-items: center;
+  min-height: 52px;
+  margin-top: 8px;
+  font-weight: 700;
+  color: #04202b;
+  background: var(--cyan);
+  border-radius: 12px;
 }
-.home .secondary {
+.home .home-friends {
   width: 100%;
+  min-height: 48px;
+  margin-top: 4px;
+  color: var(--quiet);
+}
+.home .home-friends:hover {
+  color: var(--text);
 }
 .home footer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
   margin-top: 28px;
 }
 @media (max-width: 719px) {

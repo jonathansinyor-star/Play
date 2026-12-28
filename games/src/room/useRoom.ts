@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { named } from './names'
 import { RoomError, seatIn, type RoomProblem, type RoomState, type Seat } from './api'
 
 /** Keeps the state of a room fresh, and its clock running between answers from the server. */
@@ -20,7 +21,7 @@ export function useRoom(code: string, token: string, first: RoomState | null) {
       // Answers can arrive out of order. An older one must not undo a newer one.
       if (number < shown.current) return
       shown.current = number
-      setState(next)
+      setState({ ...next, rounds: next.rounds.map(named) })
       setProblem(null)
       setDeadline(next.msLeft === null ? null : performance.now() + next.msLeft)
     } catch (error) {

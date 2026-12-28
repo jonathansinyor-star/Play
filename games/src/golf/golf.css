@@ -643,6 +643,11 @@
     padding: 0 12px;
     font-size: 0;
   }
+  /* Beside the menu, so that a long distance has its place. */
+  .golf .holes {
+    inset-inline: auto 62px;
+    transform: none;
+  }
   .squares i {
     width: 11px;
     height: 11px;
@@ -680,7 +685,7 @@
     font-size: 16px;
   }
   .side-map {
-    top: 226px;
+    top: 254px;
     inset-inline-end: 8px;
     width: 66px;
     height: 136px;
@@ -851,7 +856,7 @@
     font-size: 14px;
   }
   .kind-golf .side-map {
-    top: 226px;
+    top: 254px;
   }
 }
 @media (max-height: 520px) and (min-width: 561px) {

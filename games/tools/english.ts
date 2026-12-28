@@ -14,6 +14,7 @@ const SWAPS: Record<string, string> = {
   'src/photo/photos.json': 'english/photos.json',
   'src/golf/questions.txt': 'english/questions.txt',
   'src/golf/match.ts': 'english/match.ts',
+  'src/room/names.ts': 'english/names.ts',
 }
 
 /** Reads english/text.txt. */

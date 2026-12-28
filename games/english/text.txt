@@ -44,11 +44,14 @@ Three daily games in Hebrew about Israel. => Three daily games about Israel, in 
 חמישה צילומים מישראל. מסמנים איפה צולמו ובוחרים באיזו שנה. => Five photos from Israel. Pin where each was taken and pick the year.
 גולף של מילים, חמש גומות. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר. => Golf with words, five holes. The rarer your answer, the farther the ball flies.
 המשחקים של היום => Today’s Games
-. משחק חדש בכל חצות. => . New games every midnight, Israel time.
+. משחק חדש בכל חצות, בלי הרשמה. => . New games every midnight in Israel. No sign-up.
 לתוצאה של היום => See today’s result
 להמשך המשחק => Continue
-למשחק של היום => Play today’s game
+לשחק עכשיו => Play now
+חדר עם חברים, באותו זמן => Live room with friends
 רצף של {streak} ימים => {streak} day streak
+href="./en/" lang="en" dir="ltr" => href="../" lang="he" dir="rtl"
+English => {'\u05e2\u05d1\u05e8\u05d9\u05ea'}
 
 # src/core/dialogs.tsx
 סגירה => Close

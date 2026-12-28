@@ -40,7 +40,7 @@ export function Home() {
     <main className="home">
       <header>
         <h1>המשחקים של היום</h1>
-        <p>{dateOfDay(today)}. משחק חדש בכל חצות.</p>
+        <p>{dateOfDay(today)}. משחק חדש בכל חצות, בלי הרשמה.</p>
       </header>
       <ul>
         {GAMES.map(({ kind, name, about, picture }) => {
@@ -53,13 +53,13 @@ export function Home() {
                 <span className="home-text">
                   <strong>{name}</strong>
                   <span>{about}</span>
-                  <b>{played >= 5 ? 'לתוצאה של היום' : played ? 'להמשך המשחק' : 'למשחק של היום'}</b>
+                  <b>{played >= 5 ? 'לתוצאה של היום' : played ? 'להמשך המשחק' : 'לשחק עכשיו'}</b>
                   {streak > 1 && lastDay >= today - 1 && <small>רצף של {streak} ימים</small>}
                 </span>
               </button>
               {roomsReady && (
-                <button className="secondary" onClick={() => openRooms(kind)}>
-                  משחק עם חברים
+                <button className="home-friends" onClick={() => openRooms(kind)}>
+                  חדר עם חברים, באותו זמן
                 </button>
               )}
             </li>
@@ -70,6 +70,9 @@ export function Home() {
         <button className="text-link" onClick={() => setPrivacy(true)}>
           פרטיות
         </button>
+        <a className="text-link" href="./en/" lang="en" dir="ltr">
+          English
+        </a>
       </footer>
       {privacy && <PrivacyDialog onClose={() => setPrivacy(false)} />}
     </main>

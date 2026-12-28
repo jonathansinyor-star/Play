@@ -1,0 +1,370 @@
+{
+ "places": {
+  "נתניה": {
+   "name": "Netanya",
+   "area": "Sharon",
+   "fact": "The city sits on high sandstone cliffs above the sea."
+  },
+  "הרצליה": {
+   "name": "Herzliya",
+   "area": "Sharon",
+   "fact": "Named after Theodor Herzl."
+  },
+  "אשקלון": {
+   "name": "Ashkelon",
+   "area": "Southern Coastal Plain",
+   "fact": "The scallion and the shallot both take their names from this city."
+  },
+  "רחובות": {
+   "name": "Rehovot",
+   "area": "Shephelah",
+   "fact": "Home of the Weizmann Institute of Science."
+  },
+  "חדרה": {
+   "name": "Hadera",
+   "area": "Northern Sharon",
+   "fact": "The four chimneys of its power station can be seen from far away."
+  },
+  "נהריה": {
+   "name": "Nahariya",
+   "area": "Western Galilee",
+   "fact": "The Ga’aton stream runs down the middle of the main street."
+  },
+  "כרמיאל": {
+   "name": "Karmiel",
+   "area": "Galilee",
+   "fact": "Hosts a dance festival every summer."
+  },
+  "בית שמש": {
+   "name": "Beit Shemesh",
+   "area": "Judean Hills",
+   "fact": "Close to the Stalactite Cave."
+  },
+  "מודיעין": {
+   "name": "Modi’in",
+   "area": "Shephelah",
+   "fact": "Named after the hometown of the Maccabees."
+  },
+  "קריית גת": {
+   "name": "Kiryat Gat",
+   "area": "Shephelah",
+   "fact": "Close to the remains of Tel Lachish."
+  },
+  "שדרות": {
+   "name": "Sderot",
+   "area": "Western Negev",
+   "fact": "Bands such as Tipex and Knesiyat Hasekhel started here."
+  },
+  "רהט": {
+   "name": "Rahat",
+   "area": "Negev",
+   "fact": "The largest Bedouin city in Israel."
+  },
+  "חולון": {
+   "name": "Holon",
+   "area": "Greater Tel Aviv",
+   "fact": "Home of the Children’s Museum and the Design Museum."
+  },
+  "רעננה": {
+   "name": "Ra’anana",
+   "area": "Sharon",
+   "fact": "Founded in 1922 by immigrants from New York."
+  },
+  "כפר סבא": {
+   "name": "Kfar Saba",
+   "area": "Sharon",
+   "fact": "The name already appears in the Talmud."
+  },
+  "יפו": {
+   "name": "Jaffa",
+   "area": "Coastal Plain",
+   "fact": "One of the oldest port cities in the world."
+  },
+  "רמלה": {
+   "name": "Ramla",
+   "area": "Shephelah",
+   "fact": "Founded in the early eighth century, in the Umayyad period."
+  },
+  "לוד": {
+   "name": "Lod",
+   "area": "Shephelah",
+   "fact": "Ben Gurion Airport is right next to it."
+  },
+  "אום אל־פחם": {
+   "name": "Umm al-Fahm",
+   "area": "Wadi Ara",
+   "fact": "A hilltop city above Route 65."
+  },
+  "יקנעם עילית": {
+   "name": "Yokneam Illit",
+   "area": "Menashe Heights",
+   "fact": "Close to ancient Tel Yokneam."
+  },
+  "עין הוד": {
+   "name": "Ein Hod",
+   "area": "Mount Carmel",
+   "fact": "An artists’ village founded by the painter Marcel Janco."
+  },
+  "דלית אל־כרמל": {
+   "name": "Daliyat al-Karmel",
+   "area": "Mount Carmel",
+   "fact": "A Druze town at the top of the Carmel."
+  },
+  "בית גוברין": {
+   "name": "Beit Guvrin",
+   "area": "Shephelah",
+   "fact": "The ground here is full of bell-shaped caves dug by hand."
+  },
+  "לטרון": {
+   "name": "Latrun",
+   "area": "Ayalon Valley",
+   "fact": "A well-known monastery, with the Armored Corps museum beside it."
+  },
+  "אבו גוש": {
+   "name": "Abu Ghosh",
+   "area": "Jerusalem Hills",
+   "fact": "Known for its hummus and its vocal music festival."
+  },
+  "עין כרם": {
+   "name": "Ein Karem",
+   "area": "Jerusalem Hills",
+   "fact": "In Christian tradition, the birthplace of John the Baptist."
+  },
+  "ראש העין": {
+   "name": "Rosh HaAyin",
+   "area": "Southern Sharon",
+   "fact": "Close to the springs of the Yarkon and the Antipatris fortress."
+  },
+  "מעגן מיכאל": {
+   "name": "Ma’agan Michael",
+   "area": "Carmel Coast",
+   "fact": "A ship about 2,400 years old was found at this kibbutz."
+  },
+  "דור": {
+   "name": "Dor",
+   "area": "Carmel Coast",
+   "fact": "A beach of small bays beside an ancient tel."
+  },
+  "נהלל": {
+   "name": "Nahalal",
+   "area": "Jezreel Valley",
+   "fact": "The moshav is laid out as a perfect circle."
+  },
+  "כפר תבור": {
+   "name": "Kfar Tavor",
+   "area": "Lower Galilee",
+   "fact": "A village at the foot of Mount Tabor."
+  },
+  "מגדל העמק": {
+   "name": "Migdal HaEmek",
+   "area": "Jezreel Valley",
+   "fact": "Sits on a hill above the Jezreel Valley."
+  },
+  "שפרעם": {
+   "name": "Shefa-Amr",
+   "area": "Lower Galilee",
+   "fact": "The Sanhedrin sat here before it moved on in the Galilee."
+  },
+  "סכנין": {
+   "name": "Sakhnin",
+   "area": "Lower Galilee",
+   "fact": "Its football club won the State Cup in 2004."
+  },
+  "אופקים": {
+   "name": "Ofakim",
+   "area": "Western Negev",
+   "fact": "Founded in 1955 as a town for new immigrants."
+  },
+  "עומר": {
+   "name": "Omer",
+   "area": "Negev",
+   "fact": "A town right next to Beersheba."
+  },
+  "להבים": {
+   "name": "Lehavim",
+   "area": "Negev",
+   "fact": "It shares a train station with Rahat."
+  },
+  "יבנה": {
+   "name": "Yavne",
+   "area": "Southern Coastal Plain",
+   "fact": "After the Second Temple fell, the center of the sages moved here."
+  },
+  "גדרה": {
+   "name": "Gedera",
+   "area": "Shephelah",
+   "fact": "A village founded by the Bilu pioneers."
+  },
+  "בנימינה": {
+   "name": "Binyamina",
+   "area": "Northern Sharon",
+   "fact": "Named for the Hebrew name of Baron Rothschild."
+  },
+  "מבצר נמרוד": {
+   "name": "Nimrod Fortress",
+   "area": "Slopes of Mount Hermon",
+   "fact": "A medieval fortress that commands the road to Damascus."
+  },
+  "תל חצור": {
+   "name": "Tel Hazor",
+   "area": "Upper Galilee",
+   "fact": "One of the largest biblical tels in Israel."
+  },
+  "תל דן": {
+   "name": "Tel Dan",
+   "area": "Upper Galilee",
+   "fact": "An inscription that mentions the “House of David” was found here."
+  },
+  "בניאס": {
+   "name": "Banias",
+   "area": "Slopes of Mount Hermon",
+   "fact": "The name comes from the Greek god Pan."
+  },
+  "כפר נחום": {
+   "name": "Capernaum",
+   "area": "Sea of Galilee",
+   "fact": "Has an ancient synagogue of pale stone."
+  },
+  "סוסיתא": {
+   "name": "Sussita",
+   "area": "Southern Golan",
+   "fact": "An ancient city on a steep hill above the Sea of Galilee."
+  },
+  "נאות סמדר": {
+   "name": "Neot Smadar",
+   "area": "Arava",
+   "fact": "A desert kibbutz with an arts center."
+  },
+  "יטבתה": {
+   "name": "Yotvata",
+   "area": "Arava",
+   "fact": "This chocolate milk comes from the desert."
+  },
+  "פארן": {
+   "name": "Paran",
+   "area": "Arava",
+   "fact": "A farming moshav in the middle of the Arava."
+  },
+  "לוטן": {
+   "name": "Lotan",
+   "area": "Arava",
+   "fact": "A kibbutz where people also build with mud and straw."
+  },
+  "עין יהב": {
+   "name": "Ein Yahav",
+   "area": "Arava",
+   "fact": "A moshav that grows peppers in the heart of the desert."
+  },
+  "תל לכיש": {
+   "name": "Tel Lachish",
+   "area": "Shephelah",
+   "fact": "An Assyrian relief from Nineveh shows the capture of the city."
+  },
+  "ממשית": {
+   "name": "Mamshit",
+   "area": "Negev",
+   "fact": "A Nabataean city and World Heritage Site."
+  },
+  "חלוצה": {
+   "name": "Haluza",
+   "area": "Western Negev",
+   "fact": "A large Nabataean city, partly covered by sand."
+  },
+  "תל ערד": {
+   "name": "Tel Arad",
+   "area": "Negev",
+   "fact": "A temple and letters written on pottery were found here."
+  },
+  "רביבים": {
+   "name": "Revivim",
+   "area": "Negev",
+   "fact": "One of the three lookout settlements founded in the Negev in 1943."
+  },
+  "ברעם": {
+   "name": "Bar’am",
+   "area": "Upper Galilee",
+   "fact": "Has an ancient synagogue whose front still stands."
+  },
+  "פקיעין": {
+   "name": "Peki’in",
+   "area": "Upper Galilee",
+   "fact": "By tradition, Rabbi Shimon bar Yochai hid in a cave here."
+  },
+  "מזכרת בתיה": {
+   "name": "Mazkeret Batya",
+   "area": "Shephelah",
+   "fact": "The village is named after Baron Rothschild’s mother."
+  },
+  "מרחביה": {
+   "name": "Merhavia",
+   "area": "Jezreel Valley",
+   "fact": "Golda Meir lived at the kibbutz in the 1920s."
+  },
+  "נווה אטי״ב": {
+   "name": "Neve Ativ",
+   "area": "Slopes of Mount Hermon",
+   "fact": "The village closest to the Hermon ski site."
+  },
+  "תל שבע": {
+   "name": "Tel Be’er Sheva",
+   "area": "Negev",
+   "fact": "A biblical tel with a deep well, and a World Heritage Site."
+  }
+ },
+ "photos": {
+  "60c8ab9cd2": {
+   "name": "Jaffa Gate, Jerusalem",
+   "caption": "British soldiers along the road on the day General Allenby entered the city, 11 December.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  },
+  "c504e606d8": {
+   "name": "The Levant Fair, Tel Aviv",
+   "caption": "The statue of the Hebrew worker at the fairgrounds.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  },
+  "cfb078950e": {
+   "name": "Jaffa Port",
+   "caption": "The first ship reaches Jaffa after the great strike.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  },
+  "4553fb2c7b": {
+   "name": "Jaffa",
+   "caption": "The port and the breakwater from the air.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  },
+  "3687f185e8": {
+   "name": "By Jaffa Gate, Jerusalem",
+   "caption": "Clearing the houses built against the city wall, in July.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  },
+  "638d5034f1": {
+   "name": "Jerusalem",
+   "caption": "A view across the square to the British Bible Society building.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  },
+  "9fe25230af": {
+   "name": "The train station, Jerusalem",
+   "caption": "High Commissioner Arthur Wauchope arrives in the city, 20 November.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  },
+  "28635cd0aa": {
+   "name": "The YMCA, Jerusalem",
+   "caption": "The tower in the snow, 30 January.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  },
+  "9a78aa4ca7": {
+   "name": "Sultan’s Pool, Jerusalem",
+   "caption": "The water of the pool at the end of summer, in September.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
+ }
+}
