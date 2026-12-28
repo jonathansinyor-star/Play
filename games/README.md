@@ -1,13 +1,14 @@
 # איפה בארץ? (working title)
 
-Three daily games in Hebrew, about Israel. The map game and the photo and year game are playable, alone
-or in a room with friends. Word golf comes next.
+Three daily games in Hebrew and English, about Israel: a map game, a photo and year game, and golf with
+words. Each is played alone, or in a live room with friends. Live at https://hebrew-daily-games.vercel.app,
+with English at `/en/`.
 
 ## Map game
 
-- Five places a day, one tap each, on a satellite map without names.
+- Five exact spots a day (a square, a station, a beach, a tel), one tap each, on a satellite map without names.
 - A new map at midnight, Israel time. Day 1 is 27 December 2026.
-- `100 · e^(-3.5 · km / 340)` points, with a bonus for the right district or region. Rounds 3, 4 and 5
+- `60 · e^(-km / 70) + 40 · e^(-km / 5)` points: 60 for the right area and 40 for the exact spot, with a bonus for the right district or region. Rounds 3, 4 and 5
   count 2, 3 and 3 times, so the most is 1,000. See `src/map/scoring.ts`.
 - 14 days are written in `src/map/days.json`. After that they repeat, so add more before day 15.
 - Guesses, statistics and settings stay in the browser. The answers of the daily map are in the page too.
@@ -25,6 +26,24 @@ or in a room with friends. Word golf comes next.
   that file type (a claude.ai page does) needs a build with `VITE_MAP_AS_TEXT=yes` and `map/israel.json`:
   a list of base64 pieces, each made from a multiple of 3 bytes.
 
+## Word golf (כמה רחוק?)
+
+- Five holes a day. The rarer the answer, the farther the ball flies. The questions and answers are in
+  `src/golf/questions.txt`, and the rarities in it are estimates, not measurements.
+- 100 questions, 20 days. Most are general and about a fifth are about Israel.
+
+## English
+
+- `npm run dev:en` runs it. `npm run build` puts it in `dist/en`.
+- `english/text.txt` holds every text of the interface, file by file. The build stops if a Hebrew text has
+  no English. The days, photos, questions and room names have files of their own in `english/`.
+
+## Daily competition
+
+- Friends join one table by opening a link, play the daily games whenever they like, and the results add
+  up. In each game, every day: one point for playing and one for every friend with a worse result.
+- The browser sends the results itself, so the table trusts the players. See `supabase/migrations/0007_cups.sql`.
+
 ## Rooms
 
 - Two to eight players, a link or a five-letter code, no sign-in. Everyone gets the same five places and
@@ -36,7 +55,7 @@ or in a room with friends. Word golf comes next.
 - The server is a set of Postgres functions on Supabase (`supabase/migrations`). They keep the clock,
   hide the answers until the reveal and score the guesses. Browsers cannot read the tables. A room is
   deleted a day after its last use, when the next room opens.
-- `node tools/room-data.mjs` writes the data migrations (0002 and 0004).
+- A migration that is already on the live server is never edited. Changes go in a new one.
 
 To play without Supabase, run `npm run rooms` (needs a local Postgres) and set `VITE_SUPABASE_URL` to
 http://localhost:54321 and `VITE_SUPABASE_KEY` to anything. For the real one, copy `.env.example` to
