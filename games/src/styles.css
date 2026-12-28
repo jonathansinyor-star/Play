@@ -256,7 +256,6 @@ button {
   stroke: #05070fd9;
   stroke-width: 5px;
   stroke-linejoin: round;
-  direction: rtl;
 }
 .pin {
   fill: var(--cyan);
@@ -349,8 +348,11 @@ button {
   position: absolute;
   inset: 0;
   background: #ffffff1f;
-  transform-origin: right;
+  transform-origin: left;
   animation: wait 9s linear backwards;
+}
+[dir='rtl'] .next.auto::before {
+  transform-origin: right;
 }
 @keyframes wait {
   from {
@@ -393,6 +395,9 @@ button {
   width: min(560px, 46vw);
   padding: 40px 44px 64px;
   overflow-y: auto;
+  background: linear-gradient(to right, #05070ff5 82%, #05070f00);
+}
+[dir='rtl'] .end {
   background: linear-gradient(to left, #05070ff5 82%, #05070f00);
 }
 .end h2 {
@@ -939,7 +944,7 @@ a.primary {
 }
 .who {
   overflow: hidden;
-  text-align: right;
+  text-align: start;
   text-overflow: ellipsis;
   white-space: nowrap;
   unicode-bidi: plaintext;

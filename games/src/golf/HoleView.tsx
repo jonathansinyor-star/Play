@@ -36,25 +36,25 @@ export interface Friend {
 }
 
 const stillness = matchMedia('(prefers-reduced-motion: reduce)')
-const range = (tier: number) => `${TIERS[tier].min} עד ${TIERS[tier].max}`
 
 export function hintFor(left: number): string {
   const { kind, tiers } = advice(left)
-  if (kind === 'putt') return 'על הגרין. תשובה נפוצה מכניסה את הכדור, תשובה נדירה יותר מגלגלת אותו הלאה.'
-  const clubs = tiers.map((tier) => `תשובה ${TIERS[tier].rarity} (${TIERS[tier].club}, ${range(tier)})`).join(' או ')
-  if (kind === 'in') return `${left} לגומה. ${clubs} נכנסת ישר פנימה.`
-  if (kind === 'green') return `${left} לגומה. ${clubs} מגיעה לגרין.`
-  return `${left} לגומה. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר.`
+  if (kind === 'putt') return 'הכדור ממש ליד הגומה. עכשיו צריך דווקא תשובה נפוצה, כזאת שכולם אומרים.'
+  const rarities = tiers.map((tier) => TIERS[tier].rarity)
+  const answer = `תשובה ${rarities.join(' או ')}`
+  if (kind === 'in') return `נשארו ${left} יארד. ${answer} תיכנס ישר לגומה.`
+  if (kind === 'green') return `נשארו ${left} יארד. ${answer} תגיע קרוב לגומה.`
+  return `נשארו ${left} יארד. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר.`
 }
 
 function after(shot: Shot, length: number): string {
   if (shot.outcome === 'clock') return 'נגמר הזמן. זו נחשבת חבטה, והנה שאלה חדשה.'
-  if (shot.outcome === 'water') return 'למים. חבטת עונשין, וחוזרים לאותה נקודה.'
-  if (shot.outcome === 'out') return 'מחוץ למסלול. חבטת עונשין, וחוזרים לאותה נקודה.'
+  if (shot.outcome === 'water') return 'הכדור נפל למים. זה עולה עוד חבטה, וחוזרים לאותה נקודה.'
+  if (shot.outcome === 'out') return 'הכדור יצא מהמסלול. זה עולה עוד חבטה, וחוזרים לאותה נקודה.'
   if (shot.outcome === 'holed') return 'בפנים!'
   const left = Math.abs(length - shot.to)
-  const line = Math.abs(length - shot.from) <= GREEN ? 'תשובה נדירה מדי לגרין, הכדור התגלגל הלאה.' : TIERS[shot.tier].line
-  return `${line} ${shot.to > length ? `עברתם את הגומה ב־${left}.` : `נשארו ${left} לגומה.`}`
+  const line = Math.abs(length - shot.from) <= GREEN ? 'התשובה נדירה מדי למרחק כזה, והכדור התגלגל הלאה.' : TIERS[shot.tier].line
+  return `${line} ${shot.to > length ? `עברתם את הגומה ב־${left} יארד.` : `נשארו ${left} יארד לגומה.`}`
 }
 
 /** One hole on the full screen: the course, what to answer and the way there. */
@@ -204,7 +204,7 @@ export function HoleView(props: {
     if (match.kind === 'maybe') {
       const { name } = question.answers[match.answer]
       setMaybe(name)
-      setNote(`התכוונתם ל״${name}״? עוד אנטר חובט.`)
+      setNote(`התכוונתם ל״${name}״? לחצו שוב על ״חבטה״.`)
     } else {
       setMaybe(null)
       setNote(`״${typed.trim()}״ לא ברשימה. נסו תשובה אחרת.`)
@@ -240,7 +240,7 @@ export function HoleView(props: {
             <small>{props.region.name}</small>
             <strong>גומה {hole + 1}</strong>
             <span>
-              פאר {par}, {length} יארד
+              {length} יארד. היעד: {par} חבטות (פאר {par})
             </span>
             <em>הקישו על המסלול כדי לדלג</em>
           </span>
@@ -280,7 +280,7 @@ export function HoleView(props: {
                 <bdi dir="ltr">
                   {tier.min}–{tier.max}
                 </bdi>
-                {useful.includes(i) && <small>{inRange(i, left) || left <= GREEN ? 'נכנסת' : 'לגרין'}</small>}
+                {useful.includes(i) && <small>{inRange(i, left) || left <= GREEN ? 'ישר לגומה' : 'קרוב לגומה'}</small>}
               </li>
             ))}
           </ul>
@@ -288,7 +288,7 @@ export function HoleView(props: {
       )}
 
       {stamp && phase === 'fly' && (
-        <div className="stamp" role="status">
+        <div className="stamp card" role="status">
           <Stamp shot={stamp} length={length} />
         </div>
       )}
@@ -313,7 +313,7 @@ export function HoleView(props: {
             autoCorrect="off"
             spellCheck={false}
             enterKeyHint="go"
-            placeholder="תשובה אחת…"
+            placeholder="כתבו תשובה אחת…"
             onChange={(e) => {
               setText(e.target.value)
               setMaybe(null)
@@ -330,7 +330,7 @@ export function HoleView(props: {
           <h2>{scoreName(score, par)}</h2>
           <p>
             {score === par + PICK_UP && shots.at(-1)?.outcome !== 'holed'
-              ? `הגעתם לשלוש מעל הפאר, אז מרימים את הכדור. ${score} חבטות.`
+              ? `הגעתם ל־${score} חבטות, המספר המרבי לגומה הזאת. ממשיכים הלאה.`
               : `${score === 1 ? 'חבטה אחת' : `${score} חבטות`} בגומה עם פאר ${par}.`}
           </p>
           <ShotList shots={shots} />

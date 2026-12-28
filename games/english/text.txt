@@ -1,0 +1,407 @@
+// The English of every Hebrew text in the code. Written as: Hebrew => English, under the file it is in.
+// Texts under "# *" count for every file, after the file's own. The build stops if a Hebrew letter is left.
+// Use ’ and not ' in the English, because many texts stand inside quotes in the code.
+
+# *
+משחק עם חברים => Play with friends
+איך משחקים => How to play
+ימים קודמים => Past days
+כל המשחקים => All games
+התוצאה הועתקה => Result copied
+לא הצלחנו להעתיק. נסו שוב. => Could not copy. Please try again.
+פרטיות => Privacy
+תפריט => Menu
+רצף ימים => Day streak
+שיא => Best
+ממוצע => Average
+שחקו ביום קודם => Play a past day
+לתוצאה הסופית => See the final score
+לגומה הבאה => Next hole
+למקום הבא => Next place
+לצילום הבא => Next photo
+שיתוף התוצאה => Share result
+חזרה למשחק היומי => Back to the daily game
+נסו שוב => Try again
+משחקי היום => Today’s Games
+איפה בארץ? => Where in Israel?
+איפה ומתי? => Where and When?
+כמה רחוק? => How Far?
+"ראשי" => "Main"
+נקודות => points
+חבטות => strokes
+לא כאן => Away
+
+# index.html
+<html lang="he" dir="rtl"> => <html lang="en" dir="ltr">
+משחקים יומיים על ישראל: מוצאים מקומות על מפת לוויין, מנחשים איפה ומתי צולמו צילומים, ומשחקים גולף של מילים. => Daily games about Israel: find places on a satellite map, guess where and when photos were taken, and play golf with words.
+Three daily games in Hebrew about Israel. => Three daily games about Israel, in English.
+
+# src/App.tsx
+טוענים… => Loading…
+
+# src/Home.tsx
+חמישה מקומות בישראל, הקשה אחת לכל אחד, על מפת לוויין בלי שמות. => Five places in Israel, one tap each, on a satellite map without names.
+חמישה צילומים מישראל. מסמנים איפה צולמו ובוחרים באיזו שנה. => Five photos from Israel. Pin where each was taken and pick the year.
+גולף של מילים, חמש גומות. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר. => Golf with words, five holes. The rarer your answer, the farther the ball flies.
+המשחקים של היום => Today’s Games
+. משחק חדש בכל חצות. => . New games every midnight, Israel time.
+לתוצאה של היום => See today’s result
+להמשך המשחק => Continue
+למשחק של היום => Play today’s game
+רצף של {streak} ימים => {streak} day streak
+
+# src/core/dialogs.tsx
+סגירה => Close
+במשחקים היומיים, הניחושים, הסטטיסטיקה וההגדרות נשמרים רק בדפדפן שלכם. אין הרשמה, אין פרסומות ואין כלי מעקב. => In the daily games, your guesses, statistics and settings are kept only in your browser. There is no sign-up, no advertising and no tracking.
+כשמשחקים עם חברים, השם שבחרתם, הניחושים וההודעות נשמרים בשרת של <bdi>Supabase</bdi> בגרמניה, ומי שנמצא => When you play with friends, the name you chose, your guesses and your messages are kept on a <bdi>Supabase</bdi> server in Germany, and
+בחדר רואה אותם. אין צורך בשם אמיתי. => everyone in the room can see them. You do not need to use your real name.
+חדר שלא היה בשימוש במשך יממה נמחק עם כל מה שבו, כשנפתח החדר הבא. => A room that nobody has used for a day is deleted with everything in it, when the next room is opened.
+כמו בכל אתר, השרתים שמגישים את המשחק מקבלים את כתובת ה־IP שלכם, ועשויים לשמור אותה זמן מוגבל לצורכי אבטחה. => As with any website, the servers that deliver the game receive your IP address, and may keep it for a limited time for security.
+באמצע => In progress
+עוד לא שיחקתם => Not played yet
+
+# src/core/format.ts
+'he-IL' => 'en-GB'
+פחות מקילומטר => less than 1 km
+ק״מ => km
+
+# src/core/daily.ts
+'he-IL' => 'en-GB'
+
+# src/golf/GolfGame.tsx
+משחק חופשי => Free play
+עוד משחק חופשי => Another free game
+המשחק של היום => Today’s game
+צלילים: {sound ? 'פועלים' : 'כבויים'} => Sound: {sound ? 'on' : 'off'}
+גולף של מילים. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר. => Golf with words. The rarer your answer, the farther the ball flies.
+להמשך המשחק => Continue
+לחמש הגומות של היום => Play today’s five holes
+גומה => Hole
+פאר => Par
+>חבטות</th> => >Strokes</th>
+>תוצאה</th> => >Score</th>
+למשחק של היום => Today’s game
+מסלול חדש בעוד => New course in
+
+# src/golf/HoleView.tsx
+הכדור ממש ליד הגומה. עכשיו צריך דווקא תשובה נפוצה, כזאת שכולם אומרים. => You are right by the hole. Now you need a common answer, one that everybody says.
+`תשובה ${rarities.join(' או ')}` => `${rarities.join(' or ')} answer`
+נשארו ${left} יארד. ${answer} תיכנס ישר לגומה. => ${left} yards to go. ${/^U/.test(answer) ? 'An' : 'A'} ${answer.toLowerCase()} goes straight in.
+נשארו ${left} יארד. ${answer} תגיע קרוב לגומה. => ${left} yards to go. ${/^U/.test(answer) ? 'An' : 'A'} ${answer.toLowerCase()} gets you close to the hole.
+נשארו ${left} יארד. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר. => ${left} yards to go. The rarer your answer, the farther the ball flies.
+נגמר הזמן. זו נחשבת חבטה, והנה שאלה חדשה. => Out of time. That counts as a stroke, and here is a new question.
+הכדור נפל למים. זה עולה עוד חבטה, וחוזרים לאותה נקודה. => In the water. That costs one more stroke, and you go back to the same spot.
+הכדור יצא מהמסלול. זה עולה עוד חבטה, וחוזרים לאותה נקודה. => Out of bounds. That costs one more stroke, and you go back to the same spot.
+בפנים! => It’s in!
+התשובה נדירה מדי למרחק כזה, והכדור התגלגל הלאה. => Too rare for such a short putt, so the ball rolled past.
+עברתם את הגומה ב־${left} יארד. => You are ${left} yards past the hole.
+נשארו ${left} יארד לגומה. => ${left} yards to go.
+התכוונתם ל״${name}״? לחצו שוב על ״חבטה״. => Did you mean “${name}”? Press Swing again.
+״${typed.trim()}״ לא ברשימה. נסו תשובה אחרת. => “${typed.trim()}” is not on the list. Try another answer.
+`גומה ${hole + 1}` => `Hole ${hole + 1}`
+<strong>גומה {hole + 1}</strong> => <strong>Hole {hole + 1}</strong>
+{length} יארד. היעד: {par} חבטות (פאר {par}) => {length} yards. Aim for {par} strokes (par {par})
+הקישו על המסלול כדי לדלג => Tap the course to skip
+לגומה <strong>{left}</strong> <span>יארד</span> => To the hole <strong>{left}</strong> <span>yards</span>
+חבטה <strong>{Math => Stroke <strong>{Math
+פאר {par}, סך הכול <bdi => Par {par}, total <bdi
+המקלות => Clubs
+'ישר לגומה' : 'קרוב לגומה' => 'goes in' : 'gets close'
+כתבו תשובה אחת… => Type one answer…
+תשובה אחת => One answer
+<button className="hit">חבטה</button> => <button className="hit">Swing</button>
+הגעתם ל־${score} חבטות, המספר המרבי לגומה הזאת. ממשיכים הלאה. => That is ${score} strokes, the most this hole allows. On to the next one.
+${score === 1 ? 'חבטה אחת' : `${score} חבטות`} בגומה עם פאר ${par}. => ${score === 1 ? '1 stroke' : `${score} strokes`} on a par ${par} hole.
+{children}, גומה {hole + 1} מתוך 5 => {children}, hole {hole + 1} of 5
+`תשובה ${tier.rarity}` : 'פספוס' => `${tier.rarity} answer` : 'Miss'
+{shot.yards} יארד => {shot.yards} yards
+נגמר הזמן => Out of time
+, למים, עוד חבטה => , in the water, one more stroke
+, מחוץ למסלול, עוד חבטה => , out of bounds, one more stroke
+נשארו ${seconds} שניות => ${seconds} seconds left
+
+# src/golf/Scorecard.tsx
+כל השאלות והתשובות => All questions and answers
+גומה => Hole
+נגמר הזמן => Out of time
+
+# src/golf/dialogs.tsx
+בכל חבטה מקבלים שאלה עם הרבה תשובות נכונות, וכותבים תשובה אחת. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר. => For every stroke you get a question with many right answers, and you type one. The rarer your answer, the farther the ball flies.
+>תשובה</th> => >Answer</th>
+>מקל</th> => >Club</th>
+>יארדים</th> => >Yards</th>
+אם המרחק לגומה נמצא בטווח של המקל, הכדור נכנס ישר פנימה. במרחק של עד 25 יארד הכדור על הגרין, ושם רק תשובה => If the distance to the hole is within the club’s range, the ball goes straight in. Up to 25 yards away the ball is on the green, where only a
+נפוצה מכניסה אותו. => common answer sinks it.
+יותר מ־45 יארד אחרי הגומה יש מים. נפילה למים היא עוד חבטה, וחוזרים לאותה נקודה. => There is water more than 45 yards past the hole. Landing in it costs one more stroke, and you go back to the same spot.
+לכל חבטה יש 25 שניות. כשהזמן נגמר זו נחשבת חבטה, ומקבלים שאלה חדשה. תשובה שלא ברשימה עולה רק בזמן. => You have 25 seconds for every stroke. When time runs out it counts as a stroke, and you get a new question. An answer that is not on the list only costs time.
+חמש גומות, ופאר 20 בסך הכול. מי שמגיע לשלוש חבטות מעל הפאר עובר לגומה הבאה. פחות חבטות זה טוב יותר. => Five holes, par 20 in total. At three strokes over par you move on to the next hole. Fewer strokes is better.
+את רמת הנדירות של התשובות קבענו בעצמנו. מסלול חדש עולה בכל חצות, לפי שעון ישראל. => We set the rarity of the answers ourselves. A new course opens every midnight, Israel time.
+זה המסלול הראשון. מחר הוא יופיע כאן. => This is the first course. Tomorrow it will appear here.
+
+# src/golf/land.ts
+חוף השרון => The Sharon Coast
+הגליל והכינרת => The Galilee
+הרי ירושלים => The Jerusalem Hills
+מכתש רמון => Ramon Crater
+ים המלח => The Dead Sea
+
+# src/golf/rules.ts
+'נפוצה' => 'Common'
+'לא נפוצה' => 'Uncommon'
+'נדירה' => 'Rare'
+'אגדית' => 'Legendary'
+'מיתית' => 'Mythic'
+צ׳יפ => Chip
+וודג׳ => Wedge
+איירון => Iron
+'ווד' => 'Wood'
+דרייבר => Driver
+את זה כולם אומרים. => Everybody says that one.
+מוכרת, אבל לא הראשונה שעולה לראש. => Well known, but not the first to come to mind.
+על זה צריך לחשוב רגע. => That one takes a moment.
+רוב האנשים לא מגיעים לזה. => Most people never get to that.
+כמעט אף אחד לא אומר את זה. => Hardly anyone says that.
+קונדור => Condor
+אלבטרוס => Albatross
+איגל => Eagle
+בירדי => Birdie
+'פאר' => 'Par'
+בוגי => Bogey
+דאבל בוגי => Double bogey
+טריפל בוגי => Triple bogey
+הול אין וואן => Hole in one
+
+# src/map/LoadFailed.tsx
+המפה לא נטענה => The map did not load
+בדקו את החיבור לאינטרנט, או נסו דפדפן שתומך בתלת־ממד. => Check your internet connection, or try a browser that supports 3D.
+
+# src/map/MapGame.tsx
+['קל', 'קל', 'בינוני', 'קשה', 'קשה'] => ['Easy', 'Easy', 'Medium', 'Hard', 'Hard']
+תל אביב => Tel Aviv
+מישור החוף => Coastal Plain
+זה הכול. עכשיו מתחילים באמת. => That is all there is to it. Now for the real thing.
+ניקוד סופי: => Final score:
+המפה היומית => Today’s map
+הגדרות => Settings
+מפת לוויין של ישראל. חצים מזיזים, פלוס ומינוס משנים מרחק, אנטר מסמן את מרכז המפה. => Satellite map of Israel. Arrows move it, plus and minus zoom, Enter marks the middle of the map.
+מפה מס׳ {day} => Map no. {day}
+מצאו את {place.name} => Find {place.name}
+, פי ${MULTIPLIERS[round]} => , ×${MULTIPLIERS[round]}
+עכשיו הקישו על תל אביב => Now tap on Tel Aviv
+ברוכים הבאים! גררו את המפה כדי לזוז => Welcome! Drag the map to move around
+ניקוד ${total} => Score ${total}
+כל הכבוד => Well done
+הקישו איפה שזה לדעתכם => Tap where you think it is
+זה כאן => It’s here
+{reveal.score.points} נק׳ => {reveal.score.points} pts
+בדיוק במקום => Right on the spot
+במרחק ${kmText(reveal.score.km)} => ${kmText(reveal.score.km)} away
+</bdi> על { => </bdi> for {
+המחוז הנכון => the right district
+האזור הנכון => the right area
+'למפה של היום' => 'To today’s map'
+לסיפור ולתוצאה => See the story and your score
+שתפו את הניקוד => Share your score
+מתוך 1,000 נקודות => out of 1,000 points
+המפה הבאה בעוד => Next map in
+למפה של היום => Today’s map
+טוענים את המפה… => Loading the map…
+תצלום: => Image:
+נתוני מפה: => Map data:
+
+# src/map/dialogs.tsx
+בכל יום יש חמישה מקומות בישראל. בכל סיבוב מופיע שם, וצריך להקיש על המפה איפה שהוא נמצא. יש הקשה אחת לכל מקום. => Every day has five places in Israel. Each round shows a name, and you tap the map where you think it is. You get one tap for each place.
+ככל שההקשה קרובה יותר, הניקוד גבוה יותר, עד 100. מי שנמצא במחוז הנכון מקבל תוספת. => The closer your tap, the higher the score, up to 100. Landing in the right district earns a bonus.
+מרחק => Distance
+ניקוד => Score
+ק״מ => km
+הסיבוב השלישי נספר פי 2, והרביעי והחמישי פי 3. הניקוד המרבי הוא 1,000. => The third round counts double, the fourth and fifth count triple. The top score is 1,000.
+מפה חדשה עולה בכל חצות, לפי שעון ישראל. => A new map opens every midnight, Israel time.
+תמונת כדור הארץ: => Globe image:
+גבהים: => Heights:
+מחוזות: => Districts:
+וגם <bdi> => and <bdi>
+זו המפה הראשונה. מחר היא תופיע כאן. => This is the first map. Tomorrow it will appear here.
+הגדרות => Settings
+לאשר כל ניחוש => Confirm every guess
+ההקשה מניחה סיכה, ורק כפתור נועל אותה. שימושי בטלפון. => A tap drops a pin, and only the button locks it. Useful on a phone.
+
+# src/map/scoring.ts
+בול! מדריך טיולים מוסמך. => Bullseye! A licensed tour guide.
+בול! אתם גרים שם? => Bullseye! Do you live there?
+כמעט על השער. => Almost at the gate.
+קרוב מאוד. אפשר ללכת ברגל. => Very close. You could walk it.
+יפה, זה כבר אותו אזור חיוג. => Nice, that is the same dialling code.
+קרוב. עוד פנייה אחת. => Close. One more turn.
+הכיוון נכון, היציאה לא. => Right direction, wrong exit.
+לא רע. הוויז מחשב מסלול מחדש. => Not bad. Waze is recalculating.
+רחוק, אבל עדיין באותה מדינה. => Far, but still the same country.
+זה כבר דורש עצירת קפה בדרך. => That needs a coffee stop on the way.
+אפילו הגמל הלך לאיבוד. => Even the camel got lost.
+נשמח לעזור עם מפה. => We would be happy to lend you a map.
+
+# src/photo/GuessBoard.tsx
+הגדלת הצילום => Enlarge the photo
+הגדלה => Larger
+הקטנה => Smaller
+להשאיר פתוחה => Keep open
+מפת ישראל. הקישו כדי לסמן איפה צולמה התמונה. במקלדת: חצים מזיזים, פלוס ומינוס משנים מרחק, אנטר מסמן את האמצע. => Map of Israel. Tap to mark where the photo was taken. On a keyboard: arrows move, plus and minus zoom, Enter marks the middle.
+פתיחת המפה => Open the map
+סמנו את המקום על המפה => Mark the place on the map
+בחרו שנה => Pick a year
+זה הניחוש שלי => That’s my guess
+
+# src/photo/PhotoGame.tsx
+מקום ${squares => Place ${squares
+שנה ${squares => Year ${squares
+מתוך 50,000 => out of 50,000
+הצילומים של היום => Today’s photos
+צילום <bdi => Photo <bdi
+ניקוד <b> => Score <b>
+שיתוף עם מספרים => Share with numbers
+, במרחק {kmText(scores[i].km)} => , {kmText(scores[i].km)} away
+צילומים חדשים בעוד => New photos in
+לצילומים של היום => Today’s photos
+מפה עם כל הניחושים והמקומות הנכונים => Map with all the guesses and the right places
+
+# src/photo/PhotoResult.tsx
+בדיוק השנה => Exactly the year
+שנה אחת הפרש => 1 year off
+שנתיים הפרש => 2 years off
+${years} שנים הפרש => ${years} years off
+צילום: => Photo:
+המקור => source
+מפה עם הניחוש והמקום הנכון => Map with the guess and the right place
+<dt>שנה</dt> => <dt>Year</dt>
+. ניחשתם <bdi> => . You guessed <bdi>
+<dt>מקום</dt> => <dt>Place</dt>
+במרחק {kmText(score.km)} => {kmText(score.km)} away
+ביחד => Total
+מתוך 10,000 => out of 10,000
+
+# src/photo/PhotoView.tsx
+הצילום. פלוס ומינוס משנים את הגודל, וחצים מזיזים. => The photo. Plus and minus zoom, arrows move it.
+הצילום שצריך לזהות => The photo to identify
+טוענים את הצילום… => Loading the photo…
+הצילום לא נטען. => The photo did not load.
+לנסות שוב => Try again
+הגדלת הצילום => Zoom in on the photo
+הקטנת הצילום => Zoom out of the photo
+
+# src/photo/StreetMap.tsx
+הדפדפן הזה לא מצליח להציג את המפה. נסו לעדכן אותו או לפתוח באחר. => This browser cannot show the map. Try updating it, or open the game in another one.
+הגדלת המפה => Zoom in on the map
+הקטנת המפה => Zoom out of the map
+
+# src/photo/YearSlider.tsx
+שנה אחת אחורה => One year back
+שנת הצילום => Year of the photo
+שנה אחת קדימה => One year forward
+
+# src/photo/dialogs.tsx
+בכל יום יש חמישה צילומים מישראל, מ־1900 ועד היום. בכל צילום מסמנים על המפה איפה הוא צולם, ובוחרים באיזו שנה. => Every day has five photos from Israel, from 1900 to today. For each one, mark on the map where it was taken and pick the year.
+כל צילום שווה עד 10,000 נקודות: 5,000 על השנה ו־5,000 על המקום. אין הגבלת זמן. => Each photo is worth up to 10,000 points: 5,000 for the year and 5,000 for the place. There is no time limit.
+הפרש בשנים => Years off
+ניקוד => Score
+מרחק => Distance
+ק״מ => km
+אפשר להגדיל את הצילום ולחפש רמזים: שלטים, מכוניות, בגדים וקו הרקיע. => You can zoom in on the photo and look for clues: signs, cars, clothes and the skyline.
+צילומים חדשים עולים בכל חצות, לפי שעון ישראל. => New photos appear every midnight, Israel time.
+המפה: => Map:
+הצלם והרישיון של כל צילום מופיעים אחרי => The photographer and licence of each photo appear after
+הניחוש. => your guess.
+אלה הצילומים הראשונים. מחר הם יופיעו כאן. => These are the first photos. Tomorrow they will appear here.
+
+# src/room/Chat.tsx
+['יאללה', 'כל הכבוד', 'איך ידעתם?', 'זה היה קרוב', 'עוד משחק?'] => ['Let’s go', 'Well done', 'How did you know?', 'That was close', 'Another game?']
+צ׳אט החדר => Room chat
+רק מי שבחדר רואה את ההודעות. => Only people in the room can see the messages.
+"הודעה" => "Message"
+הודעה לחדר… => Message the room…
+שליחה => Send
+
+# src/room/GolfRound.tsx
+הגומה לא הושלמה => Hole not finished
+חבטה ${strokesOf(shots) + 1}, נשארו ${Math.abs(length - ballAt(shots))} => Stroke ${strokesOf(shots) + 1}, ${Math.abs(length - ballAt(shots))} to go
+כולם סיימו => Everyone has finished
+עם חברים => With friends
+החברים => Friends
+
+# src/room/MapRound.tsx
+מפת לוויין של ישראל. חצים מזיזים, פלוס ומינוס משנים מרחק, אנטר מניח סיכה במרכז. => Satellite map of Israel. Arrows move it, plus and minus zoom, Enter drops a pin in the middle.
+טוענים את המפה… => Loading the map…
+מצאו את {current.name} => Find {current.name}
+ניקוד פי {MULTIPLIERS[round - 1]} => Score ×{MULTIPLIERS[round - 1]}
+זה כאן => It’s here
+הקישו איפה שזה לדעתכם => Tap where you think it is
+בלי סיכה => No pin
+תצלום: => Image:
+נתוני מפה: => Map data:
+
+# src/room/PhotoRound.tsx
+צילום <bdi => Photo <bdi
+בלי שנה => No year
+בלי סיכה => no pin
+
+# src/room/RoomGame.tsx
+חמישה מקומות בישראל, כולם מחפשים ביחד, ומי שצובר הכי הרבה נקודות מנצח. => Five places in Israel, everyone searches at once, and the most points wins.
+חמישה מקומות, 25 שניות לכל אחד. שלושת המקומות האחרונים שווים יותר. => Five places, 25 seconds each. The last three are worth more.
+חמישה צילומים מישראל, כולם מנחשים ביחד איפה ומתי, ומי שצובר הכי הרבה נקודות מנצח. => Five photos from Israel, everyone guesses where and when at once, and the most points wins.
+חמישה צילומים, 60 שניות לכל אחד. עד 5,000 נקודות על המקום ועד 5,000 על השנה. => Five photos, 60 seconds each. Up to 5,000 points for the place and up to 5,000 for the year.
+חמש גומות עם אותן שאלות לכולם. ככל שהתשובה נדירה יותר, הכדור עף רחוק יותר. מי שמסיים בהכי מעט חבטות מנצח. => Five holes with the same questions for everyone. The rarer your answer, the farther the ball flies. The fewest strokes wins.
+חמש גומות, 25 שניות לכל חבטה. כל אחד משחק בקצב שלו ורואה את החבטות של האחרים. => Five holes, 25 seconds for every stroke. Everyone plays at their own pace and sees the others’ shots.
+החדר לא נמצא. אולי הקוד שגוי, או שהחדר נסגר. => Room not found. The code may be wrong, or the room has closed.
+המקום שלכם בחדר התפנה. אפשר להצטרף שוב. => Your seat in the room was given up. You can join again.
+צריך לכתוב שם. => Please enter a name.
+כבר משחקים בחדר הזה. נסו שוב כשהמשחק ייגמר. => A game is already on in this room. Try again when it ends.
+החדר מלא. => The room is full.
+רגע, לאט יותר. => One moment, slow down.
+אין חיבור לשרת. בדקו את האינטרנט ונסו שוב. => No connection to the server. Check your internet and try again.
+הוזמנתם לחדר ${props.code} => You are invited to room ${props.code}
+כתבו שם ומצטרפים, בלי הרשמה. => Enter a name and join, no sign-up.
+ עד ${props.kind === 'golf' ? 'ארבעה' : 'שמונה'} שחקנים, בלי הרשמה. =>  Up to ${props.kind === 'golf' ? 'four' : 'eight'} players, no sign-up.
+השם שלכם => Your name
+קוד חדר, אם קיבלתם => Room code, if you have one
+'רגע…' => 'One moment…'
+הצטרפות לחדר => Join the room
+פתיחת חדר חדש => Open a new room
+חדר <bdi => Room <bdi
+יציאה => Leave
+החיבור נותק. מנסים שוב… => Connection lost. Trying again…
+נכנסים לחדר… => Entering the room…
+יוצאים לדרך ביחד => Starting together
+בואו לשחק איתי ״${GAMES[state.kind].name}״ ${link} => Come and play “${GAMES[state.kind].name}” with me ${link}
+הקישור הועתק => Link copied
+לא הצלחנו להעתיק. אפשר לשלוח את הקוד. => Could not copy. You can send the code instead.
+הזמנה בוואטסאפ => Invite on WhatsApp
+העתקת קישור => Copy link
+שיתוף => Share
+שחקנים <small => Players <small
+ (אני) =>  (me)
+'אפשר להתחיל' : 'עוד רגע' => 'Ready' : 'Not ready yet'
+מחכים לחבר ראשון => Waiting for the first friend
+אפשר להתחיל כשיש לפחות שני שחקנים. => You can start with at least two players.
+label="אפשר להתחיל" => label="I’m ready"
+סגירת הצ׳אט => Close chat
+'צ׳אט' => 'Chat'
+>חדש< => >New<
+תיקו בין $ => A tie between $
+ניצחון ל${first?.name} => ${first?.name} wins
+בהפרש של ${golf => By ${golf
+חבטה אחת => 1 stroke
+שוב פעם => Play again
+האחרים יצאו. אפשר להזמין חברים לאותו חדר, או לחזור. => The others have left. You can invite friends to the same room, or go back.
+גומה אחר גומה => Hole by hole
+סיבוב אחר סיבוב => Round by round
+ניקוד לפי סיבוב => Score by round
+? 'גומה' : state.kind === 'photo' ? 'צילום' : 'מקום' => ? 'Hole' : state.kind === 'photo' ? 'Photo' : 'Place'
+, פאר {par} => , par {par}
+
+# src/room/parts.tsx
+ListFormat('he' => ListFormat('en'
+מחכים ל${names.length > 2 ? `עוד ${names.length} שחקנים` => Waiting for ${names.length > 2 ? `${names.length} more players`
+רגע… => One moment…
+קדימה. => Ready.
+שחקנים => Players
+נעל => locked
+נשארו {seconds} שנ׳ => {seconds} s left

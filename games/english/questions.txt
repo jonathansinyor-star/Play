@@ -1,0 +1,702 @@
+// Questions for the English golf game. The dailies, free play and rooms all draw from this list.
+// A question starts with "
+
+? Name a city in Israel on the Mediterranean coast.
+1 Tel Aviv=Tel Aviv-Yafo=Jaffa=Yafo, Haifa, Ashdod, Netanya
+2 Herzliya, Ashkelon, Bat Yam, Hadera, Nahariya
+3 Acre=Akko=Acco, Rishon LeZion=Rishon, Kiryat Yam
+4 Ramat HaSharon
+5 Tirat Carmel=Tirat HaCarmel
+
+? Name a kibbutz in Israel.
+1 Degania=Degania Alef=Degania Bet, Ein Gedi, Yagur, Be'eri, Shefayim
+2 Ein Gev, Yotvata, Sde Boker, Ma'agan Michael, Ginosar, Ein Harod, Givat Brenner, Yad Mordechai, Ramat Rachel, Kfar Aza, Nir Oz, Ga'ash
+3 Mishmar HaEmek, Lavi, Gan Shmuel, Dalia, Hatzerim, Ketura, Kfar Giladi, Afikim, Eilot, Mizra, Merhavia, Na'an, Samar, Lotan, Lahav, Sha'ar HaGolan, Nahal Oz, Re'im, Givat Haim
+4 Revivim, Mashabei Sadeh, Manara, Massada, Dvir, Tzora, Hasolelim, Alonim, Kabri, Hanita, Magen, Nirim, Zikim, Karmia, Amir, Dafna, Dan, HaGoshrim, Sasa, Baram, Yiron, Matzuva, Eilon, Gesher HaZiv, Lohamei HaGeta'ot, Shamir, Gonen, Gadot, Nir Am, Kissufim, Hulda
+5 Neve Eitan, Reshafim, Shluhot, Heftziba, Barkai, Magal, Metzer, Lehavot Haviva, Ruhama, Dorot, Gvim, Erez, Nitzanim, Tzuba, Nahshon, Neve Harif, Elifaz, Grofit, Tel Katzir, HaOn, Ashdot Yaakov, Alumot, Ravid, Moran, Lotem, Pelech, Nahsholim
+
+? Name a mountain in Israel.
+1 Hermon, Carmel, Tabor=Tavor, Meron, Temple Mount=Mount Moriah=Moriah
+2 Arbel, Gilboa, Mount of Olives=Olives, Herzl, Scopus, Masada, Sodom
+3 Negev, Zion, Bental, Ramon, Har HaMenuchot
+4 Avital, Ardon, Shlomo, Hazon, Kamon, Precipice=Mount of the Leap, Atzmon, Tzfahot
+5 Hod Akev, Karbolet, Horshan, Lotz, Nafha, Harif, Sagi, Yehoram
+
+? Name a prime minister of Israel, past or present.
+1 Benjamin Netanyahu=Netanyahu=Bibi=Bibi Netanyahu, David Ben-Gurion=Ben-Gurion, Yitzhak Rabin=Rabin, Golda Meir=Golda=Meir, Ariel Sharon=Sharon=Arik Sharon
+2 Menachem Begin=Begin, Shimon Peres=Peres, Ehud Barak=Barak, Ehud Olmert=Olmert, Naftali Bennett=Bennett, Yair Lapid=Lapid
+3 Yitzhak Shamir=Shamir
+4 Levi Eshkol=Eshkol
+5 Moshe Sharett=Sharett
+
+? Name someone who has been president of Israel.
+1 Isaac Herzog=Yitzhak Herzog=Herzog=Bougie Herzog, Reuven Rivlin=Rivlin=Ruvi Rivlin, Shimon Peres=Peres
+2 Moshe Katsav=Katsav, Chaim Weizmann, Ezer Weizman
+3 Chaim Herzog, Yitzhak Navon=Navon
+4 Yitzhak Ben-Zvi=Ben-Zvi
+5 Zalman Shazar=Shazar, Ephraim Katzir=Katzir
+
+? Name one of the tribes of Israel.
+1 Judah, Reuben, Levi, Benjamin
+2 Simeon=Shimon, Dan, Joseph
+3 Asher, Gad, Naphtali
+4 Zebulun, Ephraim, Manasseh
+5 Issachar
+
+? Name a book of the Hebrew Bible.
+1 Genesis, Exodus, Psalms
+2 Leviticus, Numbers, Deuteronomy, Esther, Song of Songs=Song of Solomon
+3 Joshua, Judges, Samuel=1 Samuel=2 Samuel=First Samuel=Second Samuel, Kings=1 Kings=2 Kings=First Kings=Second Kings, Isaiah, Jeremiah, Jonah, Proverbs, Job, Ecclesiastes, Ruth
+4 Ezekiel, Lamentations, Daniel, Ezra, Nehemiah, Amos, Hosea, Chronicles=1 Chronicles=2 Chronicles=First Chronicles=Second Chronicles
+5 Joel, Micah, Zechariah, Malachi, Obadiah, Nahum, Habakkuk, Zephaniah, Haggai
+
+? Name something you put in a pita with falafel.
+1 Hummus, Tahini=Tahina=Techina, Salad=Israeli salad=Chopped salad, Pickles=Pickle=Pickled cucumber=Gherkins, Hot sauce=Schug=Zhug=Skhug=Harif, Chips=Fries=French fries
+2 Cabbage=White cabbage, Red cabbage=Purple cabbage, Tomato, Cucumber, Onion, Aubergine=Eggplant=Fried aubergine=Fried eggplant, Amba=Mango sauce
+3 Parsley, Ketchup, Chilli=Hot pepper=Chili=Chili pepper, Egg=Boiled egg=Hard-boiled egg, Lettuce, Olives, Carrot, Lemon=Lemon juice
+4 Cauliflower, Turnip=Pickled turnip, Radish, Beetroot=Beet, Harissa, Sumac, Garlic=Garlic sauce, Matbucha, Spring onion=Green onion=Scallion, Yoghurt=Yogurt, Mayonnaise=Mayo
+5 Coriander=Cilantro, Hilbeh=Fenugreek, Preserved lemon, Mint, Kohlrabi, Za'atar, Fennel, Feta
+
+? Name something on the table at an Israeli breakfast.
+1 Eggs=Egg=Omelette=Fried egg=Omelet, Salad=Israeli salad=Chopped salad, Bread, Cottage cheese=Cottage, White cheese, Coffee
+2 Shakshuka, Yellow cheese=Cheese, Olives, Orange juice=Juice, Rolls=Roll=Bun, Butter, Jam, Tuna=Tuna salad, Cornflakes=Cereal, Bulgarian cheese, Yoghurt=Yogurt
+3 Tahini, Hummus, Avocado, Labneh, Feta, Croissant, Salmon=Smoked salmon=Lox, Tzfatit=Safed cheese, Honey, Granola, Bourekas=Burekas, Cucumber, Tomato, Jachnun, Tea, Toast
+4 Herring, Aubergine salad=Eggplant salad=Aubergine=Eggplant, Pancakes, Radish, Porridge=Oatmeal, Bagel, Muesli, Chocolate milk=Shoko, Za'atar, Cream cheese, Malawach, Quiche, Halva, Milk, Fruit
+5 Ikra=Taramasalata, Date syrup=Silan, Lahoh, Kubaneh, Matbucha, Goat cheese, Halloumi, Ricotta, Poached egg, Sabich
+
+? Name something on the table on Seder night.
+1 Matzah=Matza=Matzo, Wine, Haroset=Charoset, Maror=Bitter herbs, Haggadah=Haggadot, Egg=Boiled egg=Hard-boiled egg
+2 Shank bone=Zeroa=Bone, Karpas, Seder plate, Matzah balls=Kneidlach=Matzah ball soup, Gefilte fish, Elijah's cup=Cup of Elijah, Afikoman, Salt water, Horseradish=Hazeret, Lettuce
+3 Glasses=Cups=Glass=Cup, Potato=Potatoes, Grape juice, Flowers, Tablecloth, Candles, Meat=Roast=Brisket, Soup=Chicken soup, Chraime, Parsley, Celery, Plates, Rice, Chicken
+4 Shmura matzah, Napkins, Chopped liver, Matzah cover, Tzimmes, Kugel, Salt, Candlesticks, Pepper, Artichoke, Chrain, Fish
+5 Miriam's cup, Compote, Radish, Endive, Mafrum, Corkscrew, Pillow=Cushion, Orange
+
+? Name a bird you can see in Israel.
+1 Sparrow=House sparrow, Pigeon=Dove, Crow, Hoopoe, Bulbul, Parrot=Parakeet=Ring-necked parakeet
+2 Stork, Kingfisher, Wagtail=White wagtail, Myna=Common myna, Sunbird=Palestine sunbird, Vulture=Griffon vulture, Eagle, Falcon=Kestrel, Pelican, Crane, Heron, Seagull=Gull, Owl, Lapwing, Jay, Blackbird
+3 Turtle dove, Swallow, Great tit=Tit, Duck, Warbler=Prinia, Swift, Partridge=Chukar, Goldfinch, Robin, Barn owl, Little owl, Kite=Black kite, Snake eagle, Bee-eater, Laughing dove, Egret, Flamingo, Cormorant, Quail, Tristram's starling=Tristram's grackle, Goose
+4 Bearded vulture=Lammergeier, Egyptian vulture, Roller, Bluethroat, Starling, Lark, Avocet, Sandpiper, Bittern, Eagle owl, Hawk=Sparrowhawk, Buzzard, Cuckoo, Shrike, Coot, Grebe, Stone curlew, Jackdaw, Sandgrouse, Pheasant, Snipe, Wheatear, Raven, Woodpecker
+5 Nightingale, Shoveler, Teal, Spoonbill, Pochard, Dotterel, Thrush, Fieldfare, Bunting, Pratincole, Harrier, Stilt, Plover, Osprey, Babbler, Ostrich
+
+? Name a wild animal that lives in Israel.
+1 Ibex, Gazelle=Deer, Jackal, Fox, Wild boar=Boar, Snake
+2 Wolf, Hedgehog, Hare=Rabbit, Hyrax=Rock hyrax, Porcupine, Hyena, Tortoise=Turtle, Lizard, Bat, Mouse, Leopard
+3 Wildcat, Nutria=Coypu, Badger, Oryx, Frog, Agama, Scorpion, Jungle cat=Swamp cat, Otter, Viper, Mole rat, Sea turtle, Onager=Wild ass, Chameleon, Caracal, Mongoose, Rat, Gecko
+4 Marten, Salamander, Monitor lizard=Desert monitor, Roe deer, Fallow deer, Toad, Tree frog, Dolphin, Shrew, Vulture, Seal=Monk seal, Honey badger, Dormouse, Crocodile, Camel, Eagle
+5 Gerbil, Jerboa, Spiny mouse, Jird, Vole, Newt, Skink, Cobra=Black cobra, Horned viper, Sand cat, Squirrel, Dugong, Polecat, Whip snake
+
+? Name a word people say instead of “excellent”.
+1 Great, Awesome, Amazing, Cool, Fantastic, Brilliant
+2 Perfect, Wonderful, Superb, Terrific, Fabulous, Good, Super, Wow, Incredible, Outstanding, Marvellous=Marvelous, Sababa
+3 Magnificent, Splendid, Lovely, Spectacular, Phenomenal, Nice, Wicked, Sick, Epic, Lit, Fire, Exceptional, First-class, Ace, Sweet, Stunning, Impressive, Achla
+4 Smashing, Top-notch, Stellar, Neat, Dope, Groovy, Rad=Radical, Legendary, Killer, Class, Magic, Remarkable, Sublime, Exquisite, Divine, Sensational, Grand, Ideal, Mint
+5 Tubular, Bodacious, Tip-top, Spiffy, Swell, The bee's knees=Bee's knees, The cat's pyjamas=Cat's pajamas, Peachy, Corking, Ripping, Spot on, Bangin=Banging, Superlative, Gnarly, Stupendous, Dandy, Capital
+
+? Name an Israeli football club.
+1 Maccabi Tel Aviv, Maccabi Haifa, Hapoel Tel Aviv, Beitar Jerusalem=Beitar, Hapoel Be'er Sheva=Hapoel Beersheba
+2 Bnei Sakhnin=Sakhnin, Hapoel Haifa, Maccabi Netanya, FC Ashdod=Ashdod, Bnei Yehuda, Hapoel Jerusalem, Hapoel Petah Tikva, Maccabi Petah Tikva
+3 Ironi Kiryat Shmona=Kiryat Shmona, Hapoel Kfar Saba, Hapoel Hadera, Hapoel Ra'anana, Maccabi Bnei Reineh=Bnei Reineh, Hapoel Ramat Gan, Ironi Tiberias=Tiberias, Hapoel Acre, Hapoel Ramat HaSharon, Hapoel Afula
+4 Hakoah Ramat Gan=Hakoah, Hapoel Umm al-Fahm, Hapoel Rishon LeZion, Hapoel Ashkelon, Hapoel Nof HaGalil, Maccabi Ahi Nazareth, Maccabi Herzliya, Maccabi Jaffa, Hapoel Lod, Hapoel Tzafririm Holon, Shimshon Tel Aviv
+5 Beitar Tel Aviv, Maccabi Sha'arayim, Hapoel Mahane Yehuda, Hapoel Beit She'an, Maccabi Kiryat Gat, Maccabi Ironi Ashdod, Hapoel Dimona, Hapoel Kiryat Haim
+
+? Name a well-known Israeli company, in any field.
+1 Strauss=Elite=Strauss Elite, Osem, El Al, Tnuva, Bezeq, Egged, Wix, Teva
+2 Cellcom, Partner, Pelephone, Hot, Yes, Shufersal, Bank Hapoalim, Bank Leumi, Electric Company=Israel Electric, Super-Pharm, Castro, Fox, Elbit, Rafael, Waze, Dan, Tempo, Israel Railways, Mekorot, Mobileye, Check Point, SodaStream
+3 Aroma, Rami Levy, Aminach, Tadiran, Amcor, Naot, Keter, Delek, Paz, Sonol, Israel Aerospace Industries=IAI, Harel, Migdal, Phoenix, Israel Post, Home Center, Rav Bariach, Cofix, Wissotzky, Sano, Discount Bank, Mizrahi Tefahot, Ahava, Fiverr, monday.com=Monday, Playtika, CyberArk, Moovit, NSO=NSO Group, Wiz, ironSource, Lemonade, Payoneer
+4 Netafim, ICL=Israel Chemicals, Amdocs, Bazan, Arkia, Israir, Tara, Yotvata, Gad, Zoglowek, Tapugan, Prigat, Yachin, Mei Eden, Neviot, Negev Ceramics, Harsa, Tivall, Delta, Gottex, Shikun & Binui, Honigman, Steimatzky, Keshet, NICE, Taboola, Outbrain, Tower=Tower Semiconductor, Mellanox, Nespresso, StoreDot, Sapiens, Max Brenner, SolarEdge, Laline, Sabon
+5 Ata, Assis, Solel Boneh, Dubek, Elscint, Koor, Zim, Ampa, Neopharm, Plasson, Orbotech, Comverse, Scitex, Dead Sea Works, Kornit, Gilat, Given Imaging, Carmel Winery, Iscar
+
+? Name a holiday, fast or special day in the Israeli calendar.
+1 Passover=Pesach, Rosh Hashanah=Jewish New Year, Yom Kippur=Day of Atonement, Sukkot, Hanukkah=Chanukah, Purim, Shavuot
+2 Independence Day=Yom Ha'atzmaut, Lag BaOmer, Tu BiShvat, Simchat Torah, Tisha B'Av=Ninth of Av, Memorial Day=Yom HaZikaron, Holocaust Remembrance Day=Yom HaShoah=Holocaust Day, Shabbat=Sabbath, Mimouna
+3 Jerusalem Day=Yom Yerushalayim, Fast of Gedaliah, Tu B'Av, Sigd, Rosh Chodesh, Family Day=Mother's Day, Ramadan, Christmas, Seventh day of Passover, Hoshana Rabbah, Fast of Esther, Shushan Purim
+4 17 Tammuz=Seventeenth of Tammuz, 10 Tevet=Tenth of Tevet, Shemini Atzeret, Novy God, Easter, Eid al-Adha, Eid al-Fitr, Isru Chag, Victory Day, Rabin Day, Second Passover=Pesach Sheni, Good Deeds Day
+5 Hebrew Language Day, Aliyah Day, Herzl Day, Jabotinsky Day, Nabi Shu'ayb, Purim Katan, Chol HaMoed, Women's Day, New Year's Eve=Sylvester, April Fools' Day
+
+? Name a king in the Hebrew Bible.
+1 David, Solomon, Saul, Pharaoh, Ahasuerus=Achashverosh=Xerxes
+2 Ahab, Hezekiah, Josiah, Nebuchadnezzar, Zedekiah, Jeroboam, Rehoboam, Herod
+3 Cyrus, Og=Og of Bashan, Sennacherib, Sihon, Melchizedek, Uzziah, Jehoshaphat, Jehu, Jehoiachin, Manasseh, Nimrod, Balak, Darius
+4 Asa, Omri, Jotham, Ahaz, Joash=Jehoash, Amaziah, Jehoiakim, Eglon, Abimelech, Zimri, Hoshea, Agag, Hiram, Adoni-Bezek
+5 Baasha, Elah, Nadab, Ahaziah, Joram=Jehoram, Zechariah, Shallum, Menahem, Pekahiah, Pekah, Amon, Jehoahaz, Abijah, Tiglath-Pileser, Shalmaneser, Ben-Hadad, Hazael, Nahash, Achish, Jabin, Chedorlaomer, Belshazzar, Artaxerxes
+
+? Name a slang word Israelis took from Arabic.
+1 Yalla, Ahla=Achla, Sababa, Walla=Wallah, Ahlan, Khalas=Chalas=Halas, Habibi
+2 Mabsut, Fadicha=Fadiha, Sahten=Sachtein, Hafla=Chafla, Basa, Majnun=Majnoon, Jora=Jura, Kef=Keif, Dugri, Inshallah, Sulha=Sulcha, Fashla, Tfadal=Tfaddal, Al hakefak=Ala kefak=Kefak, Ashkara
+3 Nahs=Nachs, Jama'a, Shabab, Dir balak, Rabak, Zift, Dawin=Dawwin, Dahka=Dachka, Mabruk=Mabrouk, Hamsa=Khamsa, Abu, Ahbal, Stala, Jifa, Mastul, Hamula=Chamula, Chizbat=Chisbat, Ya'ani=Yaani, Habub
+4 Aleihum, Mukhtar, Fellah=Falah, Hamsin=Khamsin, Mafish, Nargila=Nargileh, Keffiyeh=Kafiya, Tabu, Finjan, Hafer, Intifada, Manhus, Sahbak=Sachbak, Wadi, Allah yerhamo, Kafa=Kaffa, Haram, Shukran, Hummus, Salamat=Salam
+5 Hawaja=Khawaja, Diwan, Khan, Makhsan, Baksheesh, Souk
+
+? Name something people take to the beach.
+1 Towel, Sunscreen=Sun cream=Suntan lotion, Swimsuit=Bathing suit=Bikini=Swimming trunks=Trunks, Water, Hat, Umbrella=Parasol=Beach umbrella, Matkot=Paddles=Beach bats=Beach paddles
+2 Chair=Beach chair=Deckchair, Flip-flops=Sandals, Sunglasses, Watermelon, Cooler=Cool box=Ice box, Ball=Beach ball, Beer, Bucket, Book
+3 Armbands=Floaties=Water wings, Rubber ring=Inflatable ring=Float, Speaker, Snorkel, Surfboard, Mat, Sandwich=Sandwiches, Bag, Ice, Fruit, Cards, Tent, Shirt=T-shirt, Headphones=Earphones, Phone, Food, Spade=Shovel
+4 Flippers=Fins, Snacks=Crisps=Chips, Hookah=Nargila=Shisha, Frisbee, Wet wipes=Wipes, Guitar, Backgammon, Camping stove, Newspaper, Air mattress=Lilo, Change of clothes, Paddleboard=SUP, Money, Aloe vera, Keys, Camera, Swim nappy=Swim diaper, Goggles, Ice cream
+5 Kite, Fishing rod, Crossword, Pump, Comb, Bin bag=Rubbish bag=Trash bag, Talcum powder, Water shoes, Dog, Rake, Vinegar, Earplugs
+
+? Name a Purim costume.
+1 Princess, Queen Esther=Esther, Clown, Superman, Spider-Man, Police officer=Policeman=Policewoman=Cop
+2 Bride, King, Queen, Batman, Pirate, Witch, Cat, Fairy, Doctor, Cowboy, Firefighter=Fireman, Bear, Soldier, Ninja
+3 Ballerina, Butterfly, Rabbit=Bunny, Zorro, Ladybird=Ladybug, Bee, Flamenco dancer=Spanish dancer, Haman, Mordechai=Mordecai, Knight, Vampire=Dracula, Skeleton, Hippie, Tiger, Lion, Ahasuerus=Achashverosh, Minnie Mouse, Mickey Mouse, Wonder Woman, Barbie, Elsa, Harry Potter, Astronaut, Robot, Pilot
+4 Charlie Chaplin, Strawberry, Watermelon, Ghost, Dwarf, Mummy, Zombie, Pharaoh, Cleopatra, Chef=Cook, Dinosaur, Dragon, Baby, Gangster, Prisoner, Nun, Samurai, Dalmatian, Unicorn, High priest, Vashti, Hamantash=Hamantaschen, Angel, Devil, Nurse
+5 Traffic light, Cactus, Hedgehog, Octopus, Popcorn, Ketchup bottle, Washing machine, Scarecrow, Jellyfish, Dreidel, Rubik's cube, Penguin, Falafel
+
+? Name a game children play in the yard or the street.
+1 Hide and seek, Tag=Catch=It, Football=Soccer, Hopscotch, Skipping rope=Jump rope=Skipping=Jumping rope, Dodgeball
+2 Red light green light=Statues=Grandmother's footsteps=Red light, Marbles, Jacks=Five stones, Elastics=Chinese jump rope, Basketball, Cops and robbers, Simon says, Rock paper scissors
+3 Sharks and minnows, Seven stones, Treasure hunt=Scavenger hunt, Musical chairs, Cat and mouse, Chinese whispers=Telephone=Broken telephone, Truth or dare, Capture the flag, Kite=Kite flying, Tug of war, Relay race=Relay, Off-ground tag=Floor is lava, Cards, Cycling=Bikes=Bike riding, Slingshot=Catapult, Spinning top=Dreidel=Top, Races=Race=Running
+4 Four corners, Four square, Skateboarding=Skateboard, Rollerblading=Rollerblades, Water fight, Doctors and nurses=Doctor, House=Mums and dads, Long jump, Frisbee, Leapfrog, Roller skating=Roller skates, Scooter, Red rover, Duck duck goose, Tennis, Baseball
+5 Stoopball, Hula hoop, Stilts, Go-kart, Yo-yo, Pogs, Boomerang, Kerby, Conkers, British bulldog, Kick the can, Wheelbarrow race, Tetherball
+
+? Name a subject you can study at school.
+1 Maths=Mathematics=Math, English, History, Science, Art, Geography
+2 Physics, Chemistry, Biology, Computer science=Computers=Computing, PE=Physical education=Sport=Gym, Music, Literature, Bible=Bible studies, Hebrew, Spanish, French, Languages
+3 Psychology, Drama=Theatre=Theater, Film studies=Film, Civics=Citizenship, Sociology, Economics, Arabic, Media studies=Media=Communications, German, Religious studies=Religion=RE, Philosophy, Latin, Business studies=Business
+4 Biotechnology, Dance, Environmental science, Russian, Engineering, Law, Politics=Government, Design=Design and technology, Architecture, Tourism, Electronics, Statistics, Italian, Cookery=Home economics=Cooking=Food technology, Photography, Health
+5 Archaeology=Archeology, Amharic, Yiddish, Chinese=Mandarin, Agriculture, Accounting, Greek, Robotics, Woodwork=Shop, Classics, Textiles, Astronomy, Geology, Talmud, Japanese
+
+? Name a board game, card game or table game.
+1 Monopoly, Backgammon=Shesh Besh, Rummikub=Rummy, Chess, Catan=Settlers of Catan, Scrabble, Uno
+2 Draughts=Checkers, Snakes and ladders=Chutes and ladders, Taki, Alias, Dixit, Poker, Yaniv, War, Trivial Pursuit=Trivia, Set, Jigsaw=Puzzle=Jigsaw puzzle, Cluedo=Clue, Risk
+3 Pictionary, Hangman, Connect Four=Four in a row, Codenames, Jenga, Go fish=Happy families=Quartets, Dominoes, Battleship=Battleships, Ticket to Ride, Noughts and crosses=Tic tac toe, Bingo, Whist, Bridge, Canasta, Speed=Spit, Memory=Pairs, Snap, Yahtzee
+4 Carcassonne, Saboteur, Game of Life=Life, Sudoku, Othello=Reversi, Mahjong, Exploding Kittens, Splendor, Magic=Magic the Gathering, Go, Solitaire=Patience, Blackjack=21, Mastermind, Twister, Ludo, Hearts, Charades, Cribbage, Operation, Guess Who
+5 Pick-up sticks=Mikado, Azul, Pandemic, Blokus, Scotland Yard, Abalone, Wingspan, Quarto, Gin rummy=Gin, Baccarat, Mancala, Diplomacy, Boggle, Pinochle, Stratego, Euchre
+
+? Name something found in almost every home.
+1 Bed, Television=TV=Telly, Table, Fridge=Refrigerator, Chair, Sofa=Couch, Phone=Telephone
+2 Wardrobe=Closet=Cupboard=Cabinet, Air conditioner=AC=Air conditioning, Microwave, Oven=Cooker=Stove, Hob, Mirror, Washing machine=Washer, Lamp=Light, Toilet, Shower, Window, Shutters=Blinds, Door, Kettle, Pot=Pan=Saucepan, Frying pan, Broom, Computer=Laptop, Towel
+3 Boiler=Water heater=Solar water heater, Squeegee, Mop, Mezuzah, Pillow, Blanket=Duvet, Rug=Carpet, Curtains=Curtain, Knife, Fork, Spoon, Plate, Cup=Mug, Remote control=Remote, Router, Light bulb=Bulb, Toothbrush, Book, Bookcase=Bookshelf, Sink, Fan, Bleach, Soap, Ladder, Bin=Trash can=Rubbish bin, Iron, Key=Keys, Clock, Vacuum cleaner=Hoover=Vacuum, Picture=Photo, Toilet paper=Toilet roll
+4 Dustpan, Hammer, Screwdriver, Hanukkiah=Menorah, Candlesticks, Haggadah, Bible, Ladle, Lemon squeezer, Chopping board=Cutting board, Finjan=Coffee pot, Safe room=Mamad, Dishwasher, Tablecloth, Torch=Flashlight, Clothes pegs=Clothespins=Pegs, Washing line=Clothesline, Medicine=Painkillers=Paracetamol, Houseplant=Plant, Corkscrew, Prayer book, Extension lead=Extension cord, Grater, Colander=Strainer, Matches, Lighter, Flag, Scissors, Umbrella, Charger
+5 Shabbat hotplate=Hotplate=Plata, Urn=Hot water urn, Shabbat timer=Timer, Bag of bags=Plastic bags, Kiddush cup, Garlic press, Drawing pins=Thumbtacks, Plunger, Thermometer, Glue, Padlock=Lock, Aerial=Antenna, Tray, Needle, Thread, Tzedakah box, Mosquito net=Fly screen, Tape measure
+
+? Name a topping people order on pizza.
+1 Olives, Mushrooms=Mushroom, Onion, Corn=Sweetcorn, Pepperoni, Extra cheese=Cheese=Mozzarella, Tomato
+2 Tuna, Pineapple, Peppers=Pepper=Bell pepper, Bulgarian cheese, Ham, Aubergine=Eggplant, Basil, Anchovies, Sausage, Bacon, Chicken, Jalapeño=Jalapeno
+3 Feta, Garlic, Hot peppers=Chilli=Chili, Egg, Salami, Spinach, Rocket=Arugula, Artichoke, Cherry tomatoes, Parmesan, Red onion, Beef=Ground beef=Minced beef, Broccoli, Za'atar, Pesto, Oregano, Ricotta
+4 Sun-dried tomatoes, Prosciutto, Goat cheese, Capers, Blue cheese=Gorgonzola, Sweet potato, Prawns=Shrimp, Salmon=Smoked salmon, Truffle=Truffle oil, Courgette=Zucchini, Potato, Chorizo, Burrata, Kashkaval, Meatballs, Turkey, Chips=Fries
+5 Asparagus, Avocado, Fig, Pear, Tofu, Pine nuts, Seafood, Banana, Honey, Nduja, Mussels, Pistachio, Labneh, Leek, Cauliflower
+
+? Name a spice or herb.
+1 Salt, Pepper=Black pepper, Paprika, Cumin, Basil, Cinnamon, Parsley
+2 Oregano, Turmeric, Garlic=Garlic powder, Thyme, Rosemary, Mint, Coriander=Cilantro, Ginger, Curry=Curry powder, Dill, Za'atar, Chilli=Chili, Bay leaf=Bay leaves
+3 Cardamom, Nutmeg, Cloves, Sage, Saffron, Sumac, Vanilla, Cayenne=Cayenne pepper, Baharat, Ras el hanout, White pepper, Sesame, Lemongrass, Tarragon, Allspice, Chives, Marjoram, Mustard=Mustard seeds
+4 Fennel=Fennel seeds, Star anise, Fenugreek, Hawaij, Caraway, Aniseed=Anise, Nigella, Hyssop, Lavender, Garam masala, Juniper, Onion powder, Pink pepper, Sichuan pepper, Lemon balm, Verbena, Dukkah, Savory, Horseradish, Wasabi
+5 Mace, Asafoetida, Annatto, Mahleb, Galangal, Tonka, Lovage, Chervil, Borage, Sorrel, Persian lime, Mastic, Long pepper, Barberry, Tamarind, Shiso
+
+? Name an ice cream flavour.
+1 Vanilla, Chocolate, Strawberry, Mint=Mint chocolate chip=Mint choc chip, Pistachio, Lemon, Cookies and cream=Oreo=Cookies
+2 Mango, Coffee, Banana, Coconut, Caramel=Salted caramel, Dulce de leche, Hazelnut, Raspberry, Cookie dough, Yoghurt=Yogurt=Frozen yoghurt, Bubblegum, Rum and raisin, Chocolate chip, Peanut butter, White chocolate, Melon
+3 Halva, Passion fruit, Watermelon, Cheesecake, Tiramisu, Nutella, Pecan=Butter pecan, Stracciatella, Blueberry, Cherry, Dark chocolate, Marshmallow, Kinder, Lotus=Biscoff, Rocky road, Neapolitan, Orange, Pineapple, Honeycomb
+4 Cinnamon, Praline, Apple=Apple pie, Lychee, Malabi, Rose=Rose water, Green tea=Matcha, Pomegranate, Grapefruit, Ginger, Peach, Mascarpone, Almond, Marzipan, Maple walnut, Honey, Fig, Lime, After Eight, Popcorn
+5 Lavender, Basil, Date, Olive oil, Black sesame, Hummus, Prickly pear=Sabra, Saffron, Tahini, Beer, Cardamom, Avocado, Liquorice=Licorice, Blue cheese, Garlic, Chilli, Earl Grey
+
+? Name a kind of bread or savoury baked thing.
+1 Pita, Challah, Roll=Bun, Baguette, Bourekas=Burekas, Bagel, Laffa
+2 Focaccia, Ciabatta, Brown bread=Black bread, Wholemeal bread=Whole wheat bread=Wholemeal=Whole wheat, White bread=Sliced bread, Jachnun, Malawach, Toast, Pizza, Jerusalem bagel=Ka'ak, Kubaneh, Rye bread=Rye, Matzah, Croissant, Cracker, Sourdough
+3 Lahoh, Sambusak, Tortilla, Naan, Fricassee, Brioche, Quiche, Spelt bread=Spelt, Frena, Mufleta, Olive bread, Ziva, Corn bread=Cornbread, Breadsticks=Grissini=Breadstick, Druze pita, Pie, Multigrain bread=Multigrain, Garlic bread, Pretzel, Scone, English muffin=Muffin
+4 Manakish, Sfinj, Injera, Pumpernickel, Lahmajun, Saluf, Khachapuri, Bulka, Taboon, Chapati, Calzone, Rusks=Rusk, Boyos, Soda bread, Crumpet, Flatbread, Lavash, Bao
+5 Dabo, Roti, Pirozhki, Shoti=Georgian bread, Paratha, Arepa, Bialy, Bannock, Farinata, Damper, Knäckebrot=Crispbread, Panini
+
+? Name a job people do.
+1 Doctor, Teacher, Lawyer, Police officer=Policeman=Policewoman=Cop, Engineer, Nurse, Chef=Cook
+2 Driver=Taxi driver=Bus driver, Programmer=Developer=Software engineer, Accountant, Nursery teacher=Kindergarten teacher, Shop assistant=Salesperson=Sales assistant, Waiter=Waitress, Hairdresser=Barber, Electrician, Firefighter=Fireman, Pilot, Actor=Actress, Singer, Plumber, Psychologist, Soldier, Cashier, Cleaner, Vet=Veterinarian, Dentist, Builder=Construction worker
+3 Carpenter, Farmer, Insurance agent, Judge, Architect, Journalist=Reporter, Photographer, Mechanic, Butcher, Baker, Security guard=Guard, Secretary, Manager, Social worker, Pharmacist, Postman=Mailman=Postal worker, Beautician, Flight attendant=Air hostess=Steward, Coach, Gardener, Writer=Author, Labourer, Painter, Estate agent=Realtor, Designer, Artist, Musician, Banker, Scientist, Politician
+4 Librarian, Investigator=Detective, Tour guide, Rabbi, Bartender, Physiotherapist, Fisherman, Surveyor, Translator, Clerk, Tailor=Seamstress, Watchmaker, Metalworker, Cobbler=Shoemaker, Minister, Paramedic, Dietitian=Nutritionist, Astronaut, Economist, Biologist, Welder, Editor, Lifeguard, Shepherd, Surgeon, Model, Dancer, Professor=Lecturer, Receptionist
+5 Beekeeper, Dairy farmer, Graphologist, Shochet=Ritual slaughterer, Mohel, Torah scribe=Sofer, Glazier, Locksmith, Goldsmith=Jeweller=Jeweler, Notary, Typist, Archaeologist, Cardiologist, Lumberjack, Exterminator=Pest controller, Gravedigger=Undertaker, Crane operator, Optometrist=Optician, Cantor, Kashrut supervisor=Mashgiach, Traffic warden=Parking inspector, Geologist, Actuary, Chimney sweep, Blacksmith
+
+? Name a tool.
+1 Hammer, Screwdriver, Drill, Saw, Pliers
+2 Wrench=Spanner, Pincers, Tape measure=Measuring tape, Ruler, Ladder, Spirit level=Level, Chisel, Axe, Shovel=Spade, Pickaxe, Glue, Allen key=Hex key, Adjustable spanner=Monkey wrench
+3 File, Grinder=Angle grinder, Soldering iron, Stanley knife=Utility knife=Box cutter=Craft knife, Vice=Vise=Clamp, Rake, Secateurs=Pruning shears, Sandpaper, Brush=Paintbrush, Roller, Hoe, Hatchet, Socket wrench=Socket set, Sander, Welder, Caulking gun, Glue gun=Hot glue gun, Scissors, Knife, Crowbar
+4 Nail gun, Plane, Trowel, Putty knife=Scraper, Multimeter, Plumb line=Plumb bob, Calipers=Caliper, Wheelbarrow, Staple gun=Stapler, Chainsaw, Pipe cutter, Plunger, Scythe, Sickle, Mallet, Wire cutters=Wire strippers, Tweezers, Pitchfork, Jigsaw, Hacksaw
+5 Set square=Carpenter's square, Lathe, Fretsaw, Anvil, Awl, Jack, Router, Sledgehammer, Rasp, Punch, Spokeshave, Tin snips, Stud finder
+
+? Name something to take on a hike.
+1 Water, Hat, Sunscreen=Sun cream, Backpack=Rucksack=Bag, Hiking boots=Boots=Shoes=Walking boots, Food=Sandwiches=Sandwich
+2 Map, Torch=Flashlight, Sleeping bag, Tent, Phone, Sunglasses, Snacks, Fruit, Camping stove=Stove, Coffee, Power bank=Portable charger, First aid kit=First aid, Sandals, Swimsuit
+3 Camera, Wet wipes, Toilet paper, Lighter, Penknife=Pocket knife, Towel, Fleece=Sweater=Jumper, Socks, Friends, Bin bag=Rubbish bag=Trash bag, Mat=Sleeping mat, Mattress, Coat=Raincoat=Jacket, Finjan=Coffee pot, Tea, Sugar, Change of clothes, Bamba, Money, Matches, Painkillers=Paracetamol, Insect repellent=Bug spray=Mosquito spray
+4 Compass, Binoculars, Rope, Whistle, Walking poles=Walking stick=Hiking poles=Trekking poles, Blanket, Knife, Cups, Plasters=Band-aids, Dates, Field guide=Plant guide=Guidebook, Cards, Speaker, Toothbrush, Hammock, Tuna, Lunch box, ID, Dog, GPS, Headlamp=Head torch, Nuts=Trail mix, Chocolate, Energy bar=Granola bar
+5 Salt, Can opener=Tin opener, Diary=Journal, Pot, Bandana, Drink powder, Tent pegs, Trowel, Tablecloth, Notebook, Guitar, Pillow, Gloves, Gas canister, Spork, Bear spray, Water filter
+
+? Name something children bring to school.
+1 Schoolbag=Bag=Backpack, Pencil case, Notebook=Exercise book, Book=Books=Textbook, Pencil, Pen, Sandwich=Food=Lunch
+2 Rubber=Eraser, Water bottle=Water, Sharpener=Pencil sharpener, Ruler, Crayons=Coloured pencils=Colored pencils, Markers=Felt tips=Felt-tip pens, Scissors, Glue=Glue stick, Phone, Diary=Planner, Workbook, Lunch box
+3 Apple=Fruit, Compass=Pair of compasses, Calculator, Highlighter, Bible, Ball, Homework, Cards, Book covers, Folder=Binder, Snack=Snacks, School shirt=Uniform, Trainers=Sports shoes=Sneakers=PE kit, Correction fluid=Tippex=Wite-Out, Plastic sleeves, Protractor, Stapler, Wet wipes, Paper, Coat=Jacket, Laptop
+4 Permission slip=Parents' note, Gouache=Paint, Paintbrush, Key, Dictionary, Prayer book, Recorder, Stencil, Set square, Stickers, Coloured paper=Construction paper, Money, Umbrella, Plasticine=Play-Doh, Hat, Atlas, Library book, Juice
+5 Marbles, Elastic bands=Rubber bands, Headphones, Cake=Birthday cake, Letter, Lice, Report card, Padlock, Gloves, Pet, Tissues, Friendship bracelet
+
+? Name a game or activity at a children's birthday party.
+1 Cake=Birthday cake, Balloons, Presents=Gifts, Candles, Pass the parcel, Clown=Entertainer, Lifting on a chair=Being lifted on a chair
+2 Musical chairs, Goody bags=Party bags, Bouncy castle=Bounce house, Treasure hunt, Magician=Magic show, Dancing, Garland=Wreath=Flower crown, Pin the tail on the donkey, Piñata=Pinata, Music, Pizza, Crown, Singing=Happy Birthday, Hide and seek
+3 Sharks and minnows, Simon says, Photos=Pictures, Musical statues=Freeze dance, Face painting, Parachute, Greetings, Invitations, Karaoke, Puppet show, Tag, Bubbles, Drinks, Confetti, Party hats=Hats, Crafts=Arts and crafts, Tug of war, Chinese whispers=Telephone, Snacks
+4 Water balloons, Disco, Sack race, Mini golf, Laser tag, Football=Soccer, Bowling, Sweets=Candy, Soft play, Petting zoo, Slime, Bingo, Quiz, Fancy dress=Costumes, Helium balloon=Helium, Charades, Guess who I am, Temporary tattoos=Tattoos, Baking cookies=Cookie decorating, Swimming=Pool party, Sleepover
+5 Mime, Dreidel, Science show, Dolls, Kites, Egg and spoon race, Limbo, Beads=Bead making, Trampoline, Pony ride=Pony rides, Apple bobbing, Duck duck goose, Three-legged race
+
+? Name something you find in a playground.
+1 Swing=Swings, Slide, Sandpit=Sandbox, Ladder, Roundabout=Merry-go-round=Carousel, Bench, Children=Kids
+2 Seesaw, Climbing frame=Jungle gym=Ropes, Drinking fountain=Water fountain, Parents, Zip line, Grass, Trees=Tree, Sand, Trampoline, Ball, Bike=Bicycle, Bin=Trash can, Pushchair=Stroller=Pram, Monkey bars
+3 Bridge, Climbing wall, Dogs=Dog, Basketball court, Shade=Canopy, Scooter, Bucket, Spade=Shovel, Hammock, Exercise equipment=Gym equipment, Pull-up bar, Grandmother=Grandparents=Grandfather, Cats=Cat, Bamba=Snacks, Spring horse=Spring rider, Water, Tunnel, Sign, Path, Babysitter=Nanny
+4 Fence, Lamp post=Streetlight, Dummy=Pacifier, Wet wipes, Pigeons=Birds, Flowers, Tag, Gate, Stones, Ants, Sticks, Roller skates, Sweets, Puddle, Bottle, Tap, Picnic table, Football pitch, Toys, Rubber floor
+5 Dog bags, Chess table, Table tennis table=Ping pong table, Broken glass, Sock, Chalk drawing=Chalk, Sprinkler, Cigarette butts, Balance beam, Crow, Hopscotch
+
+? Name a vegetable.
+1 Cucumber, Tomato, Carrot, Lettuce, Onion, Potato, Pepper=Bell pepper
+2 Aubergine=Eggplant, Courgette=Zucchini, Cabbage, Broccoli, Cauliflower, Corn=Sweetcorn, Sweet potato, Beetroot=Beet, Garlic, Radish, Spinach, Pumpkin, Parsley, Chilli=Hot pepper=Chili, Peas=Pea
+3 Kohlrabi, Celery, Fennel, Green beans=Beans=Runner beans, Artichoke, Leek, Spring onion=Scallion=Green onion, Okra, Coriander=Cilantro, Rocket=Arugula, White radish, Dill, Chard=Swiss chard, Asparagus, Turnip, Mushroom, Cherry tomato, Red onion, Red cabbage, Squash, Kale, Brussels sprouts=Sprouts
+4 Black-eyed peas, Parsnip, Celeriac=Celery root, Butternut squash, Basil, Mint, Broad beans=Fava beans, Endive=Chicory, Pak choi=Bok choy, Bean sprouts, Watercress, Chives, Shallot, Iceberg lettuce=Iceberg, Swede=Rutabaga, Yam, Marrow, Ginger
+5 Jerusalem artichoke=Sunchoke, Horseradish, Molokhia, Mallow, Pattypan, Cassava, Radicchio, Daikon, Arum, Tatsoi, Purslane, Sorrel, Romanesco, Salsify, Samphire, Water chestnut, Mangetout=Snow peas
+
+? Name a fruit.
+1 Apple, Banana, Orange, Watermelon, Grapes=Grape, Strawberry, Peach
+2 Melon, Pear, Mango, Clementine=Mandarin=Tangerine=Satsuma, Pineapple, Lemon, Plum, Apricot, Pomegranate, Date, Fig, Kiwi, Avocado, Grapefruit, Cherry, Nectarine, Raspberry, Blueberry
+3 Passion fruit, Lychee, Pomelo, Persimmon=Sharon fruit, Guava, Prickly pear, Loquat, Custard apple=Cherimoya, Papaya, Quince, Mulberry, Cranberry, Coconut, Lime, Blackberry, Tomato, Cantaloupe, Gooseberry
+4 Dragon fruit=Pitaya, Star fruit=Carambola, Etrog=Citron, Blood orange, Olive, Carob, Currant=Blackcurrant=Redcurrant, Longan, Kumquat, Mangosteen, Rambutan, Asian pear=Nashi pear, Rhubarb, Honeydew, Elderberry
+5 Durian, Jujube, Hawthorn, Feijoa, Jackfruit, Plantain, Bergamot, Yuzu, Damson, Tamarind, Sapodilla, Goji berry, Acai, Medlar, Boysenberry, Breadfruit, Soursop, Ugli fruit
+
+? Name a musical instrument.
+1 Guitar, Piano, Drums=Drum, Violin, Flute, Trumpet
+2 Cello, Saxophone, Bass guitar=Bass, Clarinet, Harp, Accordion, Darbuka, Harmonica, Keyboard=Electric piano, Recorder, Double bass, Electric guitar, Oud
+3 Viola, Oboe, Ukulele, Trombone, Banjo, Xylophone, Tambourine, Triangle, French horn, Tuba, Synthesizer, Cymbals, Bouzouki, Qanun, Bagpipes, Mandolin, Grand piano, Shofar, Organ
+4 Bassoon, Harpsichord, Marimba, Vibraphone, Sitar, Castanets, Timpani, Bells=Bell, Djembe, Maracas, Cajon, Lyre, Piccolo, Cor anglais=English horn, Lute, Rebab, Flugelhorn, Bongos, Glockenspiel, Bugle, Kazoo
+5 Didgeridoo, Theremin, Ney, Santur, Baglama=Saz, Kamancheh, Tabla, Cumbus, Handpan=Hang, Gong, Balalaika, Kalimba, Zurna, Tar, Celesta, Hurdy-gurdy, Zither, Dulcimer, Koto
+
+? Name a sport.
+1 Football=Soccer, Basketball, Tennis, Swimming, Judo, Running=Athletics=Track and field
+2 Volleyball, Handball, Gymnastics, Boxing, Karate, Cycling, Surfing, Marathon, Skiing, Table tennis=Ping pong, Golf, Krav Maga, Badminton, American football, Baseball, Rugby, Cricket, Hockey=Ice hockey
+3 Sailing, Fencing, Water polo, Wrestling, Taekwondo, High jump, Long jump, Pole vault, Squash, Shooting, Windsurfing, Ice skating=Figure skating, Bowling, Horse riding=Equestrian, Triathlon, Weightlifting, Rowing, Diving, Motor racing=Formula 1=F1, Netball, Padel, Skateboarding, Kickboxing, Climbing, Dodgeball, Jiu-jitsu, Snowboarding
+4 Archery, Javelin, Shot put, Discus, Synchronised swimming=Artistic swimming=Synchronized swimming, Wheelchair basketball, Kayaking=Canoeing, Orienteering, Kitesurfing, Sumo, Aikido, Decathlon, Curling, Snooker=Pool, Scuba diving, Beach volleyball, Frisbee=Ultimate frisbee, Race walking, Trampolining, Matkot, Hurdles, Darts
+5 Boccia, Goalball, Hammer throw=Hammer, Biathlon, Bobsleigh=Luge, Polo, Lacrosse, Pentathlon, Pickleball, Breakdancing=Breaking, Triple jump, Kendo, Softball, CrossFit, Tai chi, Field hockey, Parkour, Ski jumping
+
+? Name an animal that lives in water.
+1 Fish, Dolphin, Shark, Whale, Jellyfish, Octopus
+2 Sea turtle=Turtle, Crab, Seal, Frog, Goldfish, Salmon, Seahorse, Crocodile=Alligator, Tuna, Penguin, Hippopotamus=Hippo, Squid, Starfish, Carp
+3 Tilapia=St Peter's fish, Shrimp=Prawn, Oyster=Clam, Lobster, Eel, Mullet, Orca=Killer whale, Sea urchin, Sea bream=Bream, Piranha, Duck, Newt, Coral, Catfish, Grouper, Barracuda, Sardine, Clownfish, Sea lion, Stingray=Ray, Sea bass, Walrus, Otter, Beaver
+4 Salamander, Swordfish, Mussel, Pufferfish, Trout, Tadpole, Sponge, Sea anemone=Anemone, Manta ray=Manta, Cod, Herring, Axolotl, Manatee, Lionfish, Scallop, Snail=Water snail, Mackerel, Hammerhead, Platypus
+5 Nautilus, Anchovy, Leech, Sea cucumber, Plankton, Krill, Narwhal, Stonefish, Sunfish, Sea slug, Hermit crab, Giant clam, Sturgeon, Dugong, Barnacle, Moray, Anglerfish
+
+? Name a character from a fairy tale or children's story.
+1 Cinderella, Snow White, Little Red Riding Hood=Red Riding Hood, Pinocchio, Big Bad Wolf=Wolf, Sleeping Beauty, Rapunzel
+2 Little Mermaid=Ariel=Mermaid, Peter Pan, Hansel and Gretel=Hansel=Gretel, Witch, Three Little Pigs=Pigs, Alice=Alice in Wonderland, Mowgli, Winnie the Pooh=Pooh, Harry Potter, Little Prince, Simba=Lion King, Aladdin, Prince=Prince Charming, Seven Dwarfs=Dwarf=Dwarfs
+3 Giant, Fairy godmother=Fairy, Ugly Duckling, King, Goldilocks=Goldilocks and the Three Bears, Pluto=Ayeh Pluto, Princess, Belle=Beauty=Beauty and the Beast, Beast, Captain Hook=Hook, Tinker Bell=Tinkerbell, Dragon, Pippi Longstocking=Pippi, Matilda, Puss in Boots, Dorothy, Jack=Jack and the Beanstalk, Gingerbread Man, Itamar, Paddington=Paddington Bear, Three Bears=Baby Bear, Queen=Evil Queen
+4 Thumbelina, Rumpelstiltskin, Mary Poppins, Mad Hatter, Robin Hood, Vicky the Viking=Vicky, Stepmother=Wicked stepmother, Golden Goose, Princess and the Pea, Snow Queen, Huntsman, Humpty Dumpty, Tin Man, Willy Wonka, Tom Thumb, Ugly Sisters=Stepsisters, Genie, Frog Prince
+5 Nils Holgersson, Geppetto, White Rabbit, Cat in the Hat, Heidi, Steadfast Tin Soldier=Tin Soldier, Bluebeard, Little Match Girl=Match Girl, Chippopo, Scarecrow, Cheshire Cat, Pied Piper, Emperor, Chicken Little, Baba Yaga
+
+? Name a colour.
+1 Blue, Red, Green, Yellow, Black, White, Pink
+2 Purple, Orange, Brown, Grey=Gray, Light blue=Sky blue, Gold, Silver, Turquoise, Burgundy=Maroon, Violet
+3 Beige, Cream, Olive=Olive green, Navy=Navy blue=Dark blue, Khaki, Mustard, Lilac, Peach, Bottle green, Mint=Mint green, Crimson, Wine red=Wine, Fuchsia, Teal, Lime=Lime green, Tan
+4 Scarlet, Indigo, Magenta, Coral, Ivory, Bronze, Salmon, Clear=Transparent, Lavender, Camel, Petrol blue=Petrol, Charcoal, Cyan, Dusty pink, Copper, Cherry red=Cherry, Azure, Aqua, Emerald, Rust, Amber, Mauve, Plum
+5 Taupe, Ochre, Carmine, Aubergine=Eggplant, Cobalt, Rose gold, Sienna, Terracotta, Stone, Ultramarine, Vermilion, Chartreuse, Puce, Ecru, Cerise, Sepia, Periwinkle
+
+? Name a part of the body.
+1 Hand, Leg=Foot, Head, Heart, Eye, Nose, Ear, Mouth, Arm
+2 Stomach=Belly=Tummy, Finger, Knee, Back, Neck, Elbow, Brain, Shoulder, Tongue, Tooth=Teeth, Lung=Lungs, Liver, Kidney=Kidneys, Hair, Thumb, Nail=Fingernail, Toe
+3 Bottom=Bum=Buttocks, Chest, Lips=Lip, Eyebrow=Eyebrows, Cheek, Chin, Forehead, Heel, Ankle, Thigh, Shin, Little finger=Pinky, Skin, Face, Eyelash=Eyelashes, Throat, Belly button=Navel, Wrist, Palm, Forearm, Intestines=Intestine, Bone=Bones, Hip, Calf
+4 Spleen, Pancreas, Gall bladder=Gallbladder, Pelvis, Spine, Pupil, Biceps=Bicep, Rib=Ribs, Nape, Nostril, Ring finger, Oesophagus=Esophagus, Collarbone=Clavicle, Womb=Uterus, Skull, Muscle, Earlobe, Bladder, Armpit, Jaw, Windpipe=Trachea, Eyelid, Kneecap, Appendix, Tailbone=Coccyx, Knuckle, Waist, Gums
+5 Uvula, Shoulder blade=Scapula, Retina, Femur, Tibia, Fibula, Achilles tendon, Tonsils, Thyroid, Diaphragm, Aorta, Cornea, Iris, Philtrum, Sternum, Humerus, Cochlea, Sole, Eardrum, Cuticle
+
+? Name a pet or a farmyard animal.
+1 Dog, Cat, Chicken=Hen, Goat, Horse, Rabbit, Hamster, Cow
+2 Parrot, Goldfish=Fish, Sheep, Donkey, Duck, Rooster=Cockerel, Turtle=Tortoise, Pony, Guinea pig, Canary, Mouse, Pig
+3 Goose, Turkey, Budgie=Budgerigar=Parakeet, Snake, Rat, Ferret, Lizard, Cockatiel, Pigeon=Dove, Chick, Lamb, Calf, Camel, Peacock, Iguana, Kitten, Puppy, Bull
+4 Llama=Alpaca, Hedgehog, Chinchilla, Mule, Frog, Gecko, Chameleon, Cockatoo, Quail, Gerbil, Bees=Bee, Ostrich, Tarantula=Spider, Finch, Buffalo
+5 Stick insect, Hermit crab, Axolotl, Sugar glider, Silkworm, Ant farm=Ants, Snail, Pheasant, Emu, Guinea fowl, Scorpion, Macaw, Degu
+
+? Name something you find in a kitchen.
+1 Knife, Fork, Spoon, Plate, Pot=Saucepan, Fridge=Refrigerator, Oven=Stove=Cooker, Sink
+2 Frying pan=Pan, Cup=Mug, Microwave, Kettle, Table, Chair, Toaster, Glass, Bowl, Chopping board=Cutting board, Freezer, Dishwasher, Tap, Bin=Trash can, Cupboard=Cabinet, Food
+3 Blender, Mixer, Whisk, Ladle, Grater, Peeler, Colander=Strainer=Sieve, Tray=Baking tray, Towel=Tea towel=Dish towel, Sponge, Washing-up liquid=Dish soap, Rolling pin, Can opener=Tin opener, Salt, Pepper, Oil, Scales, Coffee machine, Apron, Hob, Drawer, Teaspoon, Food processor, Spatula, Aluminium foil=Aluminum foil=Foil, Worktop=Counter
+4 Garlic press, Corkscrew=Bottle opener, Lemon squeezer=Juicer, Cling film=Plastic wrap, Baking paper=Parchment paper, Oven gloves=Oven mitts=Oven glove, Jug, Thermos, Air fryer, Tongs, Spices=Spice rack, Teapot, Finjan, Measuring cup=Measuring jug, Cookbook=Recipe book, Napkins, Extractor fan=Hood, Baking tin=Cake tin, Jar, Slow cooker, Toaster oven
+5 Pestle and mortar=Mortar and pestle, Mandoline, Egg timer=Timer, Pastry brush, Melon baller, Pizza cutter, Trivet, Salad spinner, Skewers, Funnel, Ice cube tray, Nutcracker, Zester, Meat thermometer, Fish slice, Cherry pitter, Shabbat hotplate=Plata, Matches
+
+? Name something you would find in a teenager's room.
+1 Bed, Phone, Computer=Laptop, Desk=Table, Wardrobe=Closet, Clothes=Dirty clothes, Chair=Gaming chair, Charger
+2 Television=TV, Mirror, Posters=Poster, Mess, Books=Book, Headphones=Earphones, Lamp, Pillow, Blanket=Duvet, Schoolbag=Bag=Backpack, Air conditioner, Shoes=Trainers=Sneakers, PlayStation=Xbox=Games console=Console, Guitar, Socks, Rug=Carpet, Notebooks=Notebook
+3 Speaker, Make-up=Makeup, Perfume, Deodorant, Pictures=Photos=Photo, Rubbish=Trash, Plates=Dirty dishes, Cups=Glasses, Bin=Trash can, Pens=Pencils, Lights=LED lights=Fairy lights, Teddy bear=Soft toy=Stuffed animal, Ball=Football, Shelf=Bookcase, Snacks=Crisps, Curtain=Curtains, Keyboard, Mouse, Beanbag, Fan, Diary, Drawers=Chest of drawers, Hairbrush, Weights
+4 Trophies=Trophy, Medals=Medal, Dreamcatcher, Candle, Cactus=Plant, Skateboard, Hair straightener, Hair dryer, Nail polish, Razor, Football shirt, Lego, Calendar, Clock=Alarm clock, Jewellery=Jewelry, Drums, Microphone, Ring light, Tablet, Water bottle, Camera, Hoodie, Watch, Hat=Cap
+5 Record player, Lava lamp, Vape, Hamster, Aquarium, Punchbag=Punching bag, Telescope, Rubik's cube, Love letter, Polaroid, Darts=Dartboard, Incense, Retainer, Army letter=Draft notice, Tripod
+
+? Name an island country.
+1 Cyprus, Japan, United Kingdom=UK=Britain=Great Britain=England, Cuba, Malta, Iceland
+2 Philippines, Ireland, New Zealand, Maldives, Sri Lanka, Madagascar, Indonesia, Jamaica, Seychelles
+3 Singapore, Mauritius, Bahamas, Fiji, Dominican Republic, Haiti, Taiwan, Bahrain, Barbados, Papua New Guinea
+4 Trinidad and Tobago=Trinidad, Cape Verde=Cabo Verde, Samoa, Brunei, East Timor=Timor Leste, Tonga, Grenada, Saint Lucia=St Lucia, Solomon Islands, Vanuatu
+5 Comoros, Sao Tome and Principe=Sao Tome, Kiribati, Tuvalu, Nauru, Palau, Micronesia, Marshall Islands, Dominica, Antigua and Barbuda=Antigua, Saint Kitts and Nevis=St Kitts and Nevis=Saint Kitts, Saint Vincent and the Grenadines=St Vincent=Saint Vincent
+
+? Name a unit of measure.
+1 Metre=Meter, Kilogram=Kilo, Centimetre=Centimeter=cm, Kilometre=Kilometer=km, Gram, Litre=Liter, Second, Hour, Minute
+2 Mile, Inch, Foot=Feet, Pound, Millimetre=Millimeter=mm, Degree=Celsius=Fahrenheit, Tonne=Ton, Millilitre=Milliliter, Watt, Volt, Day
+3 Yard, Ounce, Dunam, Cup, Tablespoon, Teaspoon, Gallon, Pint, Calorie, Decibel, Acre, Hectare, Light year, Square metre=Square meter, Newton, Knot, Joule, Byte
+4 Ampere=Amp, Hertz, Pascal, Carat, Nautical mile, Kelvin, Ohm, Cubit, Mole, Horsepower, Bar, Micron=Micrometre=Micrometer, Nanometre=Nanometer, Radian, Bit
+5 Fathom, Furlong, Parsec, Candela, Lumen, Tesla, Coulomb, Farad, Becquerel, Lux, League, Angstrom, Weber, Sievert, Handbreadth=Tefach, Astronomical unit
+
+? Name a capital city in Europe.
+1 London, Paris, Rome, Madrid, Berlin, Athens, Amsterdam
+2 Prague, Budapest, Vienna, Lisbon, Brussels, Moscow, Copenhagen, Stockholm, Warsaw, Bucharest, Dublin
+3 Oslo, Helsinki, Kyiv=Kiev, Sofia, Belgrade, Bern, Reykjavik, Zagreb, Nicosia, Tbilisi
+4 Riga, Vilnius, Tallinn, Bratislava, Ljubljana, Minsk, Sarajevo, Valletta, Tirana, Monaco
+5 Skopje, Chisinau, Podgorica, Pristina, Vaduz, Andorra la Vella=Andorra, San Marino, Vatican City=Vatican
+
+? Name a country in Africa.
+1 Egypt, South Africa, Morocco, Ethiopia, Kenya, Nigeria
+2 Tunisia, Sudan, Tanzania, Algeria, Libya, Ghana, Uganda, Madagascar, Eritrea, Senegal, Cameroon
+3 Rwanda, Zimbabwe, Namibia, Somalia, Congo=DR Congo, Ivory Coast, Zambia, Mali, Botswana, Angola, Mozambique
+4 Chad, Niger, Sierra Leone, Liberia, Malawi, South Sudan, Gabon, Mauritania, Togo, Guinea, Mauritius, Seychelles, Burundi, Djibouti
+5 Burkina Faso, Benin, Gambia, Lesotho, Eswatini=Swaziland, Guinea-Bissau, Equatorial Guinea, Central African Republic, Comoros, Cape Verde=Cabo Verde, Sao Tome and Principe=Sao Tome
+
+? Name a chemical element.
+1 Oxygen, Hydrogen, Carbon, Iron, Gold
+2 Silver, Nitrogen, Helium, Copper, Sodium, Calcium, Aluminium=Aluminum, Chlorine
+3 Magnesium, Potassium, Zinc, Lead, Uranium, Sulphur=Sulfur, Mercury, Lithium, Neon, Iodine, Phosphorus, Silicon, Titanium, Platinum
+4 Fluorine, Argon, Nickel, Tin, Arsenic, Radium, Plutonium, Cobalt, Bromine, Tungsten, Boron, Radon, Chromium, Manganese, Krypton, Xenon
+5 Beryllium, Vanadium, Palladium, Bismuth, Einsteinium, Polonium, Strontium, Caesium=Cesium, Gallium, Selenium, Antimony, Osmium, Iridium, Rhodium, Americium, Barium, Cadmium, Thorium, Yttrium
+
+? Name a river outside Israel.
+1 Nile, Amazon, Danube, Mississippi, Seine
+2 Thames, Euphrates, Tigris, Ganges, Rhine, Volga, Colorado, Yangtze
+3 Congo, Mekong, Hudson, Indus, Vistula, Tiber, Po, Rhone, Dnieper, Vltava, Yellow River, Elbe, Zambezi, Jordan
+4 Niger, Loire, Don, Rio Grande, Arno, Oder, Main, Missouri, Potomac, Spree, Litani, Yarmouk, Orontes
+5 Mackenzie, Lena, Ob, Yenisei, Irrawaddy, Orinoco, Parana, Limpopo, Brahmaputra, Murray, Douro, Tagus, Ebro, Dniester, Amur, Yukon
+
+? Name a breed of dog.
+1 Labrador=Lab, Poodle, German shepherd=Alsatian, Golden retriever, Chihuahua, Bulldog
+2 Husky=Siberian husky, Beagle, Rottweiler, Pit bull, Dalmatian, Pug, Boxer, Shih tzu, Border collie=Collie, Pinscher, French bulldog=Frenchie, Dachshund=Sausage dog
+3 Doberman, Yorkshire terrier=Yorkie, Cocker spaniel=Spaniel, Canaan dog, Maltese, Great Dane, Pomeranian, Amstaff, Saint Bernard=St Bernard, Belgian Malinois=Malinois=Belgian shepherd, Schnauzer, Pekingese, Jack Russell=Jack Russell terrier
+4 Greyhound, Akita, Chow chow, Shiba inu, Samoyed, Cane corso, Corgi, Australian shepherd, Weimaraner, Basset hound, Bichon frise, Dogo Argentino, Shar pei, Bull terrier, Bernese mountain dog, Newfoundland
+5 Basenji, Borzoi, Whippet, Vizsla, Saluki, Komondor, Afghan hound, Tibetan mastiff, Papillon, Leonberger, Rhodesian ridgeback, Irish wolfhound, Bloodhound, Lhasa apso, Puli
+
+? Name a planet or moon in our solar system.
+1 Earth, Mars, Jupiter, Saturn, Moon=Our moon
+2 Venus, Mercury, Neptune, Uranus
+3 Pluto, Europa, Titan, Ganymede, Io
+4 Callisto, Enceladus, Phobos, Deimos, Triton, Ceres, Charon
+5 Mimas, Titania, Oberon, Rhea, Iapetus, Dione, Tethys, Miranda, Ariel, Umbriel, Hyperion, Eris, Makemake, Haumea, Nereid, Phoebe, Amalthea
+
+? Name a city that has hosted the Summer Olympics.
+1 Paris, London, Tokyo, Athens, Beijing
+2 Rio de Janeiro=Rio, Barcelona, Sydney, Munich, Atlanta, Los Angeles=LA, Berlin
+3 Moscow, Seoul, Rome, Montreal
+4 Mexico City, Melbourne, Amsterdam, Stockholm
+5 Helsinki, Antwerp, St. Louis=Saint Louis
+
+? Name a US state.
+1 California, New York, Florida, Texas, Hawaii, Alaska
+2 Nevada, New Jersey, Arizona, Massachusetts, Illinois, Washington, Pennsylvania, Michigan, Georgia, Colorado, Ohio, Virginia
+3 Alabama, Utah, Louisiana, Oregon, Kansas, Tennessee, North Carolina, Minnesota, Mississippi, Maryland, Connecticut, Indiana, Kentucky, Wisconsin, Montana
+4 South Carolina, Oklahoma, New Mexico, Maine, Missouri, Iowa, Idaho, Vermont, North Dakota, South Dakota, Nebraska, Wyoming
+5 Delaware, Rhode Island, New Hampshire, Arkansas, West Virginia
+
+? Name a language.
+1 Hebrew, English, Arabic, French, Spanish, Russian
+2 German, Italian, Chinese=Mandarin, Japanese, Portuguese, Amharic, Yiddish, Turkish, Greek, Dutch, Polish, Romanian, Korean, Hindi
+3 Swedish, Hungarian, Persian=Farsi, Ukrainian, Latin, Ladino, Norwegian, Danish, Finnish, Czech, Thai, Aramaic, Georgian, Bulgarian, Vietnamese, Sign language
+4 Swahili, Albanian, Armenian, Serbian, Croatian, Icelandic, Irish=Gaelic, Kurdish, Tigrinya, Catalan, Urdu, Bengali, Esperanto, Welsh, Lithuanian, Latvian, Estonian, Afrikaans, Slovak, Filipino=Tagalog
+5 Basque, Quechua, Maltese, Sanskrit, Akkadian, Zulu, Xhosa, Telugu, Tamil, Mongolian, Maori, Hawaiian, Navajo, Circassian, Belarusian, Khmer, Hausa, Yoruba, Breton, Klingon
+
+? Name a currency.
+1 Shekel, Dollar, Euro, Pound=Pound sterling
+2 Yen, Ruble=Rouble, Lira, Franc=Swiss franc, Dinar, Yuan=Renminbi, Peso, Rupee
+3 Baht, Zloty, Krona=Krone=Crown, Forint, Real, Dirham, Won, Rand, Leu, Rial=Riyal
+4 Koruna, Lev, Birr, Hryvnia, Dong, Rupiah, Lari, Ringgit, Shilling
+5 Quetzal, Dram, Lek, Tenge, Manat, Cedi, Naira, Kip, Kyat, Tugrik, Bolivar, Sol, Colon, Guarani, Taka, Som, Pataca, Pula, Nakfa, Riel
+
+? Name an animated film.
+1 The Lion King=Lion King, Frozen, Shrek, Finding Nemo=Nemo, Toy Story
+2 Aladdin, Beauty and the Beast, Snow White=Snow White and the Seven Dwarfs, Cinderella, The Little Mermaid=Little Mermaid, Ice Age, Moana, Cars, Madagascar, Bambi, Despicable Me, Minions, Encanto, Inside Out
+3 Up, The Incredibles=Incredibles, Monsters Inc=Monsters Incorporated, Ratatouille, Coco, Zootopia=Zootropolis, Pinocchio, Peter Pan, Dumbo, Mulan, The Jungle Book=Jungle Book, Kung Fu Panda, How to Train Your Dragon, Tangled, Pocahontas, WALL-E, Sleeping Beauty, Tarzan, Finding Dory
+4 Spirited Away, Soul, Hercules, Brave, Alice in Wonderland, Robin Hood, 101 Dalmatians=One Hundred and One Dalmatians, Lady and the Tramp, The Prince of Egypt=Prince of Egypt, Anastasia, My Neighbour Totoro=My Neighbor Totoro=Totoro, Lilo and Stitch, Big Hero 6, Rio, Trolls, Luca
+5 Fantasia, Princess Mononoke, Persepolis, Waltz with Bashir, Akira, Coraline, The Iron Giant=Iron Giant, Chicken Run, Yellow Submarine, Loving Vincent, Isle of Dogs, Grave of the Fireflies, The Aristocats=Aristocats, Atlantis, Flow
+
+? Name a superhero.
+1 Superman, Batman, Spider-Man, Iron Man, Wonder Woman, Hulk
+2 Captain America, Thor, Black Widow, Black Panther, Wolverine, Robin, Flash, Deadpool, Catwoman, Supergirl, Aquaman
+3 Doctor Strange=Dr Strange, Captain Marvel, Ant-Man, Hawkeye, Green Lantern, Batgirl, Groot, Star-Lord, Storm, Vision, Scarlet Witch, Professor X
+4 Daredevil, Green Arrow, Cyclops, Falcon, Shazam, Gamora, Cyborg, Hellboy, Mr. Incredible, Human Torch, Invisible Woman, The Thing=Thing, Punisher, Rocket Raccoon=Rocket, Sailor Moon
+5 Moon Knight, Silver Surfer, Martian Manhunter, Ms. Marvel, She-Hulk, Luke Cage, Jessica Jones, Iron Fist, Blade, Shang-Chi, Nightcrawler, Sabra, Spawn, Zatanna, Blue Beetle, Rogue
+
+? Name a car maker.
+1 Toyota, Mazda, Hyundai, Kia, BMW, Mercedes=Mercedes-Benz, Tesla, Ferrari
+2 Ford, Honda, Volkswagen=VW, Audi, Skoda, Suzuki, Subaru, Nissan, Mitsubishi, Lamborghini, Porsche, Fiat, Renault, BYD, Peugeot, Chevrolet
+3 Seat, Volvo, Citroen, Lexus, Jeep, Opel, Jaguar, Rolls-Royce, Bentley, Mini, Dacia, Maserati, Land Rover, Bugatti, Chery, Geely, MG
+4 Cadillac, Alfa Romeo, Smart, Aston Martin, McLaren, Chrysler, Buick, Dodge, Infiniti, Daihatsu, Cupra, Genesis, Isuzu, SsangYong, Xpeng, Lada
+5 Pagani, Koenigsegg, Lotus, Lancia, Saab, Daewoo, Trabant, Autocars=Susita=Sussita, Polestar, Lucid, Rivian, Nio, Hummer, Pontiac, DeLorean, Lynk and Co, Zeekr, Morgan, Tata
+
+? Name a shape.
+1 Circle, Square, Triangle
+2 Rectangle, Cube, Star, Oval=Ellipse, Hexagon, Pentagon, Rhombus=Diamond
+3 Trapezium=Trapezoid, Ball=Sphere, Pyramid, Cylinder, Cone, Octagon, Heart, Parallelogram, Cuboid=Box
+4 Kite, Semicircle, Spiral, Prism, Cross, Crescent, Heptagon, Decagon, Arrow, Right triangle=Right-angled triangle
+5 Torus=Ring, Nonagon, Tetrahedron, Octahedron, Dodecahedron, Icosahedron, Fractal, Star of David, Sector, Helix, Mobius strip, Parabola, Hyperbola
+
+? Name a dinosaur or other extinct animal.
+1 Tyrannosaurus=T-rex=Tyrannosaurus rex, Mammoth=Woolly mammoth, Dodo
+2 Triceratops, Velociraptor=Raptor, Stegosaurus, Pterodactyl=Pterosaur, Brachiosaurus, Sabre-toothed tiger=Saber-toothed tiger=Sabre-tooth=Smilodon
+3 Brontosaurus, Diplodocus, Tasmanian tiger=Thylacine, Megalodon, Spinosaurus, Ankylosaurus, Aurochs, Mosasaurus
+4 Allosaurus, Iguanodon, Archaeopteryx, Trilobite, Moa, Quagga, Pachycephalosaurus, Mastodon, Plesiosaurus=Plesiosaur, Ammonite, Great auk=Auk, Passenger pigeon, Giant sloth=Ground sloth, Cave bear, Dire wolf, Neanderthal
+5 Parasaurolophus, Carnotaurus, Giganotosaurus, Argentinosaurus, Compsognathus, Dilophosaurus, Gallimimus, Dimetrodon, Elephant bird, Steller's sea cow=Sea cow, Titanoboa, Quetzalcoatlus, Maiasaura, Baryonyx, Coelophysis
+
+? Name a Harry Potter character.
+1 Harry Potter=Harry, Ron Weasley=Ron, Hermione Granger=Hermione, Dumbledore=Albus Dumbledore, Voldemort=Lord Voldemort=Tom Riddle
+2 Hagrid=Rubeus Hagrid, Draco Malfoy=Malfoy=Draco, Severus Snape=Snape, Ginny Weasley=Ginny, Sirius Black=Sirius, Dobby, McGonagall=Minerva McGonagall, Hedwig, Neville Longbottom=Neville
+3 Luna Lovegood=Luna, Fred Weasley=Fred, George Weasley=George, Bellatrix Lestrange=Bellatrix, Remus Lupin=Lupin, Dolores Umbridge=Umbridge, Dudley Dursley=Dudley, Mad-Eye Moody=Moody=Alastor Moody, Cho Chang=Cho, Cedric Diggory=Cedric, Moaning Myrtle=Myrtle, Lily Potter=Lily, James Potter=James
+4 Peter Pettigrew=Wormtail=Scabbers, Gilderoy Lockhart=Lockhart, Tonks=Nymphadora Tonks, Lucius Malfoy=Lucius, Viktor Krum=Krum, Fleur Delacour=Fleur, Crabbe=Vincent Crabbe, Goyle=Gregory Goyle, Petunia Dursley=Petunia, Molly Weasley=Molly, Kreacher, Seamus Finnigan=Seamus, Percy Weasley=Percy, Argus Filch=Filch, Fluffy
+5 Horace Slughorn=Slughorn, Rita Skeeter, Aragog, Pansy Parkinson, Lavender Brown, Dean Thomas, Lee Jordan, Sybill Trelawney=Trelawney, Pomona Sprout=Professor Sprout=Sprout, Filius Flitwick=Flitwick, Fawkes, Buckbeak, Oliver Wood, Cornelius Fudge=Fudge, Nearly Headless Nick, Garrick Ollivander=Ollivander, Gellert Grindelwald=Grindelwald, Peeves
+
+? Name a kind of cheese.
+1 Yellow cheese=Gouda=Emek, White cheese, Feta, Mozzarella, Cottage cheese=Cottage, Parmesan=Parmigiano
+2 Bulgarian cheese, Cheddar, Goat cheese=Goats cheese, Cream cheese=Philadelphia, Brie, Camembert, Ricotta, Safed cheese=Tzfatit, Blue cheese, Emmental=Swiss cheese, Labneh, Halloumi
+3 Mascarpone, Roquefort, Edam, Gruyere, Gorgonzola, Kashkaval, Pecorino, Burrata
+4 Manchego, Provolone, Stilton, Raclette, Tomme, Grana Padano, Akkawi, Stracciatella, Quark, Paneer, Jibneh, Monterey Jack, Port Salut, American cheese
+5 Saint-Maure=Sainte-Maure, Reblochon, Taleggio, Boursin, Comte, Munster, Limburger, Epoisses, Scamorza, Kefalotyri, Morbier, Havarti, Wensleydale, Fontina, Asiago
+
+? Name a shape of pasta.
+1 Spaghetti, Penne, Fusilli=Spirals, Macaroni
+2 Lasagne=Lasagna, Ravioli, Fettuccine, Tortellini, Farfalle=Bow ties=Butterflies, Linguine, Gnocchi, Noodles
+3 Tagliatelle, Rigatoni, Cannelloni, Pappardelle, Shells=Conchiglie, Angel hair=Capellini, Vermicelli, Orzo, Ptitim=Israeli couscous
+4 Bucatini, Orecchiette, Cavatappi, Tortelloni, Ditalini, Casarecce, Agnolotti, Alphabet=Letters, Cappelletti, Paccheri, Strozzapreti
+5 Garganelli, Trofie, Campanelle, Radiatori, Pici, Mafalda=Mafaldine, Stelline, Gemelli, Rotelle=Wheels, Ziti, Malloreddus, Calamarata, Lumache, Bigoli, Fregola
+
+? Name a bone in the human body.
+1 Skull, Rib=Ribs, Spine=Backbone
+2 Thigh bone=Femur=Thigh, Collarbone=Clavicle, Pelvis, Kneecap=Patella, Jaw=Jawbone=Mandible, Shoulder blade=Scapula, Tailbone=Coccyx
+3 Shin bone=Tibia=Shin, Vertebra, Sternum=Breastbone, Heel bone=Heel=Calcaneus, Finger bone=Phalanx=Phalanges=Finger, Cheekbone=Zygomatic bone, Humerus
+4 Radius, Ulna, Fibula, Stirrup=Stapes, Hammer=Malleus, Anvil=Incus, Sacrum, Nasal bone
+5 Scaphoid, Hyoid, Atlas, Metacarpal=Metacarpals, Metatarsal=Metatarsals, Talus, Occipital bone, Temporal bone, Frontal bone, Ilium, Sphenoid, Axis
+
+? Name a dance or dance style.
+1 Ballet, Hip hop, Salsa, Hora, Tango, Belly dancing=Belly dance
+2 Jazz, Waltz, Flamenco, Folk dancing=Folk dance, Modern dance=Contemporary=Contemporary dance, Breakdance=Breaking, Samba, Zumba, Bachata, Tap=Tap dance=Tap dancing, Twerking=Twerk, Macarena, Dabke
+3 Rumba, Cha-cha=Cha-cha-cha, Swing, Rock and roll=Rock n roll, Foxtrot, Pole dancing=Pole dance, Line dancing=Line dance, Polka, Disco, Moonwalk, Reggaeton, Kizomba
+4 Twist, Jive, Lambada, Quickstep, Capoeira, Popping=Locking, Bollywood, Merengue, Can-can, Lindy hop, Charleston, Mambo, Floss=Flossing, Kazachok=Cossack dance, Hula, Sirtaki=Zorba
+5 Paso doble, Minuet, Voguing=Vogue, Mazurka, Krump, Tarantella, Bossa nova, Kathak, Haka, Bolero, Sherele, Tcherkessia, Forro, Butoh, Morris dancing=Morris dance, Square dance=Square dancing, Gaga, Yemenite step
+
+? Name an insect.
+1 Fly, Mosquito, Bee, Ant, Cockroach, Butterfly
+2 Grasshopper, Beetle, Ladybird=Ladybug, Wasp, Moth, Flea, Louse=Lice, Dragonfly, Cricket, Locust
+3 Firefly, Praying mantis=Mantis, Termite, Bed bug, Hornet, Aphid, Cicada, Gnat, Fruit fly, Bumblebee, Silkworm=Silk moth
+4 Stick insect, Earwig, Dung beetle=Scarab, Sand fly, Stink bug, Weevil, Horsefly, Silverfish, Damselfly, Red palm weevil, Midge, Tsetse fly=Tsetse
+5 Mayfly, Antlion, Lacewing, Mole cricket, Water strider=Pond skater, Thrips, Longhorn beetle, Hoverfly, Booklouse=Psocid, Fire ant, Leaf insect, Botfly, Assassin bug, Caddisfly, Springtail
+
+? Name a gemstone or precious material.
+1 Diamond, Gold, Ruby, Emerald, Pearl, Silver
+2 Sapphire, Turquoise, Platinum, Amber, Crystal, Jade, Opal, Amethyst
+3 Quartz, Topaz, Garnet, Onyx, Agate, Coral, Ivory, Jasper, Lapis lazuli=Lapis, Aquamarine
+4 Moonstone, Malachite, Tourmaline, Citrine, Rose quartz, Zircon=Cubic zirconia, Tiger's eye=Tiger eye, Obsidian, Carnelian, Peridot, Eilat stone, Mother of pearl, Palladium, Rhodium
+5 Alexandrite, Tanzanite, Spinel, Labradorite, Hematite, Beryl, Chalcedony, Moissanite, Lodestone=Magnetite, Kunzite, Jet, Chrysoprase, Fluorite, Sodalite, Rhodochrosite, Bloodstone
+
+? Name a famous scientist or inventor.
+1 Albert Einstein=Einstein, Isaac Newton=Newton, Thomas Edison=Edison
+2 Marie Curie=Curie=Madame Curie, Galileo=Galileo Galilei, Charles Darwin=Darwin, Leonardo da Vinci=Da Vinci, Stephen Hawking=Hawking, Alexander Graham Bell=Bell, Nikola Tesla=Tesla, Archimedes
+3 Louis Pasteur=Pasteur, Alfred Nobel=Nobel, Alexander Fleming=Fleming, Sigmund Freud=Freud, Nicolaus Copernicus=Copernicus, Robert Oppenheimer=Oppenheimer, Pythagoras, Alan Turing=Turing, Chaim Weizmann=Weizmann, Ada Yonath=Yonath, James Watt=Watt, Wright brothers=Orville Wright=Wilbur Wright, Gutenberg=Johannes Gutenberg
+4 Gregor Mendel=Mendel, Johannes Kepler=Kepler, Michael Faraday=Faraday, Ada Lovelace=Lovelace, Niels Bohr=Bohr, Richard Feynman=Feynman, Rosalind Franklin=Franklin, Jonas Salk=Salk, Dan Shechtman=Shechtman, Erwin Schrodinger=Schrodinger, Dmitri Mendeleev=Mendeleev, Aaron Aaronsohn=Aaronsohn, Euclid, Hippocrates, James Watson=Watson, Francis Crick=Crick
+5 Max Planck=Planck, Werner Heisenberg=Heisenberg, Lise Meitner=Meitner, Edward Jenner=Jenner, Robert Koch=Koch, Aaron Ciechanover=Ciechanover, Avram Hershko=Hershko, Edwin Hubble=Hubble, Paul Dirac=Dirac, Enrico Fermi=Fermi, Carl Linnaeus=Linnaeus, Jane Goodall=Goodall, Hedy Lamarr=Lamarr, Samuel Morse=Morse, Emmy Noether=Noether, Antoine Lavoisier=Lavoisier, Avicenna=Ibn Sina, Katalin Kariko=Kariko, Yuval Neeman=Neeman
+
+? Name a classical composer.
+1 Mozart=Wolfgang Amadeus Mozart, Beethoven=Ludwig van Beethoven, Bach=Johann Sebastian Bach
+2 Chopin=Frederic Chopin, Vivaldi=Antonio Vivaldi, Tchaikovsky, Wagner=Richard Wagner, Strauss=Johann Strauss, Schubert=Franz Schubert, Verdi=Giuseppe Verdi
+3 Brahms=Johannes Brahms, Handel, Haydn=Joseph Haydn, Mendelssohn=Felix Mendelssohn, Mahler=Gustav Mahler, Rachmaninoff=Rachmaninov, Liszt=Franz Liszt, Debussy=Claude Debussy, Puccini, Schumann=Robert Schumann, Bizet=Georges Bizet
+4 Dvorak, Stravinsky, Rossini, Ravel=Maurice Ravel, Shostakovich, Prokofiev, Grieg=Edvard Grieg, Paganini, Gershwin=George Gershwin, Smetana, Mussorgsky, Satie=Erik Satie, Salieri, Pachelbel, Bartok, Schoenberg
+5 Paul Ben-Haim=Ben-Haim, Rimsky-Korsakov, Borodin, Clara Schumann, Telemann, Purcell, Scarlatti, Holst, Elgar, Sibelius, Monteverdi, Berlioz, Saint-Saens, Fanny Mendelssohn, Hildegard of Bingen, Gluck, Bruckner, Offenbach, Donizetti, Philip Glass=Glass, Albeniz, Boccherini, Orff=Carl Orff
+
+? Name something Italy is known for.
+1 Pizza, Pasta=Spaghetti, Ice cream=Gelato, Colosseum, Rome
+2 Leaning Tower of Pisa=Tower of Pisa=Pisa, Venice, Coffee=Espresso, Football=Soccer, Fashion, Vatican, Tiramisu, Wine, Ferrari, Milan, Cheese=Mozzarella=Parmesan
+3 Gondolas=Gondola, Roman Empire=Romans, Mafia, Art, Florence, Leonardo da Vinci=Da Vinci, Olive oil, Opera, Vespa, The boot=Boot, Trevi Fountain, Pope, Sicily, Michelangelo, Gucci, Lasagne=Lasagna, Hand gestures
+4 Renaissance, Vesuvius=Mount Vesuvius, Pompeii, Lamborghini, Prada, Prosciutto, Limoncello, Dolomites, Lake Garda=Lakes, Tuscany, Risotto, Pesto, Balsamic vinegar, Julius Caesar, Cannoli, Juventus, Aperol=Aperol spritz, Mussolini
+5 Etna=Mount Etna, San Remo=Sanremo Festival, Cinque Terre, Murano glass=Glass, Pinocchio, Marble, Truffles, Leather, Dante, Venice Carnival=Masks, Nutella=Ferrero Rocher, Violins=Stradivarius, Marco Polo, Versace, Siesta, Fellini, Scooters, Focaccia
+
+? Name something Japan is known for.
+1 Sushi, Samurai, Anime, Tokyo, Cherry blossom=Sakura, Ninja=Ninjas
+2 Ramen, Cars=Toyota=Honda, Karate, Mount Fuji=Fuji, Manga, Sumo, Kimono, Pokemon, Nintendo, Technology=Electronics, Origami, Geisha=Geishas, Bullet train=Shinkansen, Sake
+3 Politeness=Manners, Earthquakes, Hiroshima, Karaoke, Tea=Matcha=Tea ceremony, Judo, Hello Kitty, Rice, Robots, Chopsticks, Tofu, Sony=PlayStation, Cleanliness, Kyoto, Temples, Wasabi, Emperor
+4 Haiku, Bonsai, Onsen=Hot springs, Vending machines, Tempura, Mochi, Katana=Swords, Capsule hotels, Smart toilets=Toilets, Knives, Godzilla, Tsunami, Miso=Miso soup, Studio Ghibli=Ghibli, Super Mario=Mario, Baseball, Wagyu, Tamagotchi, Sudoku, Kendo
+5 Kabuki, Zen=Zen gardens, Pachinko, Kintsugi, Tatami, Harajuku, Cosplay, Snow monkeys, Shinto, Kamikaze, Walkman, Nara deer=Deer, Pearl Harbor, Long life=Longevity, Kawaii, Taiko=Drums, Futon, Cat cafes=Cat cafe, Yakuza, Denim, Onigiri, Bento
+
+? Name something visible in the night sky.
+1 Moon, Stars=Star, Clouds=Cloud
+2 Aeroplane=Airplane=Plane, Shooting star=Meteor=Falling star, Fireworks, Milky Way, Satellite, Bat, Full moon, Big Dipper=Great Bear=Plough=Ursa Major
+3 Mars, Venus, North Star=Polaris, Jupiter, Lightning, Drone, Helicopter, Northern lights=Aurora, Planet=Planets, Owl, Comet, Lunar eclipse=Eclipse
+4 Orion=Orion's belt, Saturn, Space station=International Space Station=ISS, Constellation, Sirius, Rocket=Missile, UFO, Little Dipper=Little Bear=Ursa Minor, Cassiopeia, Moths=Moth, Fog, Laser=Spotlight, Darkness=Black, Crescent, Interceptor=Iron Dome
+5 Pleiades=Seven Sisters, Andromeda, Mercury, Scorpius=Scorpio, Galaxy, Nebula, Starlink, Flares=Flare, Halo, Betelgeuse, Vega, Supernova, Fireflies=Firefly, Zodiacal light, Sky lantern=Paper lantern, Kite, Blood moon, Birds=Migrating birds
+
+? Name something that can melt.
+1 Ice, Ice cream, Chocolate, Snow, Butter
+2 Candle=Wax, Cheese, Ice lolly=Popsicle, Snowman, Plastic, Ice cube, Sugar, Glacier=Iceberg, Heart, Margarine
+3 Gold, Iron=Steel, Marshmallow, Metal, Lipstick, Sweets=Candy, Glass, Makeup, Milkshake=Slush, Crayon=Crayons, Salt, Tablet=Pill, Lead
+4 Rubber=Tyre, Tar=Asphalt, Chewing gum=Gum, Coconut oil, Soap, Lard=Fat, Igloo, Snowflake, Permafrost, Solder, Silver, Caramel, Nuclear reactor=Reactor, Halva, Candy floss=Cotton candy, Rock=Stone
+5 Wicked Witch=Witch, Icarus' wings=Icarus, Mercury, Glue stick=Hot glue, Fuse, Vinyl record=Record, Gallium, Ice sculpture, Polar ice cap, Dali's clocks=Clock, Cocoa butter, Olaf, Vaseline=Lip balm, Hail, Beeswax, Frost, Meteorite, Computer chip=Processor
+
+? Name something that comes in pairs.
+1 Socks, Shoes, Eyes, Gloves, Earrings, Hands
+2 Ears, Legs, Twins, Glasses, Trousers=Pants=Jeans, Scissors, Couple, Boots, Dice, Headphones=Earphones, Skis, Sandals=Flip-flops, Chopsticks, Wings
+3 Lungs, Kidneys, Shoelaces, Contact lenses, Knees, Eyebrows, Candlesticks=Shabbat candles, Tweezers, Pliers, Wedding rings, Tefillin, Binoculars, Slippers, Speakers, Handcuffs, Oars, Shoulders, Crutches, Pedals, Lips
+4 Animals on Noah's Ark=Noah's Ark, Tablets of the Covenant=Tablets of Stone, Roller skates=Rollerblades, Nostrils, Cufflinks, Salt and pepper=Salt shakers, Knitting needles, Stilts, Chromosomes, Windscreen wipers=Windshield wipers=Wipers, Playing cards, Headlights, Cymbals, Bookends, Cherries, Tights=Stockings, Horns, Ovaries, Challah loaves=Challahs
+5 Lovebirds, Maracas, Castanets, Turtle doves=Doves, Ice skates, Parentheses=Brackets, Quotation marks, Compasses=Compass, Spurs, Magnetic poles=Poles, Flippers=Fins, Pyjamas=Pajamas, Tonsils, Stirrups, Police officers, Rhymes, Shin guards, Tennis partners=Doubles, Boxing gloves, Bongos, Electrons
+
+? Name something people forget when they leave home.
+1 Keys=House keys, Phone=Mobile=Cell phone, Wallet=Purse
+2 Umbrella, Glasses=Sunglasses, Water bottle=Water, Lunch=Sandwich=Food, Coat=Jacket=Sweater, Charger, Bag, Turning off the light=Light=Lights, Locking the door=Door
+3 Headphones=Earphones=AirPods, Watch, Hat=Cap, ID card=ID, Medicine=Pills, Taking out the rubbish=Rubbish=Trash=Garbage, Turning off the air conditioner=Air conditioner, Turning off the water heater=Water heater=Boiler, Homework, Laptop=Computer, Turning off the oven=Oven=Gas=Stove, Bus card=Rav-Kav, Sunscreen, Feeding the dog=Dog, Money=Cash, Closing the windows=Window=Windows, Credit card
+4 Passport, Driving licence=Driver's license=License, Lipstick=Makeup, Tissues, Notebook=Book=Books, Present=Gift, Jewellery=Jewelry=Ring=Earrings, Shopping list=List, Shopping bags, Laundry=Laundry in the machine, Brushing their teeth=Teeth, Coffee, Deodorant, Iron=Turning off the iron, Pacifier=Dummy, Work badge=Badge, Hair band=Hair tie, Closing the tap=Tap, Swimsuit, Kiss=Saying goodbye
+5 Gym clothes, Belt, Socks, Child=Kid=Kids, Tefillin, Hearing aid, Pen, Walking stick=Cane, Contact lenses, Bike lock=Helmet, Parking ticket=Letter, Setting the alarm=Alarm, Watering the plants=Plants, Inhaler, Tampon=Pads, Closing the gate=Gate, Zip=Fly, Power bank, Birthday, Tickets=Ticket, Dentures=False teeth
+
+? Name a reason for being late.
+1 Traffic=Traffic jam, Overslept=Didn't wake up=Slept in, The bus was late=Bus=Missed the bus, Alarm clock=Alarm didn't ring
+2 Car broke down=Car=Car trouble, Couldn't find parking=Parking, Train=Train delay, Rain=Weather, Kids=Children, Flat tyre=Flat tire=Puncture, Lost my keys=Keys, Accident, Got lost, Doctor=Doctor's appointment, Got sick=Illness
+3 Forgot=Forgot something, Meeting ran over=Meeting=Work, Getting dressed=Didn't know what to wear=Clothes, Shower, Queue=Line, Phone call, Dog=Walking the dog, Ran out of petrol=Petrol=Gas=Fuel, Flight delay=Flight, Toilet=Bathroom, Hair=Makeup, Police=Stopped by police, Clock change=Daylight saving, Demonstration=Protest, Road closed=Roadworks, Siren=Rocket alert, Wrong time=Got the time wrong, Strike
+4 Elevator=Stuck in the lift=Lift, Funeral, Coffee=Bought coffee, Hangover=Party, Phone battery died=Battery, Waze=Navigation, Babysitter, Snow, Met a friend=Met someone, Couldn't find the address=Address, Suspicious object, Got on the wrong bus=Wrong bus, Breakfast, Plumber=Waiting for the technician, Power cut=Blackout, Spilled coffee on my shirt=Stain, Watched one more episode=Television=TV=Netflix, Security check, Bridge, Prime minister's convoy=Convoy
+5 Cow on the road=Cows=Animals on the road, Aliens=UFO, Procrastination=Laziness, Always late=Fashionably late, Jet lag, Zip broke, Helped an old lady cross=Helped someone, Locked out=Locked in, Red light=Traffic lights, Cat=Cat sat on me, Parade=Marathon, Birth=Baby, Existential crisis, Broken leg=Injury, Bicycle stolen=Bike stolen=Theft, Prayer=Synagogue, Earthquake, Watering the plants=Laundry, Court=Jury duty, Video game=Computer game, Quarrel=Argument
+
+? Name something with wheels.
+1 Car, Bicycle=Bike, Bus, Motorcycle=Motorbike, Lorry=Truck
+2 Pram=Stroller=Pushchair, Train, Skateboard, Scooter, Suitcase, Supermarket trolley=Shopping cart=Trolley, Tractor, Roller skates=Rollerblades, Wheelchair, Taxi, Office chair, Tricycle, Aeroplane=Airplane=Plane, Moped
+3 Wheelbarrow, Ambulance, Toy car, Horse and cart=Carriage=Cart, Fire engine=Fire truck, Caravan=Camper, Jeep, Golf cart, Hospital bed=Bed, Tram=Light rail, Bin=Trash can=Wheelie bin, Quad bike=ATV, Van, Tractor trailer=Trailer, Excavator=Digger, Unicycle, Shopping basket=Granny cart
+4 Tank, Rickshaw=Tuk-tuk, Stagecoach=Chariot, Lawnmower, Forklift, Walker, Tea trolley=Serving trolley, Clothes rack=Drawer=Drawer unit, Go-kart, Limousine, Cement mixer, Segway, Hoverboard, Stretcher, Hearse, Roller coaster, Baby walker, Drip stand, Whiteboard, Combine harvester, Watermill=Windmill=Mill
+5 Robot vacuum=Vacuum cleaner=Hoover, Computer mouse=Mouse, Mars rover=Rover, Pottery wheel, Ferris wheel, Clock=Watch, Cannon, Pizza cutter, Dolly, Steamroller, Trojan horse, Penny-farthing, Lego car=Lego, Pulley, Piano, Heater=Radiator, Barbecue=Grill, Dustcart=Street sweeper, Heelys=Shoes, Hamster wheel, Office drawers
+
+? Name something with teeth that is not an animal.
+1 Comb, Saw, Person=Human=People, Fork
+2 Zip=Zipper, Rake, Gear=Cog=Cogwheel, Dentures=False teeth, Baby, Toothbrush, Key, Vampire, Chainsaw
+3 Hair clip=Hair claw, Grater=Cheese grater, Digger=Excavator, Bread knife=Serrated knife=Knife, Skeleton=Skull, Dentist, Garlic=Garlic clove, Pumpkin=Halloween pumpkin=Jack-o-lantern, Monster=Werewolf, Tooth fairy, Doll=Puppet, Bicycle chain=Bicycle=Bike, Smile=Mouth, Braces
+4 Trap=Bear trap=Mousetrap, Pitchfork, Venus flytrap, Lice comb, Pliers, Stapler=Staple remover, Shredder=Paper shredder, Hedge trimmer, Tape dispenser=Sellotape dispenser, Harrow=Plough=Plow, Ice skates, Clock=Watch, Nutcracker, Dragon, Pastry cutter=Meat hammer=Meat tenderiser=Meat tenderizer, Hair clippers=Clippers, Gearbox, Pizza cutter, Velcro
+5 Saw blade=Jigsaw, Postage stamp=Stamp, Leaf=Dandelion, Letter shin=Shin, Escalator, The Joker=Joker, Castle wall=Castle, Loom, Pinking shears, Crocodile clip=Alligator clip, Timing belt, Harmonica, X-ray=Dental X-ray, Mount Rushmore=Mountain range=Mountains, Bottle cap, Music box, Emoji, Pac-Man, Crampons, Zombie, Shovel=Bulldozer
+
+? Name something round.
+1 Ball=Football=Basketball, Wheel, Pizza, Orange, Coin, Sun
+2 Plate, Moon, Ring, Clock=Watch, Doughnut=Donut, Earth=Globe=World, Button, Eye, Tyre=Tire, Watermelon, CD=Disc, Pita, Balloon, Marble, Hula hoop, Cookie=Biscuit, Cake, Apple
+3 Bagel, Tomato, Steering wheel, Frisbee, Drum, Vinyl record=Record, Pea=Peas, Pearl, Bubble, Manhole cover, Olive, Hamburger=Burger, Falafel ball=Falafel, Medal, Matzah ball=Kneidlach, Pot=Pan=Frying pan, Roundabout, Bracelet, Table=Round table, Head, Onion, Pancake, Letter O=Zero
+4 Pupil, Bullseye=Dartboard=Target, Magnifying glass, Trampoline, Speaker, Pill, Buoy=Lifebuoy=Lifebelt, Burner=Hob, Snowball, Lollipop, Ferris wheel, Traffic light, Washing machine door=Washing machine, Yo-yo, Coaster, Lens, Porthole, Poker chip=Chip, Grape, Egg yolk=Yolk, Kippah, Bowling ball, Badge=Pin, Light bulb=Lamp, Planet, Lychee, Belly button, Hole, Well
+5 Atom, Petri dish, Crop circle, Hockey puck=Puck, Colosseum, Blood cell, Dome, Millstone, Full stop=Period, Monocle, Gong, Halo, Rolling pin=Barrel, Cannonball, Mothball, Washer, Radar=Radar screen, Tree ring=Tree trunk, Plughole=Drain, Yin and yang=Yin yang, Crystal ball, Disco ball, Contact lens, Zorb, Turntable
+
+? Name something people queue for.
+1 Toilet=Bathroom, Supermarket checkout=Supermarket=Checkout, Doctor, Bank
+2 Cinema=Movie, Post office=Parcel, Concert=Show, Bus, Airport=Flight=Passport control, Food=Restaurant, Club=Nightclub, Coffee=Cafe, Ice cream, Rides=Roller coaster=Amusement park, Tickets, Falafel=Shawarma
+3 New iPhone=iPhone=Phone, ATM=Cash machine, Ministry of the Interior=Passport, Museum, Vaccine=Vaccination, Voting=Elections=Polling station, Pharmacy, Sale=Black Friday, Petrol=Gas=Fuel, Bakery=Challah, Autograph, Stadium=Football match=Match, Hairdresser=Barber, Taxi, Train, Slide, Changing room=Fitting room, Parking=Car park, Water fountain=Water, Lift=Elevator, Ski lift, Driving test=Driving licence=License, Emergency room=ER=A&E, Security check
+4 Mona Lisa, Buffet=Hotel breakfast, School canteen=Canteen, Selfie with a celebrity=Selfie, Audition, Eiffel Tower, Hummus, Buying a flat=Apartment lottery=Apartment, Book signing, Car wash, Visa=Embassy, Blood test, Dentist, Microwave=Office microwave, Santa Claus=Santa, Printer, Kindergarten place=Nursery, Soup kitchen, Popcorn, Vatican, Swing=Swings, Luggage=Baggage, Wedding hall=Wedding food=Wedding, Customer service=Phone support, Exchange=Returns
+5 Sneakers=Limited sneakers=Trainers, Queen's coffin=Funeral, Lenin's tomb=Lenin, Everest=Climbing Everest, Organ transplant=Transplant, Communion, Confession, Wimbledon=Tennis, Gas masks, Rabbi's blessing=Blessing, Western Wall, Lottery=Lotto, Gold=Gold sale, Recycling machine=Recycling=Bottle return, Kissing booth, Diving board, Unemployment office=Unemployment, Army draft office=Conscription, Prison visit=Prison, Face painting, Pinata, Heaven, Bread in wartime=Rations=Bread, Pop-up shop
+
+? Name something you find in a hospital.
+1 Doctor=Doctors, Nurse=Nurses, Patient=Patients=Sick people, Bed=Beds
+2 Medicine=Pills=Drugs, Syringe=Needle=Injection, Wheelchair, Operating theatre=Operating room=Surgery, Ambulance, Emergency room=ER=A&E, Stethoscope, Bandage=Plaster=Band-Aid, Babies=Baby=Newborns, X-ray=X-ray machine, Blood, Visitors=Visitor
+3 Drip=IV, Waiting room, Gloves, Mask=Masks, Surgeon, Maternity ward=Delivery room, Stretcher, Crutches, MRI, Lab=Laboratory, Scalpel, Cafeteria=Cafe, Lift=Elevator, Thermometer, White coat=Coat, Blood pressure monitor=Blood pressure cuff, Intensive care=ICU, Incubator, Corridor=Corridors, Curtain, Ultrasound, Plaster cast=Cast, Flowers=Balloons, Bad food=Food=Jelly, Germs=Bacteria
+4 Defibrillator, Clowns=Medical clown=Clown, Hand sanitiser=Hand sanitizer, Ventilator, Monitor, Anaesthetist=Anesthesiologist=Anaesthetic, Bedpan, Medical students=Interns, Helipad=Helicopter, Paramedic, CT scanner=CT, Social worker, Oxygen=Oxygen mask, Synagogue=Chapel, Gift shop, Dialysis=Dialysis machine, Security guard, Physiotherapist, Gown=Hospital gown, Medical file=Chart, Scrubs, Cotton wool, Midwife, Cleaner, Wristband, Pharmacy, ECG=EKG
+5 Morgue=Mortuary, Volunteers=Volunteer, Catheter, Emergency generator=Generator, Forceps, Endoscope, Blood bank, Pacemaker, Petri dish, Bill=Invoice, Tears=Hope, Smell of disinfectant, Prosthesis=Prosthetic, Hospital school, Dietitian, Surgical robot=Robot, Leeches, Fire extinguisher, Otoscope, Donated organ=Organ, Sharps bin, Neurologist, Tongue depressor, Tourniquet, Bomb shelter=Underground hospital, Placenta
+
+? Name something you can break.
+1 Glass, Plate, Heart, Leg=Arm=Bone, Window, Egg
+2 Vase, Record=World record, Phone=Screen=Phone screen, Promise, Mirror, Law=Rules=Rule, Toy, Stick=Branch, Pencil, Tooth=Teeth, Chair, Bottle, Glasses, Door, Nail=Fingernail, Nose
+3 Silence, Code=Secret code, Fast, Ice, Glass at a wedding, Computer=Laptop, Lock, Bread=Matzah, Habit, Pinata=Piggy bank, Car, Trust, Nut, Contract=Agreement, Television=TV, Dish=Dishes, Diet, Remote control, Lamp=Light bulb, Umbrella, Biscuit=Cookie, Strike, Wall, Handle, Key, Waves
+4 Routine, Tie=Draw, Spirit=Morale, Bank=Savings, Spell=Curse, Chocolate bar=Chocolate, Fan=Air conditioner, Camera, Guitar string=Guitar, Rib, Clock=Watch, Curfew=Lockdown, Chain, Bed, Fence, Statue=Idol, Toaster, Fall, Chalk, Lego tower=Lego, Shell=Seashell, Neck, Ladder, Taboo, Stone=Rock, Zip=Zipper, Heel, Siege, Family ties
+5 News, Fortune cookie, Stereotype, Tablets of the Covenant, Sound barrier, Sweat, Icicle, Snowman, Dam, Fourth wall, Bow=Arrow, Wishbone, Fever, Molecule=Atom, Personal best, Monopoly, Violin, Terracotta=Clay jug=Jug, Thermometer, Vinyl record, Light=Ray of light, Surfboard, Toothpick, Coconut
+
+? Name something with buttons.
+1 Shirt, Remote control=Remote, Phone=Telephone, Lift=Elevator, Computer=Keyboard, Calculator
+2 Coat=Jacket, Microwave, Washing machine, Trousers=Pants=Jeans, Television=TV, Oven, Radio, Game controller=Controller=PlayStation=Xbox, Dress, Car, Camera, Suit, Pyjamas=Pajamas, Toy, Cardigan=Sweater, Air conditioner=Fan
+3 Dishwasher, Snowman, ATM=Cash machine, Mouse=Computer mouse, Alarm clock=Watch=Clock, Intercom=Doorbell, Vending machine, Pedestrian crossing=Traffic light, Printer, Accordion, Blender=Mixer, Toaster, Kettle, Coffee machine, Cockpit=Plane=Aeroplane=Airplane, Teddy bear=Teddy, Synthesiser=Synthesizer, Piano, Dryer, Cushion=Pillowcase=Duvet cover, Doll, Bus=Stop button, Uniform, Sewing box=Sewing kit, Steering wheel, Safe=Code lock
+4 Hoover=Vacuum cleaner, Spaceship=Spacecraft, Treadmill, Tumble dryer=Hair dryer, Toilet=Flush, Water dispenser=Tami 4, Slot machine, Gloves, Payphone=Phone box, Sofa=Chesterfield=Armchair, Hospital bed, Bag=Wallet, Scales, Photocopier=Copier, Quiz show=Buzzer, Car key, Skirt, Waistcoat=Vest, Baby carrier=Onesie, Dictaphone=Recorder, Massage chair, Trumpet, Hat, Hearing aid, Submarine, Website=App, Parking machine, Speaker, Flashlight=Torch
+5 Coraline, Nuclear briefcase=Nuclear button, Jukebox, Pinball machine=Arcade machine, Bagpipes=Saxophone, Chef's jacket=Lab coat, Metronome, Voting machine, Gingerbread man, Sleeping bag, Umbrella, Polygraph=Metal detector, Typewriter, Telescope, Belly=Belly button, Electric toothbrush=Toothbrush, Crane, Penguin suit=Tuxedo, Fire alarm, Walkie-talkie, Simon game=Simon, Soldier's coat=Napoleon, Bra, Walkman
+
+? Name something people collect.
+1 Stamps, Coins, Cards=Football cards=Trading cards, Stickers
+2 Pokemon cards=Pokemon, Books, Records=Vinyl=Vinyl records, Seashells=Shells, Dolls, Stones=Rocks, Fridge magnets=Magnets, Toy cars=Cars, Money, Art=Paintings, Shoes, Banknotes, Watches, Marbles, Comics, Napkins
+3 Bottle caps, Key rings=Keychains, Mugs=Cups, Autographs, Butterflies=Insects, Lego, Rubbers=Erasers, Postcards, Teddy bears=Soft toys, Football shirts=Shirts, Antiques, Wine, Perfume, Hats, Funko Pops=Figurines, Points=Loyalty points, Photos, Newspapers, Letter paper=Stationery, Jewellery=Jewelry, Bottles, Memories, Sneakers=Trainers, Video games, Recipes, Souvenirs, Pins=Badges, Beer bottles=Beer mats
+4 Debts=Taxes, Smurfs, Flags, Matchboxes, Leaves=Flowers, Lighters, Swords=Knives=Weapons, Teapots, Phone cards=Telecards, Movie posters=Posters, Snow globes, Fossils, Donations=Charity, Model trains=Trains, Handbags=Bags, Tickets=Bus tickets=Concert tickets, Medals, Dinosaurs, Barbies=Barbie, NFTs=Bitcoin, Plants=Cacti, Hotel soaps=Soap, Spoons, Whisky=Whiskey, Cameras, Rubbish=Junk, Pens, Plates, Tea bags=Sugar packets, Hanukkah menorahs=Judaica, Maps, Rabbi cards
+5 Garden gnomes, Rubber ducks, Belly button fluff, Traffic cones, Teeth=Milk teeth, Skulls=Bones, Airline sick bags=Sick bags, Typewriters, Thimbles, Followers=Likes, Meteorites, Owls, Do not disturb signs, Toy soldiers, Egg cups, Beard hair=Hair, Cookbooks, Music boxes, Masks, Buttons, Barbed wire=Bricks, Elephants=Frogs, Corks, Pez dispensers=Pez, Manuscripts=First editions, Doorknobs, Grudges, Degrees, Locks=Keys
+
+? Name something sticky.
+1 Glue=Superglue, Honey, Chewing gum=Gum=Bubble gum, Tape=Sellotape=Scotch tape, Sticker=Stickers
+2 Jam=Jelly, Toffee=Caramel, Syrup=Maple syrup, Plaster=Band-Aid, Dough, Lollipop=Sweets=Candy, Slime, Date honey=Silan, Candy floss=Cotton candy, Post-it=Sticky note, Sweat, Chocolate=Chocolate spread, Blu Tack=Plasticine
+3 Sugar=Melted sugar, Resin=Sap, Ice lolly=Popsicle=Ice cream, Tar=Asphalt, Juice=Spilled juice, Baklava, Marshmallow, Hands=Fingers=Children's hands, Peanut butter, Rice=Sushi rice, Cola=Fizzy drink=Soda, Weather=Humidity, Spider web=Cobweb, Mud, Dates, Tongue, Duct tape=Gaffer tape, Velcro, Tahini=Halva, Paint=Nail polish, Hair wax=Wax=Hair gel, Watermelon, Kitchen floor=Floor
+4 Flypaper=Mouse trap, Snail=Slug, Label=Price tag, Envelope=Stamp, Gecko=Frog=Frog's tongue, Fig=Fig sap, Mango, Bubble tea=Tapioca, Toffee apple=Candy apple, Situation, False eyelashes=Eyelash glue, Pine cone=Pine, Condensed milk, Egg white=Egg, Mochi, Popcorn=Caramel popcorn, Cinema floor, Lip gloss, Hairspray, Charoset, Knafeh, Molasses=Treacle, Doughnut=Donut, Snot=Mucus, Pancake, Wallpaper, Porridge, Octopus=Suction cup
+5 Venus flytrap=Sundew, Octopus tentacles, Tree frog, Bitumen, Natto, Pomegranate, Thief, Propolis, Blood, Barnacle=Mussel, Song=Melody=Earworm, Ex=Clingy person, Mistletoe, Epoxy, Silicone, Royal icing=Icing, Rosin, Papier-mache, Spider-Man, Loquat=Loquat stone, Lollipop stick, Okra, Toffee pudding, Cookie batter=Batter, Jellyfish, Ink, Cat hair, Sap from a cactus=Aloe vera, Lint roller
+
+? Name something people are afraid of.
+1 Spiders=Spider, Snakes=Snake, The dark=Darkness, Heights, Cockroaches=Cockroach, Death
+2 Flying=Planes, Dogs=Dog, Ghosts=Ghost, Monsters=Monster, Dentist, Mice=Mouse=Rats, Clowns=Clown, Injections=Needles, Thieves=Burglars, War, Horror films=Horror movies, Thunder=Storms=Lightning, Sharks=Shark, Failure, Being alone=Loneliness, Tests=Exams=Exam, Lions=Lion
+3 Enclosed spaces=Small spaces=Claustrophobia, Public speaking=Stage fright, Illness=Disease, Earthquake=Earthquakes, Lifts=Elevators, Rejection, Blood, Sirens=Rockets=Missiles, Terror=Terrorists, Water=Sea=Deep water, Drowning, Bees=Wasps, Scorpions=Scorpion, Doctors=Doctor, Parents=Mother=Mum=Mom, Fire, Accidents=Car accident, Vampires=Zombies, Boss, Skeletons, Nightmares, Ageing=Aging=Getting old, Teacher=Headteacher=Principal, Bats, Police, Report card, Crocodiles=Crocodile, Commitment, Hospitals=Hospital, Lizards=Geckos
+4 Kidnapping, Jellyfish, Poverty=Debts=Overdraft, Change, The unknown=Unknown, Germs, Rollercoasters=Roller coaster, Love, Black cat=Black cats, Income tax=Tax man, Tunnels, Basement=Cellar, Birds=Pigeons, Falling, Under the bed, Crowds, Losing the phone=No phone, Volcano=Tsunami, Driving, Dolls, Surgery=Operation, God, Wolves, Bears, Pregnancy=Birth, Marriage=Wedding, Frogs=Toads, Dieting=Gaining weight, Being late, Evil eye, Dybbuk=Demons=Devil, Artificial intelligence=Robots, Swallowing a seed=Choking
+5 Holes=Trypophobia, Friday the 13th=Thirteen=Number 13, Mirrors, Buttons, Butterflies=Moths, Escalators, Mother-in-law, Aliens, Long words, Cotton wool, Bridges, Success, Sleepwalking=Sleep, Vomiting, Cemetery=Graveyard, Phone calls, Beards, Silence, Mannequins, The end of the world=Apocalypse, Quicksand, Nuclear war=Nuclear bomb, Wind, Snow=Cold, Fish, Chickens, Swallowing gum, Birthday, Santa Claus=Santa
+
+? Name something that makes noise at night.
+1 Dogs=Dog=Barking, Neighbours=Neighbors, Cats=Cat, Mosquito, Snoring, Crickets=Cricket
+2 Cars=Car=Traffic, Baby=Crying baby, Party=Music, Fridge=Refrigerator, Air conditioner, Alarm=Car alarm, Jackals=Jackal, Thunder, Rain, Wind, Dripping tap=Tap=Faucet, Fan, Motorbike=Motorcycle, Ambulance=Siren, Aeroplane=Airplane=Plane, Owl, Phone, Television=TV
+3 Frogs=Frog, Fireworks, Rubbish truck=Garbage truck, Clock=Ticking clock, Train, Cockerel=Rooster, Children=Kids, Washing machine, Dishwasher, Shutters=Window, Drunk people=Drunks, Pub=Bar=Club, Footsteps, Pipes=Plumbing, Street cleaner, Teenagers=Young people, Waves=Sea, Door=Creaking door, Partner=Husband=Wife, Heating=Radiator, Helicopter, Bus, Notifications
+4 Mice=Mouse, Muezzin, Wolf=Wolves, Generator, Bats=Bat, Old bed=Bed, Toilet=Flushing toilet, Fruit bat, Stomach=Tummy, Water heater=Boiler, Ghosts=Ghost, Heartbeat, Hyena, Bin=Bins, Lift=Elevator, Hedgehog, Factory=Roadworks=Construction, Leaves=Trees, Cat fight, Hamster=Hamster wheel, Water pump=Pump, High heels=Heels, Gecko, Wild boar=Boars, Drone, Computer, Sleep talking, Gunfire=Gunshots, Selichot=Synagogue
+5 Hiccups, Teeth grinding, Dryer, Moth=Moths, Baby monitor, Nightingale, Sprinklers, Robot vacuum, Ice maker, Peacock, Flag=Flagpole, Wood settling=Furniture=Floorboards, Wind chimes, Ship's horn=Ship, Porcupine, Smoke detector, Thoughts, Street lamp=Transformer, Bird scarer=Bird=Birds, Cicadas, CPAP machine, Donkey, Dream=Nightmare, Ramadan drummer, Whale, Tinnitus, Sleepwalker, Coyote
+
+? Name something you can open.
+1 Door, Window, Box, Book, Fridge=Refrigerator, Bottle
+2 Bag, Present=Gift, Eyes=Eye, Mouth, Drawer, Cupboard=Wardrobe=Closet, Envelope=Letter, Umbrella, Jar, Tin=Can, Gate, Tap=Faucet, Computer=Laptop, Lock, Suitcase, Zip=Zipper, Shop=Store, Business, Account=Bank account, Heart, Parcel=Package, Table=Seder table
+3 Safe, Oven, File=Document, App, Email, Newspaper, Wine, Curtain=Curtains, Shutters, Television=TV, Snack=Crisps=Chips=Bamba, Exhibition, Parachute, Boot=Trunk, Hand=Fist, Shoelace=Laces, Button=Shirt, Wallet=Purse, Bin, Tab=Browser, Restaurant, WhatsApp group=Group, Tent, Conversation=Discussion, Map, Sofa bed, Knot=Knots, Nappy=Diaper, Case=Police file, Folding chair=Chair, Mind=Head, Lift=Elevator, School year=Season
+4 Oyster=Clam, Road=Bottleneck, Pomegranate=Coconut, Course, Watermelon, Fan, Fortune cookie, Treasure chest=Chest, Glasses case, Mailbox=Letterbox, Bra, Lipstick, Torah ark, Border, Sunroof, Wound=Stitches, Gift card=Bill, Pistachio=Nut, Drain, Pen, Dam, Medicine=Medicine bottle, Bracket=Brackets, Fire hydrant, Pizza box, Dishwasher, Toilet=Toilet lid, Scroll=Torah scroll, Buffet, Parasol, Negotiations, Airbag, Trouble=Can of worms, Pitta=Pita, Bed=Folding bed, Office=Clinic
+5 Coffin, Matryoshka=Russian doll, Tender, Locket, Cocktail shaker=Cocktail, Fire=Opening fire, Old wounds, Chakras=Third eye, Crocodile's mouth=Crocodile, Portal, Red Sea=Sea, Sesame, Bidding, Artery, Cockpit, Trapdoor, Time capsule, Sluice=Floodgates, Champagne, Tomb=Pyramid, Horizon=Horizons, Piano, Trap, Cards=Pack of cards, Battery compartment=Battery, Submarine hatch=Hatch, Wings, Swiss army knife=Penknife, Mussels=Mussel, Flower=Bud
+
+? Name something in a handbag.
+1 Wallet=Purse, Phone, Keys, Lipstick, Money
+2 Tissues, Makeup, Credit card, Water=Bottle of water, Chewing gum=Gum, Glasses=Sunglasses, Pen, ID card=ID, Hand cream, Perfume, Headphones=Earphones, Mirror, Charger, Medicine=Painkillers=Pills, Tampons=Pads=Tampon, Wet wipes, Hairbrush=Brush=Comb, Coins
+3 Receipts=Receipt, Hair band=Hair tie, Driving licence=Driver's license=License, Lip balm, Umbrella, Sweets=Candy, Notebook=Diary, Book, Snack, Hand sanitiser=Hand sanitizer, Mascara, Cigarettes, Plaster=Plasters=Band-Aid, Tweezers, Passport, Bus card=Rav-Kav, Sunscreen, Power bank, Deodorant, Lighter, Business card=Business cards, Hair clip=Hair clips, Nail file, Shopping list, Photo=Family photo, Jewellery=Jewelry=Earrings, Shopping bag
+4 Nappy=Diaper, Contraceptive pill=Condom=Condoms, Scarf, Prayer book=Book of Psalms, Toothpicks=Dental floss=Toothbrush, Fan, Needle and thread=Safety pin, Nail polish, Apple=Fruit, Tights, Toy, Letter, Pepper spray, Concealer=Foundation, Loyalty card=Club card, Crumbs, Dummy=Pacifier, USB stick, Hat, Blusher=Blush, Eyeliner, Mints, Flat shoes=Shoes, Tablet=iPad=Kindle, Nail clippers, Glasses case
+5 Evil eye charm=Hamsa=Lucky charm, Old cinema ticket=Ticket, Corkscrew, Measuring tape=Tape measure, Sugar packet=Sugar, Salt, Screwdriver, Torch=Flashlight, Kitchen sink, Dog treats=Dog lead, Eyelash curler, Inhaler, Another handbag=Small bag, Parking ticket, Tea bag, Playing cards, Teaspoon, Gloves, Knitting, Chihuahua=Dog, Loose button=Button, Stone=Shell, Hot sauce, Coupon=Coupons, EpiPen, Socks, Stamp=Stamps, Rolling papers
+
+? Name something Israel is known for.
+1 Hummus, Falafel, Jerusalem, Dead Sea, Western Wall, Army=IDF
+2 High-tech=Start-ups=Technology, Tel Aviv, Beaches, Wars=War, Iron Dome, Cherry tomatoes, Masada, Shakshuka, Drip irrigation, Oranges=Jaffa oranges, Gal Gadot, Holocaust memorial=Yad Vashem, Kibbutz=Kibbutzim, Waze
+3 Bible=Holy Land, Judaism=Jews, Mossad, Chutzpah, Bamba, Diamonds, Eurovision=Netta, Desert=Negev, Cyber security=Cyber, Dates, Heat=Sun, Hebrew, Protests, Eilat, Shabbat, Krembo, Churches, Milky
+4 USB stick=Disk on key, Krav Maga, Uzi, Bahai Gardens, Judo, Teva, Mobileye, Birds=Bird migration, Naot sandals=Sandals, Nobel prizes, Dead Sea Scrolls, Water desalination=Desalination, Fauda, Tzfat=Kabbalah, Pride parade, Impatience, Merkava tank=Merkava, Soda Stream=SodaStream
+5 Batsheva Dance Company=Batsheva=Gaga, Rummikub, Epilator=Epilady, Pillcam=Capsule endoscopy, Solar water heater=Solar heaters, Matkot, Pomelo, Taki, Rosh Hanikra, Seedless watermelon, Fertility treatments, Copaxone, White City=Bauhaus, Ahava, Wine, Agriculture, Windsurfing
+
+? Name something you see at an airport.
+1 Aeroplane=Airplane=Plane=Planes, Suitcase=Suitcases=Luggage, Passport, Duty free, Pilot
+2 Security guard=Security, Flight attendant=Air hostess, Queue=Line, Check-in desk=Check-in, Gate, Passengers=Tourists, Baggage carousel=Conveyor belt, Boarding pass=Ticket, Coffee=Cafe, Taxi, Runway, Trolley, Departures board=Screen
+3 Passport control, Metal detector=X-ray=Scanner, Hugs=Hug, Perfume, Chocolate=Toblerone, Control tower, Moving walkway=Travelator, Lounge, Balloons=Welcome balloons, Car hire=Car rental, Customs, McDonald's=Restaurant, Alcohol=Whisky=Whiskey, Shuttle bus=Bus, Escalator, Family=Children, Sleeping people=Bench=Seats, Toilets=Toilet, Neck pillow
+4 Sniffer dog=Dog, Prayer room=Synagogue, Driver with a sign=Sign=Name sign, Plastic wrap=Suitcase wrapping, Currency exchange, Fuel truck, Tears=Goodbye, Lost luggage=Lost and found, SIM cards=SIM card, Cigarettes, Pram=Pushchair=Stroller, Backpacker=Backpack, Helicopter, Vending machine, Water fountain, Loudspeaker=Announcements, Wheelchair, Tax refund, Windsock, Pharmacy=Medicine, Flags=Flag, Scales
+5 Air traffic controller, De-icing truck=Snow plough, Fire engine=Fire truck, Smoking room=Smoking area, Quarantine, Birds=Falcon, Private jet, Hangar, Jet bridge, Marshaller=Marshalling wands, Shoes in a tray=Shoes=Tray, Drug smuggler=Smuggler, Yoga room, Defibrillator, Massage chair, Sleeping pod, Celebrity=Football team, Chewing gum=Gum, Bomb disposal robot=Robot, Piano, Unattended bag=Suspicious object, Black box, Ear plugs=Eye mask, Stamp
+
+? Name something that is usually yellow.
+1 Banana, Sun, Lemon, Corn=Sweetcorn
+2 Sunflower, Egg yolk=Yolk, Chick=Duckling, Cheese, Taxi in New York=Taxi, Mustard, Minion=Minions, Star=Stars, Rubber duck, Pineapple, SpongeBob=SpongeBob SquarePants, Pikachu, Post-it=Sticky note, Traffic light=Yellow light, Bee
+3 Homer Simpson=Simpsons=Bart Simpson, Butter, Gold, Yellow card, Canary, Maccabi Tel Aviv=Maccabi, Highlighter=Marker, Tennis ball, Mango, Honey, Winnie the Pooh, School bus, Pasta, Urine=Pee=Wee, Melon, Chips=French fries=Fries, Yellow pepper=Pepper, Emoji=Smiley=Smiley face, Curry=Turmeric, Popcorn, Raincoat, Beitar Jerusalem=Beitar, Bamba, Tweety
+4 Mimosa=Acacia, Daffodil, Digger=Excavator=Tractor, Lion, Giraffe, Sand=Desert, Bile, Big Bird, Sulphur=Sulfur, Lego head=Lego, Beer, Saffron, Autumn leaves=Leaves, Quince, Jaundice, Old book, Chrysanthemum=Groundsel, Mashed potatoes=Potato, Lamp=Light bulb=Light, Yellow Pages, Submarine=Yellow submarine, Cooking oil=Oil, Sponge, Teeth of smokers=Teeth, IKEA, Life jacket
+5 Pencil, Starfruit, Pac-Man, Tour de France jersey=Leader's jersey, Limoncello, Labrador, Cheetah=Leopard, Custard=Creme brulee, Yellow brick road, Van Gogh painting=Van Gogh, Hostage ribbon=Ribbon, Topaz, Yellow vest=Hi-vis vest=High-vis vest, Caterpillar truck=Bulldozer, Poison dart frog=Frog, Butterfly=Brimstone butterfly, Wasp, Pluto, Yellow fever, Pollen, Snow you should not eat=Yellow snow, Squash, Uranium, Ferrari logo=Ferrari, Buttercup, Venus, Passion fruit, Gas bottle
+
+? Name a country whose English name ends in -ia.
+1 Australia, Russia, India, Ethiopia, Austria, Romania
+2 Bulgaria, Georgia, Tunisia, Croatia, Serbia, Syria, Colombia, Saudi Arabia, Indonesia, Malaysia, Algeria, Nigeria, Slovakia, Slovenia, Bolivia
+3 Estonia, Latvia, Lithuania, Armenia, Cambodia, Mongolia, Albania, Zambia, Tanzania
+4 Namibia, Somalia, North Macedonia=Macedonia, Gambia, Liberia
+5 Mauritania, Saint Lucia=St Lucia, Czechia, Micronesia
+
+? Name an animal that begins with C.
+1 Cat, Cow, Chicken, Camel, Crocodile
+2 Cheetah, Crab, Chimpanzee=Chimp, Cobra, Chameleon, Crow, Caterpillar, Cockroach, Canary, Clownfish, Chihuahua
+3 Cougar, Cricket, Cockatoo, Carp, Crane, Chinchilla, Cod, Cuckoo, Coyote, Catfish, Centipede, Cicada, Clam, Calf, Cub, Colt
+4 Caracal, Cormorant, Condor, Capybara, Corn snake, Caribou, Cassowary, Cuttlefish, Chipmunk, Coral, Collie, Cardinal, Corgi, Capuchin, Conger eel, Chamois, Civet
+5 Coati, Caiman=Cayman, Chub, Cichlid, Copperhead, Coelacanth, Corncrake, Curlew, Coot, Cusk, Colugo, Crossbill, Cowrie, Chaffinch, Copepod, Coucal
+
+? Name a food that begins with P.
+1 Pizza, Pasta, Pita=Pitta, Potato, Popcorn, Pancake
+2 Pineapple, Peach, Pear, Peanut, Pepper, Pie, Plum, Pickle, Pretzel, Peanut butter, Pomegranate, Porridge, Pudding, Pumpkin, Peas
+3 Parsley, Pastrami, Papaya, Paella, Pesto, Prawns, Parmesan, Praline, Pastry, Passion fruit, Pork, Prunes, Pecan, Pistachio, Polenta, Paprika, Penne, Pavlova, Protein bar, Pastrami sandwich
+4 Persimmon, Parsnip, Ptitim, Pad thai, Pho, Pine nuts, Prosciutto, Pepperoni, Pakora, Panettone, Paneer, Panna cotta, Profiterole, Persian rice, Pain au chocolat, Pierogi, Pulled pork, Pate, Popsicle, Poppy seeds
+5 Pomelo, Pitaya, Pastilla, Pappardelle, Pecorino, Poke, Piccalilli, Pak choi, Pulse, Poutine, Physalis, Pumpernickel, Pastis, Plantain, Pastel de nata, Papadum=Poppadom, Purslane, Pierna, Pide, Panzanella, Parfait, Paratha
+
+? Name a word that rhymes with "day".
+1 Say, Play, Way, May, Pay, Stay
+2 Bay, Hay, Lay, Ray, Grey=Gray, Today, Away, Okay=OK, Tray, They, Clay, Pray
+3 Stray, Spray, Delay, Birthday, Hooray, Display, Holiday, Monday, Weigh, Sway, Neigh, Hey, Obey, Essay, Subway, Yesterday, Sunday, Friday
+4 Ballet, Cafe, Prey, Slay, Decay, Sleigh, Buffet, Array, Dismay, Bouquet, Cliche, Gourmet, Relay, Betray, Survey, Castaway, Runway, Replay, Broadway, Milky Way
+5 Fray, Bray, Beret, Souffle, Puree, Fiance=Fiancee, Toupee, Valet, Chalet, Portray, Matinee, Ricochet, Protege, Inlay, Hearsay, Resume, Astray, Splay, Passe, Croquet, Sashay, Parquet, Hideaway, Sobriquet, Papier mache
+
+? Name a word that reads the same backwards.
+1 Mum=Mom, Dad, Level, Wow
+2 Racecar=Race car, Noon, Eye, Pop, Bob, Madam, Radar, Hannah, Anna, Nun
+3 Kayak, Refer, Civic, Rotor, Did, Pup, Eve, Gag, Sis, Tot, Peep, Toot, Otto, Ava, Deed, Bib, Dud, Stats
+4 Solos, Tenet, Rotator, Poop, Sagas, Ewe, Pip, Boob, Reviver, Kook, Elle, Ada, Abba, Taco cat, Hah, Aha, Minim, Tut, Redder, Asa
+5 Deified, Repaper, Redivider, Rotavator, Aibohphobia, Murdrum, Tattarrattat, Evitative, Malayalam, Kinnikinnik, Dewed, Detartrated, Shahs, Sexes, Denned, Hallah, Kelek, Never odd or even
+
+? Name a word with a double letter O.
+1 Book, Food, Moon, Good, Look, Door
+2 School, Foot, Room, Pool, Cool, Wood, Tooth, Zoo, Too, Spoon, Blood, Floor, Cook, Moo, Boot
+3 Balloon, Bamboo, Kangaroo, Shampoo, Cartoon, Goose, Broom, Wool, Mood, Roof, Root, Igloo, Tattoo, Noodle, Poodle, Afternoon, Proof, Stool, Hook, Loose, Moose
+4 Baboon, Raccoon, Cocoon, Mushroom, Voodoo, Cuckoo, Harpoon, Typhoon, Monsoon, Hoover, Scooter, Boomerang, Google, Yahoo, Smooth, Brooch, Swoop, Bloom, Groove, Lagoon, Hooligan, Taboo
+5 Ooze, Spittoon, Festoon, Cooperate, Zoology, Hullabaloo, Didgeridoo, Maroon, Buffoon, Platoon, Tycoon, Snooze, Cahoots, Dragoon, Bassoon, Pantaloons, Boondocks, Papoose, Woodlouse, Cockatoo, Mongoose, Oology

@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:en": "vite --mode english",
     "build": "tsc --noEmit && vite build",
+    "build:en": "tsc --noEmit && vite build --mode english --outDir dist-en",
     "preview": "vite preview",
-    "test": "vitest run src",
+    "test": "vitest run src english",
     "test:rooms": "node --test tools/rooms.test.mjs",
     "rooms": "node tools/local-server.mjs"
   },

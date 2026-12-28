@@ -1,5 +1,6 @@
-import { indexOf, type Answer } from './match'
+import { indexOf } from './match'
 import { hash, PAR, PARS, PICK_UP } from './rules'
+import type { Answer } from './search'
 import text from './questions.txt?raw'
 
 export interface Question {

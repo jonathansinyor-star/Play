@@ -1,7 +1,8 @@
 """Makes public/map/israel.pmtiles: the street map of the photo game.
 
 The data is OpenStreetMap's, taken from the Overture Maps release on Amazon's open data store.
-Usage: python map_tiles.py CACHE_FOLDER   (needs the Python packages pyarrow, shapely and tippecanoe)
+Usage: python map_tiles.py CACHE_FOLDER [en]   (needs the Python packages pyarrow, shapely and tippecanoe)
+With "en" the names are in English and the file is english/map/israel.pmtiles, for the English games.
 
 Ubuntu's own tippecanoe 2.49 drops nearly every feature that has a minzoom, so use the one from pip.
 """
@@ -20,7 +21,8 @@ from shapely.geometry import Point, box, mapping
 
 RELEASE = 'overturemaps-us-west-2/release/2026-12-16.0/'
 BOUNDS = (34.0, 29.3, 36.0, 33.6)
-OUT = Path(__file__).parent.parent / 'public' / 'map' / 'israel.pmtiles'
+ENGLISH = sys.argv[2:] == ['en']
+OUT = Path(__file__).parent.parent / ('english/map' if ENGLISH else 'public/map') / 'israel.pmtiles'
 CACHE = Path(sys.argv[1])
 CACHE.mkdir(parents=True, exist_ok=True)
 field = pc.field
@@ -44,13 +46,13 @@ def rows(path, columns, extra=None):
             yield row
 
 
-def hebrew(names):
-    """The Hebrew name, or the local one when it is already in Hebrew."""
+def shown(names):
+    """The name in the language of the map, or the local one when it is already in that language."""
     if not names:
         return None
-    name = dict(names['common'] or []).get('he') or names['primary']
+    name = dict(names['common'] or []).get('en' if ENGLISH else 'he') or names['primary']
     name = re.split(r'\s*[|/]\s*', name or '')[0].strip()
-    return name if re.match(r'^[א-ת]', name) else None
+    return name if re.match(r'^[A-Za-z]' if ENGLISH else r'^[א-ת]', name) else None
 
 
 layers = {}
@@ -85,7 +87,7 @@ for r in rows('theme=transportation/type=segment/', ['names', 'class', 'subtype'
     zoom = ROADS.get(r['class'], 12)
     if local or zoom <= 8:
         add('road', r['geometry'], zoom, kind=r['class'] if zoom < 12 else 'street',
-            name=hebrew(r['names']) if zoom >= 9 else None)
+            name=shown(r['names']) if zoom >= 9 else None)
 
 for r in rows('theme=base/type=water/', ['names', 'class', 'subtype']):
     shape, kind = r['geometry'], r['subtype']
@@ -95,7 +97,7 @@ for r in rows('theme=base/type=water/', ['names', 'class', 'subtype']):
         size = shape.area
         if kind == 'ocean':
             shape = shape.intersection(box(33.5, 28.9, 36.5, 34))
-        add('water', shape, 5 if size > 1e-3 else 9 if size > 1e-5 else 12, name=hebrew(r['names']))
+        add('water', shape, 5 if size > 1e-3 else 9 if size > 1e-5 else 12, name=shown(r['names']))
     elif kind == 'river':
         add('river', shape, 9)
 
@@ -116,7 +118,7 @@ for r in rows('theme=divisions/type=division_boundary/', ['subtype', 'class'], f
 RANK = {'city': 0, 'town': 1, 'village': 3, 'hamlet': 4}
 places = []
 for r in rows('theme=divisions/type=division/', ['names', 'subtype', 'class', 'population']):
-    name = hebrew(r['names'])
+    name = shown(r['names'])
     if not name or r['subtype'] not in ('locality', 'macrohood', 'neighborhood'):
         continue
     people = r['population'] or 0
@@ -126,7 +128,7 @@ for r in rows('theme=divisions/type=division/', ['names', 'subtype', 'class', 'p
     places.append((rank, -people, name, r['geometry']))
 taken = []
 for rank, people, name, at in sorted(places, key=lambda p: p[:3]):
-    plain = re.sub(r'[^א-ת]', '', name)
+    plain = re.sub(r'[^א-תa-z]', '', name.lower())
     if any(plain == other and at.distance(spot) < 0.06 for other, spot in taken):
         continue
     taken.append((plain, at))

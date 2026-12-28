@@ -41,9 +41,11 @@ const TUTORIAL_PLACE: Place = {
 function paddingFor(phase: Phase, width: number, card: HTMLElement | null): Padding {
   const phone = width < 720
   if (phase === 'end') {
-    return phone
-      ? { top: 74, right: 0, bottom: 14, left: 0 }
-      : { top: 72, right: Math.min(560, width * 0.46), bottom: 16, left: 0 }
+    if (phone) return { top: 74, right: 0, bottom: 14, left: 0 }
+    // The story starts from the side where reading starts.
+    const story = Math.min(560, width * 0.46)
+    const rtl = document.documentElement.dir === 'rtl'
+    return { top: 72, right: rtl ? story : 0, bottom: 16, left: rtl ? 0 : story }
   }
   if (phone) return { top: 168, right: 0, bottom: card ? card.offsetHeight + 40 : 20, left: 0 }
   // On a phone held sideways, the card is on the left, the prompt on the right and the map between them.
