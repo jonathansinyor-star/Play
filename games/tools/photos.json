@@ -11,7 +11,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019704294/",
-  "title": "Haifa fr[om] Mt. Carmel (between 2 trees), May 1946"
+  "title": "Haifa fr[om] Mt. Carmel (between 2 trees), May 1946",
+  "en": {
+   "place": "Haifa",
+   "caption": "View from Mount Carmel over the city, the port and the bay, in May.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a10",
@@ -25,7 +31,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019700793/",
-  "title": "H.S. [i.e., Herbert Samuel] welcome to Beersheba, Nov. 16, 1920"
+  "title": "H.S. [i.e., Herbert Samuel] welcome to Beersheba, Nov. 16, 1920",
+  "en": {
+   "place": "Beersheba",
+   "caption": "Reception for High Commissioner Herbert Samuel, 16 November.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "b50",
@@ -39,7 +51,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019696219/",
-  "title": "Mount of Olives and Gethsemane. Jerusalem and Olivet. The Graff  Zepelin [i.e., Graf Zepelin] over the old city, April 26th [i.e., 11th] 1931. Day of Greek holy fire"
+  "title": "Mount of Olives and Gethsemane. Jerusalem and Olivet. The Graff  Zepelin [i.e., Graf Zepelin] over the old city, April 26th [i.e., 11th] 1931. Day of Greek holy fire",
+  "en": {
+   "place": "Jerusalem",
+   "caption": "The airship Graf Zeppelin above the Old City, 11 April. The Mount of Olives is behind it.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a206",
@@ -53,7 +71,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019710531/",
-  "title": "Vintage activities at Richon-le-Zion, Aug. 1939. Group of grape pickers"
+  "title": "Vintage activities at Richon-le-Zion, Aug. 1939. Group of grape pickers",
+  "en": {
+   "place": "Rishon LeZion",
+   "caption": "Grape harvest in the vineyards south-west of the town, in August.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a137",
@@ -67,7 +91,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019708813/",
-  "title": "Palestine disturbances 1936. Jaffa. New street on sea front barricaded with barbed wire & troops"
+  "title": "Palestine disturbances 1936. Jaffa. New street on sea front barricaded with barbed wire & troops",
+  "en": {
+   "place": "Jaffa",
+   "caption": "The new road along the sea, blocked with barbed wire during the Arab Revolt.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a32",
@@ -81,7 +111,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019692024/",
-  "title": "Snow in Jerusalem, 1921. Snow and the mosque"
+  "title": "Snow in Jerusalem, 1921. Snow and the mosque",
+  "en": {
+   "place": "Temple Mount, Jerusalem",
+   "caption": "The Dome of the Rock in the snow.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a75",
@@ -95,7 +131,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019705969/",
-  "title": "Tel Aviv. The Levant fair in 1932"
+  "title": "Tel Aviv. The Levant fair in 1932",
+  "en": {
+   "place": "Tel Aviv",
+   "caption": "The Levant Fair, before it moved to the north of the city.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a234",
@@ -109,7 +151,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019710778/",
-  "title": "A tribal lunch at cavalry post at Tel-el-Meleiha, 20 miles North of Beersheba, Jan. 18, 1940. Beersheba, the market place"
+  "title": "A tribal lunch at cavalry post at Tel-el-Meleiha, 20 miles North of Beersheba, Jan. 18, 1940. Beersheba, the market place",
+  "en": {
+   "place": "Beersheba",
+   "caption": "Market day, in January.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a144",
@@ -123,7 +171,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019709021/",
-  "title": "Palestine disturbances 1936. Numerous Jaffa lighters safe behind the new break-water in the lighter port, showing the long arm[?] of concrete in distance reaching out to Andromeda's Rocks"
+  "title": "Palestine disturbances 1936. Numerous Jaffa lighters safe behind the new break-water in the lighter port, showing the long arm[?] of concrete in distance reaching out to Andromeda's Rocks",
+  "en": {
+   "place": "Jaffa port",
+   "caption": "Cargo boats moored behind the new breakwater.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "b212",
@@ -137,7 +191,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019704810/",
-  "title": "\"Y\" bldg. & K.D. [i.e., King David] Hotel taken Jan. 30, 1943"
+  "title": "\"Y\" bldg. & K.D. [i.e., King David] Hotel taken Jan. 30, 1943",
+  "en": {
+   "place": "King David Hotel, Jerusalem",
+   "caption": "The hotel garden in the snow, 30 January.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a43",
@@ -151,7 +211,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019700494/",
-  "title": "Haifa, 1927"
+  "title": "Haifa, 1927",
+  "en": {
+   "place": "Wadi Rushmiya, Haifa",
+   "caption": "The bridge over the wadi, at the eastern entrance to the city.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a166",
@@ -165,7 +231,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019707379/",
-  "title": "Tearing down Russian building on Jaffa Road (1937)"
+  "title": "Tearing down Russian building on Jaffa Road (1937)",
+  "en": {
+   "place": "Jaffa Road, Jerusalem",
+   "caption": "A Russian building being pulled down on the city's main street.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a70",
@@ -179,7 +251,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019712726/",
-  "title": "Neby Rubin [i.e., Nebi Ruben], S. of Jaffa, Sept. 1930"
+  "title": "Neby Rubin [i.e., Nebi Ruben], S. of Jaffa, Sept. 1930",
+  "en": {
+   "place": "Nabi Rubin, south of Jaffa",
+   "caption": "The tent city of the yearly festival in the dunes, in September.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a113",
@@ -193,7 +271,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019706576/",
-  "title": "Purim Carnival in Tel Aviv. 1934. Purim celebration in Tel Aviv. Crowds in front of a temporary stage in the city square"
+  "title": "Purim Carnival in Tel Aviv. 1934. Purim celebration in Tel Aviv. Crowds in front of a temporary stage in the city square",
+  "en": {
+   "place": "Tel Aviv",
+   "caption": "Crowds at the Purim celebrations.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a160",
@@ -207,7 +291,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019707838/",
-  "title": "Air films (1937). Tiberias showing Scots Mission compound"
+  "title": "Air films (1937). Tiberias showing Scots Mission compound",
+  "en": {
+   "place": "Tiberias",
+   "caption": "The town and the Sea of Galilee from the air. Below are the grounds of the Scottish hospital.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "b65",
@@ -221,7 +311,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019709020/",
-  "title": "Palestine disturbances 1936. Orange lighters being tugged out to the ship with full loads of orange boxes, rounding the farther end of the break-water [Jaffa]"
+  "title": "Palestine disturbances 1936. Orange lighters being tugged out to the ship with full loads of orange boxes, rounding the farther end of the break-water [Jaffa]",
+  "en": {
+   "place": "Jaffa",
+   "caption": "Boats carrying crates of oranges to the ships out at sea.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a20",
@@ -235,7 +331,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019691913/",
-  "title": "Snow in Jerusalem in 1921. View of roof tops with mosque in the distance"
+  "title": "Snow in Jerusalem in 1921. View of roof tops with mosque in the distance",
+  "en": {
+   "place": "Old City, Jerusalem",
+   "caption": "Snow on the roofs, with the Dome of the Rock on the skyline.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a230",
@@ -249,7 +351,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019710543/",
-  "title": "Vintage activities at Richon-le-Zion, Aug. 1939. Unloading grapes at the wine cellars"
+  "title": "Vintage activities at Richon-le-Zion, Aug. 1939. Unloading grapes at the wine cellars",
+  "en": {
+   "place": "The winery in Rishon LeZion",
+   "caption": "Unloading baskets of grapes at the winery door, in August.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a91",
@@ -263,7 +371,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019702841/",
-  "title": "Levant fair, 1934, Tel Aviv"
+  "title": "Levant fair, 1934, Tel Aviv",
+  "en": {
+   "place": "Levant Fair, Tel Aviv",
+   "caption": "The pavilions of the new fair near the mouth of the Yarkon.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a271",
@@ -277,7 +391,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019704295/",
-  "title": "Haifa, new R.R. [i.e., railroad] station in 1946"
+  "title": "Haifa, new R.R. [i.e., railroad] station in 1946",
+  "en": {
+   "place": "Haifa",
+   "caption": "The new railway station, with the port behind it.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a168",
@@ -291,7 +411,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019709578/",
-  "title": "Jaffa Gate closed Oct. 17, 1938"
+  "title": "Jaffa Gate closed Oct. 17, 1938",
+  "en": {
+   "place": "Jaffa Gate, Jerusalem",
+   "caption": "The gate shut, 17 October, during the Arab Revolt.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a48",
@@ -305,7 +431,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019700506/",
-  "title": "Haifa, 1927"
+  "title": "Haifa, 1927",
+  "en": {
+   "place": "Haifa",
+   "caption": "The city and the bay from the slopes of the Carmel, before the large port was built.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "b57",
@@ -319,7 +451,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019703546/",
-  "title": "Air views of Y.M.C.A., etc., 1933"
+  "title": "Air views of Y.M.C.A., etc., 1933",
+  "en": {
+   "place": "Jerusalem",
+   "caption": "The new YMCA tower and the King David Hotel from the air.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a114",
@@ -333,7 +471,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019706580/",
-  "title": "Purim Carnival in Tel Aviv. 1934. Purim celebration in Tel Aviv. Night crowds under a canopy of lights"
+  "title": "Purim Carnival in Tel Aviv. 1934. Purim celebration in Tel Aviv. Night crowds under a canopy of lights",
+  "en": {
+   "place": "Tel Aviv",
+   "caption": "Purim celebrations at night, under strings of lights.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a158",
@@ -347,7 +491,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019707837/",
-  "title": "Air films (1937). Jaffa & Tel-Aviv from the south"
+  "title": "Air films (1937). Jaffa & Tel-Aviv from the south",
+  "en": {
+   "place": "South of Jaffa",
+   "caption": "View from the air over the dunes, the orange groves, Jaffa and Tel Aviv.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a1",
@@ -360,7 +510,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2002711299/",
-  "title": "Entry of Field Marshall Allenby, Jerusalem, Dec. 11th, 1917. British troops lining the streets of Jerusalem"
+  "title": "Entry of Field Marshall Allenby, Jerusalem, Dec. 11th, 1917. British troops lining the streets of Jerusalem",
+  "en": {
+   "place": "Jaffa Gate, Jerusalem",
+   "caption": "British soldiers along the road on the day General Allenby entered the city, 11 December.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a109",
@@ -373,7 +529,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019702859/",
-  "title": "Levant fair, 1934, Tel Aviv"
+  "title": "Levant fair, 1934, Tel Aviv",
+  "en": {
+   "place": "The Levant Fair, Tel Aviv",
+   "caption": "The statue of the Hebrew worker at the fairgrounds.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a134",
@@ -386,7 +548,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019708988/",
-  "title": "Palestine disturbances 1936. Jaffa harbour, arrival of first ship for unloading in Jaffa harbour on termination of the strike"
+  "title": "Palestine disturbances 1936. Jaffa harbour, arrival of first ship for unloading in Jaffa harbour on termination of the strike",
+  "en": {
+   "place": "Jaffa Port",
+   "caption": "The first ship reaches Jaffa after the great strike.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a159",
@@ -399,7 +567,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019707835/",
-  "title": "Air films (1937). Jaffa breakwater"
+  "title": "Air films (1937). Jaffa breakwater",
+  "en": {
+   "place": "Jaffa",
+   "caption": "The port and the breakwater from the air.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "a266",
@@ -412,7 +586,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019692156/",
-  "title": "Demolition at Jaffa Gate to clear city wall, July 1944"
+  "title": "Demolition at Jaffa Gate to clear city wall, July 1944",
+  "en": {
+   "place": "By Jaffa Gate, Jerusalem",
+   "caption": "Clearing the houses built against the city wall, in July.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "b33",
@@ -425,7 +605,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019700785/",
-  "title": "Brit. [i.e., British] & Foreign Bible Society Building, view from across plaza, 1928"
+  "title": "Brit. [i.e., British] & Foreign Bible Society Building, view from across plaza, 1928",
+  "en": {
+   "place": "Jerusalem",
+   "caption": "A view across the square to the British Bible Society building.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "b40",
@@ -438,7 +624,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019703158/",
-  "title": "Arrival of Sir Arthur Wauchope as High Commissioner for Palestine, Nov. 20, 1931"
+  "title": "Arrival of Sir Arthur Wauchope as High Commissioner for Palestine, Nov. 20, 1931",
+  "en": {
+   "place": "The train station, Jerusalem",
+   "caption": "High Commissioner Arthur Wauchope arrives in the city, 20 November.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "b214",
@@ -451,7 +643,13 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019704812/",
-  "title": "\"Y\" bldg. & K.D. [i.e., King David] Hotel taken Jan. 30, 1943"
+  "title": "\"Y\" bldg. & K.D. [i.e., King David] Hotel taken Jan. 30, 1943",
+  "en": {
+   "place": "The YMCA, Jerusalem",
+   "caption": "The tower in the snow, 30 January.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  },
  {
   "key": "b215",
@@ -464,6 +662,12 @@
   "license": "ללא מגבלות פרסום ידועות",
   "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
   "source": "https://www.loc.gov/item/2019703849/",
-  "title": "Birket Sultan showing St. Andrew's Church, Sept. 1943"
+  "title": "Birket Sultan showing St. Andrew's Church, Sept. 1943",
+  "en": {
+   "place": "Sultan’s Pool, Jerusalem",
+   "caption": "The water of the pool at the end of summer, in September.",
+   "credit": "Matson Collection, Library of Congress",
+   "license": "No known restrictions on publication"
+  }
  }
 ]

@@ -7,7 +7,7 @@ import { myCups, sendResults } from './cup/cups'
 import { load } from './core/storage'
 import { loadGuesses } from './map/progress'
 import { PrivacyDialog } from './core/dialogs'
-import { openDaily, openRooms, cupsReady, roomsReady } from './room/address'
+import { openDaily, openRooms, roomsReady } from './room/address'
 
 const GAMES: { kind: GameName; name: string; about: string; picture: string }[] = [
   {
@@ -70,7 +70,7 @@ export function Home() {
           )
         })}
       </ul>
-      {cupsReady && (
+      {roomsReady && (
         <section className="home-cup">
           <div>
             <h2>{myCups().length ? 'התחרות היומית שלכם' : 'להתחרות עם חברים, כל יום'}</h2>
