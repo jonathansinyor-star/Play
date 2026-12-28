@@ -1,6 +1,6 @@
 import type { GameName } from '../core/stats'
 import { load, save } from '../core/storage'
-import { roomsReady } from '../room/address'
+import { cupsReady } from '../room/address'
 
 /** A daily competition this browser takes part in. */
 export interface MyCup {
@@ -52,5 +52,5 @@ export async function sendTo(cup: MyCup): Promise<CupState> {
 
 /** What does not arrive now is sent again when the home page or the table opens. */
 export async function sendResults() {
-  if (roomsReady && results().length) await Promise.allSettled(myCups().map(sendTo))
+  if (cupsReady && results().length) await Promise.allSettled(myCups().map(sendTo))
 }

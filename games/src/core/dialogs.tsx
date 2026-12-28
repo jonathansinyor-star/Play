@@ -1,5 +1,5 @@
 import { useEffect, useRef, type ReactNode } from 'react'
-import { roomsReady } from '../room/address'
+import { cupsReady, roomsReady } from '../room/address'
 import { dateOfDay } from './daily'
 import { number } from './format'
 
@@ -39,10 +39,12 @@ export function PrivacyDialog({ onClose }: { onClose: () => void }) {
             כשמשחקים עם חברים, השם שבחרתם, הניחושים וההודעות נשמרים בשרת של <bdi>Supabase</bdi> בגרמניה, ומי שנמצא
             בחדר רואה אותם. אין צורך בשם אמיתי.
           </p>
-          <p>
-            בתחרות היומית נשמרים השם שבחרתם והתוצאות של משחקי היום, וכל מי שיש לו את הקישור רואה אותם. יציאה מהתחרות
-            מוחקת אותם, ותחרות שאיש לא פתח במשך 90 יום נמחקת כולה.
-          </p>
+          {cupsReady && (
+            <p>
+              בתחרות היומית נשמרים השם שבחרתם והתוצאות של משחקי היום, וכל מי שיש לו את הקישור רואה אותם. יציאה מהתחרות
+              מוחקת אותם, ותחרות שאיש לא פתח במשך 90 יום נמחקת כולה.
+            </p>
+          )}
           <p>חדר שלא היה בשימוש במשך יממה נמחק עם כל מה שבו, כשנפתח החדר הבא.</p>
         </>
       )}

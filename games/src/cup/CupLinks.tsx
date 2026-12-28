@@ -1,9 +1,9 @@
-import { openCup, roomsReady } from '../room/address'
+import { openCup, cupsReady } from '../room/address'
 import { myCups } from './cups'
 
 /** The way to the player's daily competitions, or to a first one. */
 export function CupLinks({ className = 'secondary' }: { className?: string }) {
-  if (!roomsReady) return null
+  if (!cupsReady) return null
   const cups = myCups()
   if (!cups.length)
     return (

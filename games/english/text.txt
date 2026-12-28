@@ -58,8 +58,8 @@ href="./en/" lang="en" dir="ltr" => href="../" lang="he" dir="rtl"
 English => {'\u05e2\u05d1\u05e8\u05d9\u05ea'}
 
 # src/core/dialogs.tsx
-            בתחרות היומית נשמרים השם שבחרתם והתוצאות של משחקי היום, וכל מי שיש לו את הקישור רואה אותם. יציאה מהתחרות =>             The daily competition keeps the name you chose and your daily results, and anyone with the link can see them. Leaving
-            מוחקת אותם, ותחרות שאיש לא פתח במשך 90 יום נמחקת כולה. =>             deletes them, and a competition nobody has opened for 90 days is deleted whole.
+בתחרות היומית נשמרים השם שבחרתם והתוצאות של משחקי היום, וכל מי שיש לו את הקישור רואה אותם. יציאה מהתחרות => The daily competition keeps the name you chose and your daily results, and anyone with the link can see them. Leaving
+מוחקת אותם, ותחרות שאיש לא פתח במשך 90 יום נמחקת כולה. => deletes them, and a competition nobody has opened for 90 days is deleted whole.
 סגירה => Close
 במשחקים היומיים, הניחושים, הסטטיסטיקה וההגדרות נשמרים רק בדפדפן שלכם. אין הרשמה, אין פרסומות ואין כלי מעקב. => In the daily games, your guesses, statistics and settings are kept only in your browser. There is no sign-up, no advertising and no tracking.
 כשמשחקים עם חברים, השם שבחרתם, הניחושים וההודעות נשמרים בשרת של <bdi>Supabase</bdi> בגרמניה, ומי שנמצא => When you play with friends, the name you chose, your guesses and your messages are kept on a <bdi>Supabase</bdi> server in Germany, and

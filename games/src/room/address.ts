@@ -5,6 +5,9 @@ const key: string | undefined = import.meta.env.VITE_SUPABASE_KEY
 export const server = url && key ? { url, key } : null
 export const roomsReady = server !== null
 
+/** Off until 0007_cups.sql is on the live server. Then remove it. */
+export const cupsReady = roomsReady && import.meta.env.DEV
+
 export type RoomKind = 'map' | 'photo' | 'golf'
 export type Address =
   | { page: 'home' | RoomKind }
@@ -20,7 +23,7 @@ export function readAddress(): Address {
   if (roomsReady && fresh) return { page: 'room', code: '', kind: fresh[1] as RoomKind }
   if (roomsReady && room) return { page: 'room', code: (room[1] ?? '').toUpperCase(), kind: 'map' }
   const cup = hash.match(/^cup(?:-([A-Za-z0-9]{8}))?$/)
-  if (roomsReady && cup) return { page: 'cup', code: (cup[1] ?? '').toUpperCase() }
+  if (cupsReady && cup) return { page: 'cup', code: (cup[1] ?? '').toUpperCase() }
   return { page: hash === 'photo' || hash === 'golf' ? hash : hash === 'today' ? 'map' : 'home' }
 }
 
