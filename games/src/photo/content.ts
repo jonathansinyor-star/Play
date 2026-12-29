@@ -53,4 +53,6 @@ export function useDay(day: number) {
   return { photos: fresh ? state.photos : null, failed: fresh && state.failed, retry: () => setAttempt((n) => n + 1) }
 }
 
-export const photoUrl = (id: string) => `./photos/${id}.webp`
+// Both languages show the same photos, so the English site uses the Hebrew site's files.
+const PHOTOS: string = import.meta.env.VITE_PHOTOS ?? './photos'
+export const photoUrl = (id: string) => `${PHOTOS}/${id}.webp`

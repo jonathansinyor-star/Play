@@ -1,4 +1,4 @@
-import { copyFileSync, cpSync, readFileSync } from 'node:fs'
+import { copyFileSync, cpSync, readFileSync, rmSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { Plugin } from 'vite'
@@ -80,6 +80,7 @@ export function english(): Plugin {
     writeBundle: () => {
       copyFileSync(`${ROOT}${MAP}`, `${out}/map/israel.pmtiles`)
       cpSync(`${ROOT}${PHOTO_DAYS}`, `${out}/photo-days`, { recursive: true })
+      if (process.env.VITE_PHOTOS) rmSync(`${out}/photos`, { recursive: true })
     },
   }
 }

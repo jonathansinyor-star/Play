@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "dev:en": "vite --mode english",
-    "build": "tsc --noEmit && vite build && vite build --mode english --outDir dist/en",
+    "build": "tsc --noEmit && vite build && VITE_PHOTOS=../photos vite build --mode english --outDir dist/en",
     "build:en": "tsc --noEmit && vite build --mode english --outDir dist-en",
     "preview": "vite preview",
     "test": "vitest run src english",
