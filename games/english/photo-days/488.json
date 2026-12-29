@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dd72aff8c5",
+  "year": 1934,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.5,
+  "place": "Kiryat Chaim, Haifa",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301668"
+ },
+ {
+  "id": "c0590b3dc1",
+  "year": 2021,
+  "lat": 31.7676,
+  "lon": 35.1625,
+  "ratio": 0.75,
+  "place": "Church of St. John the Baptist",
+  "caption": "Church building in Ein Karem.",
+  "credit": "Nettadi, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=107971938"
+ },
+ {
+  "id": "beca2375a9",
+  "year": 1991,
+  "lat": 30.6128,
+  "lon": 34.8017,
+  "ratio": 1.683,
+  "place": "Mitzpe Ramon",
+  "caption": "At the Ramon Crater.",
+  "credit": "Ivtorov, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001514"
+ },
+ {
+  "id": "46ea95cf9f",
+  "year": 2016,
+  "lat": 32.0637,
+  "lon": 34.7687,
+  "ratio": 1.333,
+  "place": "Shalom Meir Tower, Tel Aviv",
+  "caption": "Aerial view.",
+  "credit": "nafrenkel88, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=95829063"
+ },
+ {
+  "id": "3ab0e5d74a",
+  "year": 1950,
+  "lat": 31.823,
+  "lon": 34.8935,
+  "ratio": 1.423,
+  "place": "Hulda Forest",
+  "caption": "The site in 1950.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113979030"
+ }
+]

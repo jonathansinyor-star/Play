@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7f8a2aec3c",
+  "year": 2024,
+  "lat": 32.5962,
+  "lon": 34.9653,
+  "ratio": 1.5,
+  "place": "Near Fureidis",
+  "caption": "Sheep on the Carmel.",
+  "credit": "Kovesh HaMelafefonim, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=148416914"
+ },
+ {
+  "id": "b3f17039bc",
+  "year": 2012,
+  "lat": 32.0637,
+  "lon": 34.7682,
+  "ratio": 0.667,
+  "place": "Pensak's Passage, Tel Aviv",
+  "caption": "The site in 2012.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21973397"
+ },
+ {
+  "id": "0c5129d355",
+  "year": 1974,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 1.724,
+  "place": "Safed",
+  "caption": "Outside a shoemaker's shop.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150982587"
+ },
+ {
+  "id": "d30e026a19",
+  "year": 1933,
+  "lat": 32.6863,
+  "lon": 35.3929,
+  "ratio": 1.385,
+  "place": "Mount Tabor",
+  "caption": "A quarry on Mount Tabor.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546376"
+ },
+ {
+  "id": "66852d5d6e",
+  "year": 1951,
+  "lat": 32.8121,
+  "lon": 35.0306,
+  "ratio": 0.993,
+  "place": "Kishon Port, Haifa",
+  "caption": "The Kishon stream.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113656788"
+ }
+]

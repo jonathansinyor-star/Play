@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f29351833f",
+  "year": 1947,
+  "lat": 31.7761,
+  "lon": 35.2235,
+  "ratio": 1.055,
+  "place": "ממילא, ירושלים",
+  "caption": "בניין המכס, שפוצץ ושוקם.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9860725"
+ },
+ {
+  "id": "ea831a8727",
+  "year": 1966,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.558,
+  "place": "בית זרע",
+  "caption": "מפעל ארקל, לפני שהיה כביש.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153300663"
+ },
+ {
+  "id": "1e3c610023",
+  "year": 2013,
+  "lat": 32.4793,
+  "lon": 35.456,
+  "ratio": 1.339,
+  "place": "ליד רשפים",
+  "caption": "הקיבוץ ב-2013.",
+  "credit": "Iditbenshoshan, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52581615"
+ },
+ {
+  "id": "336aa1b8aa",
+  "year": 1952,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 0.998,
+  "place": "עתלית",
+  "caption": "היישוב ב-1952.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113717230"
+ },
+ {
+  "id": "8a8756b784",
+  "year": 2024,
+  "lat": 31.801,
+  "lon": 34.6416,
+  "ratio": 1.5,
+  "place": "בית אוצר, אשדוד",
+  "caption": "בניין משרדים באשדוד.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=146308242"
+ }
+]

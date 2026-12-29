@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fc758eff89",
+  "year": 1979,
+  "lat": 32.8115,
+  "lon": 34.9985,
+  "ratio": 1.521,
+  "place": "HaNevi'im Street, Haifa",
+  "caption": "A newspaper stand, shoppers and a blue bus.",
+  "credit": "Willy Pragher, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Haifa-_Gesch%C3%A4ftsstra%C3%9Fe_mit_Bus,_Ha-Nevi%27im,_Prophetenstra%C3%9Fe_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113021b.jpg"
+ },
+ {
+  "id": "5fb1e1ac57",
+  "year": 1995,
+  "lat": 29.5485,
+  "lon": 34.963,
+  "ratio": 1.501,
+  "place": "Hotel beach, Eilat",
+  "caption": "The large hotels along the shore, from the air.",
+  "credit": "Moshe Milner, Government Press Office, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_General_View_of_Eilat.jpg"
+ },
+ {
+  "id": "3c7384dd92",
+  "year": 1957,
+  "lat": 31.7742,
+  "lon": 35.2213,
+  "ratio": 0.979,
+  "place": "YMCA building, Jerusalem",
+  "caption": "The domes behind cypress trees, on King David Street.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997009157507105171.jpg"
+ },
+ {
+  "id": "0e632b7680",
+  "year": 2023,
+  "lat": 32.049,
+  "lon": 34.7575,
+  "ratio": 1.333,
+  "place": "Alhambra Cinema, Jaffa",
+  "caption": "The white building on Jerusalem Boulevard, with the new light rail behind.",
+  "credit": "Baruch Niv, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:97602_the_light_rail_on_yerushalayim_boulevard_in_jaffa_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "7ca560b1bd",
+  "year": 1930,
+  "lat": 31.931,
+  "lon": 34.734,
+  "ratio": 1.382,
+  "place": "Nabi Rubin, south of Jaffa",
+  "caption": "The tent city of the yearly festival in the dunes, in September.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019712726/"
+ }
+]

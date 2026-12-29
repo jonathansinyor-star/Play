@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1433548f5d",
+  "year": 1958,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.529,
+  "place": "חמדיה",
+  "caption": "חגיגות העשור.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=174787711"
+ },
+ {
+  "id": "4538f289b7",
+  "year": 2024,
+  "lat": 31.7921,
+  "lon": 34.6366,
+  "ratio": 1.5,
+  "place": "המשכן לאמנויות הבמה אשדוד",
+  "caption": "המשכן בלילה, בינואר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144726140"
+ },
+ {
+  "id": "19c7fdaa11",
+  "year": 2010,
+  "lat": 32.8149,
+  "lon": 34.9846,
+  "ratio": 1.333,
+  "place": "מקדש הבאב, חיפה",
+  "caption": "מקדש הבהאים בחיפה.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=30195636"
+ },
+ {
+  "id": "4b8bd4236a",
+  "year": 1972,
+  "lat": 32.1641,
+  "lon": 34.8354,
+  "ratio": 1.399,
+  "place": "גלעד למייסדי הרצליה",
+  "caption": "נאום ראש העיר ליד האנדרטה.",
+  "credit": "לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=200136725"
+ },
+ {
+  "id": "0dab28e026",
+  "year": 1946,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 0.988,
+  "place": "חולתה",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70536080"
+ }
+]

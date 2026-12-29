@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ecd4f400d5",
+  "year": 1962,
+  "lat": 32.9796,
+  "lon": 35.0822,
+  "ratio": 1.519,
+  "place": "שבי ציון",
+  "caption": "מבט על המושב השיתופי.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149720390"
+ },
+ {
+  "id": "1f3a32e201",
+  "year": 1950,
+  "lat": 32.8243,
+  "lon": 35.5166,
+  "ratio": 1.013,
+  "place": "מג'דל",
+  "caption": "תושבים ערבים במג'דל בימי הממשל הצבאי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112997602"
+ },
+ {
+  "id": "ec92cfd8df",
+  "year": 2016,
+  "lat": 33.0309,
+  "lon": 35.568,
+  "ratio": 1.964,
+  "place": "ליד איילת השחר",
+  "caption": "חורבת ירדה.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=48291923"
+ },
+ {
+  "id": "ee62f97d4a",
+  "year": 1937,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.5,
+  "place": "עין חרוד",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59269772"
+ },
+ {
+  "id": "0dd167760a",
+  "year": 2023,
+  "lat": 32.0874,
+  "lon": 34.869,
+  "ratio": 1.778,
+  "place": "מרכז שניידר לרפואת ילדים בישראל, פתח תקווה",
+  "caption": "בית החולים לילדים.",
+  "credit": "דוידי ורדי, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=132396989"
+ }
+]

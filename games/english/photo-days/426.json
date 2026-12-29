@@ -1,0 +1,67 @@
+[
+ {
+  "id": "959e1dfd11",
+  "year": 2017,
+  "lat": 32.9151,
+  "lon": 35.0904,
+  "ratio": 1.5,
+  "place": "Tel Akko, Acre",
+  "caption": "The gardens near Acre.",
+  "credit": "Liorca, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63259758"
+ },
+ {
+  "id": "967856fc67",
+  "year": 1952,
+  "lat": 32.0978,
+  "lon": 34.7732,
+  "ratio": 1.0,
+  "place": "Tel Aviv Port",
+  "caption": "A guard of honor for Lord Mountbatten.",
+  "credit": "David Eldan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70849081"
+ },
+ {
+  "id": "7772b68ff9",
+  "year": 1998,
+  "lat": 32.5133,
+  "lon": 34.8968,
+  "ratio": 1.523,
+  "place": "Ancient Roman aqueduct in Caesarea Maritima",
+  "caption": "The Mediterranean by the aqueduct.",
+  "credit": "isawnyu, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004622"
+ },
+ {
+  "id": "b11db0ad81",
+  "year": 1920,
+  "lat": 31.8107,
+  "lon": 35.1199,
+  "ratio": 1.382,
+  "place": "Kiryat Anavim",
+  "caption": "Ploughing.",
+  "credit": "Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59208675"
+ },
+ {
+  "id": "eaedd574e0",
+  "year": 2011,
+  "lat": 32.743,
+  "lon": 35.0242,
+  "ratio": 1.5,
+  "place": "Nachal Kelach",
+  "caption": "Landscape.",
+  "credit": "Gideon Pisanty, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22672638"
+ }
+]

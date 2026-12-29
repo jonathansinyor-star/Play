@@ -1,0 +1,67 @@
+[
+ {
+  "id": "60f3ed02d8",
+  "year": 1954,
+  "lat": 33.0784,
+  "lon": 35.211,
+  "ratio": 1.035,
+  "place": "Adamit",
+  "caption": "Work in the field.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113707079"
+ },
+ {
+  "id": "a9e74a44e7",
+  "year": 2009,
+  "lat": 30.8235,
+  "lon": 34.763,
+  "ratio": 1.333,
+  "place": "Ein Avdat",
+  "caption": "The site in 2009.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=8319970"
+ },
+ {
+  "id": "cf2c0b185e",
+  "year": 1963,
+  "lat": 32.1032,
+  "lon": 34.7964,
+  "ratio": 0.995,
+  "place": "Eretz Israel Museum, Tel Aviv",
+  "caption": "Archaeological excavation.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66478521"
+ },
+ {
+  "id": "20cc6ab624",
+  "year": 1934,
+  "lat": 32.823,
+  "lon": 34.9925,
+  "ratio": 1.496,
+  "place": "Jaffa Street, Haifa",
+  "caption": "The parking area by the railway station.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151045562"
+ },
+ {
+  "id": "492356dfbe",
+  "year": 2023,
+  "lat": 31.7729,
+  "lon": 35.1703,
+  "ratio": 1.498,
+  "place": "Mount Herzl, Jerusalem",
+  "caption": "General view.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=129996688"
+ }
+]

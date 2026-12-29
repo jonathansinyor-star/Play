@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a8a36718dd",
+  "year": 2012,
+  "lat": 32.8151,
+  "lon": 34.9843,
+  "ratio": 1.506,
+  "place": "שדרות הציונות, חיפה",
+  "caption": "עורק תחבורה ראשי בחיפה.",
+  "credit": "Eviatar Bach, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=20367237"
+ },
+ {
+  "id": "71ff1b678c",
+  "year": 1924,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 1.481,
+  "place": "גן שמואל",
+  "caption": "בריכה בחצר הקיבוץ.",
+  "credit": "צלמי קק\"ל, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=181246156"
+ },
+ {
+  "id": "3cfea3965e",
+  "year": 1976,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 1.5,
+  "place": "רחוב אלנבי, תל אביב",
+  "caption": "קניית כרטיסי ברכה לראש השנה.",
+  "credit": "Yaakov Saar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001154"
+ },
+ {
+  "id": "419bf33464",
+  "year": 1957,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.922,
+  "place": "דגניה א",
+  "caption": "הקיבוץ ב-1957.",
+  "credit": "בנו רותנברג, נחתך, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113953989"
+ },
+ {
+  "id": "3f969af6e1",
+  "year": 2017,
+  "lat": 32.6871,
+  "lon": 35.3904,
+  "ratio": 1.5,
+  "place": "הר תבור",
+  "caption": "מבט כללי.",
+  "credit": "Liorca, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62632433"
+ }
+]

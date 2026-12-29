@@ -1,0 +1,67 @@
+[
+ {
+  "id": "18d8a6d926",
+  "year": 2016,
+  "lat": 31.7038,
+  "lon": 34.8517,
+  "ratio": 1.78,
+  "place": "Near Kfar Menahem",
+  "caption": "Ancient remains.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=47666582"
+ },
+ {
+  "id": "3284dbef1c",
+  "year": 1937,
+  "lat": 31.7747,
+  "lon": 35.2179,
+  "ratio": 1.5,
+  "place": "Terra Sancta College, Jerusalem",
+  "caption": "Aerial view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59179169"
+ },
+ {
+  "id": "6ee7a1ce8e",
+  "year": 2024,
+  "lat": 32.0732,
+  "lon": 34.7645,
+  "ratio": 1.778,
+  "place": "Jerusalem Beach, Tel Aviv",
+  "caption": "General view.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153680456"
+ },
+ {
+  "id": "193dd17413",
+  "year": 1957,
+  "lat": 33.2217,
+  "lon": 35.5431,
+  "ratio": 1.036,
+  "place": "Hunin Fortress",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113936786"
+ },
+ {
+  "id": "cb264bc2df",
+  "year": 1968,
+  "lat": 32.8799,
+  "lon": 35.4958,
+  "ratio": 1.467,
+  "place": "Hukok",
+  "caption": "The kibbutz festival.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=177905608"
+ }
+]

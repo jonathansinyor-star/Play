@@ -1,0 +1,67 @@
+[
+ {
+  "id": "10a1e57d93",
+  "year": 1940,
+  "lat": 31.8746,
+  "lon": 34.8139,
+  "ratio": 0.667,
+  "place": "Havatzelet, Rehovot",
+  "caption": "A farmer in the village.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276399"
+ },
+ {
+  "id": "aff48bfd9a",
+  "year": 1965,
+  "lat": 32.1662,
+  "lon": 34.8429,
+  "ratio": 1.92,
+  "place": "Beit HaEzrach, Herzliya",
+  "caption": "The market and the Citizens' House.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=198991776"
+ },
+ {
+  "id": "52285273b9",
+  "year": 1959,
+  "lat": 32.8144,
+  "lon": 34.9872,
+  "ratio": 1.005,
+  "place": "Shrine of the Báb, Haifa",
+  "caption": "The Baha'i gardens.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113718612"
+ },
+ {
+  "id": "986ae01f2f",
+  "year": 2009,
+  "lat": 32.9496,
+  "lon": 35.4982,
+  "ratio": 1.333,
+  "place": "Akbar Bridge, Safed",
+  "caption": "The bridge on the road to Safed.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53882133"
+ },
+ {
+  "id": "0cca9fd347",
+  "year": 2021,
+  "lat": 31.0855,
+  "lon": 35.3887,
+  "ratio": 1.498,
+  "place": "Mount Sodom",
+  "caption": "The site in 2021.",
+  "credit": "GorALexeY, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=99210226"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "764da628de",
+  "year": 2016,
+  "lat": 32.5135,
+  "lon": 35.4927,
+  "ratio": 1.333,
+  "place": "ליד העיר העתיקה של בית שאן",
+  "caption": "שרידים עתיקים.",
+  "credit": "Anatbc1, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52645693"
+ },
+ {
+  "id": "af3100a773",
+  "year": 1935,
+  "lat": 32.0591,
+  "lon": 34.7663,
+  "ratio": 1.506,
+  "place": "קפה לורנץ, תל אביב",
+  "caption": "מלצר מזמר בבית הקפה.",
+  "credit": "צלמים מהמשפחה, צלמים שונים, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=69036017"
+ },
+ {
+  "id": "1773b414a2",
+  "year": 2025,
+  "lat": 32.7633,
+  "lon": 35.3342,
+  "ratio": 1.724,
+  "place": "ליד כפר כנא",
+  "caption": "היישוב ב-2025.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=178720218"
+ },
+ {
+  "id": "16aadc2290",
+  "year": 1976,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.598,
+  "place": "מעברות",
+  "caption": "חג העומר בפסח.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142537280"
+ },
+ {
+  "id": "ede2db4913",
+  "year": 1955,
+  "lat": 31.7524,
+  "lon": 35.182,
+  "ratio": 0.988,
+  "place": "מלחה, ירושלים",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010139"
+ }
+]

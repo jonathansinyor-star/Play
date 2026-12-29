@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6e07369518",
+  "year": 1950,
+  "lat": 32.1003,
+  "lon": 34.8242,
+  "ratio": 1.515,
+  "place": "Ramat Gan Stadium",
+  "caption": "Women soldiers at the closing of the third Maccabiah Games.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=25428916"
+ },
+ {
+  "id": "7ffd037d00",
+  "year": 2008,
+  "lat": 32.7033,
+  "lon": 35.2967,
+  "ratio": 1.494,
+  "place": "Nazareth",
+  "caption": "The Synagogue Church.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5507168"
+ },
+ {
+  "id": "3e64fa9916",
+  "year": 1970,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.99,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1970.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727116"
+ },
+ {
+  "id": "2ef3da2b2a",
+  "year": 2023,
+  "lat": 31.7945,
+  "lon": 35.1701,
+  "ratio": 1.775,
+  "place": "The Red House in Motza, Jerusalem",
+  "caption": "An old building in the Red House compound.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=133204950"
+ },
+ {
+  "id": "9230de9027",
+  "year": 1946,
+  "lat": 33.0636,
+  "lon": 35.2205,
+  "ratio": 1.494,
+  "place": "Eilon",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149635156"
+ }
+]

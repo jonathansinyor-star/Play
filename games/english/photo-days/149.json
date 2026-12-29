@@ -1,0 +1,67 @@
+[
+ {
+  "id": "140e207f1e",
+  "year": 2010,
+  "lat": 32.0612,
+  "lon": 34.7914,
+  "ratio": 1.333,
+  "place": "Menora Mivtachim Arena, Tel Aviv",
+  "caption": "The arena at Yad Eliyahu.",
+  "credit": "MathKnight, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=10341685"
+ },
+ {
+  "id": "47115eb0e1",
+  "year": 1953,
+  "lat": 32.975,
+  "lon": 35.6039,
+  "ratio": 1.5,
+  "place": "Kfar HaNassi",
+  "caption": "General view.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150186541"
+ },
+ {
+  "id": "7d569076ef",
+  "year": 1949,
+  "lat": 31.2416,
+  "lon": 34.791,
+  "ratio": 0.669,
+  "place": "Hadassah Hospital Beer Sheba, Beersheba",
+  "caption": "A WIZO health clinic.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=22522796"
+ },
+ {
+  "id": "5d7469266d",
+  "year": 2020,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.778,
+  "place": "Nir David",
+  "caption": "The Amal stream in the kibbutz, in August.",
+  "credit": "Drone photo, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=115339399"
+ },
+ {
+  "id": "cc0fb906a9",
+  "year": 1964,
+  "lat": 31.8124,
+  "lon": 34.6465,
+  "ratio": 0.995,
+  "place": "Rova Alef, Ashdod",
+  "caption": "The neighborhood in 1964.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714165"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "355f7b4994",
+  "year": 1993,
+  "lat": 31.8053,
+  "lon": 34.6433,
+  "ratio": 1.224,
+  "place": "רחוב רוגוזין, אשדוד",
+  "caption": "בית קפה על המדרכה.",
+  "credit": "Municipality of Ashdod, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%A7%D7%A4%D7%94_%D7%91%D7%A8%D7%97%D7%95%D7%91_%D7%A8%D7%95%D7%92%D7%95%D7%96%D7%99%D7%9F,_1993.jpg"
+ },
+ {
+  "id": "e2306b1d2a",
+  "year": 1980,
+  "lat": 31.7722,
+  "lon": 35.2044,
+  "ratio": 1.489,
+  "place": "מוזיאון ישראל, ירושלים",
+  "caption": "היכל הספר עם הכיפה הלבנה, ומאחוריו בנייני המוזיאון.",
+  "credit": "Nino Herman, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Israel_Museum_in_Jerusalem.jpg"
+ },
+ {
+  "id": "53a8ee97c7",
+  "year": 1937,
+  "lat": 32.789,
+  "lon": 35.541,
+  "ratio": 1.314,
+  "place": "טבריה",
+  "caption": "העיר והכינרת מהאוויר. למטה מתחם בית החולים הסקוטי.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019707838/"
+ },
+ {
+  "id": "65df8f08f1",
+  "year": 2013,
+  "lat": 32.8188,
+  "lon": 34.9952,
+  "ratio": 0.667,
+  "place": "קתדרלת מר אליאס, חיפה",
+  "caption": "הכנסייה ברחוב משופע בהדר הכרמל.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%9B%D7%A0%D7%A1%D7%99%D7%AA_%D7%9E%D7%A8_%D7%90%D7%9C%D7%99%D7%90%D7%A1_-_%D7%94%D7%93%D7%A8_%D7%94%D7%9B%D7%A8%D7%9E%D7%9C_(20).JPG"
+ },
+ {
+  "id": "e319610e92",
+  "year": 1949,
+  "lat": 32.0734,
+  "lon": 34.7662,
+  "ratio": 0.997,
+  "place": "קולנוע קסם, תל אביב",
+  "caption": "מכוניות ליד הבניין שבו ישבה הכנסת הראשונה, ליד הים בסוף רחוב אלנבי.",
+  "credit": "Willem van de Poll, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv,_1949._Demonstrerende_gedemobiliseerde_militairen_voor_het_gebouw_van_d,_Bestanddeelnr_255-1325.jpg"
+ }
+]

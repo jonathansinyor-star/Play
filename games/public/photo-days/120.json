@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6fafc30057",
+  "year": 2009,
+  "lat": 32.5027,
+  "lon": 35.5032,
+  "ratio": 1.333,
+  "place": "תל בית שאן",
+  "caption": "תל מקראי, בתוך הגן הלאומי בית שאן.",
+  "credit": "sobolevnrm, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34804411"
+ },
+ {
+  "id": "cb386cc687",
+  "year": 1933,
+  "lat": 32.6914,
+  "lon": 35.3703,
+  "ratio": 1.44,
+  "place": "דבורייה",
+  "caption": "הכפר למרגלות התבור.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546346"
+ },
+ {
+  "id": "bebc0f49e2",
+  "year": 1964,
+  "lat": 32.9227,
+  "lon": 35.0703,
+  "ratio": 0.994,
+  "place": "מסגד אל אנס, עכו",
+  "caption": "הכניסה למסגד.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65403623"
+ },
+ {
+  "id": "8b1aa6265a",
+  "year": 1960,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.148,
+  "place": "דגניה ב׳",
+  "caption": "הרפת הישנה המשופצת.",
+  "credit": "שלמה לביא, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152403944"
+ },
+ {
+  "id": "8d8a32d96f",
+  "year": 2022,
+  "lat": 29.9977,
+  "lon": 35.0643,
+  "ratio": 1.778,
+  "place": "ליד לוטן",
+  "caption": "פינת קפה בצל עץ שיטה.",
+  "credit": "חיליק אגמון, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=126545365"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c975b1c255",
+  "year": 1968,
+  "lat": 32.9211,
+  "lon": 35.0883,
+  "ratio": 1.485,
+  "place": "Tel Akko, Acre",
+  "caption": "Napoleon's Hill on the horizon.",
+  "credit": "Roni Koenigsberg, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000000860"
+ },
+ {
+  "id": "5639cb9b36",
+  "year": 2017,
+  "lat": 32.109,
+  "lon": 34.8107,
+  "ratio": 1.333,
+  "place": "Drive in Arena, Tel Aviv",
+  "caption": "Hapoel Tel Aviv basketball fans.",
+  "credit": "Sebastian27, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=72937694"
+ },
+ {
+  "id": "cf84e65f4e",
+  "year": 2012,
+  "lat": 31.7795,
+  "lon": 35.2089,
+  "ratio": 1.5,
+  "place": "Kiryat Wolfson, Jerusalem",
+  "caption": "The Jerusalem marathon.",
+  "credit": "israeltourism, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=44703147"
+ },
+ {
+  "id": "88d7683054",
+  "year": 1955,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.467,
+  "place": "Dan",
+  "caption": "General view.",
+  "credit": "Abraham Malevsky, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154004762"
+ },
+ {
+  "id": "fc6a2e0413",
+  "year": 1933,
+  "lat": 32.881,
+  "lon": 35.5754,
+  "ratio": 1.291,
+  "place": "Capernaum synagogue",
+  "caption": "Stone carvings at the synagogue.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546408"
+ }
+]

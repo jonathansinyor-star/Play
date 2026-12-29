@@ -1,0 +1,67 @@
+[
+ {
+  "id": "677fcf5fa3",
+  "year": 1951,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 0.958,
+  "place": "Atlit",
+  "caption": "The village in 1951.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113717378"
+ },
+ {
+  "id": "b011f872f5",
+  "year": 2025,
+  "lat": 31.7792,
+  "lon": 35.2144,
+  "ratio": 1.778,
+  "place": "Sha'arei Hesed, Jerusalem",
+  "caption": "The neighborhood in 2025.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=163999858"
+ },
+ {
+  "id": "1c290b36e3",
+  "year": 1948,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 0.993,
+  "place": "Gan Samuel",
+  "caption": "Preparing vegetable beds.",
+  "credit": "A member of Kfar Monash, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=181244244"
+ },
+ {
+  "id": "fc562bbf15",
+  "year": 2014,
+  "lat": 32.3024,
+  "lon": 34.8436,
+  "ratio": 1.333,
+  "place": "Victory Monument in Netanya",
+  "caption": "The site in 2014.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=147097193"
+ },
+ {
+  "id": "dd73100211",
+  "year": 1964,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.5,
+  "place": "Dan",
+  "caption": "Emergency trenches from the houses to the shelters.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40725087"
+ }
+]

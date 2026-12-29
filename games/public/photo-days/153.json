@@ -1,0 +1,67 @@
+[
+ {
+  "id": "836ffacdea",
+  "year": 1944,
+  "lat": 32.3425,
+  "lon": 34.9122,
+  "ratio": 1.494,
+  "place": "המרכז האקדמי רופין, חדרה",
+  "caption": "הדגמת טרקטור לתלמידים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59281565"
+ },
+ {
+  "id": "f8fbb59d54",
+  "year": 2011,
+  "lat": 32.0484,
+  "lon": 34.7932,
+  "ratio": 0.664,
+  "place": "שכונת התקווה, תל אביב",
+  "caption": "השכונה ב-2011.",
+  "credit": "Anatoli Axelrod, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53152334"
+ },
+ {
+  "id": "74929d80a7",
+  "year": 1951,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.611,
+  "place": "בית השיטה",
+  "caption": "בניית שכונה חדשה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163157137"
+ },
+ {
+  "id": "8c73e58e66",
+  "year": 1970,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.446,
+  "place": "אשדות יעקב מאוחד",
+  "caption": "בניית מקלטים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152014239"
+ },
+ {
+  "id": "e79702101a",
+  "year": 2022,
+  "lat": 31.9824,
+  "lon": 34.9379,
+  "ratio": 0.564,
+  "place": "ליד שוהם",
+  "caption": "שרידים עתיקים.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=128137217"
+ }
+]

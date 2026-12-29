@@ -1,0 +1,67 @@
+[
+ {
+  "id": "550a8f2aff",
+  "year": 1959,
+  "lat": 30.795,
+  "lon": 34.775,
+  "ratio": 1.018,
+  "place": "Abdah",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113657904"
+ },
+ {
+  "id": "978cf90d6b",
+  "year": 1970,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.523,
+  "place": "Tel Yosef",
+  "caption": "Prefabricated housing for soldiers.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146265303"
+ },
+ {
+  "id": "a416f7c2da",
+  "year": 2013,
+  "lat": 32.5217,
+  "lon": 35.1265,
+  "ratio": 1.506,
+  "place": "Near Umm al-Fahm",
+  "caption": "Basma and Mu'awiya from the air.",
+  "credit": "Asaf Sagi, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29221006"
+ },
+ {
+  "id": "a23412fabb",
+  "year": 1949,
+  "lat": 32.7125,
+  "lon": 34.9491,
+  "ratio": 1.5,
+  "place": "Atlit detainee camp",
+  "caption": "In the transit camp.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=90650465"
+ },
+ {
+  "id": "124e891c48",
+  "year": 2020,
+  "lat": 31.9638,
+  "lon": 34.8076,
+  "ratio": 1.5,
+  "place": "Municipal Art Gallery Rishon Lezion",
+  "caption": "The site in 2020.",
+  "credit": "Elona28, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=86255067"
+ }
+]

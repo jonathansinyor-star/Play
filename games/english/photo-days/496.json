@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f7a6fff753",
+  "year": 1939,
+  "lat": 32.5903,
+  "lon": 35.0775,
+  "ratio": 1.5,
+  "place": "Dalia",
+  "caption": "Installing a generator in the yard.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59179606"
+ },
+ {
+  "id": "155d698611",
+  "year": 2026,
+  "lat": 32.9945,
+  "lon": 35.2213,
+  "ratio": 1.333,
+  "place": "Yehi'am Fortress National Park",
+  "caption": "The fortress of Jiddin.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=203735327"
+ },
+ {
+  "id": "a76f9f1123",
+  "year": 2014,
+  "lat": 32.0233,
+  "lon": 34.9135,
+  "ratio": 1.333,
+  "place": "Wilhelma",
+  "caption": "The moshav in 2014.",
+  "credit": "Omeriko, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36204563"
+ },
+ {
+  "id": "15c6cf9ea8",
+  "year": 1957,
+  "lat": 32.8122,
+  "lon": 35.4825,
+  "ratio": 0.984,
+  "place": "Arbel synagogue",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659226"
+ },
+ {
+  "id": "f9689eb172",
+  "year": 1995,
+  "lat": 31.7808,
+  "lon": 35.2036,
+  "ratio": 1.562,
+  "place": "Supreme Court of Israel building, Jerusalem",
+  "caption": "Aerial view.",
+  "credit": "Moshe Milner, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=56738837"
+ }
+]

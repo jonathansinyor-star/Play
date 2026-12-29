@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2ff094b66d",
+  "year": 1970,
+  "lat": 32.9219,
+  "lon": 35.0761,
+  "ratio": 0.988,
+  "place": "Naval Officers School of Acre",
+  "caption": "The village in 1970.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113707910"
+ },
+ {
+  "id": "2bd7b4ba92",
+  "year": 2016,
+  "lat": 32.7024,
+  "lon": 35.1877,
+  "ratio": 1.333,
+  "place": "Nahalal Police Station",
+  "caption": "The site in 2016.",
+  "credit": "Tomer Elka, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52410664"
+ },
+ {
+  "id": "9f3259a622",
+  "year": 1942,
+  "lat": 31.8107,
+  "lon": 35.1199,
+  "ratio": 1.558,
+  "place": "Kiryat Anavim",
+  "caption": "Aerial view.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=72402903"
+ },
+ {
+  "id": "b5d255d516",
+  "year": 2019,
+  "lat": 31.9542,
+  "lon": 34.9003,
+  "ratio": 1.333,
+  "place": "Old khan of Lod",
+  "caption": "The site in 2019.",
+  "credit": "Fadi-Nazareth, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=84532395"
+ },
+ {
+  "id": "acf484edd5",
+  "year": 1953,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 0.995,
+  "place": "Beit HaShita",
+  "caption": "Casting the barn structure.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163124756"
+ }
+]

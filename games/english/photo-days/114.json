@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4201057b39",
+  "year": 1956,
+  "lat": 31.4724,
+  "lon": 35.3815,
+  "ratio": 1.602,
+  "place": "David Stream",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113674696"
+ },
+ {
+  "id": "75a241cb83",
+  "year": 1964,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 0.996,
+  "place": "Old City of Acre",
+  "caption": "Boats in the harbor.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66422060"
+ },
+ {
+  "id": "4b02adfb45",
+  "year": 2024,
+  "lat": 29.6523,
+  "lon": 34.9359,
+  "ratio": 1.778,
+  "place": "Amram Columns",
+  "caption": "The site in 2024.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=146708219"
+ },
+ {
+  "id": "cd54d599ef",
+  "year": 1940,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.246,
+  "place": "Ein Gev",
+  "caption": "Work in the quarry.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144483875"
+ },
+ {
+  "id": "9be89c8add",
+  "year": 2009,
+  "lat": 32.1045,
+  "lon": 34.7784,
+  "ratio": 0.64,
+  "place": "Reading Power Station, Tel Aviv",
+  "caption": "The station from the Tel Aviv port promenade.",
+  "credit": "Eve2, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22097058"
+ }
+]

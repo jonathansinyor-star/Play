@@ -1,0 +1,67 @@
+[
+ {
+  "id": "763a2a4cdc",
+  "year": 2024,
+  "lat": 31.7729,
+  "lon": 35.1812,
+  "ratio": 1.333,
+  "place": "Mount Herzl - Menorah Sculpture",
+  "caption": "The menorah sculpture at the entrance.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=156194365"
+ },
+ {
+  "id": "d252102884",
+  "year": 1980,
+  "lat": 32.9819,
+  "lon": 35.2499,
+  "ratio": 1.542,
+  "place": "Yanuh-Jat",
+  "caption": "A Druze woman grinding barley.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000001243"
+ },
+ {
+  "id": "0f54c9f4ef",
+  "year": 2014,
+  "lat": 32.1213,
+  "lon": 34.9036,
+  "ratio": 1.509,
+  "place": "Yarkon Interchange, Petah Tikva",
+  "caption": "The interchange in 2014.",
+  "credit": "Dvirraz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31221282"
+ },
+ {
+  "id": "0235a2193b",
+  "year": 1953,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.02,
+  "place": "Masada",
+  "caption": "Ancient remains.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113768257"
+ },
+ {
+  "id": "f788bb9e4a",
+  "year": 1937,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.496,
+  "place": "Tel Yosef",
+  "caption": "The kibbutz in 1937.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275260"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e3303078ad",
+  "year": 1924,
+  "lat": 32.5161,
+  "lon": 35.4303,
+  "ratio": 1.467,
+  "place": "בית אלפא",
+  "caption": "חדר האוכל.",
+  "credit": "צלמי קק\"ל, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=179881959"
+ },
+ {
+  "id": "253808d94b",
+  "year": 1951,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 0.988,
+  "place": "עתלית",
+  "caption": "היישוב ב-1951.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113717353"
+ },
+ {
+  "id": "e32e681b43",
+  "year": 2014,
+  "lat": 31.7789,
+  "lon": 35.2275,
+  "ratio": 0.667,
+  "place": "מנזר סן סלוודור, ירושלים",
+  "caption": "מנזר פרנציסקני ברובע הנוצרי שבעיר העתיקה בירושלים הוא שנמצא במיקום זה החל מאמצע המאה ה-16.",
+  "credit": "Gabrielw.tour, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36348024"
+ },
+ {
+  "id": "d9aa57ae45",
+  "year": 2017,
+  "lat": 33.0483,
+  "lon": 35.1027,
+  "ratio": 0.667,
+  "place": "ליד גשר הזיו",
+  "caption": "שרידים עתיקים.",
+  "credit": "ארז אשכנזי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63471498"
+ },
+ {
+  "id": "0cd83d3e46",
+  "year": 1992,
+  "lat": 30.88,
+  "lon": 34.63,
+  "ratio": 1.353,
+  "place": "שבטה",
+  "caption": "שרידים עתיקים.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001522"
+ }
+]

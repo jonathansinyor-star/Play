@@ -1,0 +1,67 @@
+[
+ {
+  "id": "22f4b804d3",
+  "year": 1950,
+  "lat": 29.6672,
+  "lon": 34.9142,
+  "ratio": 0.988,
+  "place": "הרי אילת",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113331199"
+ },
+ {
+  "id": "a90c0c71b0",
+  "year": 2016,
+  "lat": 31.7767,
+  "lon": 35.2273,
+  "ratio": 1.744,
+  "place": "שער יפו, ירושלים",
+  "caption": "היישוב ב-2016.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=54941744"
+ },
+ {
+  "id": "c34f545143",
+  "year": 1936,
+  "lat": 32.0669,
+  "lon": 34.7849,
+  "ratio": 1.5,
+  "place": "דרך בגין, תל אביב",
+  "caption": "רחוב בפתח תקווה.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146233698"
+ },
+ {
+  "id": "c1b78f544c",
+  "year": 1990,
+  "lat": 32.8294,
+  "lon": 34.9833,
+  "ratio": 1.494,
+  "place": "מרכזית בת גלים, חיפה",
+  "caption": "החניון העליון ותחנת הרכבת.",
+  "credit": "דני גולדשמידט, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004777"
+ },
+ {
+  "id": "dca42e796a",
+  "year": 2024,
+  "lat": 29.5264,
+  "lon": 34.9359,
+  "ratio": 1.778,
+  "place": "נמל אילת",
+  "caption": "הנמל במבט ממפרץ אילת.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=146931415"
+ }
+]

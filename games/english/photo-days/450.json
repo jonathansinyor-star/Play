@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ad9d1cc528",
+  "year": 2020,
+  "lat": 32.0456,
+  "lon": 34.7878,
+  "ratio": 1.333,
+  "place": "Holon",
+  "caption": "The Kibbutz Galuyot bridge over Road 1.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=91557541"
+ },
+ {
+  "id": "d59ef08ebc",
+  "year": 1953,
+  "lat": 31.7803,
+  "lon": 35.2156,
+  "ratio": 0.982,
+  "place": "Frumin House, Jerusalem",
+  "caption": "Temporary Israeli parliament building.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113991452"
+ },
+ {
+  "id": "3a72e89baa",
+  "year": 2007,
+  "lat": 32.7007,
+  "lon": 35.2918,
+  "ratio": 1.333,
+  "place": "Nazareth Village",
+  "caption": "The reconstructed village from a rooftop.",
+  "credit": "James Emery, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35136252"
+ },
+ {
+  "id": "9934f202ce",
+  "year": 1939,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 0.913,
+  "place": "Beit HaShita",
+  "caption": "Hanging out the laundry.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163380501"
+ },
+ {
+  "id": "91aef7b2f2",
+  "year": 2009,
+  "lat": 32.8118,
+  "lon": 35.0026,
+  "ratio": 1.333,
+  "place": "Haifa",
+  "caption": "The town in 2009.",
+  "credit": "Vladi mir, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53751176"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "102227a75e",
+  "year": 2011,
+  "lat": 32.9295,
+  "lon": 35.0817,
+  "ratio": 1.333,
+  "place": "Acre Railway Station",
+  "caption": "The railway station in 2011.",
+  "credit": "Osmar Valdebenito, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=39497677"
+ },
+ {
+  "id": "93570d89e3",
+  "year": 1937,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.024,
+  "place": "Hulata",
+  "caption": "Laying the foundations.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151539762"
+ },
+ {
+  "id": "bfd7304afe",
+  "year": 1957,
+  "lat": 32.7314,
+  "lon": 35.0055,
+  "ratio": 1.03,
+  "place": "Beit Oren",
+  "caption": "The kibbutz in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113655711"
+ },
+ {
+  "id": "f4ae414245",
+  "year": 2024,
+  "lat": 32.0863,
+  "lon": 34.7693,
+  "ratio": 1.333,
+  "place": "Gordon Pool, Tel Aviv",
+  "caption": "Swimming pool in Tel Aviv.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=149226630"
+ },
+ {
+  "id": "81d54e4b25",
+  "year": 1973,
+  "lat": 31.7761,
+  "lon": 35.2278,
+  "ratio": 0.667,
+  "place": "Tower of David, Jerusalem",
+  "caption": "The Tower of David citadel.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003403"
+ }
+]

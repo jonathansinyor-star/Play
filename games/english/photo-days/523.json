@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2235f5ecf6",
+  "year": 2014,
+  "lat": 32.2919,
+  "lon": 34.8655,
+  "ratio": 2.003,
+  "place": "Netanya",
+  "caption": "The Hanun pool.",
+  "credit": "SHARON0000, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=35960633"
+ },
+ {
+  "id": "d1462cc8d2",
+  "year": 1952,
+  "lat": 32.0978,
+  "lon": 34.7732,
+  "ratio": 1.494,
+  "place": "Tel Aviv Port",
+  "caption": "A navy guard of honor for Lord Mountbatten.",
+  "credit": "David Eldan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70849180"
+ },
+ {
+  "id": "ff0b13d0f5",
+  "year": 2020,
+  "lat": 31.746,
+  "lon": 35.1443,
+  "ratio": 1.333,
+  "place": "Ein Bamba",
+  "caption": "The site in 2020.",
+  "credit": "hatul, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94074731"
+ },
+ {
+  "id": "c9c48e1f01",
+  "year": 2007,
+  "lat": 32.5014,
+  "lon": 35.5025,
+  "ratio": 1.333,
+  "place": "Tel Bet She'an, Beit She'an",
+  "caption": "Ancient remains.",
+  "credit": "James Emery, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35132311"
+ },
+ {
+  "id": "75ede6128c",
+  "year": 1938,
+  "lat": 33.2386,
+  "lon": 35.5767,
+  "ratio": 0.667,
+  "place": "Tel Hai Roaring Lion Monument",
+  "caption": "A guard by the memorial at Tel Hai.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270895"
+ }
+]

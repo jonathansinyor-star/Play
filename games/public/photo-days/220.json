@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c8fa39b80d",
+  "year": 1956,
+  "lat": 31.6079,
+  "lon": 34.5218,
+  "ratio": 1.5,
+  "place": "זיקים",
+  "caption": "שומר לילה.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150869642"
+ },
+ {
+  "id": "b59a0fa715",
+  "year": 2023,
+  "lat": 31.8436,
+  "lon": 34.7153,
+  "ratio": 1.5,
+  "place": "ליד קבוצת יבנה",
+  "caption": "תחנת חשמל של הרכבת.",
+  "credit": "Chezki Mozes, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=134355788"
+ },
+ {
+  "id": "bdd9c8a5c4",
+  "year": 1965,
+  "lat": 32.0517,
+  "lon": 34.7615,
+  "ratio": 1.5,
+  "place": "אצטדיון בלומפילד, תל אביב",
+  "caption": "דניאל ברסוק מהפועל תל אביב תוקף את השער.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=54813669"
+ },
+ {
+  "id": "9ce6bbb54b",
+  "year": 1944,
+  "lat": 32.6631,
+  "lon": 35.2257,
+  "ratio": 1.493,
+  "place": "שריד",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149394784"
+ },
+ {
+  "id": "6595b4b5d9",
+  "year": 2016,
+  "lat": 32.8807,
+  "lon": 35.5743,
+  "ratio": 1.778,
+  "place": "המנזר הפרנציסקני בכפר נחום",
+  "caption": "המנזר ב-2016.",
+  "credit": "Konrad Summers, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47920755"
+ }
+]

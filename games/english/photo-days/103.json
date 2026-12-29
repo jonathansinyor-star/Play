@@ -1,0 +1,67 @@
+[
+ {
+  "id": "018baf6ddf",
+  "year": 1956,
+  "lat": 30.886,
+  "lon": 34.4226,
+  "ratio": 0.916,
+  "place": "Nitzana",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114046589"
+ },
+ {
+  "id": "2e4842bf85",
+  "year": 1939,
+  "lat": 32.493,
+  "lon": 35.5506,
+  "ratio": 1.179,
+  "place": "Maoz Haim",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275612"
+ },
+ {
+  "id": "775dcf1cd7",
+  "year": 2024,
+  "lat": 32.0533,
+  "lon": 34.7906,
+  "ratio": 1.333,
+  "place": "Hatikva Market, Tel Aviv",
+  "caption": "The site in 2024.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=156094628"
+ },
+ {
+  "id": "e0bf5e135f",
+  "year": 1967,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.5,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1967.",
+  "credit": "Shalom Nakar, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127087173"
+ },
+ {
+  "id": "859cba5197",
+  "year": 2016,
+  "lat": 32.1071,
+  "lon": 34.9409,
+  "ratio": 0.668,
+  "place": "Antipatris",
+  "caption": "A British watchtower in Rosh HaAyin.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52321458"
+ }
+]

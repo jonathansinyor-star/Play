@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5e5003791a",
+  "year": 1987,
+  "lat": 31.773,
+  "lon": 35.229,
+  "ratio": 0.73,
+  "place": "ממילא, ירושלים",
+  "caption": "רחוב הפטריארכיה הארמנית ליד שער ציון.",
+  "credit": "Sandra Cohen-Rose and Colin Rose, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003923"
+ },
+ {
+  "id": "6fa59840fa",
+  "year": 1960,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 0.985,
+  "place": "מכתש רמון",
+  "caption": "הכביש לאילת בשולי המכתש.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65417615"
+ },
+ {
+  "id": "ca9df9a89e",
+  "year": 2018,
+  "lat": 32.8805,
+  "lon": 35.5572,
+  "ratio": 1.78,
+  "place": "כנסיית הר האושר",
+  "caption": "הכנסייה ב-2018.",
+  "credit": "זאב שטיין, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=92038169"
+ },
+ {
+  "id": "39522fffff",
+  "year": 2015,
+  "lat": 31.8158,
+  "lon": 34.7734,
+  "ratio": 0.667,
+  "place": "צריף הביל\"ויים, גדרה",
+  "caption": "צריף הביל\"ויים.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44040953"
+ },
+ {
+  "id": "b18ab0a839",
+  "year": 1950,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.579,
+  "place": "בית זרע",
+  "caption": "ילדי הגן.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152649141"
+ }
+]

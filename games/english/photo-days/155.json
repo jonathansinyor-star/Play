@@ -1,0 +1,67 @@
+[
+ {
+  "id": "de829144ef",
+  "year": 2008,
+  "lat": 32.9201,
+  "lon": 35.0698,
+  "ratio": 0.667,
+  "place": "Near Acre",
+  "caption": "In the old city.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5536840"
+ },
+ {
+  "id": "f59a268b63",
+  "year": 2005,
+  "lat": 30.5674,
+  "lon": 34.8855,
+  "ratio": 1.333,
+  "place": "Near Mitzpe Ramon",
+  "caption": "Amateur astronomers gathering to watch the stars.",
+  "credit": "Ilan Shimony, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=4899664"
+ },
+ {
+  "id": "99838c7e6d",
+  "year": 1956,
+  "lat": 31.6079,
+  "lon": 34.5218,
+  "ratio": 1.494,
+  "place": "Zikim",
+  "caption": "The kibbutz children.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150869635"
+ },
+ {
+  "id": "ad7746a980",
+  "year": 2018,
+  "lat": 32.0547,
+  "lon": 34.8047,
+  "ratio": 1.778,
+  "place": "Kfar Shalem, Tel Aviv",
+  "caption": "The neighborhood in 2018.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65430063"
+ },
+ {
+  "id": "2677de5145",
+  "year": 1931,
+  "lat": 31.7743,
+  "lon": 35.2221,
+  "ratio": 1.757,
+  "place": "King David Street, Jerusalem",
+  "caption": "Aerial view.",
+  "credit": "American Colony (Jerusalem), Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=60014115"
+ }
+]

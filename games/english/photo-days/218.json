@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5bbc099f8a",
+  "year": 1958,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.606,
+  "place": "Beit Zera",
+  "caption": "The school.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152649136"
+ },
+ {
+  "id": "6e1091a958",
+  "year": 1946,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 0.988,
+  "place": "Kfar Szold",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70532685"
+ },
+ {
+  "id": "ea2e227c92",
+  "year": 1995,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.541,
+  "place": "Jaffa",
+  "caption": "A view of the sea with the minaret of the Al-Bahr mosque.",
+  "credit": "Túrelio, Wikimedia Commons",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/?curid=9000001551"
+ },
+ {
+  "id": "47e57da161",
+  "year": 2014,
+  "lat": 31.7911,
+  "lon": 35.1962,
+  "ratio": 1.529,
+  "place": "Givat Shaul, Jerusalem",
+  "caption": "The neighborhood in 2014.",
+  "credit": "Djampa, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=34935026"
+ },
+ {
+  "id": "458fd1aa39",
+  "year": 2022,
+  "lat": 32.6111,
+  "lon": 35.2872,
+  "ratio": 1.778,
+  "place": "Afula",
+  "caption": "The town in 2022.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=127713981"
+ }
+]

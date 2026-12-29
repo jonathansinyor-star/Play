@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8b3cdbeda3",
+  "year": 2008,
+  "lat": 29.8714,
+  "lon": 35.0503,
+  "ratio": 0.948,
+  "place": "Yotvata Hai-Bar Nature Reserve",
+  "caption": "An addax in the reserve.",
+  "credit": "MathKnight, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=16891173"
+ },
+ {
+  "id": "adc0ab59c1",
+  "year": 1947,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 0.834,
+  "place": "Ein HaShofet",
+  "caption": "A shelter in the kibbutz.",
+  "credit": "Dov Vardi, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=122584139"
+ },
+ {
+  "id": "262441adb4",
+  "year": 1963,
+  "lat": 31.2277,
+  "lon": 34.2846,
+  "ratio": 1.478,
+  "place": "Kerem Shalom",
+  "caption": "Border police near the kibbutz.",
+  "credit": "David Rubinger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153518519"
+ },
+ {
+  "id": "3356c8a899",
+  "year": 2025,
+  "lat": 31.7931,
+  "lon": 34.635,
+  "ratio": 1.5,
+  "place": "Arik Einstein Street, Ashdod",
+  "caption": "The street in 2025.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=170423904"
+ },
+ {
+  "id": "1135b96bc3",
+  "year": 1951,
+  "lat": 32.0603,
+  "lon": 34.7786,
+  "ratio": 1.034,
+  "place": "Old Tel Aviv central bus station",
+  "caption": "The central bus station.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113813071"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a2807756e8",
+  "year": 1944,
+  "lat": 31.0294,
+  "lon": 35.3636,
+  "ratio": 0.739,
+  "place": "מפעלי ים המלח",
+  "caption": "רציף במפעל האשלג.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59281493"
+ },
+ {
+  "id": "ebc7e01eb1",
+  "year": 1964,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.009,
+  "place": "יפו",
+  "caption": "רחוב עם צריח מסגד.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66391176"
+ },
+ {
+  "id": "83b34e4be0",
+  "year": 1956,
+  "lat": 31.7625,
+  "lon": 34.7272,
+  "ratio": 1.439,
+  "place": "בסיס חצור",
+  "caption": "הטייס עמוס לפידות ליד מטוס אורגן.",
+  "credit": "Bamahane photographer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=88999589"
+ },
+ {
+  "id": "a0b72ae7c7",
+  "year": 2021,
+  "lat": 32.83,
+  "lon": 34.9718,
+  "ratio": 1.333,
+  "place": "אח\"י גל",
+  "caption": "הצוללת הראשונה בסדרת ״גל״ הישראלית.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=148755122"
+ },
+ {
+  "id": "3edeea4e91",
+  "year": 2014,
+  "lat": 31.7686,
+  "lon": 35.2256,
+  "ratio": 1.509,
+  "place": "גיא בן הינום, ירושלים",
+  "caption": "המקום ב-2014.",
+  "credit": "Michal Levinsky, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36362381"
+ }
+]

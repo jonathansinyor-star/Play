@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f6388b7fea",
+  "year": 2026,
+  "lat": 32.5135,
+  "lon": 35.4927,
+  "ratio": 1.333,
+  "place": "Beit She'an former Railway Station",
+  "caption": "The railway station in 2026.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185301874"
+ },
+ {
+  "id": "393ab2375d",
+  "year": 2007,
+  "lat": 32.1045,
+  "lon": 34.7784,
+  "ratio": 1.5,
+  "place": "Reading Power Station, Tel Aviv",
+  "caption": "Gas-fuelled power station in Tel Aviv.",
+  "credit": "Silvio.ilia, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36369963"
+ },
+ {
+  "id": "059198c617",
+  "year": 1953,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.5,
+  "place": "Port of Haifa",
+  "caption": "The liner SS Constitution with tourists.",
+  "credit": "Théodore Brauner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6736677"
+ },
+ {
+  "id": "06e81d4759",
+  "year": 1940,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.5,
+  "place": "Ein Gev",
+  "caption": "Drying fishing nets.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144444903"
+ },
+ {
+  "id": "40a9897043",
+  "year": 2017,
+  "lat": 32.9949,
+  "lon": 35.2212,
+  "ratio": 1.5,
+  "place": "Yehi'am Fortress National Park",
+  "caption": "Flowers by the Yehiam stream.",
+  "credit": "Liorca, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62922322"
+ }
+]

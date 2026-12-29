@@ -1,0 +1,67 @@
+[
+ {
+  "id": "62c13b69f2",
+  "year": 2008,
+  "lat": 31.6478,
+  "lon": 34.8739,
+  "ratio": 1.405,
+  "place": "Beit Nir",
+  "caption": "The kibbutz in 2008.",
+  "credit": "Asaf.Tz, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=6943194"
+ },
+ {
+  "id": "0b945e62a4",
+  "year": 2019,
+  "lat": 31.2615,
+  "lon": 34.7605,
+  "ratio": 0.75,
+  "place": "Beersheba Children Park",
+  "caption": "The park in 2019.",
+  "credit": "Bella Kapish, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=75659092"
+ },
+ {
+  "id": "a0aaa5d84a",
+  "year": 1948,
+  "lat": 32.6728,
+  "lon": 35.0886,
+  "ratio": 1.004,
+  "place": "Keren HaCarmel",
+  "caption": "A man with a mule drawing water from a well.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66566704"
+ },
+ {
+  "id": "5632032f0e",
+  "year": 2006,
+  "lat": 33.0319,
+  "lon": 35.5306,
+  "ratio": 1.619,
+  "place": "Merot",
+  "caption": "The ancient synagogue.",
+  "credit": "AVRAM GRAICER , edit: Tomer T, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=37257100"
+ },
+ {
+  "id": "1d600f633c",
+  "year": 1957,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.425,
+  "place": "Ashdot Ya'akov Meuhad",
+  "caption": "Shavuot at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152015017"
+ }
+]

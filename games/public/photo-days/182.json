@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a3911b1d6d",
+  "year": 2025,
+  "lat": 33.0818,
+  "lon": 35.2299,
+  "ratio": 1.333,
+  "place": "ערב אל עראמשה",
+  "caption": "נוף.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=158248551"
+ },
+ {
+  "id": "ff21372ce3",
+  "year": 1948,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.0,
+  "place": "דגניה א",
+  "caption": "הקיבוץ ב-1948.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113726933"
+ },
+ {
+  "id": "6c2b8eeaaa",
+  "year": 1953,
+  "lat": 32.8719,
+  "lon": 35.5503,
+  "ratio": 0.994,
+  "place": "כנסיית הבכורה של פטרוס",
+  "caption": "הכנסייה על שפת הכינרת.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114004384"
+ },
+ {
+  "id": "57dc21379d",
+  "year": 1970,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.474,
+  "place": "תל יוסף",
+  "caption": "כלים חקלאיים ממפעל המתכת.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146265304"
+ },
+ {
+  "id": "d2170ef905",
+  "year": 2010,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 1.588,
+  "place": "כיכר ב' בנובמבר, תל אביב",
+  "caption": "גלויה מאת חיים נחמן ביאליק.",
+  "credit": "yosssico, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=10179802"
+ }
+]

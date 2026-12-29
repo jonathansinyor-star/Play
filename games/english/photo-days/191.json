@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2bde25f9cd",
+  "year": 2007,
+  "lat": 30.88,
+  "lon": 34.63,
+  "ratio": 1.5,
+  "place": "Shivta",
+  "caption": "The path to the ruined city.",
+  "credit": "Doronsc, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73500616"
+ },
+ {
+  "id": "bd2f6a9208",
+  "year": 1942,
+  "lat": 31.7787,
+  "lon": 35.225,
+  "ratio": 1.418,
+  "place": "Hotel Fast, Jerusalem",
+  "caption": "Anzac Day, 25 April.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=41939237"
+ },
+ {
+  "id": "d2e70426ea",
+  "year": 2008,
+  "lat": 32.1639,
+  "lon": 34.8239,
+  "ratio": 2.143,
+  "place": "Seven Star Mall, Herzliya",
+  "caption": "Shopping center in Herzliya.",
+  "credit": "David Shay, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=4024466"
+ },
+ {
+  "id": "9f0d60ce48",
+  "year": 2023,
+  "lat": 32.5144,
+  "lon": 34.9073,
+  "ratio": 1.775,
+  "place": "Near Caesarea",
+  "caption": "The village in 2023.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=141844814"
+ },
+ {
+  "id": "508693d3ad",
+  "year": 1950,
+  "lat": 33.2075,
+  "lon": 35.5697,
+  "ratio": 1.222,
+  "place": "Kiryat Shmona",
+  "caption": "Clearing stones.",
+  "credit": "Rudi Weissenstein, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152100596"
+ }
+]

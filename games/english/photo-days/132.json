@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e286f72386",
+  "year": 1995,
+  "lat": 31.7808,
+  "lon": 35.2036,
+  "ratio": 1.5,
+  "place": "Supreme Court of Israel building, Jerusalem",
+  "caption": "Aerial view.",
+  "credit": "Moshe Milner, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808494"
+ },
+ {
+  "id": "b4e23f1d39",
+  "year": 1938,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 1.134,
+  "place": "Gan Samuel",
+  "caption": "Checking an orange grove path for mines.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275105"
+ },
+ {
+  "id": "1c90dfcf4a",
+  "year": 2010,
+  "lat": 32.9235,
+  "lon": 35.0792,
+  "ratio": 0.75,
+  "place": "Hall of the Crusader Knights, Acre",
+  "caption": "Ancient remains.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=30196058"
+ },
+ {
+  "id": "48ccb0fbd0",
+  "year": 1956,
+  "lat": 32.1671,
+  "lon": 34.7995,
+  "ratio": 1.5,
+  "place": "Dan Accadia Hotel, Herzliya",
+  "caption": "The entrance to the Accadia hotel.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70846397"
+ },
+ {
+  "id": "ce9551eaaa",
+  "year": 2022,
+  "lat": 32.9233,
+  "lon": 35.2803,
+  "ratio": 1.778,
+  "place": "Karmiel West Interchange",
+  "caption": "The interchange in 2022.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=115012014"
+ }
+]

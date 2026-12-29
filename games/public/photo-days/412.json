@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e6829f97fb",
+  "year": 2010,
+  "lat": 32.9516,
+  "lon": 35.4788,
+  "ratio": 1.333,
+  "place": "ליד עכברה",
+  "caption": "שרידים עתיקים.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54027170"
+ },
+ {
+  "id": "3e750c080a",
+  "year": 1946,
+  "lat": 33.0636,
+  "lon": 35.2205,
+  "ratio": 1.004,
+  "place": "אילון",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70544040"
+ },
+ {
+  "id": "b3d402f657",
+  "year": 1970,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.404,
+  "place": "חמדיה",
+  "caption": "פעוטון סיגלית.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=174252566"
+ },
+ {
+  "id": "2711d49c6d",
+  "year": 1953,
+  "lat": 31.9587,
+  "lon": 34.8395,
+  "ratio": 1.0,
+  "place": "צריפין",
+  "caption": "בסיס צה\"ל.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113783089"
+ },
+ {
+  "id": "a4eedb1f45",
+  "year": 2022,
+  "lat": 32.7977,
+  "lon": 35.0113,
+  "ratio": 2.166,
+  "place": "חיפה",
+  "caption": "מוסך קרונות הרכבת.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=120066359"
+ }
+]

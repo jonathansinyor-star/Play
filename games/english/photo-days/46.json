@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5c8fcc0531",
+  "year": 2024,
+  "lat": 31.7784,
+  "lon": 34.6413,
+  "ratio": 1.5,
+  "place": "Avner Garin Garden, Ashdod",
+  "caption": "The park in 2024.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=152986348"
+ },
+ {
+  "id": "3fea0b569a",
+  "year": 1936,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 0.778,
+  "place": "Givat Brenner",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149326480"
+ },
+ {
+  "id": "843a6a433d",
+  "year": 1957,
+  "lat": 31.7994,
+  "lon": 35.2189,
+  "ratio": 0.989,
+  "place": "Tombs of the Sanhedrin, Jerusalem",
+  "caption": "Underground complex of 63 rock-cut tombs in Jerusalem.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995314"
+ },
+ {
+  "id": "d1ba64d0d7",
+  "year": 2007,
+  "lat": 32.5886,
+  "lon": 34.948,
+  "ratio": 1.5,
+  "place": "Fureidis",
+  "caption": "The village in 2007.",
+  "credit": "Mujaddara, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53265954"
+ },
+ {
+  "id": "b3fcb91b34",
+  "year": 2008,
+  "lat": 31.3164,
+  "lon": 35.3565,
+  "ratio": 1.494,
+  "place": "Masada cableway",
+  "caption": "The cable car's upper station.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5787621"
+ }
+]

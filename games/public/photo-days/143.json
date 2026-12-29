@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fbf330e8b3",
+  "year": 2011,
+  "lat": 32.9151,
+  "lon": 35.0904,
+  "ratio": 1.333,
+  "place": "גני רידוואן, עכו",
+  "caption": "המקום ב-2011.",
+  "credit": "רועי אזולאי, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36223772"
+ },
+ {
+  "id": "ea401ee939",
+  "year": 1956,
+  "lat": 31.2011,
+  "lon": 35.3589,
+  "ratio": 1.5,
+  "place": "מצד בוקק",
+  "caption": "ארכאולוג בוחן שברי כלי חרס.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6603968"
+ },
+ {
+  "id": "80d683281d",
+  "year": 1939,
+  "lat": 32.3963,
+  "lon": 34.9306,
+  "ratio": 1.462,
+  "place": "גבעת חיים",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275349"
+ },
+ {
+  "id": "7256b5e26a",
+  "year": 1972,
+  "lat": 31.765,
+  "lon": 35.1494,
+  "ratio": 1.5,
+  "place": "בית החולים הדסה עין כרם, ירושלים",
+  "caption": "בית חולים בירושלים.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003391"
+ },
+ {
+  "id": "eac8a7e68e",
+  "year": 2025,
+  "lat": 31.6693,
+  "lon": 34.5837,
+  "ratio": 1.333,
+  "place": "מסוף רמז, אשקלון",
+  "caption": "מסוף האוטובוסים החדש.",
+  "credit": "פריק התחצ, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=175726022"
+ }
+]

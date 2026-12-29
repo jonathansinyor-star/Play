@@ -1,0 +1,67 @@
+[
+ {
+  "id": "65113db272",
+  "year": 1950,
+  "lat": 31.7864,
+  "lon": 35.2101,
+  "ratio": 1.511,
+  "place": "Jaffa Road, Jerusalem",
+  "caption": "Shoppers outside the new shopfronts.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52591122"
+ },
+ {
+  "id": "bc4d8b29ea",
+  "year": 2020,
+  "lat": 31.8675,
+  "lon": 34.7523,
+  "ratio": 1.367,
+  "place": "Near Kfar HaNagid",
+  "caption": "The moshav in 2020.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=85939409"
+ },
+ {
+  "id": "bab3f82476",
+  "year": 1949,
+  "lat": 31.6609,
+  "lon": 34.6831,
+  "ratio": 1.002,
+  "place": "Negba",
+  "caption": "The water tower and buildings damaged in the war.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65425422"
+ },
+ {
+  "id": "9fe845a971",
+  "year": 2008,
+  "lat": 32.0854,
+  "lon": 34.7997,
+  "ratio": 1.333,
+  "place": "Tel Aviv",
+  "caption": "The view from a window.",
+  "credit": "Vladi mir, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53741568"
+ },
+ {
+  "id": "fdb6a2c3af",
+  "year": 1970,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.916,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1970.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727110"
+ }
+]

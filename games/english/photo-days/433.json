@@ -1,0 +1,67 @@
+[
+ {
+  "id": "43374b88fa",
+  "year": 1964,
+  "lat": 31.8018,
+  "lon": 35.0115,
+  "ratio": 1.5,
+  "place": "Mesilat Zion",
+  "caption": "The moshav on both sides of the road to Jerusalem.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40057896"
+ },
+ {
+  "id": "465a8aa708",
+  "year": 1957,
+  "lat": 31.0261,
+  "lon": 35.0639,
+  "ratio": 0.986,
+  "place": "Mamshit",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010174"
+ },
+ {
+  "id": "cd7d7a2c82",
+  "year": 1912,
+  "lat": 31.7669,
+  "lon": 35.2247,
+  "ratio": 1.5,
+  "place": "Jerusalem—Khan railway station",
+  "caption": "The railway station.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59129060"
+ },
+ {
+  "id": "737013f922",
+  "year": 2014,
+  "lat": 32.5844,
+  "lon": 35.1835,
+  "ratio": 1.333,
+  "place": "Tel Megiddo",
+  "caption": "The town in 2014.",
+  "credit": "Hanay, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=34785651"
+ },
+ {
+  "id": "f9b2400eaa",
+  "year": 2019,
+  "lat": 32.9647,
+  "lon": 35.4961,
+  "ratio": 1.778,
+  "place": "Sarai of Safed",
+  "caption": "The building in 2019.",
+  "credit": "Atzmona Waxman Shabtai, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=95515094"
+ }
+]

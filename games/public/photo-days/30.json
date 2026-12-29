@@ -1,0 +1,67 @@
+[
+ {
+  "id": "687c6bf8f0",
+  "year": 2024,
+  "lat": 31.7767,
+  "lon": 35.2275,
+  "ratio": 0.75,
+  "place": "שער יפו, ירושלים",
+  "caption": "היישוב ב-2024.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=157136670"
+ },
+ {
+  "id": "8aa969f47e",
+  "year": 1937,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.23,
+  "place": "עין גב",
+  "caption": "מילוי החומה בחול.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143847353"
+ },
+ {
+  "id": "41b7b7b8c2",
+  "year": 1969,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.589,
+  "place": "תל יוסף",
+  "caption": "מחסן הבגדים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146403988"
+ },
+ {
+  "id": "b55a227ff1",
+  "year": 2009,
+  "lat": 30.799,
+  "lon": 35.2438,
+  "ratio": 1.333,
+  "place": "עין חצבה",
+  "caption": "המושב ב-2009.",
+  "credit": "Joe Goldberg, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=37275371"
+ },
+ {
+  "id": "8376703dfe",
+  "year": 1959,
+  "lat": 32.0797,
+  "lon": 34.7678,
+  "ratio": 1.5,
+  "place": "מלון דן תל אביב",
+  "caption": "מלון דן ליד חוף הים.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149879328"
+ }
+]

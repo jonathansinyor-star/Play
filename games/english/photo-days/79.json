@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2031788b5f",
+  "year": 1953,
+  "lat": 31.9587,
+  "lon": 34.8395,
+  "ratio": 0.982,
+  "place": "Tzrifin",
+  "caption": "An army base.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113771461"
+ },
+ {
+  "id": "94013b8d44",
+  "year": 1971,
+  "lat": 32.4613,
+  "lon": 35.0067,
+  "ratio": 1.332,
+  "place": "Ein Shemer",
+  "caption": "A youth gliding course.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142358434"
+ },
+ {
+  "id": "5532c851aa",
+  "year": 2022,
+  "lat": 32.24,
+  "lon": 34.9159,
+  "ratio": 0.564,
+  "place": "Herut",
+  "caption": "The moshav in 2022.",
+  "credit": "Zeller Zalmanson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=123013255"
+ },
+ {
+  "id": "e7fb5ff7cf",
+  "year": 2009,
+  "lat": 32.8478,
+  "lon": 35.1128,
+  "ratio": 1.504,
+  "place": "Ein Afek Nature Reserve",
+  "caption": "The site in 2009.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35314043"
+ },
+ {
+  "id": "a0fa92fcb5",
+  "year": 1939,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.562,
+  "place": "Dafna",
+  "caption": "Building the Ussishkin fortress.",
+  "credit": "Arik Komriner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154006333"
+ }
+]

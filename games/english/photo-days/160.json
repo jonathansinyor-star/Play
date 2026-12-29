@@ -1,0 +1,67 @@
+[
+ {
+  "id": "aea7c9af85",
+  "year": 1985,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.511,
+  "place": "Masada",
+  "caption": "The round building at the top of Masada.",
+  "credit": "Gerd Eichmann, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004145"
+ },
+ {
+  "id": "57368d8d0c",
+  "year": 2008,
+  "lat": 32.8078,
+  "lon": 34.9982,
+  "ratio": 1.333,
+  "place": "Hadar HaCarmel, Haifa",
+  "caption": "The port seen from above.",
+  "credit": "Yaakov, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=11168041"
+ },
+ {
+  "id": "d744fcd94a",
+  "year": 2017,
+  "lat": 31.3311,
+  "lon": 34.6522,
+  "ratio": 1.778,
+  "place": "Gilat",
+  "caption": "One of the moshav's first houses.",
+  "credit": "The devious diesel, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58513773"
+ },
+ {
+  "id": "139f9ed78b",
+  "year": 1954,
+  "lat": 33.0784,
+  "lon": 35.211,
+  "ratio": 1.005,
+  "place": "Adamit",
+  "caption": "Work in the field.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113706984"
+ },
+ {
+  "id": "81d59be48c",
+  "year": 1946,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 0.995,
+  "place": "Kfar Giladi",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533563"
+ }
+]

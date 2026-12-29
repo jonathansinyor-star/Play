@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8cd776be20",
+  "year": 1964,
+  "lat": 31.8079,
+  "lon": 34.6532,
+  "ratio": 1.615,
+  "place": "Rova Beit, Ashdod",
+  "caption": "The neighborhood in 1964.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714219"
+ },
+ {
+  "id": "e83e61c30f",
+  "year": 2022,
+  "lat": 31.757,
+  "lon": 34.9647,
+  "ratio": 1.333,
+  "place": "Yish'i",
+  "caption": "Kibbutz Tzora and the Teperberg winery.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=115730009"
+ },
+ {
+  "id": "a0a3c076f7",
+  "year": 1960,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.5,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1960.",
+  "credit": "Shalom Nakar, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127286750"
+ },
+ {
+  "id": "ec1ace027a",
+  "year": 2013,
+  "lat": 32.0837,
+  "lon": 34.8147,
+  "ratio": 1.375,
+  "place": "Orda cinema, Ramat Gan",
+  "caption": "The building in 2013.",
+  "credit": "Degser, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28666832"
+ },
+ {
+  "id": "17e78d0ff1",
+  "year": 1947,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.0,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1947.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727179"
+ }
+]

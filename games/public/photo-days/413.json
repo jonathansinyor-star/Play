@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b2edd4da32",
+  "year": 1948,
+  "lat": 32.5598,
+  "lon": 35.395,
+  "ratio": 1.456,
+  "place": "מוזיאון בית שטורמן",
+  "caption": "מוזיאון בעין חרוד.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308892"
+ },
+ {
+  "id": "b7560cff38",
+  "year": 2011,
+  "lat": 32.0734,
+  "lon": 34.7794,
+  "ratio": 1.506,
+  "place": "גן יעקב, תל אביב",
+  "caption": "גן בתל אביב.",
+  "credit": "Ron Henzel, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=15476570"
+ },
+ {
+  "id": "76c561d613",
+  "year": 1958,
+  "lat": 30.6128,
+  "lon": 34.8017,
+  "ratio": 1.023,
+  "place": "מצפה רמון",
+  "caption": "היישוב ב-1958.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114031481"
+ },
+ {
+  "id": "04e3cef4e2",
+  "year": 2020,
+  "lat": 31.3159,
+  "lon": 34.596,
+  "ratio": 1.778,
+  "place": "עדי נגב נחלת ערן",
+  "caption": "היישוב ב-2020.",
+  "credit": "עלה נגב-נחלת ערן, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=91246051"
+ },
+ {
+  "id": "a2818ff1ac",
+  "year": 1985,
+  "lat": 32.8121,
+  "lon": 35.0306,
+  "ratio": 1.439,
+  "place": "נמל הקישון, חיפה",
+  "caption": "נחל הקישון ומעגן הדיג.",
+  "credit": "יגאל שץ חיפה, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004295"
+ }
+]

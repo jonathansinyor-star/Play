@@ -1,0 +1,67 @@
+[
+ {
+  "id": "32e2a438fd",
+  "year": 1968,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.422,
+  "place": "עין גב",
+  "caption": "חברי הגרעין במסדר.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144445918"
+ },
+ {
+  "id": "33dc7b2715",
+  "year": 2009,
+  "lat": 31.8082,
+  "lon": 34.646,
+  "ratio": 1.333,
+  "place": "רחוב רוגוזין, אשדוד",
+  "caption": "הרחוב ב-2009.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52685642"
+ },
+ {
+  "id": "1e6cb09122",
+  "year": 1946,
+  "lat": 32.6672,
+  "lon": 35.4486,
+  "ratio": 1.494,
+  "place": "כפר קיש",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149485519"
+ },
+ {
+  "id": "b40f5a0ed0",
+  "year": 1959,
+  "lat": 30.88,
+  "lon": 34.63,
+  "ratio": 1.024,
+  "place": "שבטה",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114061662"
+ },
+ {
+  "id": "873bf5fb95",
+  "year": 2017,
+  "lat": 32.5504,
+  "lon": 35.3569,
+  "ratio": 1.333,
+  "place": "מעיין חרוד",
+  "caption": "המקום ב-2017.",
+  "credit": "Avisara8, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62721980"
+ }
+]

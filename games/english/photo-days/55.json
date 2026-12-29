@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0d2269ed80",
+  "year": 2009,
+  "lat": 31.7712,
+  "lon": 35.1814,
+  "ratio": 0.75,
+  "place": "Tribute to Jerusalem",
+  "caption": "A sculpture by Alexander Calder.",
+  "credit": "random exposure, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=6988052"
+ },
+ {
+  "id": "18717b582e",
+  "year": 2021,
+  "lat": 31.331,
+  "lon": 35.0968,
+  "ratio": 1.498,
+  "place": "Har Amasa",
+  "caption": "The site in 2021.",
+  "credit": "GorALexeY, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=100035033"
+ },
+ {
+  "id": "7f57d75379",
+  "year": 1955,
+  "lat": 32.6869,
+  "lon": 35.2753,
+  "ratio": 0.976,
+  "place": "Yafa an-Naseriyye",
+  "caption": "The village landscape.",
+  "credit": "Benno Rothenberg, cropped, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114121519"
+ },
+ {
+  "id": "eb180a8ab8",
+  "year": 1947,
+  "lat": 32.8078,
+  "lon": 34.9982,
+  "ratio": 1.004,
+  "place": "Hadar HaCarmel, Haifa",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70547343"
+ },
+ {
+  "id": "0acd442420",
+  "year": 2006,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.333,
+  "place": "Ben Gurion Airport",
+  "caption": "Terminal 3 from a plane taking off.",
+  "credit": "Amit Moscovich, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=2125685"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0b3e662fcc",
+  "year": 2009,
+  "lat": 31.7382,
+  "lon": 34.7089,
+  "ratio": 1.333,
+  "place": "משטרת בטאני",
+  "caption": "תחנת משטרה בריטית ליד מושב באר טוביה.",
+  "credit": "איציק מוזן, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=51974928"
+ },
+ {
+  "id": "acbbb1cd7e",
+  "year": 2019,
+  "lat": 30.9619,
+  "lon": 35.1986,
+  "ratio": 1.333,
+  "place": "המכתש הקטן",
+  "caption": "מבט מהאוויר.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=76597017"
+ },
+ {
+  "id": "f8f5c33015",
+  "year": 1950,
+  "lat": 32.8243,
+  "lon": 35.5166,
+  "ratio": 0.993,
+  "place": "מג'דל",
+  "caption": "תושבים ערבים במג'דל בימי הממשל הצבאי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112997637"
+ },
+ {
+  "id": "7cb9303fe4",
+  "year": 1970,
+  "lat": 31.6697,
+  "lon": 34.9506,
+  "ratio": 1.5,
+  "place": "גבעת ישעיהו",
+  "caption": "מבט כללי.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151632109"
+ },
+ {
+  "id": "2f5992debe",
+  "year": 1945,
+  "lat": 32.8102,
+  "lon": 34.9964,
+  "ratio": 0.966,
+  "place": "בניין הטכניון הישן, חיפה",
+  "caption": "בניין הטכניון.",
+  "credit": "זולטן קלוגר, נחתך, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70515372"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c8afece1fe",
+  "year": 2022,
+  "lat": 32.3971,
+  "lon": 34.9329,
+  "ratio": 0.698,
+  "place": "גבעת חיים איחוד",
+  "caption": "הקיבוץ ב-2022.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=123013109"
+ },
+ {
+  "id": "50344bd7d8",
+  "year": 1900,
+  "lat": 31.7669,
+  "lon": 35.2247,
+  "ratio": 1.717,
+  "place": "תחנת הרכבת ירושלים—החאן",
+  "caption": "רציף תחנת הרכבת.",
+  "credit": "Calas, Théophile, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=35114318"
+ },
+ {
+  "id": "11bbb70944",
+  "year": 2011,
+  "lat": 32.92,
+  "lon": 35.0698,
+  "ratio": 1.333,
+  "place": "מגדל הזבובים, עכו",
+  "caption": "מבצר היסטורי בעכו.",
+  "credit": "Mattes, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=16170440"
+ },
+ {
+  "id": "f03287ceda",
+  "year": 1951,
+  "lat": 32.0768,
+  "lon": 34.766,
+  "ratio": 1.016,
+  "place": "רצועת חוף תל אביב-יפו",
+  "caption": "חוף הים בעיר.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112982442"
+ },
+ {
+  "id": "6a00d6ad49",
+  "year": 1968,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.5,
+  "place": "גינוסר",
+  "caption": "הקיבוץ ב-1968.",
+  "credit": "שלום נקר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127286759"
+ }
+]

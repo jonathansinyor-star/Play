@@ -1,0 +1,67 @@
+[
+ {
+  "id": "68febc8451",
+  "year": 1934,
+  "lat": 32.8267,
+  "lon": 34.9703,
+  "ratio": 1.5,
+  "place": "מנזר סטלה מאריס, חיפה",
+  "caption": "המנזר על הכרמל.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275447"
+ },
+ {
+  "id": "97c7d9aece",
+  "year": 1953,
+  "lat": 32.1025,
+  "lon": 34.7922,
+  "ratio": 0.994,
+  "place": "מלון רמת אביב, תל אביב",
+  "caption": "המלון ברמת אביב.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114055655"
+ },
+ {
+  "id": "562ebacc2d",
+  "year": 1975,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.496,
+  "place": "בית השיטה",
+  "caption": "בגן הילדים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163119400"
+ },
+ {
+  "id": "bbd27c5442",
+  "year": 2013,
+  "lat": 33.0382,
+  "lon": 35.3594,
+  "ratio": 1.5,
+  "place": "ליד חורפיש",
+  "caption": "הר אדיר מכוסה שלג.",
+  "credit": "Yazmir Boris, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=35674545"
+ },
+ {
+  "id": "776f8511b8",
+  "year": 2017,
+  "lat": 31.7373,
+  "lon": 34.6287,
+  "ratio": 0.75,
+  "place": "שקמים",
+  "caption": "ארמון ניצנים.",
+  "credit": "TaBaZzz, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63411160"
+ }
+]

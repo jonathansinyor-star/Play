@@ -1,0 +1,67 @@
+[
+ {
+  "id": "777354744f",
+  "year": 2012,
+  "lat": 31.1956,
+  "lon": 35.3635,
+  "ratio": 0.75,
+  "place": "עין בוקק, ים המלח",
+  "caption": "מלון גבוה מתחת למצוקים.",
+  "credit": "Staselnik, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ein_Bokek._Dead_Sea._Israel._03.jpg"
+ },
+ {
+  "id": "735252908b",
+  "year": 1971,
+  "lat": 31.2375,
+  "lon": 34.793,
+  "ratio": 1.475,
+  "place": "השוק הבדואי, באר שבע",
+  "caption": "קהל וסחורה פרושה על הקרקע, באפריל.",
+  "credit": "Guus Gorter, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1971-04-26_Beer-Sheva_-_Markt_foto_3.jpg"
+ },
+ {
+  "id": "a75a23f6d0",
+  "year": 1948,
+  "lat": 31.7793,
+  "lon": 35.2266,
+  "ratio": 1.461,
+  "place": "השער החדש, ירושלים",
+  "caption": "אנשים בין ההריסות ליד חומת העיר העתיקה, במלחמת העצמאות.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1948_Arab-Israeli_War_(997008136512805171).jpg"
+ },
+ {
+  "id": "c33f216426",
+  "year": 1934,
+  "lat": 32.068,
+  "lon": 34.77,
+  "ratio": 1.311,
+  "place": "תל אביב",
+  "caption": "קהל בחגיגות פורים.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019706576/"
+ },
+ {
+  "id": "618c69d147",
+  "year": 1990,
+  "lat": 32.8315,
+  "lon": 34.9815,
+  "ratio": 1.403,
+  "place": "התחנה המרכזית בת גלים, חיפה",
+  "caption": "שורות של אוטובוסים באדום ולבן ליד התחנה והמגדל.",
+  "credit": "דני גולדשמידט, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:114752_egged_ofer_station_bat_galim_haifa_PikiWiki_Israel.jpg"
+ }
+]

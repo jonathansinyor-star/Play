@@ -1,0 +1,67 @@
+[
+ {
+  "id": "faabfc1cb8",
+  "year": 2025,
+  "lat": 31.7742,
+  "lon": 34.6651,
+  "ratio": 0.753,
+  "place": "Ashdod Hi-Tech Park",
+  "caption": "Building the high-tech park.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=162617903"
+ },
+ {
+  "id": "95de622cd8",
+  "year": 2016,
+  "lat": 31.7493,
+  "lon": 35.1895,
+  "ratio": 1.778,
+  "place": "Teddy Stadium, Jerusalem",
+  "caption": "Football stadium in Jerusalem.",
+  "credit": "Kyongwon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=53692377"
+ },
+ {
+  "id": "7d780dac99",
+  "year": 1944,
+  "lat": 32.7125,
+  "lon": 34.9491,
+  "ratio": 1.313,
+  "place": "Atlit detainee camp",
+  "caption": "New immigrants arriving at the camp.",
+  "credit": "Zoltan Kluger, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279716"
+ },
+ {
+  "id": "d86aceb7ae",
+  "year": 1953,
+  "lat": 32.975,
+  "lon": 35.6039,
+  "ratio": 1.517,
+  "place": "Kfar HaNassi",
+  "caption": "General view.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150186544"
+ },
+ {
+  "id": "ad4a6d88cb",
+  "year": 1969,
+  "lat": 32.6786,
+  "lon": 35.2444,
+  "ratio": 1.604,
+  "place": "Migdal HaEmek",
+  "caption": "The town in 1969.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=91046038"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "153eb8acc2",
+  "year": 1963,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.558,
+  "place": "Kfar Giladi",
+  "caption": "The Hashomer house.",
+  "credit": "David Goldman, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155033970"
+ },
+ {
+  "id": "557e6ebb27",
+  "year": 2025,
+  "lat": 32.0847,
+  "lon": 34.7953,
+  "ratio": 1.333,
+  "place": "Park Tzameret, Tel Aviv",
+  "caption": "Sunrise over Tel Aviv.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=160515528"
+ },
+ {
+  "id": "e08e5588bb",
+  "year": 2012,
+  "lat": 32.8215,
+  "lon": 34.9916,
+  "ratio": 1.633,
+  "place": "Beit Pros, Haifa",
+  "caption": "The building in 2012.",
+  "credit": "Eneemann@gmail.com, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21929294"
+ },
+ {
+  "id": "fe6ae0715a",
+  "year": 1955,
+  "lat": 32.8096,
+  "lon": 35.3325,
+  "ratio": 0.988,
+  "place": "Beit Netofa Valley",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113942928"
+ },
+ {
+  "id": "e66cc3e8d8",
+  "year": 1949,
+  "lat": 31.5194,
+  "lon": 34.5809,
+  "ratio": 1.494,
+  "place": "Nir Am",
+  "caption": "Mekorot's water pumps.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150871486"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "836e3ee2f4",
+  "year": 2012,
+  "lat": 31.6877,
+  "lon": 34.6365,
+  "ratio": 1.29,
+  "place": "Nir Yisrael",
+  "caption": "Aerial view.",
+  "credit": "Amos Meron, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=23520974"
+ },
+ {
+  "id": "0476e8f662",
+  "year": 1954,
+  "lat": 32.6158,
+  "lon": 35.3636,
+  "ratio": 1.033,
+  "place": "Givat HaMoreh",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113971094"
+ },
+ {
+  "id": "353a8dec27",
+  "year": 2021,
+  "lat": 31.8011,
+  "lon": 35.1903,
+  "ratio": 1.333,
+  "place": "Near Etz Chaim, Jerusalem",
+  "caption": "A bridge in the Bridges Park.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112278320"
+ },
+ {
+  "id": "218272368d",
+  "year": 1988,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 1.542,
+  "place": "Safed",
+  "caption": "The town in 1988.",
+  "credit": "Ivan Oele, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001466"
+ },
+ {
+  "id": "fb215b7470",
+  "year": 1937,
+  "lat": 32.0519,
+  "lon": 34.7594,
+  "ratio": 1.32,
+  "place": "Alhambra Cinema, Jaffa",
+  "caption": "The cinema entrance.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67206035"
+ }
+]

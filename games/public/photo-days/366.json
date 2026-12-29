@@ -1,0 +1,67 @@
+[
+ {
+  "id": "79f780dd55",
+  "year": 1940,
+  "lat": 32.7314,
+  "lon": 35.0055,
+  "ratio": 1.5,
+  "place": "בית אורן",
+  "caption": "חברים בונים מבנים חדשים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276046"
+ },
+ {
+  "id": "10f79f5b3b",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.442,
+  "place": "הגושרים",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143659085"
+ },
+ {
+  "id": "5c13117462",
+  "year": 2026,
+  "lat": 32.965,
+  "lon": 35.3805,
+  "ratio": 1.333,
+  "place": "בית ג׳ן",
+  "caption": "היישוב ב-2026.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185918987"
+ },
+ {
+  "id": "8179981ccf",
+  "year": 2008,
+  "lat": 31.3172,
+  "lon": 35.3545,
+  "ratio": 0.669,
+  "place": "מצדה",
+  "caption": "שרידים עתיקים.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5789605"
+ },
+ {
+  "id": "62a2bedd5c",
+  "year": 1957,
+  "lat": 32.6869,
+  "lon": 35.2753,
+  "ratio": 1.052,
+  "place": "יפיע",
+  "caption": "היישוב ב-1957.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114121538"
+ }
+]

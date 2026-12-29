@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7563472556",
+  "year": 2020,
+  "lat": 31.2443,
+  "lon": 34.7847,
+  "ratio": 1.329,
+  "place": "תחנת הרכבת הטורקית בבאר שבע",
+  "caption": "תחנת רכבת היסטורית בבאר שבע.",
+  "credit": "BAswim, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=89160213"
+ },
+ {
+  "id": "18f31323a0",
+  "year": 1950,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.07,
+  "place": "חמדיה",
+  "caption": "דיג בבריכה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=172540180"
+ },
+ {
+  "id": "e262d12057",
+  "year": 1979,
+  "lat": 32.0808,
+  "lon": 34.7806,
+  "ratio": 0.667,
+  "place": "כיכר רבין, תל אביב",
+  "caption": "כפות תמרים לסוכות בכיכר.",
+  "credit": "Yaakov Saar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001200"
+ },
+ {
+  "id": "a7faf24037",
+  "year": 2014,
+  "lat": 32.7095,
+  "lon": 35.4994,
+  "ratio": 1.5,
+  "place": "יבנאל",
+  "caption": "היישוב ב-2014.",
+  "credit": "Amiesh, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=35904677"
+ },
+ {
+  "id": "e6e320affe",
+  "year": 1931,
+  "lat": 31.7761,
+  "lon": 35.2278,
+  "ratio": 1.727,
+  "place": "מגדל דוד, ירושלים",
+  "caption": "מבט מהאוויר.",
+  "credit": "המושבה האמריקאית, ירושלים, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=53135923"
+ }
+]

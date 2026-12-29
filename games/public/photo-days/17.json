@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6dd97403bf",
+  "year": 1970,
+  "lat": 32.4345,
+  "lon": 34.919,
+  "ratio": 1.432,
+  "place": "רחוב הרברט סמואל, חדרה",
+  "caption": "בית קפה על המדרכה.",
+  "credit": "משה מילנר לעמ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:114081_hadera_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "88fd3fc7b3",
+  "year": 1937,
+  "lat": 32.02,
+  "lon": 34.748,
+  "ratio": 1.252,
+  "place": "דרומית ליפו",
+  "caption": "מבט מהאוויר על החולות, הפרדסים, יפו ותל אביב.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019707837/"
+ },
+ {
+  "id": "497ca3d253",
+  "year": 2024,
+  "lat": 32.113,
+  "lon": 34.8051,
+  "ratio": 1.777,
+  "place": "אוניברסיטת תל אביב",
+  "caption": "בית הכנסת צימבליסטה עם שני המגדלים העגולים.",
+  "credit": "israel zeller ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:145894_tel_aviv_university_zimbalista_building_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "1d86b4e722",
+  "year": 2005,
+  "lat": 29.577,
+  "lon": 34.9795,
+  "ratio": 1.333,
+  "place": "מעבר רבין, צפונית לאילת",
+  "caption": "מסוף הגבול עם ירדן, ומאחוריו הרי אדום.",
+  "credit": "NYC2TLV, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Wadi_Araba_Border_Terminal_(Israel).JPG"
+ },
+ {
+  "id": "8f602df091",
+  "year": 1957,
+  "lat": 32.687,
+  "lon": 35.275,
+  "ratio": 1.023,
+  "place": "יפיע, ליד נצרת",
+  "caption": "גמלים עמוסים הולכים לאורך הכביש.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yafa_an-Naseriyye_997009157609505171.jpg"
+ }
+]

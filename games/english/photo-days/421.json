@@ -1,0 +1,67 @@
+[
+ {
+  "id": "062775ded7",
+  "year": 1975,
+  "lat": 31.7721,
+  "lon": 35.208,
+  "ratio": 1.5,
+  "place": "Monastery of the Holy Cross, Jerusalem",
+  "caption": "The monastery in the Valley of the Cross.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003497"
+ },
+ {
+  "id": "7eba7fa585",
+  "year": 2014,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.333,
+  "place": "Ben Gurion Airport",
+  "caption": "The site in 2014.",
+  "credit": "Andrew Nash, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34829588"
+ },
+ {
+  "id": "8e91ef150e",
+  "year": 1958,
+  "lat": 31.5582,
+  "lon": 34.5448,
+  "ratio": 1.485,
+  "place": "Erez Crossing",
+  "caption": "Egyptian fishermen on their way home.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14548666"
+ },
+ {
+  "id": "43cbf15881",
+  "year": 2026,
+  "lat": 32.881,
+  "lon": 35.5572,
+  "ratio": 0.75,
+  "place": "Church of the Beatitudes",
+  "caption": "Church building in Tabgha.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=204434685"
+ },
+ {
+  "id": "713670652f",
+  "year": 1947,
+  "lat": 33.0228,
+  "lon": 35.5776,
+  "ratio": 1.46,
+  "place": "Ayelet HaShahar",
+  "caption": "Children outside the guest house.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149637141"
+ }
+]

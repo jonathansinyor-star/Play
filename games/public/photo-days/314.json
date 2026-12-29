@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5cf8fca78f",
+  "year": 1948,
+  "lat": 32.9227,
+  "lon": 35.0703,
+  "ratio": 1.047,
+  "place": "מסגד אל אנס, עכו",
+  "caption": "הרחבה ליד המסגד.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593282"
+ },
+ {
+  "id": "16d73cd796",
+  "year": 1965,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.463,
+  "place": "גינוסר",
+  "caption": "המכבסה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127052050"
+ },
+ {
+  "id": "311b924fd5",
+  "year": 2022,
+  "lat": 32.7897,
+  "lon": 35.0183,
+  "ratio": 0.562,
+  "place": "מגדל המים, חיפה",
+  "caption": "מגדל מים בחיפה.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=118096779"
+ },
+ {
+  "id": "328ff5e1b3",
+  "year": 2013,
+  "lat": 32.4673,
+  "lon": 35.4279,
+  "ratio": 1.5,
+  "place": "ליד מירב",
+  "caption": "קיבוץ רשפים, ומאחוריו בית שאן.",
+  "credit": "Oyoyoy, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=25778917"
+ },
+ {
+  "id": "790c0277f5",
+  "year": 1953,
+  "lat": 30.8742,
+  "lon": 34.7892,
+  "ratio": 0.985,
+  "place": "צריף בן-גוריון",
+  "caption": "הצריף של בן-גוריון.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112757074"
+ }
+]

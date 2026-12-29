@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0f28212b41",
+  "year": 1910,
+  "lat": 31.7722,
+  "lon": 35.2288,
+  "ratio": 1.5,
+  "place": "בזיליקת הדורמיציון, ירושלים",
+  "caption": "מבט כללי.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59128917"
+ },
+ {
+  "id": "037ab49cee",
+  "year": 2017,
+  "lat": 31.6497,
+  "lon": 34.9203,
+  "ratio": 1.778,
+  "place": "ליד גבעת ישעיהו",
+  "caption": "חורבת צורה.",
+  "credit": "רחל סרוסי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63469852"
+ },
+ {
+  "id": "072d0f6880",
+  "year": 1950,
+  "lat": 32.0586,
+  "lon": 34.7707,
+  "ratio": 0.961,
+  "place": "רחוב הרצל, תל אביב",
+  "caption": "רחוב בתל אביב.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308265"
+ },
+ {
+  "id": "08dde7b81f",
+  "year": 2017,
+  "lat": 31.7499,
+  "lon": 34.6943,
+  "ratio": 1.78,
+  "place": "עזריקם",
+  "caption": "המושב ב-2017.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=57008559"
+ },
+ {
+  "id": "e392f4e53f",
+  "year": 1966,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.394,
+  "place": "חמדיה",
+  "caption": "נהר הירדן.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173662445"
+ }
+]

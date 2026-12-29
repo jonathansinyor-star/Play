@@ -1,0 +1,67 @@
+[
+ {
+  "id": "370eff47fc",
+  "year": 2024,
+  "lat": 31.7639,
+  "lon": 35.2144,
+  "ratio": 1.778,
+  "place": "המושבה הגרמנית, ירושלים",
+  "caption": "השכונה ב-2024.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=146004414"
+ },
+ {
+  "id": "b02653b8c8",
+  "year": 2013,
+  "lat": 32.8127,
+  "lon": 34.9808,
+  "ratio": 0.667,
+  "place": "כנסיית אליהו הנביא, חיפה",
+  "caption": "הכנסייה ב-2013.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28833122"
+ },
+ {
+  "id": "132a5dd1f2",
+  "year": 1950,
+  "lat": 32.8096,
+  "lon": 35.3325,
+  "ratio": 1.007,
+  "place": "בקעת בית נטופה",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113942903"
+ },
+ {
+  "id": "6bfeca1d2c",
+  "year": 2007,
+  "lat": 32.1554,
+  "lon": 34.839,
+  "ratio": 1.333,
+  "place": "הרצליה",
+  "caption": "בית משפט השלום.",
+  "credit": "RonAlmog, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35254497"
+ },
+ {
+  "id": "2277646690",
+  "year": 1933,
+  "lat": 32.6097,
+  "lon": 35.1417,
+  "ratio": 1.5,
+  "place": "משמר העמק",
+  "caption": "קבוצת ציונים מדרום אפריקה בביקור.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270342"
+ }
+]

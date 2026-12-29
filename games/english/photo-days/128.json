@@ -1,0 +1,67 @@
+[
+ {
+  "id": "afe7e94aea",
+  "year": 2012,
+  "lat": 32.8049,
+  "lon": 35.0006,
+  "ratio": 0.75,
+  "place": "Hermann Struck House, Haifa",
+  "caption": "The museum in 2012.",
+  "credit": "Eneemann@gmail.com, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21956628"
+ },
+ {
+  "id": "8754af3eb0",
+  "year": 1912,
+  "lat": 31.7765,
+  "lon": 35.2277,
+  "ratio": 1.5,
+  "place": "Jaffa Gate, Jerusalem",
+  "caption": "The city walls and the Tower of David from Jaffa Gate.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59131258"
+ },
+ {
+  "id": "13548ed725",
+  "year": 1956,
+  "lat": 32.824,
+  "lon": 35.507,
+  "ratio": 0.985,
+  "place": "Mount Arbel",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114031732"
+ },
+ {
+  "id": "988c074f16",
+  "year": 2020,
+  "lat": 31.7381,
+  "lon": 34.7089,
+  "ratio": 1.128,
+  "place": "Batani Police Station",
+  "caption": "The site in 2020.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=93533657"
+ },
+ {
+  "id": "8289cc37f0",
+  "year": 2007,
+  "lat": 32.0639,
+  "lon": 34.7798,
+  "ratio": 1.333,
+  "place": "Levinstein Tower, Tel Aviv",
+  "caption": "Sunset from the tower.",
+  "credit": "noambh, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=45183537"
+ }
+]

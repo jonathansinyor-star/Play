@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b9dab07f84",
+  "year": 1956,
+  "lat": 31.4667,
+  "lon": 35.3944,
+  "ratio": 0.989,
+  "place": "Ein Gedi",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113961616"
+ },
+ {
+  "id": "31bd559e02",
+  "year": 2023,
+  "lat": 31.7752,
+  "lon": 35.0057,
+  "ratio": 1.778,
+  "place": "Shimshon Interchange, Beit Shemesh",
+  "caption": "The interchange in January.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=127422393"
+ },
+ {
+  "id": "3565ceea4c",
+  "year": 1964,
+  "lat": 32.166,
+  "lon": 34.797,
+  "ratio": 0.967,
+  "place": "Herzliya coastal strip",
+  "caption": "Mediterranean coastal strip of Herzliya.",
+  "credit": "Van Der Poll, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65141879"
+ },
+ {
+  "id": "56a14ec9fb",
+  "year": 2008,
+  "lat": 32.9684,
+  "lon": 35.5047,
+  "ratio": 1.333,
+  "place": "Safed",
+  "caption": "The town in 2008.",
+  "credit": "upyernoz, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34976120"
+ },
+ {
+  "id": "ad3d30dd05",
+  "year": 1949,
+  "lat": 32.5663,
+  "lon": 34.94,
+  "ratio": 1.045,
+  "place": "Ma'ayan Tzvi",
+  "caption": "Children dancing on Shavuot.",
+  "credit": "Shlomo Tamir, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=170280082"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2baf245661",
+  "year": 1938,
+  "lat": 31.8107,
+  "lon": 35.1199,
+  "ratio": 1.5,
+  "place": "קריית ענבים",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270130"
+ },
+ {
+  "id": "9c7ed2ad30",
+  "year": 2021,
+  "lat": 30.5711,
+  "lon": 35.0112,
+  "ratio": 0.667,
+  "place": "מצד נקרות",
+  "caption": "שרידים עתיקים.",
+  "credit": "GorALexeY, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=102140276"
+ },
+ {
+  "id": "3c05d0466f",
+  "year": 2016,
+  "lat": 31.4686,
+  "lon": 34.7183,
+  "ratio": 1.778,
+  "place": "ליד רוחמה",
+  "caption": "הקיבוץ ב-2016.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52474858"
+ },
+ {
+  "id": "a51beef86b",
+  "year": 1967,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.5,
+  "place": "גינוסר",
+  "caption": "הקיבוץ ב-1967.",
+  "credit": "שלום נקר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127087172"
+ },
+ {
+  "id": "fa77c9129f",
+  "year": 1952,
+  "lat": 32.082,
+  "lon": 34.7681,
+  "ratio": 1.506,
+  "place": "הבית האדום, תל אביב",
+  "caption": "הבית האדום, בית מפלגת פועלי ארץ ישראל.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112982509"
+ }
+]

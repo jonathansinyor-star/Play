@@ -1,0 +1,67 @@
+[
+ {
+  "id": "02e773b29b",
+  "year": 2022,
+  "lat": 32.0945,
+  "lon": 34.8223,
+  "ratio": 0.968,
+  "place": "מגדל BBC, בני ברק",
+  "caption": "מגדל משרדים בבני ברק.",
+  "credit": "Ynhockey, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117170441"
+ },
+ {
+  "id": "0e710dfadc",
+  "year": 2001,
+  "lat": 32.8144,
+  "lon": 34.9872,
+  "ratio": 1.313,
+  "place": "מקדש הבאב, חיפה",
+  "caption": "מקדש הבהאים בחיפה.",
+  "credit": "Da voli, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000005286"
+ },
+ {
+  "id": "60e1b2e6a4",
+  "year": 2008,
+  "lat": 30.6237,
+  "lon": 34.7882,
+  "ratio": 1.491,
+  "place": "ליד מצפה רמון",
+  "caption": "שרידים עתיקים.",
+  "credit": "Chadica, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35295609"
+ },
+ {
+  "id": "bdd0949530",
+  "year": 1949,
+  "lat": 31.6609,
+  "lon": 34.6831,
+  "ratio": 0.957,
+  "place": "נגבה",
+  "caption": "חג החנוכה בקיבוץ.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113291332"
+ },
+ {
+  "id": "905a8611fa",
+  "year": 1954,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 0.823,
+  "place": "הזורע",
+  "caption": "עבודה במטע.",
+  "credit": "אשר בנארי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145436364"
+ }
+]

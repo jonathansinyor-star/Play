@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f7803e2687",
+  "year": 1955,
+  "lat": 32.1335,
+  "lon": 34.8292,
+  "ratio": 0.989,
+  "place": "HaKfar HaYarok",
+  "caption": "The agricultural school.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114021686"
+ },
+ {
+  "id": "bfc3086ba6",
+  "year": 2011,
+  "lat": 31.8126,
+  "lon": 34.6416,
+  "ratio": 1.506,
+  "place": "HaTayelet street, Ashdod",
+  "caption": "The street in 2011.",
+  "credit": "Anatoli Axelrod, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53333720"
+ },
+ {
+  "id": "2db69db99c",
+  "year": 2021,
+  "lat": 31.8091,
+  "lon": 35.1041,
+  "ratio": 1.775,
+  "place": "Our Lady of the Ark of the Covenant Church",
+  "caption": "Church building in Abu Ghosh.",
+  "credit": "israel zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=106312362"
+ },
+ {
+  "id": "0c05943a7b",
+  "year": 1964,
+  "lat": 32.9227,
+  "lon": 35.0703,
+  "ratio": 0.991,
+  "place": "Jezzar Pasha Mosque, Acre",
+  "caption": "The mosque entrance.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65185364"
+ },
+ {
+  "id": "0ebe522f73",
+  "year": 1939,
+  "lat": 32.4219,
+  "lon": 35.5283,
+  "ratio": 1.5,
+  "place": "Tirat Zvi",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59180936"
+ }
+]

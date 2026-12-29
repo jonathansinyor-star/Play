@@ -1,0 +1,67 @@
+[
+ {
+  "id": "aee43696a9",
+  "year": 1970,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.471,
+  "place": "חמדיה",
+  "caption": "חדר האוכל.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173401788"
+ },
+ {
+  "id": "386762f49d",
+  "year": 1949,
+  "lat": 31.6609,
+  "lon": 34.6831,
+  "ratio": 0.945,
+  "place": "נגבה",
+  "caption": "חג החנוכה בקיבוץ.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113291175"
+ },
+ {
+  "id": "0e4e2e34d0",
+  "year": 1954,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 0.984,
+  "place": "הר-טוב",
+  "caption": "המושב ב-1954.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113736030"
+ },
+ {
+  "id": "5c956f882f",
+  "year": 2020,
+  "lat": 31.2719,
+  "lon": 34.7815,
+  "ratio": 1.437,
+  "place": "המכללה האקדמית לחינוך ע\"ש קיי, באר שבע",
+  "caption": "מכללה לחינוך בבאר שבע.",
+  "credit": "BAswim, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=89155958"
+ },
+ {
+  "id": "82cdaf127f",
+  "year": 2016,
+  "lat": 30.6037,
+  "lon": 34.9383,
+  "ratio": 1.667,
+  "place": "עין סהרונים",
+  "caption": "שרידים עתיקים.",
+  "credit": "Godot13, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52213142"
+ }
+]

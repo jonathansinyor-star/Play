@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6ec715d40c",
+  "year": 2013,
+  "lat": 32.9625,
+  "lon": 35.5832,
+  "ratio": 1.506,
+  "place": "טובא-זנגרייה",
+  "caption": "מבט מהאוויר.",
+  "credit": "אסף שגיא, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29220459"
+ },
+ {
+  "id": "89d35ef4d5",
+  "year": 1946,
+  "lat": 33.2478,
+  "lon": 35.5483,
+  "ratio": 1.444,
+  "place": "משגב עם",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144098309"
+ },
+ {
+  "id": "124498fc8f",
+  "year": 1950,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 0.988,
+  "place": "נחל עוז",
+  "caption": "עבודה בשדה.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113787126"
+ },
+ {
+  "id": "7867bd37e0",
+  "year": 1964,
+  "lat": 32.7758,
+  "lon": 35.0225,
+  "ratio": 1.489,
+  "place": "הספרייה המרכזית ע\"ש אלישר",
+  "caption": "אולם צ'רצ'יל והספרייה בבנייה.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40184604"
+ },
+ {
+  "id": "3ddf15fdca",
+  "year": 2026,
+  "lat": 32.4741,
+  "lon": 34.9953,
+  "ratio": 1.453,
+  "place": "ליד עין עירון",
+  "caption": "מגדל המים המרובע של כרכור.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=203934802"
+ }
+]

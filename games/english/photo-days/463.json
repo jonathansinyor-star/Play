@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8394e0a5fb",
+  "year": 2006,
+  "lat": 32.5059,
+  "lon": 35.4469,
+  "ratio": 1.333,
+  "place": "Gan HaShlosha National Park",
+  "caption": "A man-made waterfall on the stream.",
+  "credit": "Nirit Zohar, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=20289155"
+ },
+ {
+  "id": "54c3088de5",
+  "year": 1938,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 1.48,
+  "place": "Ein HaShofet",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275241"
+ },
+ {
+  "id": "dfd1e978ce",
+  "year": 2021,
+  "lat": 32.0625,
+  "lon": 34.9336,
+  "ratio": 1.333,
+  "place": "Near Mazor",
+  "caption": "The moshav in 2021.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=110529989"
+ },
+ {
+  "id": "5fadc69d45",
+  "year": 2010,
+  "lat": 32.0647,
+  "lon": 34.7632,
+  "ratio": 1.506,
+  "place": "Dan Panorama Hotel, Tel Aviv",
+  "caption": "Hotel in Tel Aviv.",
+  "credit": "Jim Greenhill, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=41682010"
+ },
+ {
+  "id": "1780743f4b",
+  "year": 1956,
+  "lat": 33.1147,
+  "lon": 35.5561,
+  "ratio": 0.97,
+  "place": "Metzudat Koach",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114030797"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f538501d22",
+  "year": 2009,
+  "lat": 31.9643,
+  "lon": 34.8078,
+  "ratio": 1.333,
+  "place": "Great Synagogue of Rishon LeZion",
+  "caption": "A monumental synagogue in Rishon LeZion.",
+  "credit": "Adi diamant, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21876025"
+ },
+ {
+  "id": "485808391f",
+  "year": 1947,
+  "lat": 33.2411,
+  "lon": 35.6088,
+  "ratio": 0.728,
+  "place": "Ma'ayan Baruch",
+  "caption": "Neighbors come to greet the settlers on the founding day.",
+  "credit": "Photo Schwartz, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154608573"
+ },
+ {
+  "id": "d0e6805dac",
+  "year": 2020,
+  "lat": 32.6507,
+  "lon": 34.9647,
+  "ratio": 1.778,
+  "place": "Ofer watch tower",
+  "caption": "The tower in 2020.",
+  "credit": "Gabi Loebl, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=92275175"
+ },
+ {
+  "id": "63089c9418",
+  "year": 1960,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.502,
+  "place": "Beit HaShita",
+  "caption": "The laundry.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163122322"
+ },
+ {
+  "id": "54c7869300",
+  "year": 1964,
+  "lat": 31.79,
+  "lon": 35.204,
+  "ratio": 0.901,
+  "place": "Romema, Jerusalem",
+  "caption": "New buildings going up.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66555757"
+ }
+]

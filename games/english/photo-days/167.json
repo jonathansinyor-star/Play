@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fa950d6682",
+  "year": 1951,
+  "lat": 32.0655,
+  "lon": 34.777,
+  "ratio": 1.0,
+  "place": "Rothschild Boulevard, Tel Aviv",
+  "caption": "Thoroughfare in Tel Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113352033"
+ },
+ {
+  "id": "b18e367971",
+  "year": 1964,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.533,
+  "place": "Beit Zera",
+  "caption": "The Arkal factory under construction.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152647935"
+ },
+ {
+  "id": "7389b1a407",
+  "year": 2017,
+  "lat": 32.4968,
+  "lon": 35.4985,
+  "ratio": 1.493,
+  "place": "Beit She'an",
+  "caption": "The town in 2017.",
+  "credit": "Risha Dagan, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73381627"
+ },
+ {
+  "id": "a97acb66f6",
+  "year": 2009,
+  "lat": 31.7802,
+  "lon": 35.1953,
+  "ratio": 1.333,
+  "place": "Yefeh Nof, Jerusalem",
+  "caption": "Begin Highway, heading north.",
+  "credit": "random exposure, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34790799"
+ },
+ {
+  "id": "d2e7b0abd4",
+  "year": 1945,
+  "lat": 31.7886,
+  "lon": 34.8,
+  "ratio": 1.033,
+  "place": "Hafetz Haim",
+  "caption": "Ploughing.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59284794"
+ }
+]

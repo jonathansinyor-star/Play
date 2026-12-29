@@ -1,0 +1,67 @@
+[
+ {
+  "id": "55e9d5beb3",
+  "year": 1973,
+  "lat": 32.4702,
+  "lon": 35.5024,
+  "ratio": 1.469,
+  "place": "עין הנצי\"ב",
+  "caption": "בניית חדר האוכל.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146639241"
+ },
+ {
+  "id": "477118d9ca",
+  "year": 2024,
+  "lat": 32.084,
+  "lon": 34.8676,
+  "ratio": 1.775,
+  "place": "בית הספר המחוזי ע\"ש רוזה כהן, פתח תקווה",
+  "caption": "החווה החקלאית בפתח תקווה.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=147504118"
+ },
+ {
+  "id": "bfb80f8737",
+  "year": 1954,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.448,
+  "place": "נהריה",
+  "caption": "ליד המכולת בצומת.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150294259"
+ },
+ {
+  "id": "d14ea118a5",
+  "year": 2008,
+  "lat": 32.9666,
+  "lon": 35.5052,
+  "ratio": 0.75,
+  "place": "צפת",
+  "caption": "רובע האמנים.",
+  "credit": "upyernoz, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34976127"
+ },
+ {
+  "id": "ccc8339507",
+  "year": 1934,
+  "lat": 32.8281,
+  "lon": 34.9668,
+  "ratio": 1.494,
+  "place": "מגדלור סטלה מאריס, חיפה",
+  "caption": "המנזר והמגדלור.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6660005"
+ }
+]

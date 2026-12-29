@@ -1,0 +1,67 @@
+[
+ {
+  "id": "10a1e57d93",
+  "year": 1940,
+  "lat": 31.8746,
+  "lon": 34.8139,
+  "ratio": 0.667,
+  "place": "שכונת חבצלת, רחובות",
+  "caption": "איכרה במושב.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276399"
+ },
+ {
+  "id": "aff48bfd9a",
+  "year": 1965,
+  "lat": 32.1662,
+  "lon": 34.8429,
+  "ratio": 1.92,
+  "place": "בית האזרח, הרצליה",
+  "caption": "השוק ובית האזרח.",
+  "credit": "לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=198991776"
+ },
+ {
+  "id": "52285273b9",
+  "year": 1959,
+  "lat": 32.8144,
+  "lon": 34.9872,
+  "ratio": 1.005,
+  "place": "מקדש הבאב, חיפה",
+  "caption": "הגנים הבהאיים.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113718612"
+ },
+ {
+  "id": "986ae01f2f",
+  "year": 2009,
+  "lat": 32.9496,
+  "lon": 35.4982,
+  "ratio": 1.333,
+  "place": "גשר עכברה, צפת",
+  "caption": "הגשר והדרך לצפת.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53882133"
+ },
+ {
+  "id": "0cca9fd347",
+  "year": 2021,
+  "lat": 31.0855,
+  "lon": 35.3887,
+  "ratio": 1.498,
+  "place": "הר סדום",
+  "caption": "המקום ב-2021.",
+  "credit": "GorALexeY, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=99210226"
+ }
+]

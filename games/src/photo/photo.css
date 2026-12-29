@@ -1,0 +1,851 @@
+.photo-game,
+.kind-photo {
+  --gutter: 372px;
+}
+
+/* Guessing */
+.board {
+  position: absolute;
+  inset: 56px 0 0;
+}
+.board-photo {
+  position: absolute;
+  inset: 0 0 0 var(--gutter);
+}
+.photo-view,
+.photo-frame {
+  position: absolute;
+  inset: 0;
+}
+.photo-blur {
+  position: absolute;
+  inset: 0 0 0 calc(-1 * var(--gutter, 0px));
+  background: #11141f center / cover;
+  filter: blur(36px) brightness(0.38);
+  clip-path: inset(0);
+}
+.photo-frame {
+  overflow: hidden;
+  touch-action: none;
+  cursor: zoom-in;
+}
+.photo-frame.zoomed {
+  cursor: grab;
+}
+.photo-frame.zoomed:active {
+  cursor: grabbing;
+}
+.photo-frame:focus-visible {
+  outline-offset: -3px;
+}
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  transition: opacity 180ms;
+}
+.photo-wait {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  color: var(--quiet);
+  pointer-events: none;
+}
+.photo-wait button {
+  pointer-events: auto;
+}
+.photo-zoom,
+.map-zoom {
+  position: absolute;
+  display: grid;
+  overflow: hidden;
+  background: #0b1120e6;
+  border: 1px solid #ffffff40;
+  border-radius: 10px;
+}
+.photo-zoom {
+  top: 16px;
+  right: 16px;
+}
+.photo-zoom button,
+.map-zoom button {
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  line-height: 1;
+}
+.photo-zoom button:hover,
+.map-zoom button:hover {
+  background: #ffffff1c;
+}
+.photo-zoom button + button,
+.map-zoom button + button {
+  border-top: 1px solid #ffffff2e;
+}
+.photo-zoom button:disabled {
+  color: #ffffff59;
+  cursor: default;
+}
+.photo-status {
+  position: absolute;
+  top: 72px;
+  left: 16px;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  width: calc(var(--gutter) - 32px);
+  font-size: 17px;
+}
+.photo-status b {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.board-side {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  z-index: 4;
+  width: 340px;
+}
+.board-map {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+  border: 1px solid #ffffff40;
+  border-radius: 12px 12px 0 0;
+}
+.map-medium .board-side {
+  width: min(560px, 62vw);
+}
+.map-medium .board-map {
+  height: min(400px, 100dvh - 330px);
+}
+.map-large .board-side {
+  width: min(860px, 74vw);
+}
+.map-large .board-map {
+  height: calc(100dvh - 330px);
+}
+.map-sizes {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 3;
+  display: flex;
+  overflow: hidden;
+  font-size: 13px;
+  color: #26221a;
+  background: #fffdf7f2;
+  border: 1px solid #0003;
+  border-radius: 8px;
+  opacity: 0;
+}
+.board-side:hover .map-sizes,
+.map-sizes:focus-within {
+  opacity: 1;
+}
+.map-sizes button {
+  min-height: 34px;
+  padding: 0 11px;
+}
+.map-sizes button:hover:not(:disabled),
+.map-sizes [aria-pressed='true'] {
+  background: #26221a1f;
+}
+.map-sizes button:disabled {
+  color: #26221a73;
+  cursor: default;
+}
+.board-controls {
+  padding: 12px 16px 16px;
+  background: #0b1120f5;
+  border: 1px solid #ffffff40;
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+}
+.guess-button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 0 12px;
+}
+.guess-button.missing {
+  color: var(--text);
+  background: #ffffff1f;
+}
+.guess-button.missing:hover {
+  background: #ffffff2e;
+}
+.board-waiting {
+  display: grid;
+  place-items: center;
+  min-height: 50px;
+  margin-top: 10px;
+  color: var(--quiet);
+}
+.swap {
+  display: none;
+}
+
+/* Year */
+.year output {
+  display: block;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.year .unset {
+  color: #ffffff80;
+}
+.year-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.year-row button {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+}
+.year-row button:hover:not(:disabled) {
+  background: #ffffff1c;
+}
+.year-row button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.game .year input[type='range'] {
+  flex: 1;
+  width: auto;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  appearance: none;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  touch-action: none;
+}
+.year input::-webkit-slider-runnable-track {
+  height: 6px;
+  background: linear-gradient(to right, var(--cyan) var(--at), #ffffff40 var(--at));
+  border-radius: 3px;
+}
+.year input::-moz-range-track {
+  height: 6px;
+  background: linear-gradient(to right, var(--cyan) var(--at), #ffffff40 var(--at));
+  border-radius: 3px;
+}
+.year input::-webkit-slider-thumb {
+  width: 26px;
+  height: 26px;
+  margin-top: -10px;
+  appearance: none;
+  background: #fff;
+  border: 2px solid #04283a;
+  border-radius: 50%;
+}
+.year input::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  background: #fff;
+  border: 2px solid #04283a;
+  border-radius: 50%;
+}
+.year-ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -6px;
+  padding: 0 48px;
+  font-size: 13px;
+  color: var(--quiet);
+}
+
+/* Street map */
+.street-map {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #f5f0e4;
+}
+.street-map .street-canvas {
+  position: absolute;
+  inset: 0;
+  direction: ltr;
+}
+.street-canvas .maplibregl-canvas {
+  cursor: crosshair;
+}
+.street-canvas .maplibregl-canvas:focus-visible {
+  outline-offset: -3px;
+}
+.street-canvas .maplibregl-ctrl-attrib {
+  font: 11px 'Rubik Variable', sans-serif;
+  color: #26221a;
+}
+.map-zoom {
+  bottom: 34px;
+  left: 8px;
+  color: #26221a;
+  background: #fffdf7f2;
+  border-color: #0003;
+}
+.map-zoom button {
+  width: 38px;
+  height: 38px;
+}
+.map-zoom button:hover {
+  background: #26221a1f;
+}
+.map-zoom button + button {
+  border-color: #0002;
+}
+.crosshair.middle {
+  top: 50%;
+  left: 50%;
+  border-color: #1d2436;
+}
+.map-failed {
+  padding: 20px;
+}
+.street-pin {
+  pointer-events: none;
+}
+.street-pin svg {
+  display: block;
+  overflow: visible;
+}
+.street-pin path {
+  stroke: #1d2436;
+  stroke-width: 1.5;
+}
+.street-pin circle {
+  fill: #1d2436;
+}
+.street-pin span {
+  position: absolute;
+  bottom: 38px;
+  left: 50%;
+  padding: 2px 8px;
+  font: 600 13px 'Rubik Variable', sans-serif;
+  color: #fff;
+  white-space: nowrap;
+  unicode-bidi: plaintext;
+  background: #1d2436e6;
+  border-radius: 6px;
+  transform: translateX(-50%);
+}
+.street-answer {
+  width: 22px;
+  height: 22px;
+  background: radial-gradient(circle, #fff 0 4px, #1f7a3f 4.5px);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px #1d2436;
+  pointer-events: none;
+}
+
+/* Result */
+.photo-result,
+.photo-end {
+  position: absolute;
+  inset: 56px 0 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  padding: 28px 36px 32px;
+  overflow-y: auto;
+}
+.answer {
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+}
+.answer h2 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.caption {
+  margin-top: 8px;
+  font-size: 17px;
+  line-height: 1.55;
+}
+.photo-credit {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--quiet);
+}
+.photo-credit a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.photo-credit a:hover {
+  color: var(--text);
+}
+.answer .street-map {
+  flex: 1;
+  min-height: 260px;
+  height: auto;
+  margin-top: 18px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.scored {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+}
+.scored > img {
+  flex: 0 1 auto;
+  width: auto;
+  max-width: 100%;
+  min-height: 160px;
+  max-height: calc(100dvh - 330px);
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.scored > .primary,
+.scored > .waiting {
+  flex: none;
+  width: 100%;
+  margin-top: 18px;
+}
+.parts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+.parts > div {
+  padding-top: 10px;
+  border-top: 1px solid #ffffff40;
+}
+.parts dt {
+  color: var(--quiet);
+}
+.parts dd {
+  font-size: 28px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.parts .detail {
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--quiet);
+}
+.parts .sum dd:not(.detail) {
+  color: var(--cyan);
+}
+.photo-players {
+  margin-top: 14px;
+  list-style: none;
+}
+.photo-players li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 38px;
+  border-bottom: 1px solid var(--edge);
+}
+.photo-players .who {
+  flex: 1;
+  min-width: 0;
+}
+.photo-players small {
+  color: var(--quiet);
+}
+
+/* End */
+.photo-end {
+  grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
+  padding-block: 0;
+}
+.photo-end > section {
+  padding: 32px 0 48px;
+  overflow-y: auto;
+}
+.photo-end h2 {
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.photo-end h2 small {
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--quiet);
+}
+.photo-end > .street-map {
+  margin: 28px 0;
+  height: calc(100% - 56px);
+  overflow: hidden;
+  border-radius: 12px;
+}
+.shares {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+.shares > * {
+  margin: 0;
+  min-height: 50px;
+}
+.photo-rounds {
+  margin: 24px 0 0;
+  list-style: none;
+}
+.photo-rounds li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-top: 1px solid var(--edge);
+}
+.photo-rounds img {
+  flex: none;
+  width: 84px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.photo-rounds div {
+  flex: 1;
+  min-width: 0;
+}
+.photo-rounds h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+.photo-rounds p {
+  margin-top: 2px;
+  font-size: 14px;
+  color: var(--quiet);
+}
+.photo-rounds b {
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Rooms */
+.kind-photo .photo-status {
+  flex-direction: column;
+  gap: 10px;
+}
+.kind-photo .photo-status p {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.kind-photo .strip {
+  margin: 0;
+}
+.kind-photo.room-reveal .photo-status {
+  display: none;
+}
+.kind-photo .photo-result {
+  padding-bottom: 88px;
+}
+.kind-photo .drawer {
+  inset-inline: auto 28px;
+  right: 28px;
+  left: auto;
+}
+
+@media (max-width: 719px) {
+  .photo-game,
+  .kind-photo {
+    --gutter: 0px;
+    --controls: 178px;
+  }
+  .board {
+    inset: 48px 0 0;
+  }
+  .photo-status {
+    top: 56px;
+    right: 16px;
+    left: 16px;
+    width: auto;
+    font-size: 16px;
+    text-shadow: 0 1px 6px #000;
+    pointer-events: none;
+  }
+  .board-side {
+    position: static;
+    width: auto;
+  }
+  .board-controls {
+    position: absolute;
+    inset: auto 0 0;
+    z-index: 5;
+    height: calc(var(--controls) + env(safe-area-inset-bottom));
+    padding: 8px 14px 0;
+    border: 0;
+    border-top: 1px solid #ffffff2e;
+    border-radius: 0;
+  }
+  .big-photo .board-photo,
+  .big-map .board-map {
+    inset: 0 0 calc(var(--controls) + env(safe-area-inset-bottom));
+  }
+  .big-photo .photo-frame {
+    top: 40px;
+  }
+  .board-map,
+  .map-medium .board-map,
+  .map-large .board-map {
+    position: absolute;
+    height: auto;
+    border: 0;
+    border-radius: 0;
+  }
+  .big-photo .board-map,
+  .big-map .board-photo {
+    top: auto;
+    right: auto;
+    bottom: calc(var(--controls) + 12px + env(safe-area-inset-bottom));
+    left: 12px;
+    z-index: 4;
+    width: 112px;
+    height: 112px;
+    overflow: hidden;
+    border: 2px solid #fff;
+    border-radius: 12px;
+  }
+  .big-photo .board-map .swap,
+  .big-map .board-photo .swap {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: block;
+  }
+  .map-sizes,
+  .big-photo .map-zoom,
+  .big-map .photo-zoom,
+  .big-photo .maplibregl-ctrl {
+    display: none;
+  }
+  .big-map .map-zoom {
+    inset: auto 12px 40px auto;
+  }
+  .big-map .map-zoom button {
+    width: 44px;
+    height: 44px;
+  }
+  .big-photo .photo-zoom {
+    inset: auto 12px 12px auto;
+  }
+  .big-map ~ .photo-status,
+  .phase-guess:has(.big-map) .photo-status {
+    width: fit-content;
+    padding: 6px 12px;
+    background: #0b1120e6;
+    border-radius: 10px;
+  }
+  .year output {
+    font-size: 28px;
+  }
+  .year-ends {
+    margin-top: -10px;
+  }
+  .guess-button,
+  .board-waiting {
+    margin-top: 6px;
+  }
+
+  .photo-result,
+  .photo-end {
+    inset: 48px 0 0;
+    display: block;
+    padding: 18px 16px 32px;
+  }
+  .answer {
+    min-height: 0;
+  }
+  .answer h2 {
+    font-size: 25px;
+  }
+  .answer .street-map {
+    flex: none;
+    height: 250px;
+    margin-top: 14px;
+  }
+  .scored {
+    margin-top: 16px;
+  }
+  /* The scores come before the photo, so that they are seen without scrolling. */
+  .scored > img {
+    order: 1;
+    max-height: 46dvh;
+    margin-top: 16px;
+  }
+  .scored > .primary,
+  .scored > .waiting {
+    order: 2;
+  }
+  .scored > .parts {
+    margin-top: 0;
+  }
+  .scored > .primary,
+  .scored > .waiting {
+    position: sticky;
+    bottom: 12px;
+  }
+  .scored > .waiting {
+    background: #1b2030;
+  }
+  .parts {
+    gap: 12px;
+  }
+  .parts dd {
+    font-size: 24px;
+  }
+  .photo-end > section {
+    padding: 8px 0 24px;
+    overflow: visible;
+  }
+  .photo-end h2 {
+    font-size: 38px;
+  }
+  .photo-end > .street-map {
+    height: 320px;
+    margin: 0;
+  }
+  .kind-photo .photo-result {
+    padding-bottom: 32px;
+  }
+  .kind-photo .strip {
+    margin: 0 -16px;
+  }
+  .kind-photo .photo-status {
+    gap: 6px;
+  }
+  .kind-photo .big-photo .photo-frame {
+    top: 78px;
+  }
+  .kind-photo .photo-status p {
+    padding: 4px 12px;
+    background: #0b1120e6;
+    border-radius: 10px;
+  }
+  .kind-photo .drawer {
+    inset: 134px 10px auto;
+  }
+  /* On the result the chat sits beside the button, clear of the text. */
+  .kind-photo.room-reveal .drawer {
+    inset: auto 16px 47px;
+    flex-direction: column-reverse;
+  }
+  .kind-photo .scored > .primary,
+  .kind-photo .scored > .waiting {
+    width: auto;
+    margin-left: 92px;
+  }
+}
+
+/* Fingers cannot hover. */
+@media (hover: none) {
+  .map-sizes {
+    opacity: 1;
+  }
+}
+
+/* A phone held sideways. */
+@media (max-height: 499px) and (min-width: 720px) {
+  .photo-game,
+  .kind-photo {
+    --gutter: 336px;
+  }
+  .board,
+  .photo-result,
+  .photo-end {
+    top: 44px;
+  }
+  .board .board-side {
+    bottom: 8px;
+    left: 8px;
+    width: 320px;
+  }
+  .board .board-map {
+    height: calc(100dvh - 168px);
+  }
+  .map-sizes {
+    display: none;
+  }
+  .map-zoom {
+    bottom: 26px;
+  }
+  .board-controls {
+    padding: 4px 8px 8px;
+  }
+  .year {
+    display: flex;
+    align-items: center;
+  }
+  .year output {
+    flex: none;
+    width: 58px;
+    font-size: 22px;
+  }
+  .year-row {
+    flex: 1;
+    gap: 0;
+    min-width: 0;
+  }
+  .year-ends {
+    display: none;
+  }
+  .guess-button,
+  .board-waiting {
+    min-height: 44px;
+    margin-top: 2px;
+  }
+  .photo-status {
+    top: 54px;
+    right: 72px;
+    left: auto;
+    width: auto;
+    padding: 6px 12px;
+    font-size: 15px;
+    background: #0b1120e6;
+    border-radius: 10px;
+  }
+  .photo-zoom {
+    top: 10px;
+    right: 10px;
+  }
+  .photo-result {
+    padding: 14px 20px;
+  }
+  .scored > img {
+    min-height: 90px;
+    max-height: 120px;
+  }
+  .scored > .primary,
+  .scored > .waiting {
+    margin-top: 12px;
+  }
+  .parts {
+    margin-top: 12px;
+  }
+  .parts dd {
+    font-size: 22px;
+  }
+  .answer {
+    min-height: 300px;
+  }
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7d22e7b9cb",
+  "year": 2016,
+  "lat": 31.7855,
+  "lon": 35.2125,
+  "ratio": 1.496,
+  "place": "שוק מחנה יהודה, ירושלים",
+  "caption": "ערב קיץ בבר בתוך השוק.",
+  "credit": "לליב גל, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_49786_summer_in_jerusalem,_2016.jpg"
+ },
+ {
+  "id": "1b1c885642",
+  "year": 2008,
+  "lat": 32.0734,
+  "lon": 34.7939,
+  "ratio": 1.504,
+  "place": "תחנת השלום, תל אביב",
+  "caption": "שתי רכבות ליד נתיבי איילון.",
+  "credit": "David King from Haifa, Israel, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:HaShalom_Station_-_Tel_Aviv_Israel_(2593976981).jpg"
+ },
+ {
+  "id": "7d5b8d7fd7",
+  "year": 2021,
+  "lat": 31.199,
+  "lon": 35.3635,
+  "ratio": 2.11,
+  "place": "עין בוקק, ים המלח",
+  "caption": "הבריכה והחוף מחדר במלון, בנובמבר.",
+  "credit": "Anagoria, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20211119_Vert_Hotel_Ein_Bokek,_Israel,_Hotel_Room_View_anagoria.jpg"
+ },
+ {
+  "id": "9188ad68d0",
+  "year": 1985,
+  "lat": 29.548,
+  "lon": 34.96,
+  "ratio": 1.575,
+  "place": "חוף אילת",
+  "caption": "חוף מלא, ומעבר למפרץ הרים אדומים.",
+  "credit": "Gerd Eichmann, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat-02-Strand-1985-gje.jpg"
+ },
+ {
+  "id": "442637b6b7",
+  "year": 1969,
+  "lat": 31.799,
+  "lon": 34.644,
+  "ratio": 1.523,
+  "place": "רחוב שבי ציון, אשדוד",
+  "caption": "אוטובוס ומכוניות חונות בעיר החדשה.",
+  "credit": "Boris Carmi, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Port_of_Ashdod_(997009452531905171.jpg"
+ }
+]

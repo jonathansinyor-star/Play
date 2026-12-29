@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a47709066a",
+  "year": 1953,
+  "lat": 31.7747,
+  "lon": 35.2289,
+  "ratio": 1.002,
+  "place": "Cathedral of St. James, Jerusalem",
+  "caption": "A wrought iron gate in the church.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66499628"
+ },
+ {
+  "id": "a6ff8f3214",
+  "year": 1964,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 0.994,
+  "place": "Masada",
+  "caption": "The Masada mountain.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65418695"
+ },
+ {
+  "id": "b5da783996",
+  "year": 1948,
+  "lat": 32.1952,
+  "lon": 34.8068,
+  "ratio": 1.022,
+  "place": "Arsuf",
+  "caption": "Ancient remains.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593252"
+ },
+ {
+  "id": "7c8f2bcd7d",
+  "year": 2014,
+  "lat": 32.8109,
+  "lon": 34.9976,
+  "ratio": 1.333,
+  "place": "Herzl Street, Haifa",
+  "caption": "The Haifa pride parade, 27 June.",
+  "credit": "Hanay, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=33609661"
+ },
+ {
+  "id": "3008b628e9",
+  "year": 2024,
+  "lat": 32.5032,
+  "lon": 35.5026,
+  "ratio": 1.333,
+  "place": "Tel Bet She'an, Beit She'an",
+  "caption": "Ancient remains.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=148322371"
+ }
+]

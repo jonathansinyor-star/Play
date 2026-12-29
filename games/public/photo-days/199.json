@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0162f3823c",
+  "year": 2012,
+  "lat": 31.8222,
+  "lon": 34.774,
+  "ratio": 1.499,
+  "place": "משטרת קטרה, גדרה",
+  "caption": "המקום ב-2012.",
+  "credit": "elians, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21867441"
+ },
+ {
+  "id": "138139ffbf",
+  "year": 1950,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 0.994,
+  "place": "נחל עוז",
+  "caption": "עבודה בשדה.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113787146"
+ },
+ {
+  "id": "133c2cf015",
+  "year": 1947,
+  "lat": 33.2411,
+  "lon": 35.6088,
+  "ratio": 0.747,
+  "place": "מעיין ברוך",
+  "caption": "מנוחה ביום העלייה לקרקע, ליד משוריין משטרה.",
+  "credit": "ד\"ר טום גידל, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154608546"
+ },
+ {
+  "id": "7f9b9253cb",
+  "year": 2021,
+  "lat": 33.0147,
+  "lon": 35.1765,
+  "ratio": 1.498,
+  "place": "ליד ע'אבסייה",
+  "caption": "היישוב ב-2021.",
+  "credit": "GorALexeY, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=104364079"
+ },
+ {
+  "id": "4bbac0c983",
+  "year": 1971,
+  "lat": 32.0644,
+  "lon": 34.7722,
+  "ratio": 1.519,
+  "place": "בית הכנסת הגדול, תל אביב",
+  "caption": "בית הכנסת הגדול בתל אביב.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150608594"
+ }
+]

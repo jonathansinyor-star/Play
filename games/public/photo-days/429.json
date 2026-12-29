@@ -1,0 +1,67 @@
+[
+ {
+  "id": "763a2a4cdc",
+  "year": 2024,
+  "lat": 31.7729,
+  "lon": 35.1812,
+  "ratio": 1.333,
+  "place": "פסל המנורה",
+  "caption": "פסל המנורה בכניסה.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=156194365"
+ },
+ {
+  "id": "d252102884",
+  "year": 1980,
+  "lat": 32.9819,
+  "lon": 35.2499,
+  "ratio": 1.542,
+  "place": "יאנוח-ג'ת",
+  "caption": "אישה דרוזית טוחנת שעורה.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000001243"
+ },
+ {
+  "id": "0f54c9f4ef",
+  "year": 2014,
+  "lat": 32.1213,
+  "lon": 34.9036,
+  "ratio": 1.509,
+  "place": "מחלף ירקון, פתח תקווה",
+  "caption": "המחלף ב-2014.",
+  "credit": "Dvirraz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31221282"
+ },
+ {
+  "id": "0235a2193b",
+  "year": 1953,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.02,
+  "place": "מצדה",
+  "caption": "שרידים עתיקים.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113768257"
+ },
+ {
+  "id": "f788bb9e4a",
+  "year": 1937,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.496,
+  "place": "תל יוסף",
+  "caption": "הקיבוץ ב-1937.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275260"
+ }
+]

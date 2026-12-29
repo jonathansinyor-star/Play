@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2a180b3613",
+  "year": 2022,
+  "lat": 32.0383,
+  "lon": 34.9115,
+  "ratio": 0.564,
+  "place": "בארות יצחק",
+  "caption": "הקיבוץ ב-2022.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=125942043"
+ },
+ {
+  "id": "aafd77f5cf",
+  "year": 2016,
+  "lat": 30.6093,
+  "lon": 34.8069,
+  "ratio": 1.5,
+  "place": "בראשית, מצפה רמון",
+  "caption": "מלון במצפה רמון.",
+  "credit": "Eduard Marmet, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=59281891"
+ },
+ {
+  "id": "c7b5673fe4",
+  "year": 1951,
+  "lat": 32.8121,
+  "lon": 35.0306,
+  "ratio": 1.052,
+  "place": "נמל הקישון, חיפה",
+  "caption": "נחל הקישון.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113654992"
+ },
+ {
+  "id": "ceb3e420bf",
+  "year": 1933,
+  "lat": 31.8047,
+  "lon": 35.1125,
+  "ratio": 1.713,
+  "place": "אבו גוש",
+  "caption": "שיירת חתונה בדרך מיפו לירושלים.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546218"
+ },
+ {
+  "id": "70ccbd997b",
+  "year": 1967,
+  "lat": 33.2075,
+  "lon": 35.5697,
+  "ratio": 1.515,
+  "place": "קריית שמונה",
+  "caption": "מול קולנוע חרמון.",
+  "credit": "משה מילנר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149399710"
+ }
+]

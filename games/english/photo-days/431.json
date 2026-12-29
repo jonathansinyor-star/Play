@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b563d16d12",
+  "year": 2019,
+  "lat": 32.5017,
+  "lon": 34.8967,
+  "ratio": 1.778,
+  "place": "Caesarea",
+  "caption": "The Taninim stream.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=80745851"
+ },
+ {
+  "id": "f093352827",
+  "year": 1935,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.5,
+  "place": "Givat Brenner",
+  "caption": "The tent camp.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59269812"
+ },
+ {
+  "id": "ff6a9c1854",
+  "year": 2016,
+  "lat": 32.7997,
+  "lon": 35.4597,
+  "ratio": 1.778,
+  "place": "Horns of Hattin",
+  "caption": "Migdal and the Sea of Galilee from above.",
+  "credit": "Rosewoman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001255"
+ },
+ {
+  "id": "aaf2a43cf2",
+  "year": 1955,
+  "lat": 32.1335,
+  "lon": 34.8292,
+  "ratio": 0.988,
+  "place": "HaKfar HaYarok",
+  "caption": "The agricultural school.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114021571"
+ },
+ {
+  "id": "d46e8800ce",
+  "year": 2007,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 1.333,
+  "place": "Makhtesh Ramon National Park",
+  "caption": "The crater from the Albert Promenade.",
+  "credit": "SuperJew, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=20794175"
+ }
+]

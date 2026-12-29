@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bafcb897ec",
+  "year": 1957,
+  "lat": 31.7735,
+  "lon": 35.217,
+  "ratio": 1.015,
+  "place": "Schocken Library",
+  "caption": "The site in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995702"
+ },
+ {
+  "id": "3bc2ab7fb9",
+  "year": 1964,
+  "lat": 32.1952,
+  "lon": 34.8068,
+  "ratio": 0.975,
+  "place": "Arsuf",
+  "caption": "Bathers on the beach.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65419047"
+ },
+ {
+  "id": "c813c161cf",
+  "year": 2022,
+  "lat": 31.4217,
+  "lon": 34.4584,
+  "ratio": 2.139,
+  "place": "Sulfur Quarry of Be'eri",
+  "caption": "The site in 2022.",
+  "credit": "Ofir Goldstein, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=118780281"
+ },
+ {
+  "id": "3b1525bea4",
+  "year": 2016,
+  "lat": 29.6692,
+  "lon": 34.8706,
+  "ratio": 1.719,
+  "place": "Near Be'er Ora",
+  "caption": "Signs to the Red Canyon.",
+  "credit": "Tiia Monto, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=47060798"
+ },
+ {
+  "id": "be606bbd66",
+  "year": 1939,
+  "lat": 32.6834,
+  "lon": 35.5985,
+  "ratio": 1.494,
+  "place": "Masada",
+  "caption": "The kibbutz at night.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275209"
+ }
+]

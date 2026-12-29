@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d63bbb4c95",
+  "year": 1953,
+  "lat": 30.8808,
+  "lon": 34.6308,
+  "ratio": 1.404,
+  "place": "Shivta, Negev",
+  "caption": "The northern church in the ruins of the Byzantine town.",
+  "credit": "Benno Rothenberg, cropped, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beersheba_(997008136289405171).jpg"
+ },
+ {
+  "id": "0c508084e0",
+  "year": 2024,
+  "lat": 31.862,
+  "lon": 34.822,
+  "ratio": 1.775,
+  "place": "Kiryat Ekron",
+  "caption": "The old water tower in a small square.",
+  "credit": "Zeller Zalmanson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:115686_kiryat_ekron_the_water_tower_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "e84b04dd9b",
+  "year": 1934,
+  "lat": 32.0975,
+  "lon": 34.777,
+  "ratio": 1.382,
+  "place": "Levant Fair, Tel Aviv",
+  "caption": "The pavilions of the new fair near the mouth of the Yarkon.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019702841/"
+ },
+ {
+  "id": "5114bce7ad",
+  "year": 2003,
+  "lat": 32.813,
+  "lon": 34.9868,
+  "ratio": 1.333,
+  "place": "Bahai Gardens, Haifa",
+  "caption": "The golden dome, the city and the port from Mount Carmel.",
+  "credit": "Michael Paul Gollmer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Haifa_Shrine_and_Port.jpg"
+ },
+ {
+  "id": "526cb247c2",
+  "year": 1974,
+  "lat": 31.793,
+  "lon": 35.244,
+  "ratio": 1.5,
+  "place": "Mount Scopus, Jerusalem",
+  "caption": "The Hebrew University tower being built.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:146229_jerusalem_university_tower_PikiWiki_Israel.jpg"
+ }
+]

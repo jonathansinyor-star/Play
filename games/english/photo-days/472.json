@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ab7ff8b6dd",
+  "year": 2019,
+  "lat": 31.76,
+  "lon": 35.215,
+  "ratio": 0.75,
+  "place": "Train Track Park, Jerusalem",
+  "caption": "Urban park in Jerusalem.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94846697"
+ },
+ {
+  "id": "90b6af9159",
+  "year": 2010,
+  "lat": 32.9235,
+  "lon": 35.0792,
+  "ratio": 0.75,
+  "place": "Jezzar Pasha Mosque, Acre",
+  "caption": "Mosque in Acre, Northern.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=30196145"
+ },
+ {
+  "id": "67f8410201",
+  "year": 1956,
+  "lat": 33.0228,
+  "lon": 35.5776,
+  "ratio": 1.577,
+  "place": "Ayelet HaShahar",
+  "caption": "The ancient city of Hazor.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114098571"
+ },
+ {
+  "id": "a4c98de2cf",
+  "year": 1965,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 0.988,
+  "place": "Tel Katzir",
+  "caption": "The kibbutz in 1965.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113818638"
+ },
+ {
+  "id": "4fd347c5e0",
+  "year": 1947,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.441,
+  "place": "Kfar Blum",
+  "caption": "A bridge made in the kibbutz metal workshop.",
+  "credit": "Gad Livni, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6900610"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ccfaf1a8e0",
+  "year": 2016,
+  "lat": 32.0872,
+  "lon": 34.768,
+  "ratio": 1.117,
+  "place": "Tel Aviv Marina",
+  "caption": "The site in 2016.",
+  "credit": "israel zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=92468198"
+ },
+ {
+  "id": "8439aec294",
+  "year": 2023,
+  "lat": 32.6644,
+  "lon": 35.1104,
+  "ratio": 1.778,
+  "place": "Tel Yokneam",
+  "caption": "The site in 2023.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=140977027"
+ },
+ {
+  "id": "d8d0abbcd0",
+  "year": 1935,
+  "lat": 31.782,
+  "lon": 35.2196,
+  "ratio": 1.5,
+  "place": "Zion Square, Jerusalem",
+  "caption": "Café Europe on the square.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59179128"
+ },
+ {
+  "id": "28f42e287d",
+  "year": 1956,
+  "lat": 33.1116,
+  "lon": 35.5295,
+  "ratio": 0.988,
+  "place": "Kedesh",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114002712"
+ },
+ {
+  "id": "3823854d89",
+  "year": 2007,
+  "lat": 32.8056,
+  "lon": 34.9869,
+  "ratio": 0.748,
+  "place": "Gan HaEm, Haifa",
+  "caption": "Public gardens in Haifa.",
+  "credit": "Deror avi, Wikimedia Commons",
+  "license": "Attribution",
+  "licenseUrl": "https://commons.wikimedia.org/?curid=9000000120",
+  "source": "https://commons.wikimedia.org/?curid=9000000120"
+ }
+]

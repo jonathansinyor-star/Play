@@ -1,0 +1,67 @@
+[
+ {
+  "id": "71addbc68f",
+  "year": 1968,
+  "lat": 32.0645,
+  "lon": 34.7703,
+  "ratio": 1.5,
+  "place": "Tel Aviv Stock Exchange",
+  "caption": "Trading at the stock exchange.",
+  "credit": "Doron Horovitz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808269"
+ },
+ {
+  "id": "d114adcb56",
+  "year": 2011,
+  "lat": 33.2296,
+  "lon": 35.6392,
+  "ratio": 2.326,
+  "place": "Dafna",
+  "caption": "The old dining room.",
+  "credit": "LittleGun, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=17797757"
+ },
+ {
+  "id": "c4dbfdb6c9",
+  "year": 1922,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 0.694,
+  "place": "Tel Yosef",
+  "caption": "Laying drainage pipes in the swamp.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146177076"
+ },
+ {
+  "id": "018a89cb62",
+  "year": 2025,
+  "lat": 31.26,
+  "lon": 34.8009,
+  "ratio": 0.753,
+  "place": "Soroka Medical Center, Beersheba",
+  "caption": "A sculpture at the hospital.",
+  "credit": "David Shay, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=170146783"
+ },
+ {
+  "id": "bae24cccef",
+  "year": 1950,
+  "lat": 31.7717,
+  "lon": 35.2286,
+  "ratio": 1.485,
+  "place": "Mount Zion, Jerusalem",
+  "caption": "David's Tomb on Mount Zion.",
+  "credit": "Unknown author, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=91537946"
+ }
+]

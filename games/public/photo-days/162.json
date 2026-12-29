@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f68b575f50",
+  "year": 1950,
+  "lat": 29.6672,
+  "lon": 34.9142,
+  "ratio": 1.0,
+  "place": "הרי אילת",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113331188"
+ },
+ {
+  "id": "f1c4fe2d88",
+  "year": 2021,
+  "lat": 29.903,
+  "lon": 35.0028,
+  "ratio": 1.498,
+  "place": "ליד יטבתה",
+  "caption": "נוף.",
+  "credit": "GorALexeY, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=99452345"
+ },
+ {
+  "id": "2f1a55d3f3",
+  "year": 2014,
+  "lat": 32.0585,
+  "lon": 34.9137,
+  "ratio": 1.333,
+  "place": "נחלים",
+  "caption": "קלמנטינות בפרדס, בינואר.",
+  "credit": "Daniel Ventura, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30626252"
+ },
+ {
+  "id": "8f7772cec0",
+  "year": 1971,
+  "lat": 31.7783,
+  "lon": 35.2049,
+  "ratio": 0.778,
+  "place": "מנורת הכנסת, ירושלים",
+  "caption": "להקת שוקינג בלו ההולנדית בביקור.",
+  "credit": "Israel Press &amp; Photo Agency, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003365"
+ },
+ {
+  "id": "8903efa7cb",
+  "year": 1934,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.494,
+  "place": "עין חרוד",
+  "caption": "עבודה בשדה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301889"
+ }
+]

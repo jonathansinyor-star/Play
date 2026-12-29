@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fb943080c7",
+  "year": 1955,
+  "lat": 33.2075,
+  "lon": 35.5697,
+  "ratio": 1.519,
+  "place": "Kiryat Shmona",
+  "caption": "General view.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149435047"
+ },
+ {
+  "id": "af612c2fa8",
+  "year": 2021,
+  "lat": 31.3155,
+  "lon": 35.3537,
+  "ratio": 1.498,
+  "place": "Masada",
+  "caption": "Aerial view.",
+  "credit": "GorALexeY, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=100529522"
+ },
+ {
+  "id": "d841875973",
+  "year": 2012,
+  "lat": 32.1188,
+  "lon": 34.913,
+  "ratio": 1.333,
+  "place": "The Concrete House, Petah Tikva",
+  "caption": "First concrete building to be built in the Land.",
+  "credit": "Yair, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22029051"
+ },
+ {
+  "id": "095a234b73",
+  "year": 1946,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.494,
+  "place": "Degania Alef",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59297184"
+ },
+ {
+  "id": "a512c711f7",
+  "year": 1964,
+  "lat": 32.7903,
+  "lon": 34.9912,
+  "ratio": 0.989,
+  "place": "Hebrew Reali School, Haifa",
+  "caption": "An unusually shaped building.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65419845"
+ }
+]

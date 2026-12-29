@@ -1,0 +1,67 @@
+[
+ {
+  "id": "41dedac000",
+  "year": 2021,
+  "lat": 32.4667,
+  "lon": 34.8861,
+  "ratio": 1.778,
+  "place": "אורות רבין, חדרה",
+  "caption": "תחנת כוח פחמית, התחנה הגדולה.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=112508018"
+ },
+ {
+  "id": "a00bf5ac3e",
+  "year": 2008,
+  "lat": 32.0775,
+  "lon": 34.7667,
+  "ratio": 1.5,
+  "place": "רצועת חוף תל אביב-יפו",
+  "caption": "היישוב ב-2008.",
+  "credit": "Elliot825, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52446835"
+ },
+ {
+  "id": "d67bce47d1",
+  "year": 1974,
+  "lat": 31.7524,
+  "lon": 35.182,
+  "ratio": 1.498,
+  "place": "מלחה, ירושלים",
+  "caption": "שרידי הכפר מלחה.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003447"
+ },
+ {
+  "id": "1d85be1dff",
+  "year": 1962,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 1.41,
+  "place": "כפר סאלד",
+  "caption": "מבט כללי.",
+  "credit": "דוד הירשפלד, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155452645"
+ },
+ {
+  "id": "86691fcf49",
+  "year": 1947,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.017,
+  "place": "קריית חיים, חיפה",
+  "caption": "סניף קופת חולים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70549537"
+ }
+]

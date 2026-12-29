@@ -1,0 +1,67 @@
+[
+ {
+  "id": "18715b3e10",
+  "year": 2014,
+  "lat": 31.736,
+  "lon": 34.7238,
+  "ratio": 1.333,
+  "place": "Be'er Tuvia Water Tower",
+  "caption": "The tower in 2014.",
+  "credit": "Daniel Ventura, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30775612"
+ },
+ {
+  "id": "3ab68c89b6",
+  "year": 2004,
+  "lat": 32.8715,
+  "lon": 35.5504,
+  "ratio": 1.336,
+  "place": "Church of the Primacy of St. Peter",
+  "caption": "Church building in Tabgha.",
+  "credit": "Abraham OFM, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=38850250"
+ },
+ {
+  "id": "ea648b08ee",
+  "year": 1953,
+  "lat": 31.7722,
+  "lon": 35.2288,
+  "ratio": 1.009,
+  "place": "Dormition Church, Jerusalem",
+  "caption": "A view over Jerusalem.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66502195"
+ },
+ {
+  "id": "b6d1663fb0",
+  "year": 2020,
+  "lat": 31.9003,
+  "lon": 34.9378,
+  "ratio": 1.778,
+  "place": "Anava interchange",
+  "caption": "The interchange in 2020.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=92369029"
+ },
+ {
+  "id": "70edcf7d74",
+  "year": 1937,
+  "lat": 32.0519,
+  "lon": 34.7594,
+  "ratio": 0.726,
+  "place": "Alhambra Cinema, Jaffa",
+  "caption": "The Alhambra cinema.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66506058"
+ }
+]

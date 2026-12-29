@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cf3956770a",
+  "year": 2013,
+  "lat": 32.5124,
+  "lon": 34.8962,
+  "ratio": 1.333,
+  "place": "אמות המים של קיסריה",
+  "caption": "שרידים עתיקים.",
+  "credit": "Yucatan ( Юкатан ), ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=25633748"
+ },
+ {
+  "id": "defb542974",
+  "year": 2021,
+  "lat": 32.7881,
+  "lon": 35.5406,
+  "ratio": 0.562,
+  "place": "ליד טבריה",
+  "caption": "מגדל השמירה ברחוב הבנים.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=111061267"
+ },
+ {
+  "id": "62102b379b",
+  "year": 1971,
+  "lat": 31.7317,
+  "lon": 34.836,
+  "ratio": 1.552,
+  "place": "כפר מנחם",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149546351"
+ },
+ {
+  "id": "630e69bf08",
+  "year": 1957,
+  "lat": 32.9769,
+  "lon": 35.3344,
+  "ratio": 0.671,
+  "place": "פקיעין",
+  "caption": "ברחוב בכפר.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150610709"
+ },
+ {
+  "id": "866d49eac9",
+  "year": 1946,
+  "lat": 32.6783,
+  "lon": 34.9312,
+  "ratio": 0.988,
+  "place": "נווה ים",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70542901"
+ }
+]

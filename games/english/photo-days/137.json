@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e2ff9dfc69",
+  "year": 2009,
+  "lat": 30.8194,
+  "lon": 34.7659,
+  "ratio": 1.667,
+  "place": "Near Sde Boker",
+  "caption": "Nahal Zin, between Nahal Avdat and Ein Avdat.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=8319993"
+ },
+ {
+  "id": "1cb0b6a9ab",
+  "year": 1950,
+  "lat": 32.0681,
+  "lon": 34.7701,
+  "ratio": 1.012,
+  "place": "Nachlat Binyamin Street, Tel Aviv-Yafo",
+  "caption": "A demonstration over the economy.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114090018"
+ },
+ {
+  "id": "7a758b4cc0",
+  "year": 1964,
+  "lat": 31.7721,
+  "lon": 35.2263,
+  "ratio": 1.0,
+  "place": "Sultan's Pool, Jerusalem",
+  "caption": "A view of the Old City walls.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65419238"
+ },
+ {
+  "id": "25b78705e3",
+  "year": 2022,
+  "lat": 32.8106,
+  "lon": 34.9967,
+  "ratio": 1.778,
+  "place": "Old Technion building, Haifa",
+  "caption": "The building in 2022.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117990672"
+ },
+ {
+  "id": "f879fe4c55",
+  "year": 1946,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.5,
+  "place": "HaZore'a",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288509"
+ }
+]

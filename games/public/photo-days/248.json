@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c3e6f15740",
+  "year": 2026,
+  "lat": 30.0517,
+  "lon": 34.9661,
+  "ratio": 1.333,
+  "place": "ליד נאות סמדר",
+  "caption": "עצים במרכז נחל חיון.",
+  "credit": "Odedshilo, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=188416914"
+ },
+ {
+  "id": "0c46c78b6b",
+  "year": 2007,
+  "lat": 32.0731,
+  "lon": 34.7647,
+  "ratio": 1.333,
+  "place": "תל אביב-יפו",
+  "caption": "היישוב ב-2007.",
+  "credit": "brewbooks, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35079023"
+ },
+ {
+  "id": "24ec7d67c8",
+  "year": 2010,
+  "lat": 31.7785,
+  "lon": 35.2256,
+  "ratio": 1.333,
+  "place": "טיילת החומות, ירושלים",
+  "caption": "טיול על חומות העיר.",
+  "credit": "DYKT Mohigan, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=53565720"
+ },
+ {
+  "id": "4099be8886",
+  "year": 1951,
+  "lat": 32.8102,
+  "lon": 34.9964,
+  "ratio": 1.0,
+  "place": "בניין הטכניון הישן, חיפה",
+  "caption": "בניין הטכניון.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113012878"
+ },
+ {
+  "id": "7fbcf92032",
+  "year": 1943,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.37,
+  "place": "מעברות",
+  "caption": "הקיבוץ ב-1943.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70492175"
+ }
+]

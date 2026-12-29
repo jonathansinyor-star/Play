@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5feaf4b956",
+  "year": 1963,
+  "lat": 31.7767,
+  "lon": 35.2053,
+  "ratio": 1.494,
+  "place": "Knesset",
+  "caption": "The opposition voting against Levi Eshkol's cabinet.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=90157639"
+ },
+ {
+  "id": "ab4805e497",
+  "year": 1950,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.389,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1950.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113970907"
+ },
+ {
+  "id": "e6848bd0ff",
+  "year": 2016,
+  "lat": 32.4565,
+  "lon": 35.4969,
+  "ratio": 2.0,
+  "place": "Rehov",
+  "caption": "Ancient remains.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52308659"
+ },
+ {
+  "id": "1644c0ce2c",
+  "year": 1925,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.609,
+  "place": "Kfar Giladi",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143810459"
+ },
+ {
+  "id": "484d8b4954",
+  "year": 2017,
+  "lat": 32.038,
+  "lon": 34.7663,
+  "ratio": 1.78,
+  "place": "Beit HaBiluyim, Tel Aviv",
+  "caption": "The house of the Bilu members.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63217254"
+ }
+]

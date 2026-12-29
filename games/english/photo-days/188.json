@@ -1,0 +1,67 @@
+[
+ {
+  "id": "118308aa69",
+  "year": 2009,
+  "lat": 31.808,
+  "lon": 34.6368,
+  "ratio": 1.333,
+  "place": "Ashdod",
+  "caption": "The town in 2009.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52684875"
+ },
+ {
+  "id": "31261b6be9",
+  "year": 1970,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.407,
+  "place": "Ein Gev",
+  "caption": "In the water off the beach.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144438757"
+ },
+ {
+  "id": "50a8a46769",
+  "year": 2022,
+  "lat": 32.1839,
+  "lon": 34.8197,
+  "ratio": 0.562,
+  "place": "Kfar Shmaryahu",
+  "caption": "The town in 2022.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=124714364"
+ },
+ {
+  "id": "28a7d0561b",
+  "year": 1962,
+  "lat": 32.9199,
+  "lon": 35.069,
+  "ratio": 0.979,
+  "place": "Khan al-Umdan, Acre",
+  "caption": "The site in 1962.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113708654"
+ },
+ {
+  "id": "e117df8329",
+  "year": 1943,
+  "lat": 31.5064,
+  "lon": 34.6454,
+  "ratio": 1.494,
+  "place": "Dorot",
+  "caption": "Bedouins receiving water for their animals over the fence.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279108"
+ }
+]

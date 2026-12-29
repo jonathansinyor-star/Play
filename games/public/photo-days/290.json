@@ -1,0 +1,67 @@
+[
+ {
+  "id": "45e1ebc015",
+  "year": 1938,
+  "lat": 33.0876,
+  "lon": 35.1735,
+  "ratio": 1.494,
+  "place": "חניתה",
+  "caption": "יום העלייה לקרקע.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59179981"
+ },
+ {
+  "id": "c16d58b2f9",
+  "year": 2012,
+  "lat": 32.1641,
+  "lon": 34.8173,
+  "ratio": 1.332,
+  "place": "תחנת הרכבת הרצליה",
+  "caption": "תחנת הרכבת ב-2012.",
+  "credit": "Oyoyoy, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=19238448"
+ },
+ {
+  "id": "3cf2131197",
+  "year": 1956,
+  "lat": 30.886,
+  "lon": 34.4226,
+  "ratio": 0.976,
+  "place": "ניצנה",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, נחתך, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114046608"
+ },
+ {
+  "id": "e0a9a61111",
+  "year": 1974,
+  "lat": 31.7931,
+  "lon": 35.1579,
+  "ratio": 1.5,
+  "place": "מוצא עילית",
+  "caption": "היישוב בפאתי ירושלים.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000001122"
+ },
+ {
+  "id": "f8708fc144",
+  "year": 2025,
+  "lat": 31.2049,
+  "lon": 35.3635,
+  "ratio": 1.127,
+  "place": "ליד נווה זוהר",
+  "caption": "דמויות בשקיעה בטיילת עין בוקק.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=163066101"
+ }
+]

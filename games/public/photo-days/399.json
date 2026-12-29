@@ -1,0 +1,67 @@
+[
+ {
+  "id": "401675c2a4",
+  "year": 2012,
+  "lat": 31.8133,
+  "lon": 34.6474,
+  "ratio": 1.333,
+  "place": "גבעת יונה, אשדוד",
+  "caption": "המקום ב-2012.",
+  "credit": "יודקה, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=55793264"
+ },
+ {
+  "id": "2f1bcc7fad",
+  "year": 2026,
+  "lat": 32.5851,
+  "lon": 35.184,
+  "ratio": 1.778,
+  "place": "תל מגידו",
+  "caption": "היישוב ב-2026.",
+  "credit": "Harel M, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=193059412"
+ },
+ {
+  "id": "fd2c06e354",
+  "year": 2003,
+  "lat": 32.5133,
+  "lon": 34.8968,
+  "ratio": 1.325,
+  "place": "אמות המים של קיסריה",
+  "caption": "אמת המים.",
+  "credit": "Sputnikcccp at English Wikipedia, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000005454"
+ },
+ {
+  "id": "75d61dbab0",
+  "year": 1938,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.508,
+  "place": "דפנה",
+  "caption": "סיור באדמות לפני העלייה לקרקע.",
+  "credit": "רודי ויסנשטיין, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154004774"
+ },
+ {
+  "id": "d7c5d6ace6",
+  "year": 1957,
+  "lat": 32.7239,
+  "lon": 35.1272,
+  "ratio": 1.087,
+  "place": "קריית טבעון",
+  "caption": "היישוב ב-1957.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114005755"
+ }
+]

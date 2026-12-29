@@ -1,0 +1,67 @@
+[
+ {
+  "id": "12aaf5a16a",
+  "year": 2022,
+  "lat": 32.9678,
+  "lon": 35.4926,
+  "ratio": 1.775,
+  "place": "Old commercial center in Safed",
+  "caption": "The site in 2022.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=121093064"
+ },
+ {
+  "id": "a3bd2412bb",
+  "year": 2009,
+  "lat": 32.9949,
+  "lon": 35.2212,
+  "ratio": 0.75,
+  "place": "Yehi'am Fortress National Park",
+  "caption": "The park in 2009.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36189718"
+ },
+ {
+  "id": "384829e531",
+  "year": 1943,
+  "lat": 31.9345,
+  "lon": 34.7728,
+  "ratio": 0.669,
+  "place": "Beit Hanan",
+  "caption": "A resident riding a donkey.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149485028"
+ },
+ {
+  "id": "281ea07bad",
+  "year": 1954,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.006,
+  "place": "Tel Katzir",
+  "caption": "The kibbutz in 1954.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113818660"
+ },
+ {
+  "id": "3e860d5fa2",
+  "year": 1966,
+  "lat": 31.8107,
+  "lon": 35.1199,
+  "ratio": 1.036,
+  "place": "Kiryat Anavim",
+  "caption": "The kibbutz in 1966.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113763241"
+ }
+]

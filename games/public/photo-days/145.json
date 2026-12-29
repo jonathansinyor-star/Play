@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ccfed25710",
+  "year": 1969,
+  "lat": 31.8071,
+  "lon": 34.6525,
+  "ratio": 1.399,
+  "place": "הספרייה העירונית של אשדוד",
+  "caption": "הספרייה העירונית מבחוץ.",
+  "credit": "Municipality of Ashdod, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=132429405"
+ },
+ {
+  "id": "901be10a47",
+  "year": 1945,
+  "lat": 32.8111,
+  "lon": 35.0053,
+  "ratio": 1.5,
+  "place": "תחנת הרכבת חיפה מזרח",
+  "caption": "רכבת נוסעים בתחנה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59284461"
+ },
+ {
+  "id": "c442bc3b08",
+  "year": 2022,
+  "lat": 32.6067,
+  "lon": 35.2869,
+  "ratio": 1.778,
+  "place": "בית הכנסת הגדול, עפולה",
+  "caption": "בית הכנסת הגדול \"בית שלום\" בעפולה.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=127713420"
+ },
+ {
+  "id": "de2f6a9f6d",
+  "year": 2014,
+  "lat": 32.0637,
+  "lon": 34.7781,
+  "ratio": 1.5,
+  "place": "בית המכס, תל אביב",
+  "caption": "מבנה מנדטורי נטוש, השוכן בין שני מסלוליו של רחוב הרכבת בתל אביב.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36187543"
+ },
+ {
+  "id": "d888253c67",
+  "year": 1958,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.021,
+  "place": "גבעת ברנר",
+  "caption": "הקיבוץ ב-1958.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113731635"
+ }
+]

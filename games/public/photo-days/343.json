@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6454107bc3",
+  "year": 1964,
+  "lat": 31.8124,
+  "lon": 34.6465,
+  "ratio": 1.005,
+  "place": "רובע א', אשדוד",
+  "caption": "בית ספר בעיר החדשה.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113686264"
+ },
+ {
+  "id": "c09c482416",
+  "year": 1956,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.114,
+  "place": "הזורע",
+  "caption": "פריקת מלונים מהשדה.",
+  "credit": "אשר בנארי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145436367"
+ },
+ {
+  "id": "27c4fcd40a",
+  "year": 2025,
+  "lat": 33.2749,
+  "lon": 35.5741,
+  "ratio": 1.333,
+  "place": "מטולה",
+  "caption": "מבט כללי.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=165288543"
+ },
+ {
+  "id": "57de2be238",
+  "year": 1922,
+  "lat": 32.6058,
+  "lon": 35.3073,
+  "ratio": 1.612,
+  "place": "מרחביה",
+  "caption": "ימיו הראשונים של היישוב.",
+  "credit": "Ya'ackov Ben-Dov, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=60575108"
+ },
+ {
+  "id": "5991171e9a",
+  "year": 2014,
+  "lat": 32.2079,
+  "lon": 34.8961,
+  "ratio": 1.333,
+  "place": "כפר סבא",
+  "caption": "היישוב ב-2014.",
+  "credit": "עודד פרגאי, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=83375426"
+ }
+]

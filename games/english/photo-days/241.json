@@ -1,0 +1,67 @@
+[
+ {
+  "id": "089bf1928c",
+  "year": 2022,
+  "lat": 32.0523,
+  "lon": 34.7614,
+  "ratio": 1.333,
+  "place": "Bloomfield Stadium, Tel Aviv",
+  "caption": "Maccabi fans at a match.",
+  "credit": "Mehasel HaAgadot, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=115541739"
+ },
+ {
+  "id": "ccf13f0f6b",
+  "year": 1964,
+  "lat": 33.2075,
+  "lon": 35.5697,
+  "ratio": 1.5,
+  "place": "Kiryat Shmona",
+  "caption": "General view.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40725081"
+ },
+ {
+  "id": "ae493edfcf",
+  "year": 1953,
+  "lat": 32.7813,
+  "lon": 34.9934,
+  "ratio": 0.988,
+  "place": "IDF Junior Command Preparatory Boarding School, Haifa",
+  "caption": "Cadets at the military boarding school.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308108"
+ },
+ {
+  "id": "9c1d7100af",
+  "year": 1941,
+  "lat": 32.3963,
+  "lon": 34.9306,
+  "ratio": 0.995,
+  "place": "Givat Haim",
+  "caption": "The kibbutz in 1941.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70443263"
+ },
+ {
+  "id": "8f4396219d",
+  "year": 2016,
+  "lat": 32.6871,
+  "lon": 35.3904,
+  "ratio": 0.673,
+  "place": "Church of the Transfiguration",
+  "caption": "The church on the mountaintop.",
+  "credit": "Risha Dagan, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73403211"
+ }
+]

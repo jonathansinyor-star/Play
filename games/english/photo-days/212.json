@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9c3493d60a",
+  "year": 2009,
+  "lat": 31.2667,
+  "lon": 34.8206,
+  "ratio": 1.333,
+  "place": "Monument to the Negev Brigade, Beersheba",
+  "caption": "Sculpture by Dani Karavan.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7424405"
+ },
+ {
+  "id": "245e48be89",
+  "year": 1957,
+  "lat": 31.7801,
+  "lon": 35.2233,
+  "ratio": 0.97,
+  "place": "Bank Leumi Building, Jerusalem",
+  "caption": "Bank located in 21 Jaffa street, Jerusalem.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995231"
+ },
+ {
+  "id": "cd6a2bc3f8",
+  "year": 2023,
+  "lat": 32.0871,
+  "lon": 34.8121,
+  "ratio": 1.778,
+  "place": "Bialik Light Rail Station, Ramat Gan",
+  "caption": "February in Ramat Gan.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=129615599"
+ },
+ {
+  "id": "f9a793e533",
+  "year": 2007,
+  "lat": 32.7884,
+  "lon": 34.9621,
+  "ratio": 1.504,
+  "place": "Canyon Haifa",
+  "caption": "The shopping center.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35277015"
+ },
+ {
+  "id": "d393e3b937",
+  "year": 1939,
+  "lat": 32.6834,
+  "lon": 35.5985,
+  "ratio": 1.5,
+  "place": "Masada",
+  "caption": "Pumping water on the bank of the Yarmuk.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149397332"
+ }
+]

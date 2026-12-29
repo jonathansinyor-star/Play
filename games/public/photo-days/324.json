@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2b905c4ffb",
+  "year": 2012,
+  "lat": 31.6448,
+  "lon": 34.6759,
+  "ratio": 1.333,
+  "place": "שדה יואב",
+  "caption": "הקיבוץ ב-2012.",
+  "credit": "Hanay, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=19447511"
+ },
+ {
+  "id": "b159b8f5dc",
+  "year": 1985,
+  "lat": 31.8084,
+  "lon": 34.6444,
+  "ratio": 1.465,
+  "place": "הספרייה העירונית של אשדוד",
+  "caption": "מדור העיון בספרייה.",
+  "credit": "Municipality of Ashdod, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003974"
+ },
+ {
+  "id": "34e9fac94c",
+  "year": 1947,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.336,
+  "place": "נמל חיפה",
+  "caption": "האונייה מדינת היהודים לפני הגירוש.",
+  "credit": "הנס פין, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151014345"
+ },
+ {
+  "id": "a19bc0acb6",
+  "year": 1955,
+  "lat": 32.75,
+  "lon": 35.35,
+  "ratio": 0.991,
+  "place": "כפר כנא",
+  "caption": "היישוב ב-1955.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114003302"
+ },
+ {
+  "id": "d7ace0f089",
+  "year": 2025,
+  "lat": 33.0602,
+  "lon": 35.1577,
+  "ratio": 1.333,
+  "place": "מצובה",
+  "caption": "מבט כללי.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=174109254"
+ }
+]

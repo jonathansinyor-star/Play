@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2d27940c7e",
+  "year": 1965,
+  "lat": 32.0593,
+  "lon": 34.7971,
+  "ratio": 0.667,
+  "place": "יד אליהו, תל אביב",
+  "caption": "תחרות קפיצות למים במכבייה.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808178"
+ },
+ {
+  "id": "2857900ceb",
+  "year": 2018,
+  "lat": 32.8111,
+  "lon": 35.0197,
+  "ratio": 0.486,
+  "place": "תחנת הכוח חיפה",
+  "caption": "תחנת הכוח הישנה.",
+  "credit": "יוסי רוזן, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=70396457"
+ },
+ {
+  "id": "f8f4b3e4ad",
+  "year": 2009,
+  "lat": 30.7929,
+  "lon": 34.7705,
+  "ratio": 1.333,
+  "place": "ליד שדה בוקר",
+  "caption": "המבצר הביזנטי בעבדת.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=8739583"
+ },
+ {
+  "id": "753206b868",
+  "year": 1910,
+  "lat": 32.7095,
+  "lon": 35.4994,
+  "ratio": 1.542,
+  "place": "יבנאל",
+  "caption": "המושבה בראשית ימיה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=12070970"
+ },
+ {
+  "id": "0cb8007243",
+  "year": 1958,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 0.673,
+  "place": "צפת",
+  "caption": "ברחוב בעיר.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150982588"
+ }
+]

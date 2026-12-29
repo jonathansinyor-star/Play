@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fe58e4d0a6",
+  "year": 2015,
+  "lat": 32.1127,
+  "lon": 34.7966,
+  "ratio": 1.333,
+  "place": "קניון רמת אביב, תל אביב",
+  "caption": "קניון בשכונת רמת אביב בתל אביב בבעלות משפחת עופר.",
+  "credit": "Eassa, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59770002"
+ },
+ {
+  "id": "bb2358e1c4",
+  "year": 1940,
+  "lat": 32.8033,
+  "lon": 35.0061,
+  "ratio": 1.637,
+  "place": "גשר רושמיה, חיפה",
+  "caption": "גשר רושמייה.",
+  "credit": "Kurt Bremer, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=145500436"
+ },
+ {
+  "id": "0e3df77062",
+  "year": 1967,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.567,
+  "place": "תל קציר",
+  "caption": "הקיבוץ במבט מהרמה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148461417"
+ },
+ {
+  "id": "14582e1ea9",
+  "year": 1953,
+  "lat": 32.4961,
+  "lon": 35.4989,
+  "ratio": 0.974,
+  "place": "בית שאן",
+  "caption": "שרידים עתיקים.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113723102"
+ },
+ {
+  "id": "50c1b6df43",
+  "year": 2024,
+  "lat": 31.7876,
+  "lon": 34.6396,
+  "ratio": 1.5,
+  "place": "צומת הרצל–מנחם בגין, אשדוד",
+  "caption": "המקום ב-2024.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=153078074"
+ }
+]

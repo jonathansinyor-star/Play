@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6dd97403bf",
+  "year": 1970,
+  "lat": 32.4345,
+  "lon": 34.919,
+  "ratio": 1.432,
+  "place": "Herbert Samuel Street, Hadera",
+  "caption": "A pavement cafe.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:114081_hadera_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "88fd3fc7b3",
+  "year": 1937,
+  "lat": 32.02,
+  "lon": 34.748,
+  "ratio": 1.252,
+  "place": "South of Jaffa",
+  "caption": "View from the air over the dunes, the orange groves, Jaffa and Tel Aviv.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019707837/"
+ },
+ {
+  "id": "497ca3d253",
+  "year": 2024,
+  "lat": 32.113,
+  "lon": 34.8051,
+  "ratio": 1.777,
+  "place": "Tel Aviv University",
+  "caption": "The Cymbalista Synagogue with its two round towers.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:145894_tel_aviv_university_zimbalista_building_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "1d86b4e722",
+  "year": 2005,
+  "lat": 29.577,
+  "lon": 34.9795,
+  "ratio": 1.333,
+  "place": "Rabin crossing, north of Eilat",
+  "caption": "The border terminal with Jordan, with the mountains of Edom behind.",
+  "credit": "NYC2TLV, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Wadi_Araba_Border_Terminal_(Israel).JPG"
+ },
+ {
+  "id": "8f602df091",
+  "year": 1957,
+  "lat": 32.687,
+  "lon": 35.275,
+  "ratio": 1.023,
+  "place": "Yafia, near Nazareth",
+  "caption": "Loaded camels walking along the road.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yafa_an-Naseriyye_997009157609505171.jpg"
+ }
+]

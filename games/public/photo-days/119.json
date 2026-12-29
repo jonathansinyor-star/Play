@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9b204c710d",
+  "year": 1944,
+  "lat": 32.8096,
+  "lon": 35.3325,
+  "ratio": 1.494,
+  "place": "בקעת בית נטופה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59281553"
+ },
+ {
+  "id": "2852cf782c",
+  "year": 2008,
+  "lat": 31.7042,
+  "lon": 34.9468,
+  "ratio": 1.333,
+  "place": "זכריה",
+  "caption": "נוף.",
+  "credit": "Chadica, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35295468"
+ },
+ {
+  "id": "aa58ac1854",
+  "year": 1957,
+  "lat": 31.7742,
+  "lon": 35.2213,
+  "ratio": 1.026,
+  "place": "ימק\"א ירושלים",
+  "caption": "מרכז תרבות וספורט ירושלמי המסונף לארגון ימק\"א בארצות הברית.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995639"
+ },
+ {
+  "id": "ba43207904",
+  "year": 2024,
+  "lat": 31.2409,
+  "lon": 34.7885,
+  "ratio": 1.778,
+  "place": "גן אלנבי, באר שבע",
+  "caption": "המקום ב-2024.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=147552319"
+ },
+ {
+  "id": "77d3ff6508",
+  "year": 1964,
+  "lat": 32.9203,
+  "lon": 35.0697,
+  "ratio": 0.964,
+  "place": "מסגד הים, עכו",
+  "caption": "הנמל הישן והמסגד.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65110805"
+ }
+]

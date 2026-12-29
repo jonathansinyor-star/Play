@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f667416e3e",
+  "year": 2020,
+  "lat": 32.9052,
+  "lon": 35.096,
+  "ratio": 1.333,
+  "place": "עין המפרץ",
+  "caption": "הסנדלרייה.",
+  "credit": "אריאל מנור, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=95876144"
+ },
+ {
+  "id": "ca3d30503b",
+  "year": 2008,
+  "lat": 31.0725,
+  "lon": 35.3982,
+  "ratio": 1.494,
+  "place": "ליד נווה זוהר",
+  "caption": "מבנים נטושים ליד ים המלח.",
+  "credit": "משה בטיט, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52467441"
+ },
+ {
+  "id": "a86ece52fb",
+  "year": 1951,
+  "lat": 32.0333,
+  "lon": 34.7833,
+  "ratio": 0.95,
+  "place": "מקוה ישראל",
+  "caption": "בית הספר החקלאי.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113737682"
+ },
+ {
+  "id": "2390c36749",
+  "year": 1943,
+  "lat": 31.5064,
+  "lon": 34.6454,
+  "ratio": 1.494,
+  "place": "דורות",
+  "caption": "עצי פרי צעירים על רקע המגורים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279163"
+ },
+ {
+  "id": "18ef01ee4d",
+  "year": 1997,
+  "lat": 31.9967,
+  "lon": 34.9428,
+  "ratio": 1.5,
+  "place": "שוהם",
+  "caption": "עדלאידע של ילדי שוהם.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808376"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "be5cf19255",
+  "year": 1955,
+  "lat": 31.335,
+  "lon": 34.3958,
+  "ratio": 0.976,
+  "place": "Nirim",
+  "caption": "The kibbutz in 1955.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113692803"
+ },
+ {
+  "id": "176e564725",
+  "year": 1970,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.394,
+  "place": "Hamadia",
+  "caption": "Loading onions onto a truck.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173756697"
+ },
+ {
+  "id": "71d8b46543",
+  "year": 1937,
+  "lat": 32.6677,
+  "lon": 35.554,
+  "ratio": 1.407,
+  "place": "Menahemia",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149192759"
+ },
+ {
+  "id": "b7b8031454",
+  "year": 2016,
+  "lat": 31.7688,
+  "lon": 35.229,
+  "ratio": 1.333,
+  "place": "Mount Zion, Jerusalem",
+  "caption": "The site in 2016.",
+  "credit": "Reg81, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112614140"
+ },
+ {
+  "id": "09766513a6",
+  "year": 2024,
+  "lat": 32.075,
+  "lon": 34.7799,
+  "ratio": 1.778,
+  "place": "Chen Boulevard, Tel Aviv",
+  "caption": "The boulevard in September.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153696061"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "89fc3eb16b",
+  "year": 1957,
+  "lat": 33.2217,
+  "lon": 35.5431,
+  "ratio": 1.0,
+  "place": "מצודת הונין",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113936781"
+ },
+ {
+  "id": "5b1f668c82",
+  "year": 2016,
+  "lat": 31.7959,
+  "lon": 34.6373,
+  "ratio": 1.333,
+  "place": "קניון סימול",
+  "caption": "מרכז העיר בלילה.",
+  "credit": "FireSky, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=48975487"
+ },
+ {
+  "id": "dfbd9e6619",
+  "year": 2021,
+  "lat": 32.4972,
+  "lon": 35.4584,
+  "ratio": 0.667,
+  "place": "תל שוכה",
+  "caption": "המקום ב-2021.",
+  "credit": "GorALexeY, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=104923595"
+ },
+ {
+  "id": "560eaa0019",
+  "year": 1950,
+  "lat": 32.0501,
+  "lon": 34.7589,
+  "ratio": 0.985,
+  "place": "שדרות ירושלים, יפו",
+  "caption": "שדרה בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113744372"
+ },
+ {
+  "id": "efb2dd6f4f",
+  "year": 2006,
+  "lat": 30.8789,
+  "lon": 34.4377,
+  "ratio": 1.5,
+  "place": "תל ניצנה",
+  "caption": "גשר הרכבת בבארותיים.",
+  "credit": "AVRAMGR, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44138726"
+ }
+]

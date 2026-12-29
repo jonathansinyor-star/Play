@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b442c52a00",
+  "year": 2025,
+  "lat": 31.9528,
+  "lon": 34.9019,
+  "ratio": 1.467,
+  "place": "Lod",
+  "caption": "A prayer house in Lod.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=173956865"
+ },
+ {
+  "id": "df92463e86",
+  "year": 1955,
+  "lat": 32.8384,
+  "lon": 35.4008,
+  "ratio": 0.986,
+  "place": "Eilabun",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113955969"
+ },
+ {
+  "id": "bf5a38f637",
+  "year": 1967,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 1.005,
+  "place": "Kfar Szold",
+  "caption": "War damage.",
+  "credit": "David Hirschfeld, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155452678"
+ },
+ {
+  "id": "0765cc90db",
+  "year": 2009,
+  "lat": 32.0404,
+  "lon": 34.7683,
+  "ratio": 1.333,
+  "place": "Kasser House, Tel Aviv",
+  "caption": "The building in 2009.",
+  "credit": "Rinat Milo-Steinlauf, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73288505"
+ },
+ {
+  "id": "4936c585b8",
+  "year": 1948,
+  "lat": 32.518,
+  "lon": 35.4254,
+  "ratio": 0.996,
+  "place": "Heftziba",
+  "caption": "Laundry day.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66587752"
+ }
+]

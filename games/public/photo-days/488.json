@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dd72aff8c5",
+  "year": 1934,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.5,
+  "place": "קריית חיים, חיפה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301668"
+ },
+ {
+  "id": "c0590b3dc1",
+  "year": 2021,
+  "lat": 31.7676,
+  "lon": 35.1625,
+  "ratio": 0.75,
+  "place": "כנסיית יוחנן בהרים",
+  "caption": "כנסייה נוצרית קתולית השוכנת במעלה הגבעה בצפונה של שכונת עין כרם.",
+  "credit": "Nettadi, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=107971938"
+ },
+ {
+  "id": "beca2375a9",
+  "year": 1991,
+  "lat": 30.6128,
+  "lon": 34.8017,
+  "ratio": 1.683,
+  "place": "מצפה רמון",
+  "caption": "במכתש רמון.",
+  "credit": "Ivtorov, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001514"
+ },
+ {
+  "id": "46ea95cf9f",
+  "year": 2016,
+  "lat": 32.0637,
+  "lon": 34.7687,
+  "ratio": 1.333,
+  "place": "מגדל שלום מאיר, תל אביב",
+  "caption": "מבט מהאוויר.",
+  "credit": "nafrenkel88, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=95829063"
+ },
+ {
+  "id": "3ab0e5d74a",
+  "year": 1950,
+  "lat": 31.823,
+  "lon": 34.8935,
+  "ratio": 1.423,
+  "place": "יער חולדה",
+  "caption": "המקום ב-1950.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113979030"
+ }
+]

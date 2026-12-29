@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4d64962234",
+  "year": 2012,
+  "lat": 32.646,
+  "lon": 35.1249,
+  "ratio": 1.502,
+  "place": "מוזיאון וילפריד ישראל לאמנות ולידיעת המזרח",
+  "caption": "מוזיאון שנוסד בשנת 1951 וממוקם בקיבוץ הזורע.",
+  "credit": "Yaalh, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22053702"
+ },
+ {
+  "id": "12309555cd",
+  "year": 2024,
+  "lat": 32.8491,
+  "lon": 35.232,
+  "ratio": 1.333,
+  "place": "ליד טמרה",
+  "caption": "שלולית חורף.",
+  "credit": "Yanivdu, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150157908"
+ },
+ {
+  "id": "4c18bc5915",
+  "year": 1954,
+  "lat": 32.6078,
+  "lon": 35.2897,
+  "ratio": 1.012,
+  "place": "עפולה",
+  "caption": "היישוב ב-1954.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113926616"
+ },
+ {
+  "id": "34d043f779",
+  "year": 1949,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 1.5,
+  "place": "הר-טוב",
+  "caption": "ילדים בהרטוב.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=90954606"
+ },
+ {
+  "id": "9acb182998",
+  "year": 1967,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 1.5,
+  "place": "כפר סאלד",
+  "caption": "ילדים בעגלת טרקטור.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150656253"
+ }
+]

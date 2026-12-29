@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cde50211ba",
+  "year": 1954,
+  "lat": 32.7053,
+  "lon": 34.9339,
+  "ratio": 0.667,
+  "place": "Château Pèlerin",
+  "caption": "Visiting the ruined Crusader castle at Atlit.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6660271"
+ },
+ {
+  "id": "da298669d4",
+  "year": 1964,
+  "lat": 33.018,
+  "lon": 35.6172,
+  "ratio": 1.513,
+  "place": "Gadot",
+  "caption": "General view.",
+  "credit": "Moshe Fridman, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149636498"
+ },
+ {
+  "id": "66273aa14c",
+  "year": 1937,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.467,
+  "place": "Kfar Giladi",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275366"
+ },
+ {
+  "id": "801bbc4b5e",
+  "year": 2026,
+  "lat": 31.791,
+  "lon": 34.6378,
+  "ratio": 1.5,
+  "place": "Spiral Gesture Square, Ashdod",
+  "caption": "The square in September.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=201313609"
+ },
+ {
+  "id": "d49517bb76",
+  "year": 2014,
+  "lat": 31.9972,
+  "lon": 34.8207,
+  "ratio": 1.333,
+  "place": "Near Nachlat Yehudah",
+  "caption": "General view.",
+  "credit": "andynash, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=134314606"
+ }
+]

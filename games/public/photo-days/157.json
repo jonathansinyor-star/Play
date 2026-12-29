@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b9826fc48f",
+  "year": 1955,
+  "lat": 31.7803,
+  "lon": 35.2156,
+  "ratio": 1.494,
+  "place": "בית פרומין, ירושלים",
+  "caption": "בן-גוריון יוצא מישיבת הכנסת.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14462231"
+ },
+ {
+  "id": "c2fc658107",
+  "year": 1947,
+  "lat": 31.5194,
+  "lon": 34.5809,
+  "ratio": 1.404,
+  "place": "ניר עם",
+  "caption": "צינור המים חוצה את הקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=72357397"
+ },
+ {
+  "id": "e5a8885244",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.293,
+  "place": "הגושרים",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143659092"
+ },
+ {
+  "id": "ec1dc16c56",
+  "year": 2024,
+  "lat": 32.0748,
+  "lon": 34.8784,
+  "ratio": 2.222,
+  "place": "כפר גנים, פתח תקווה",
+  "caption": "השכונה ב-2024.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=146307185"
+ },
+ {
+  "id": "94350de8cc",
+  "year": 2013,
+  "lat": 32.7997,
+  "lon": 35.0116,
+  "ratio": 0.75,
+  "place": "חליסה, חיפה",
+  "caption": "השכונה ב-2013.",
+  "credit": "שועל, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29738992"
+ }
+]

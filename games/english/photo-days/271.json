@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c52c573732",
+  "year": 2023,
+  "lat": 31.8084,
+  "lon": 34.6443,
+  "ratio": 1.5,
+  "place": "Beit Canada Absorption Center, Ashdod",
+  "caption": "Absorption center in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142652627"
+ },
+ {
+  "id": "3a781a890a",
+  "year": 1946,
+  "lat": 32.8,
+  "lon": 35.1,
+  "ratio": 1.494,
+  "place": "Kiryat Ata",
+  "caption": "Kiryat Binyamin in Haifa Bay.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59297318"
+ },
+ {
+  "id": "3265c0de6b",
+  "year": 1953,
+  "lat": 31.959,
+  "lon": 34.9278,
+  "ratio": 1.467,
+  "place": "Ben Shemen Youth Village",
+  "caption": "The youth village.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113943930"
+ },
+ {
+  "id": "4ae679e458",
+  "year": 2014,
+  "lat": 32.1158,
+  "lon": 34.9381,
+  "ratio": 1.509,
+  "place": "Kesem Interchange",
+  "caption": "The interchange in 2014.",
+  "credit": "Dvirraz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31221283"
+ },
+ {
+  "id": "88b5e1e035",
+  "year": 1999,
+  "lat": 32.0645,
+  "lon": 34.7703,
+  "ratio": 1.5,
+  "place": "Tel Aviv Stock Exchange",
+  "caption": "Stockbrokers at work.",
+  "credit": "Amos Ben Gershom, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001632"
+ }
+]

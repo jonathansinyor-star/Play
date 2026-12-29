@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0fe700d4da",
+  "year": 1959,
+  "lat": 31.7756,
+  "lon": 35.2172,
+  "ratio": 1.5,
+  "place": "מוזיאון לאמנות יהודית, ירושלים",
+  "caption": "חנוכיית ארד מהמאה ה-18.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=18422172"
+ },
+ {
+  "id": "efaa0f0457",
+  "year": 1946,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.0,
+  "place": "עין חרוד",
+  "caption": "חורשת אקליפטוסים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59297268"
+ },
+ {
+  "id": "b17b668e3a",
+  "year": 2012,
+  "lat": 31.9636,
+  "lon": 34.8078,
+  "ratio": 1.176,
+  "place": "בית הספר חביב, ראשון לציון",
+  "caption": "בית הספר העברי הראשון.",
+  "credit": "Ynhockey, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28592573"
+ },
+ {
+  "id": "5e7138d0c6",
+  "year": 2021,
+  "lat": 32.8193,
+  "lon": 34.9944,
+  "ratio": 0.75,
+  "place": "קתדרלת אליהו הנביא, חיפה",
+  "caption": "כנסייה יוונית-קתולית בחיפה.",
+  "credit": "Zionsusi, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=110479156"
+ },
+ {
+  "id": "51569a70a1",
+  "year": 2007,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.5,
+  "place": "מצדה",
+  "caption": "מבט מהאוויר.",
+  "credit": "Godot13, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=24544318"
+ }
+]

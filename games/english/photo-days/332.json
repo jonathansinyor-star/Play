@@ -1,0 +1,67 @@
+[
+ {
+  "id": "78fb1d2ece",
+  "year": 1955,
+  "lat": 32.8167,
+  "lon": 35.2667,
+  "ratio": 1.023,
+  "place": "Kafr Manda",
+  "caption": "Work in the field.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113935052"
+ },
+ {
+  "id": "fc5fea2f70",
+  "year": 2025,
+  "lat": 32.4341,
+  "lon": 35.4855,
+  "ratio": 1.333,
+  "place": "Near Tel Te'omim",
+  "caption": "A decorated British armored car.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=161721278"
+ },
+ {
+  "id": "fbd777fe38",
+  "year": 2016,
+  "lat": 32.0734,
+  "lon": 34.78,
+  "ratio": 1.494,
+  "place": "Habima Square, Tel Aviv",
+  "caption": "Flowers outside the concert hall.",
+  "credit": "Limor Noah, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52606738"
+ },
+ {
+  "id": "a24c9dd492",
+  "year": 1944,
+  "lat": 32.7125,
+  "lon": 34.9491,
+  "ratio": 1.494,
+  "place": "Atlit detainee camp",
+  "caption": "Immigrants arriving at the camp.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59281190"
+ },
+ {
+  "id": "a9c9c97770",
+  "year": 1964,
+  "lat": 31.2387,
+  "lon": 34.7872,
+  "ratio": 1.478,
+  "place": "Youth Center, Beersheba",
+  "caption": "The opening of the youth center.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40824160"
+ }
+]

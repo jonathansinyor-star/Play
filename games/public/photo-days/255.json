@@ -1,0 +1,67 @@
+[
+ {
+  "id": "603d7b699f",
+  "year": 1959,
+  "lat": 32.8172,
+  "lon": 35.0017,
+  "ratio": 1.0,
+  "place": "העיר התחתית, חיפה",
+  "caption": "השכונה ב-1959.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733911"
+ },
+ {
+  "id": "88681f1821",
+  "year": 1987,
+  "lat": 33.2478,
+  "lon": 35.5483,
+  "ratio": 1.5,
+  "place": "משגב עם",
+  "caption": "איש ליד בונקר בקיבוץ.",
+  "credit": "מגי איילון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149716845"
+ },
+ {
+  "id": "aa501c1016",
+  "year": 2021,
+  "lat": 30.6131,
+  "lon": 34.8057,
+  "ratio": 1.333,
+  "place": "בראשית, מצפה רמון",
+  "caption": "מלון במצפה רמון.",
+  "credit": "סבתא דינה מקסטינה, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=105288607"
+ },
+ {
+  "id": "78d7e55631",
+  "year": 2012,
+  "lat": 32.9683,
+  "lon": 35.4911,
+  "ratio": 1.333,
+  "place": "בית הכנסת אבוהב, צפת",
+  "caption": "בית כנסת מהמאה ה-16 השוכן בלב העיר העתיקה של צפת.",
+  "credit": "leah tzur, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36053815"
+ },
+ {
+  "id": "f29719ad89",
+  "year": 1946,
+  "lat": 32.6065,
+  "lon": 35.2867,
+  "ratio": 1.527,
+  "place": "בית הכנסת הגדול, עפולה",
+  "caption": "בית הכנסת הגדול \"בית שלום\" בעפולה.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150608586"
+ }
+]

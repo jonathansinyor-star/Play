@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5f57782010",
+  "year": 2019,
+  "lat": 32.8194,
+  "lon": 35.0125,
+  "ratio": 1.333,
+  "place": "נמל חיפה",
+  "caption": "נמל ימי בחיפה, ישראל, על חוף הים התיכון.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=95590082"
+ },
+ {
+  "id": "935d14247e",
+  "year": 2010,
+  "lat": 32.1137,
+  "lon": 34.8052,
+  "ratio": 1.333,
+  "place": "אנו – מוזיאון העם היהודי, תל אביב",
+  "caption": "מוזיאון בישראל, ידוע גם בשם \"בית התפוצות\".",
+  "credit": "אבישי טייכר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9046407"
+ },
+ {
+  "id": "b85d894bc3",
+  "year": 1950,
+  "lat": 31.8227,
+  "lon": 34.9022,
+  "ratio": 0.947,
+  "place": "משמר דוד",
+  "caption": "אנדרטה בדרך בורמה.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113945865"
+ },
+ {
+  "id": "393cd17912",
+  "year": 1912,
+  "lat": 31.7692,
+  "lon": 35.2281,
+  "ratio": 1.494,
+  "place": "גיא בן הינום, ירושלים",
+  "caption": "מבט כללי.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59206777"
+ },
+ {
+  "id": "c07b0de40f",
+  "year": 2003,
+  "lat": 32.6719,
+  "lon": 35.1528,
+  "ratio": 1.333,
+  "place": "תחנת הרכבת כפר יהושע",
+  "caption": "תחנת הרכבת ב-2003.",
+  "credit": "Daniel Ventura, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000005279"
+ }
+]

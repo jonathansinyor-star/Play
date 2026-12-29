@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8da7ea5743",
+  "year": 1933,
+  "lat": 32.6825,
+  "lon": 35.3244,
+  "ratio": 1.477,
+  "place": "Iksal",
+  "caption": "A path between prickly pears.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546396"
+ },
+ {
+  "id": "31ba90e52a",
+  "year": 1950,
+  "lat": 31.7767,
+  "lon": 35.2161,
+  "ratio": 1.118,
+  "place": "National Institutions House, Jerusalem",
+  "caption": "Building in downtown Jerusalem, on King George Street.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112954126"
+ },
+ {
+  "id": "ad6fc0f8ed",
+  "year": 1973,
+  "lat": 32.4719,
+  "lon": 35.4812,
+  "ratio": 0.636,
+  "place": "Shluhot",
+  "caption": "Celebrating a new Torah scroll.",
+  "credit": "Menachem Lotan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001073"
+ },
+ {
+  "id": "8b49a636d2",
+  "year": 2024,
+  "lat": 31.918,
+  "lon": 35.0011,
+  "ratio": 2.166,
+  "place": "Modi'in-Maccabim-Re'ut",
+  "caption": "The town in 2024.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148960514"
+ },
+ {
+  "id": "70a9568643",
+  "year": 2015,
+  "lat": 32.0923,
+  "lon": 34.7917,
+  "ratio": 1.333,
+  "place": "Tzameret Towers, Tel Aviv",
+  "caption": "The tower in 2015.",
+  "credit": "shaula haitner, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=42258759"
+ }
+]

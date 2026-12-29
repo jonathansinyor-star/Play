@@ -1,0 +1,67 @@
+[
+ {
+  "id": "557f511fea",
+  "year": 2013,
+  "lat": 32.0325,
+  "lon": 34.7839,
+  "ratio": 0.899,
+  "place": "מקוה ישראל",
+  "caption": "היישוב ב-2013.",
+  "credit": "MichalGivon, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28982157"
+ },
+ {
+  "id": "316036f9aa",
+  "year": 1969,
+  "lat": 32.9795,
+  "lon": 35.5435,
+  "ratio": 1.018,
+  "place": "חצור הגלילית",
+  "caption": "רחוב בעיירה.",
+  "credit": "דב דפנאי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000930"
+ },
+ {
+  "id": "cd20657063",
+  "year": 2026,
+  "lat": 31.7777,
+  "lon": 35.071,
+  "ratio": 0.75,
+  "place": "רמת רזיאל",
+  "caption": "ברכת מעיין.",
+  "credit": "ישי סלומון \"במרחק נגיעה מירושלים\", ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=190811505"
+ },
+ {
+  "id": "b3126fa5af",
+  "year": 1947,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.434,
+  "place": "עין גב",
+  "caption": "שיעור מוזיקה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144441242"
+ },
+ {
+  "id": "c5cb57b0d3",
+  "year": 1962,
+  "lat": 31.525,
+  "lon": 34.5969,
+  "ratio": 1.426,
+  "place": "שדרות",
+  "caption": "מבט כללי.",
+  "credit": "דוד רובינגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000368"
+ }
+]

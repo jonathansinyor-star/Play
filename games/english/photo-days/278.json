@@ -1,0 +1,67 @@
+[
+ {
+  "id": "77a20a0d2e",
+  "year": 2020,
+  "lat": 31.236,
+  "lon": 34.8055,
+  "ratio": 1.333,
+  "place": "Turkish Railway Bridge near Beersheba",
+  "caption": "The bridge in Beersheba Stream Park.",
+  "credit": "Popi San HaMezuyefet, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=97866005"
+ },
+ {
+  "id": "d72a34a472",
+  "year": 2008,
+  "lat": 32.8114,
+  "lon": 34.9853,
+  "ratio": 1.253,
+  "place": "Shrine of the Báb, Haifa",
+  "caption": "The Shrine of the Báb.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5541689"
+ },
+ {
+  "id": "64c21d2e32",
+  "year": 1941,
+  "lat": 32.3963,
+  "lon": 34.9306,
+  "ratio": 0.995,
+  "place": "Givat Haim",
+  "caption": "The kibbutz in 1941.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70443282"
+ },
+ {
+  "id": "957b355469",
+  "year": 1958,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 1.021,
+  "place": "Makhtesh Ramon National Park",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010110"
+ },
+ {
+  "id": "33f933c876",
+  "year": 1972,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 0.675,
+  "place": "Dan",
+  "caption": "A social day at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143399138"
+ }
+]

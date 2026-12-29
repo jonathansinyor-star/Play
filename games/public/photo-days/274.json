@@ -1,0 +1,67 @@
+[
+ {
+  "id": "efc1b1dd5a",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.31,
+  "place": "הגושרים",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143660094"
+ },
+ {
+  "id": "14d5428fe6",
+  "year": 2022,
+  "lat": 32.665,
+  "lon": 35.2594,
+  "ratio": 0.562,
+  "place": "מגדל הגמל",
+  "caption": "מגדל שמירה בגניגר.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=124176065"
+ },
+ {
+  "id": "df29f6a2e5",
+  "year": 1951,
+  "lat": 32.7903,
+  "lon": 34.9912,
+  "ratio": 0.983,
+  "place": "בית הספר הריאלי העברי בחיפה",
+  "caption": "בית הספר הריאלי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113012970"
+ },
+ {
+  "id": "6d1ef23b3d",
+  "year": 2013,
+  "lat": 32.0325,
+  "lon": 34.7839,
+  "ratio": 1.523,
+  "place": "בית הכנסת במקוה ישראל",
+  "caption": "הבניין ב-2013.",
+  "credit": "Lutra435, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28974059"
+ },
+ {
+  "id": "4dd6a8a7af",
+  "year": 1930,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.483,
+  "place": "בית זרע",
+  "caption": "שלב ראשון בבניית הבית.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152843679"
+ }
+]

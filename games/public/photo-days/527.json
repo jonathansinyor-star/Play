@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2ff094b66d",
+  "year": 1970,
+  "lat": 32.9219,
+  "lon": 35.0761,
+  "ratio": 0.988,
+  "place": "בית הספר לקציני ים עכו",
+  "caption": "היישוב ב-1970.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113707910"
+ },
+ {
+  "id": "2bd7b4ba92",
+  "year": 2016,
+  "lat": 32.7024,
+  "lon": 35.1877,
+  "ratio": 1.333,
+  "place": "משטרת נהלל",
+  "caption": "משטרת נהלל הייתה תחנת משטרה שהוקמה על ידי הבריטים על מנת להגן על ישובי הסביבה.",
+  "credit": "תומר אלקה, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52410664"
+ },
+ {
+  "id": "9f3259a622",
+  "year": 1942,
+  "lat": 31.8107,
+  "lon": 35.1199,
+  "ratio": 1.558,
+  "place": "קריית ענבים",
+  "caption": "מבט מהאוויר.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=72402903"
+ },
+ {
+  "id": "b5d255d516",
+  "year": 2019,
+  "lat": 31.9542,
+  "lon": 34.9003,
+  "ratio": 1.333,
+  "place": "חאן חילו, לוד",
+  "caption": "המקום ב-2019.",
+  "credit": "Fadi-Nazareth, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=84532395"
+ },
+ {
+  "id": "acf484edd5",
+  "year": 1953,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 0.995,
+  "place": "בית השיטה",
+  "caption": "יציקת מבנה הרפת.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163124756"
+ }
+]

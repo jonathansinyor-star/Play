@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d482831737",
+  "year": 2000,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.498,
+  "place": "יפו",
+  "caption": "השכונה ב-2000.",
+  "credit": "ראובן אברמוביץ, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000005391"
+ },
+ {
+  "id": "964d89c151",
+  "year": 2026,
+  "lat": 32.973,
+  "lon": 35.4994,
+  "ratio": 1.333,
+  "place": "ביריה",
+  "caption": "היישוב ב-2026.",
+  "credit": "יהושעא, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=184977854"
+ },
+ {
+  "id": "182a7df2e4",
+  "year": 2011,
+  "lat": 31.7568,
+  "lon": 35.193,
+  "ratio": 1.333,
+  "place": "הולילנד, ירושלים",
+  "caption": "השכונה ב-2011.",
+  "credit": "Eddau, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=13280038"
+ },
+ {
+  "id": "eb04603a32",
+  "year": 1937,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 0.774,
+  "place": "עין גב",
+  "caption": "נשיאת חול גס מהחוף.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143851515"
+ },
+ {
+  "id": "723358b9c1",
+  "year": 1954,
+  "lat": 31.9275,
+  "lon": 34.8625,
+  "ratio": 1.494,
+  "place": "רמלה",
+  "caption": "רכב משוריין במצעד יום העצמאות.",
+  "credit": "Théodore Brauner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142829166"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bc289d49f1",
+  "year": 2010,
+  "lat": 31.757,
+  "lon": 35.2126,
+  "ratio": 1.408,
+  "place": "Mekor Chaim, Jerusalem",
+  "caption": "The old railway line.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35532802"
+ },
+ {
+  "id": "84a5e50730",
+  "year": 2007,
+  "lat": 31.3636,
+  "lon": 35.4295,
+  "ratio": 1.506,
+  "place": "Near Ein Gedi",
+  "caption": "Salt formations in the Dead Sea, from a helicopter.",
+  "credit": "Godot13, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=23868802"
+ },
+ {
+  "id": "8e43fe289b",
+  "year": 1948,
+  "lat": 32.5853,
+  "lon": 35.1844,
+  "ratio": 1.54,
+  "place": "Tel Megiddo",
+  "caption": "Tel Megiddo during the War of Independence.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112982997"
+ },
+ {
+  "id": "d0af24e159",
+  "year": 2019,
+  "lat": 32.6047,
+  "lon": 35.5522,
+  "ratio": 0.75,
+  "place": "The Turkish Railway bridge over Tavor River",
+  "caption": "The bridge in 2019.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=80745294"
+ },
+ {
+  "id": "ddae085ed4",
+  "year": 1951,
+  "lat": 32.0734,
+  "lon": 34.771,
+  "ratio": 0.988,
+  "place": "Beit Ha'Ir, Tel Aviv",
+  "caption": "The building in 1951.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112737176"
+ }
+]

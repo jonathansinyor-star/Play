@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e92965668d",
+  "year": 1940,
+  "lat": 32.7781,
+  "lon": 35.0231,
+  "ratio": 0.995,
+  "place": "Technion Faculty of Architecture, Haifa",
+  "caption": "The Technion building.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70429814"
+ },
+ {
+  "id": "e2c0666247",
+  "year": 2020,
+  "lat": 32.3239,
+  "lon": 34.8706,
+  "ratio": 1.333,
+  "place": "Netanya Railway Station",
+  "caption": "An old railway crane.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=91332385"
+ },
+ {
+  "id": "d16083021d",
+  "year": 1951,
+  "lat": 32.0805,
+  "lon": 34.7738,
+  "ratio": 0.981,
+  "place": "Dizengoff Street, Tel Aviv",
+  "caption": "Street in Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113813559"
+ },
+ {
+  "id": "654334b9b7",
+  "year": 2008,
+  "lat": 32.8808,
+  "lon": 35.575,
+  "ratio": 1.494,
+  "place": "Capernaum",
+  "caption": "The village in 2008.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5284823"
+ },
+ {
+  "id": "ae6870d8c7",
+  "year": 1998,
+  "lat": 32.5133,
+  "lon": 34.8968,
+  "ratio": 0.664,
+  "place": "Ancient Roman aqueduct in Caesarea Maritima",
+  "caption": "The Roman aqueduct.",
+  "credit": "isawnyu, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004621"
+ }
+]

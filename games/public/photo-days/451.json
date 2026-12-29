@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0facc39c91",
+  "year": 1950,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.487,
+  "place": "לביא",
+  "caption": "הבהמות במשק.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144223084"
+ },
+ {
+  "id": "61912046c3",
+  "year": 1946,
+  "lat": 33.0876,
+  "lon": 35.1735,
+  "ratio": 1.02,
+  "place": "חניתה",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70544116"
+ },
+ {
+  "id": "8c487557df",
+  "year": 2024,
+  "lat": 31.4848,
+  "lon": 34.9155,
+  "ratio": 1.778,
+  "place": "ליד דווימה",
+  "caption": "חורבת אום א-שקף.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=147337089"
+ },
+ {
+  "id": "dca8d62282",
+  "year": 1968,
+  "lat": 32.0645,
+  "lon": 34.7703,
+  "ratio": 1.5,
+  "place": "הבורסה לניירות ערך בתל אביב",
+  "caption": "יום מסחר בבורסה.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808272"
+ },
+ {
+  "id": "8acc9d11e6",
+  "year": 2016,
+  "lat": 32.7842,
+  "lon": 35.6365,
+  "ratio": 1.5,
+  "place": "עין גב",
+  "caption": "הנמל על הכינרת.",
+  "credit": "Eduard Marmet, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=59282004"
+ }
+]

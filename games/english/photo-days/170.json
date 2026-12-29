@@ -1,0 +1,67 @@
+[
+ {
+  "id": "30c3366970",
+  "year": 2015,
+  "lat": 32.0652,
+  "lon": 34.7831,
+  "ratio": 1.5,
+  "place": "Maariv Bridge, Tel Aviv",
+  "caption": "The bridge in 2015.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=42721834"
+ },
+ {
+  "id": "b02c4584c6",
+  "year": 1946,
+  "lat": 32.5665,
+  "lon": 35.3716,
+  "ratio": 1.004,
+  "place": "Geva",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70526556"
+ },
+ {
+  "id": "681c82101d",
+  "year": 1964,
+  "lat": 31.7717,
+  "lon": 35.2286,
+  "ratio": 0.987,
+  "place": "Mount Zion, Jerusalem",
+  "caption": "A visitor at King David's Tomb.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65112873"
+ },
+ {
+  "id": "1e123aa440",
+  "year": 1960,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 0.985,
+  "place": "Makhtesh Ramon National Park",
+  "caption": "Ancient remains.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65417621"
+ },
+ {
+  "id": "ae1e131ac4",
+  "year": 2022,
+  "lat": 32.7648,
+  "lon": 35.1569,
+  "ratio": 1.778,
+  "place": "Near Ka'abiyye-Tabbash-Hajajre",
+  "caption": "The town in 2022.",
+  "credit": "Hilik Agmon, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=119269450"
+ }
+]

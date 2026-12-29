@@ -1,0 +1,67 @@
+[
+ {
+  "id": "577c514237",
+  "year": 2015,
+  "lat": 32.8227,
+  "lon": 34.992,
+  "ratio": 2.419,
+  "place": "המושבה הגרמנית, חיפה",
+  "caption": "השכונה ב-2015.",
+  "credit": "אהוד הלפרין, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52577945"
+ },
+ {
+  "id": "4d58b640a1",
+  "year": 1957,
+  "lat": 29.7111,
+  "lon": 34.9791,
+  "ratio": 1.471,
+  "place": "באר אורה",
+  "caption": "דוד בן-גוריון מבקר בבסיס הגדנ\"ע.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6586000"
+ },
+ {
+  "id": "3c76de3006",
+  "year": 1945,
+  "lat": 31.9646,
+  "lon": 34.7279,
+  "ratio": 1.494,
+  "place": "חולות ראשון לציון",
+  "caption": "הקמת שכונת עזרה ובצרון.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6326175"
+ },
+ {
+  "id": "644949e031",
+  "year": 1970,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.386,
+  "place": "בית זרע",
+  "caption": "עובדי מפעל ארקל.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153299126"
+ },
+ {
+  "id": "a4c7de10af",
+  "year": 2022,
+  "lat": 32.4977,
+  "lon": 35.4505,
+  "ratio": 1.333,
+  "place": "עין שוקק",
+  "caption": "מעיין בעמק בית שאן.",
+  "credit": "Harel M, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116209377"
+ }
+]

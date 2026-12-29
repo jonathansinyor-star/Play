@@ -1,0 +1,67 @@
+[
+ {
+  "id": "83fcb2881b",
+  "year": 1946,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.546,
+  "place": "בית קשת",
+  "caption": "מבנה הביטחון וחדר האוכל הראשון.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149430819"
+ },
+ {
+  "id": "38fb602762",
+  "year": 2008,
+  "lat": 32.7885,
+  "lon": 34.9686,
+  "ratio": 1.504,
+  "place": "ליד חיפה",
+  "caption": "המבנה עם פסל הנחש על הכיפה.",
+  "credit": "David King, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276742"
+ },
+ {
+  "id": "08c54ec3b6",
+  "year": 2022,
+  "lat": 31.781,
+  "lon": 35.2131,
+  "ratio": 1.498,
+  "place": "רחוב בן-יהודה, ירושלים",
+  "caption": "רחוב במרכז ירושלים.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=125386438"
+ },
+ {
+  "id": "d13e8a6d56",
+  "year": 1988,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.435,
+  "place": "מצדה",
+  "caption": "מבצר עתיק מימי הורדוס ואתר היסטורי.",
+  "credit": "Iijjccoo, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000004611"
+ },
+ {
+  "id": "1b67609b81",
+  "year": 1950,
+  "lat": 32.1793,
+  "lon": 34.8034,
+  "ratio": 1.489,
+  "place": "מלון השרון, הרצליה",
+  "caption": "טרקלין המלון עם קיר האריחים של סבא.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70846561"
+ }
+]

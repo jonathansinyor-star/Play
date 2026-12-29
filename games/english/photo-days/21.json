@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b0fbff3b72",
+  "year": 1971,
+  "lat": 31.2395,
+  "lon": 34.79,
+  "ratio": 1.475,
+  "place": "KKL Street, Beersheba",
+  "caption": "A person in Bedouin dress crossing the street, in April.",
+  "credit": "Guus Gorter, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1971-04-26_Beer-Sheva_-_Straat_foto_2.jpg"
+ },
+ {
+  "id": "fedb371a97",
+  "year": 1964,
+  "lat": 32.18,
+  "lon": 34.871,
+  "ratio": 1.5,
+  "place": "Ahuza Street, Raanana",
+  "caption": "People walking along the main road.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ahuza_street_in_Raanana_1964.jpg"
+ },
+ {
+  "id": "7274736697",
+  "year": 1987,
+  "lat": 32.501,
+  "lon": 34.892,
+  "ratio": 1.489,
+  "place": "Caesarea",
+  "caption": "The excavations by the sea, in May.",
+  "credit": "Barbara Ann Spengler, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Israel_-_Caesarea_-_May_1987_-_19178967330.jpg"
+ },
+ {
+  "id": "7f7f756eba",
+  "year": 1952,
+  "lat": 32.658,
+  "lon": 35.104,
+  "ratio": 0.97,
+  "place": "Yokneam Moshava",
+  "caption": "Hoeing on the slope above rows of small new houses.",
+  "credit": "Benno Rothenberg, cropped, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yokneam_(997008136584005171).jpg"
+ },
+ {
+  "id": "3958857daf",
+  "year": 2011,
+  "lat": 31.7757,
+  "lon": 35.2277,
+  "ratio": 1.333,
+  "place": "Yitzhak Kariv Street, Jerusalem",
+  "caption": "The road and gardens outside the wall, from the Tower of David.",
+  "credit": "Ricardo Tulio Gandelman from Rio de Janeiro, Brazil, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:P1110096_(5884327136).jpg"
+ }
+]

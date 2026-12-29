@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bb808ef6eb",
+  "year": 1985,
+  "lat": 31.45,
+  "lon": 35.3833,
+  "ratio": 1.511,
+  "place": "עין גדי",
+  "caption": "מתרחצים בים המלח.",
+  "credit": "Gerd Eichmann, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004584"
+ },
+ {
+  "id": "dcbbabc607",
+  "year": 2012,
+  "lat": 31.7881,
+  "lon": 35.1782,
+  "ratio": 1.333,
+  "place": "מוצא, ירושלים",
+  "caption": "השכונה ב-2012.",
+  "credit": "zeevveez, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=36200109"
+ },
+ {
+  "id": "2750c3e2c6",
+  "year": 2020,
+  "lat": 31.2493,
+  "lon": 34.8003,
+  "ratio": 1.455,
+  "place": "בניין עיריית באר שבע",
+  "caption": "הבניין ב-2020.",
+  "credit": "BAswim, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=89183196"
+ },
+ {
+  "id": "d8fb3cc226",
+  "year": 1956,
+  "lat": 33.2075,
+  "lon": 35.5697,
+  "ratio": 1.42,
+  "place": "קריית שמונה",
+  "caption": "אופה במאפייה.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149398968"
+ },
+ {
+  "id": "d6fe3dde1b",
+  "year": 1949,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.514,
+  "place": "לביא",
+  "caption": "יום העלייה לקרקע.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144106162"
+ }
+]

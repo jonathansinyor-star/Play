@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dd236e5fee",
+  "year": 1964,
+  "lat": 31.8124,
+  "lon": 34.6465,
+  "ratio": 0.995,
+  "place": "Rova Alef, Ashdod",
+  "caption": "The neighborhood in 1964.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714196"
+ },
+ {
+  "id": "87c2e05525",
+  "year": 2016,
+  "lat": 31.6066,
+  "lon": 34.8868,
+  "ratio": 1.5,
+  "place": "Beit Govrin Police Station",
+  "caption": "The site in 2016.",
+  "credit": "Shahargarber, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52255755"
+ },
+ {
+  "id": "fdda1bd1a4",
+  "year": 2025,
+  "lat": 32.2572,
+  "lon": 34.8483,
+  "ratio": 1.333,
+  "place": "Udim",
+  "caption": "A groundwater lake in an old quarry.",
+  "credit": "VELOCITY_club, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=158491868"
+ },
+ {
+  "id": "88e7ca1f18",
+  "year": 1941,
+  "lat": 31.8323,
+  "lon": 34.8834,
+  "ratio": 1.299,
+  "place": "Hulda",
+  "caption": "Beside the children's house.",
+  "credit": "Abraham Malevsky, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=180853772"
+ },
+ {
+  "id": "a417cb5387",
+  "year": 1959,
+  "lat": 32.8172,
+  "lon": 35.0017,
+  "ratio": 0.97,
+  "place": "Downtown, Haifa",
+  "caption": "The neighborhood in 1959.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733960"
+ }
+]

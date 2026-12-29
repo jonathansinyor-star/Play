@@ -1,0 +1,67 @@
+[
+ {
+  "id": "26f960bfca",
+  "year": 2010,
+  "lat": 32.9044,
+  "lon": 35.4942,
+  "ratio": 1.333,
+  "place": "Near Kahal",
+  "caption": "The Nahal Amud trail.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54090737"
+ },
+ {
+  "id": "a901b0daf3",
+  "year": 2026,
+  "lat": 32.5671,
+  "lon": 34.9188,
+  "ratio": 1.322,
+  "place": "Near Ma'ayan Tzvi",
+  "caption": "Tulip hill.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=184662726"
+ },
+ {
+  "id": "8686e64b04",
+  "year": 1950,
+  "lat": 32.8083,
+  "lon": 35.0002,
+  "ratio": 1.415,
+  "place": "Herzl Street, Haifa",
+  "caption": "The street in 1950.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308288"
+ },
+ {
+  "id": "dfb217e1de",
+  "year": 1950,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 0.934,
+  "place": "Allenby Street, Tel Aviv",
+  "caption": "Thoroughfare in Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809525"
+ },
+ {
+  "id": "152ba968ea",
+  "year": 1969,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.536,
+  "place": "Ein Gev",
+  "caption": "The restaurant balcony.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144484929"
+ }
+]

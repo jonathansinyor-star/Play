@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5c5dff9a39",
+  "year": 1965,
+  "lat": 32.1682,
+  "lon": 34.8408,
+  "ratio": 1.399,
+  "place": "Sharon Cinema, Herzliya",
+  "caption": "The Sharon cinema.",
+  "credit": "Shoshana Migdal collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=198834367"
+ },
+ {
+  "id": "4a4b2fe1a2",
+  "year": 1935,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.508,
+  "place": "Degania Bet",
+  "caption": "General view.",
+  "credit": "Yosef Glazer, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152405901"
+ },
+ {
+  "id": "5b33532666",
+  "year": 1953,
+  "lat": 31.9587,
+  "lon": 34.8395,
+  "ratio": 0.988,
+  "place": "Tzrifin",
+  "caption": "An army base.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113783084"
+ },
+ {
+  "id": "a9261bf9af",
+  "year": 2015,
+  "lat": 32.8444,
+  "lon": 35.5251,
+  "ratio": 1.5,
+  "place": "Bet Yigʼal Alon",
+  "caption": "Aerial view.",
+  "credit": "ABRAHAM GRAICER, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63446755"
+ },
+ {
+  "id": "137c43cf10",
+  "year": 2019,
+  "lat": 32.5597,
+  "lon": 35.3378,
+  "ratio": 1.5,
+  "place": "Ein Izr'ael",
+  "caption": "The land around the village.",
+  "credit": "Deror Avi, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94981178"
+ }
+]

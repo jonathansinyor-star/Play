@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dad6e5d40e",
+  "year": 2020,
+  "lat": 32.0269,
+  "lon": 34.9167,
+  "ratio": 1.611,
+  "place": "Bnei Atarot",
+  "caption": "The moshav in 2020.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=87186708"
+ },
+ {
+  "id": "439dbec4cb",
+  "year": 1969,
+  "lat": 33.1,
+  "lon": 35.2885,
+  "ratio": 1.642,
+  "place": "Zar'it",
+  "caption": "Beside a chicken coop in the moshav.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149518765"
+ },
+ {
+  "id": "08a7ec672c",
+  "year": 2011,
+  "lat": 31.793,
+  "lon": 34.6364,
+  "ratio": 1.506,
+  "place": "Ashdod Performing Arts Center",
+  "caption": "Performing arts center in Ashdod.",
+  "credit": "Anatoli Axelrod, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53276977"
+ },
+ {
+  "id": "210dbfc1c7",
+  "year": 1948,
+  "lat": 32.9214,
+  "lon": 35.2569,
+  "ratio": 1.026,
+  "place": "Majd al-Krum",
+  "caption": "The village square, with children and seated men.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65189135"
+ },
+ {
+  "id": "be01d3151a",
+  "year": 1957,
+  "lat": 31.7994,
+  "lon": 35.2189,
+  "ratio": 0.984,
+  "place": "Tombs of the Sanhedrin, Jerusalem",
+  "caption": "Underground complex of 63 rock-cut tombs in Jerusalem.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995265"
+ }
+]

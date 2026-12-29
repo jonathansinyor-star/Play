@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c9cb0710a2",
+  "year": 2012,
+  "lat": 32.8066,
+  "lon": 34.9865,
+  "ratio": 1.5,
+  "place": "בית הפסטור שניידר, חיפה",
+  "caption": "בית מגורים בחיפה.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21516526"
+ },
+ {
+  "id": "66969a41a9",
+  "year": 1956,
+  "lat": 31.7742,
+  "lon": 35.2213,
+  "ratio": 0.667,
+  "place": "ימק\"א ירושלים",
+  "caption": "בניין ימק\"א מדרום-מזרח.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=11643995"
+ },
+ {
+  "id": "763ff05713",
+  "year": 2006,
+  "lat": 32.1622,
+  "lon": 34.8441,
+  "ratio": 1.333,
+  "place": "מוזיאון הרצליה לאמנות עכשווית",
+  "caption": "המוזיאון ב-2006.",
+  "credit": "David Shay, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=2847341"
+ },
+ {
+  "id": "0643e8c40b",
+  "year": 2024,
+  "lat": 31.8588,
+  "lon": 34.9217,
+  "ratio": 1.778,
+  "place": "תל גזר, ירושלים",
+  "caption": "שרידים עתיקים.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=152023880"
+ },
+ {
+  "id": "0610581e32",
+  "year": 1946,
+  "lat": 32.518,
+  "lon": 35.4254,
+  "ratio": 1.0,
+  "place": "חפצי-בה",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70526518"
+ }
+]

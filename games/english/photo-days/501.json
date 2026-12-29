@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e65c0dbdab",
+  "year": 1948,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.002,
+  "place": "Nahariya",
+  "caption": "Ancient remains.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66564847"
+ },
+ {
+  "id": "519fa204a3",
+  "year": 2021,
+  "lat": 31.2617,
+  "lon": 34.7619,
+  "ratio": 1.333,
+  "place": "Beersheba Children Park",
+  "caption": "The park in 2021.",
+  "credit": "Savta Dina MiKastina, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=105285737"
+ },
+ {
+  "id": "fc9555e614",
+  "year": 1980,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.552,
+  "place": "Ein Gev",
+  "caption": "Ein Gev seen from the west.",
+  "credit": "Daniel Ventura, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004407"
+ },
+ {
+  "id": "2dcdced7d3",
+  "year": 1956,
+  "lat": 32.2778,
+  "lon": 34.9153,
+  "ratio": 0.982,
+  "place": "Tzoran-Kadima",
+  "caption": "The town in 1956.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114002298"
+ },
+ {
+  "id": "559f518695",
+  "year": 2008,
+  "lat": 32.0866,
+  "lon": 34.8003,
+  "ratio": 1.333,
+  "place": "Park Tzameret, Tel Aviv",
+  "caption": "The neighborhood in 2008.",
+  "credit": "Vladi mir, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53741606"
+ }
+]

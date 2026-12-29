@@ -1,0 +1,67 @@
+[
+ {
+  "id": "92e7d21960",
+  "year": 1951,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 0.958,
+  "place": "Atlit",
+  "caption": "New immigrants arriving.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113717090"
+ },
+ {
+  "id": "e21eb92d68",
+  "year": 2021,
+  "lat": 31.7928,
+  "lon": 35.1133,
+  "ratio": 1.333,
+  "place": "Ein Rafa",
+  "caption": "The village in 2021.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=111923417"
+ },
+ {
+  "id": "76aadd97c2",
+  "year": 1949,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.517,
+  "place": "Tel Yosef",
+  "caption": "The kibbutz children.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146301141"
+ },
+ {
+  "id": "1bc6730cdf",
+  "year": 1969,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.469,
+  "place": "Ein Gev",
+  "caption": "The water level at the dock in the great flood.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144229049"
+ },
+ {
+  "id": "252488f192",
+  "year": 2009,
+  "lat": 30.8356,
+  "lon": 34.7733,
+  "ratio": 1.333,
+  "place": "Near Sde Boker",
+  "caption": "Landscape.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=8319931"
+ }
+]

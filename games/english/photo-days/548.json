@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cd832ed3de",
+  "year": 2015,
+  "lat": 32.0746,
+  "lon": 34.7915,
+  "ratio": 1.5,
+  "place": "HaShalom Interchange",
+  "caption": "Interchange in Tel Aviv-Yafo.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=42564069"
+ },
+ {
+  "id": "3efc025778",
+  "year": 1939,
+  "lat": 32.5903,
+  "lon": 35.0775,
+  "ratio": 1.456,
+  "place": "Dalia",
+  "caption": "The inner yard.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275581"
+ },
+ {
+  "id": "814a844477",
+  "year": 1950,
+  "lat": 29.6672,
+  "lon": 34.9142,
+  "ratio": 0.981,
+  "place": "Eilat Mountains",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113324972"
+ },
+ {
+  "id": "02ea735bcc",
+  "year": 2000,
+  "lat": 31.7681,
+  "lon": 35.1628,
+  "ratio": 0.75,
+  "place": "Church of St. John the Baptist",
+  "caption": "Church building in Ein Karem.",
+  "credit": "Atlas Nini, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21906369"
+ },
+ {
+  "id": "d3407b8d29",
+  "year": 2023,
+  "lat": 31.8006,
+  "lon": 34.6524,
+  "ratio": 1.5,
+  "place": "Kopf Youth Centre, Ashdod",
+  "caption": "Youth community centre in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142468162"
+ }
+]

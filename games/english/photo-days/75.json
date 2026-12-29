@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1e813edacd",
+  "year": 2013,
+  "lat": 30.9333,
+  "lon": 34.9833,
+  "ratio": 1.778,
+  "place": "HaMakhtesh HaGadol",
+  "caption": "Landscape.",
+  "credit": "Shmayar, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=72735223"
+ },
+ {
+  "id": "f39ea6c41a",
+  "year": 1937,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 0.93,
+  "place": "Ein HaShofet",
+  "caption": "Ploughing.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149325544"
+ },
+ {
+  "id": "71bebbebbd",
+  "year": 2018,
+  "lat": 31.7519,
+  "lon": 34.6797,
+  "ratio": 1.333,
+  "place": "Sde Uziyahu",
+  "caption": "The moshav in 2018.",
+  "credit": "Yaakov22, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73240838"
+ },
+ {
+  "id": "4975cdbc5a",
+  "year": 1951,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.517,
+  "place": "Beit Keshet",
+  "caption": "The kibbutz's seventh anniversary.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150341879"
+ },
+ {
+  "id": "8587e1438d",
+  "year": 1972,
+  "lat": 31.7767,
+  "lon": 35.2056,
+  "ratio": 1.5,
+  "place": "Knesset building, Jerusalem",
+  "caption": "The Knesset.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003387"
+ }
+]

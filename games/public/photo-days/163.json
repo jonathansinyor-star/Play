@@ -1,0 +1,67 @@
+[
+ {
+  "id": "512d72575d",
+  "year": 1964,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 1.026,
+  "place": "נמל אשדוד",
+  "caption": "המקום ב-1964.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714170"
+ },
+ {
+  "id": "f176d1b3af",
+  "year": 1948,
+  "lat": 32.7661,
+  "lon": 35.5515,
+  "ratio": 1.027,
+  "place": "חמי טבריה",
+  "caption": "חמי טבריה על שפת הכינרת.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65427072"
+ },
+ {
+  "id": "d23e678427",
+  "year": 2022,
+  "lat": 32.2855,
+  "lon": 34.9812,
+  "ratio": 1.707,
+  "place": "קלנסווה",
+  "caption": "היישוב ב-2022.",
+  "credit": "Mylenos, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=115701986"
+ },
+ {
+  "id": "df0dc99fe2",
+  "year": 1950,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 0.952,
+  "place": "רחוב אלנבי, תל אביב",
+  "caption": "רחוב מרכזי בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809636"
+ },
+ {
+  "id": "8bd02df409",
+  "year": 2012,
+  "lat": 31.3689,
+  "lon": 34.6201,
+  "ratio": 1.333,
+  "place": "ליד ברוש",
+  "caption": "דירי מפציצים.",
+  "credit": "Shspero, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28907530"
+ }
+]

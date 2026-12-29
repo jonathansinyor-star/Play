@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1865c16f67",
+  "year": 2022,
+  "lat": 31.7748,
+  "lon": 34.6646,
+  "ratio": 1.333,
+  "place": "מסוף ביג, אשדוד",
+  "caption": "בניית מסוף האוטובוסים.",
+  "credit": "ניקו גורלובצקי, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=146088511"
+ },
+ {
+  "id": "cedb9ea4d8",
+  "year": 2014,
+  "lat": 32.0324,
+  "lon": 34.7837,
+  "ratio": 1.5,
+  "place": "שדרת הדקלים",
+  "caption": "שדרת הדקלים.",
+  "credit": "DeLynxxx, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36367322"
+ },
+ {
+  "id": "54f2fba2df",
+  "year": 1965,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.496,
+  "place": "חמדיה",
+  "caption": "פורים בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173410840"
+ },
+ {
+  "id": "2c1518e6dc",
+  "year": 1955,
+  "lat": 31.5697,
+  "lon": 34.6159,
+  "ratio": 0.981,
+  "place": "שדה הנפט חלץ",
+  "caption": "שדה הנפט בחלץ.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113977142"
+ },
+ {
+  "id": "3015fb3a21",
+  "year": 1946,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.008,
+  "place": "דפנה",
+  "caption": "מבט מהאוויר.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533188"
+ }
+]

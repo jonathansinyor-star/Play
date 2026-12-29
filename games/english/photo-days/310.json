@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fe17147b30",
+  "year": 1927,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 1.384,
+  "place": "Gan Samuel",
+  "caption": "The kibbutz yard.",
+  "credit": "Z. Kotler, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=181246162"
+ },
+ {
+  "id": "ee2dd96dc6",
+  "year": 2014,
+  "lat": 30.8096,
+  "lon": 35.2439,
+  "ratio": 1.519,
+  "place": "Ein Husub Police Station",
+  "caption": "The building in 2014.",
+  "credit": "Ladyredsea, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=51991917"
+ },
+ {
+  "id": "ce9dd2d55f",
+  "year": 2007,
+  "lat": 31.6054,
+  "lon": 34.8983,
+  "ratio": 1.333,
+  "place": "Bayt Jibrin",
+  "caption": "Ancient remains.",
+  "credit": "Ladyredsea, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=35645506"
+ },
+ {
+  "id": "5ea6d6d57b",
+  "year": 1960,
+  "lat": 31.7802,
+  "lon": 35.2184,
+  "ratio": 1.5,
+  "place": "Rome Square",
+  "caption": "The Or-Gil cinema.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=13725515"
+ },
+ {
+  "id": "f07a60763d",
+  "year": 2022,
+  "lat": 32.8083,
+  "lon": 35.0002,
+  "ratio": 2.139,
+  "place": "Herzl Street, Haifa",
+  "caption": "The street in 2022.",
+  "credit": "Hanay, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=118756412"
+ }
+]

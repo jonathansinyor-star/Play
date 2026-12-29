@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d88523b6b6",
+  "year": 1934,
+  "lat": 32.8076,
+  "lon": 35.4538,
+  "ratio": 1.617,
+  "place": "חיטין",
+  "caption": "מבט כללי.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=13465798"
+ },
+ {
+  "id": "fd9d77b742",
+  "year": 2023,
+  "lat": 31.7926,
+  "lon": 34.6341,
+  "ratio": 1.5,
+  "place": "כיכר המפרשים, אשדוד",
+  "caption": "כיכר יהדות סלוניקי.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=141682628"
+ },
+ {
+  "id": "1c9bef1d63",
+  "year": 1957,
+  "lat": 29.5322,
+  "lon": 34.9404,
+  "ratio": 1.274,
+  "place": "נמל אילת",
+  "caption": "הנמל מהאוויר, עם פריגטה ואוניית סוחר.",
+  "credit": "ניר מאור מוזיאון ההעפלה וחיל הים, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36330711"
+ },
+ {
+  "id": "2ffd372da5",
+  "year": 2012,
+  "lat": 32.0631,
+  "lon": 34.7708,
+  "ratio": 0.75,
+  "place": "דיזנגוף רכוב על סוסתו, תל אביב",
+  "caption": "פסל דיזנגוף על סוסתו.",
+  "credit": "deror_avi, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=18652187"
+ },
+ {
+  "id": "15f93f2e9b",
+  "year": 1969,
+  "lat": 33.1,
+  "lon": 35.2885,
+  "ratio": 1.402,
+  "place": "זרעית",
+  "caption": "מבט כללי.",
+  "credit": "משה מילנר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149518766"
+ }
+]

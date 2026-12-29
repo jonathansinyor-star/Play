@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d7461b61f4",
+  "year": 1950,
+  "lat": 31.8103,
+  "lon": 35.1197,
+  "ratio": 1.006,
+  "place": "Kiryat Anavim",
+  "caption": "A path between pine trees on the way to the kibbutz.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kiryat_Anavim_(997008136319705171).jpg"
+ },
+ {
+  "id": "f5588a38b4",
+  "year": 2013,
+  "lat": 31.314,
+  "lon": 35.358,
+  "ratio": 1.506,
+  "place": "Masada",
+  "caption": "The cable car above the desert.",
+  "credit": "Sarah Murray from South Bend, IN, USA, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Masada_16292_(11819387653).jpg"
+ },
+ {
+  "id": "dd7a0635db",
+  "year": 1985,
+  "lat": 32.9196,
+  "lon": 35.0704,
+  "ratio": 1.006,
+  "place": "Khan al-Umdan, Acre",
+  "caption": "The arcaded courtyard and the clock tower.",
+  "credit": "Gerd Eichmann, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Akko-08-Khan_el-Umdan-Saeulenkarawanserei-1985-gje.jpg"
+ },
+ {
+  "id": "4ecb1f89c1",
+  "year": 1999,
+  "lat": 32.054,
+  "lon": 34.749,
+  "ratio": 1.432,
+  "place": "Jaffa",
+  "caption": "Small sailing boats in front of the Old City.",
+  "credit": "Reuven Abramovich Tsips, cropped, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_63577_port_of_jaffa.jpg"
+ },
+ {
+  "id": "193766cf20",
+  "year": 1965,
+  "lat": 31.6638,
+  "lon": 34.5665,
+  "ratio": 1.393,
+  "place": "Central Bus Station, Ashkelon",
+  "caption": "The new bus station, almost empty.",
+  "credit": "Unknown photographer, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:AshkelonCBS-1965.jpg"
+ }
+]

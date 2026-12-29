@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5bbc099f8a",
+  "year": 1958,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.606,
+  "place": "בית זרע",
+  "caption": "בית הספר.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152649136"
+ },
+ {
+  "id": "6e1091a958",
+  "year": 1946,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 0.988,
+  "place": "כפר סאלד",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70532685"
+ },
+ {
+  "id": "ea2e227c92",
+  "year": 1995,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.541,
+  "place": "יפו",
+  "caption": "מבט לים, עם צריח מסגד אל-בחר.",
+  "credit": "Túrelio, ויקישיתוף",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/?curid=9000001551"
+ },
+ {
+  "id": "47e57da161",
+  "year": 2014,
+  "lat": 31.7911,
+  "lon": 35.1962,
+  "ratio": 1.529,
+  "place": "גבעת שאול, ירושלים",
+  "caption": "השכונה ב-2014.",
+  "credit": "Djampa, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=34935026"
+ },
+ {
+  "id": "458fd1aa39",
+  "year": 2022,
+  "lat": 32.6111,
+  "lon": 35.2872,
+  "ratio": 1.778,
+  "place": "עפולה",
+  "caption": "היישוב ב-2022.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=127713981"
+ }
+]

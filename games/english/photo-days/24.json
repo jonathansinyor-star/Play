@@ -1,0 +1,67 @@
+[
+ {
+  "id": "08c3d42451",
+  "year": 1969,
+  "lat": 32.701,
+  "lon": 34.982,
+  "ratio": 1.597,
+  "place": "Ein Hod",
+  "caption": "A lane and a stone house in the artists' village on Mount Carmel.",
+  "credit": "Israel Press and Photo Agency (I.P.P.A.) photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_(990044491660205171).jpg"
+ },
+ {
+  "id": "f80df73615",
+  "year": 1983,
+  "lat": 32.069,
+  "lon": 34.784,
+  "ratio": 1.633,
+  "place": "Wholesale market, Tel Aviv",
+  "caption": "The vegetable market halls and parked trucks from above.",
+  "credit": "Tsevi Goldfarb, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_central_vegetable_market_in_Tel_Aviv_(FL45835328).jpg"
+ },
+ {
+  "id": "d191925467",
+  "year": 2011,
+  "lat": 31.7882,
+  "lon": 35.203,
+  "ratio": 1.333,
+  "place": "Central Bus Station, Jerusalem",
+  "caption": "People crossing Jaffa Road in front of the station.",
+  "credit": "User:Mattes, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Israel_Batch_2_(109).JPG"
+ },
+ {
+  "id": "daf0aede94",
+  "year": 1989,
+  "lat": 31.2,
+  "lon": 35.3625,
+  "ratio": 1.333,
+  "place": "Commercial centre, Ein Bokek",
+  "caption": "A shopping centre with a white zigzag roof, by the Dead Sea.",
+  "credit": "Michael Gilad, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ein_Bokek_commercial_center.jpg"
+ },
+ {
+  "id": "48462fea72",
+  "year": 2024,
+  "lat": 32.0115,
+  "lon": 34.7516,
+  "ratio": 1.331,
+  "place": "Kaf-Tet BeNovember station, Bat Yam",
+  "caption": "The light rail stop in the middle of the road.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kaf-Tet_b%27November_Station.jpg"
+ }
+]

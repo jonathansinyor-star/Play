@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8a5a942e2c",
+  "year": 1933,
+  "lat": 32.7021,
+  "lon": 35.2977,
+  "ratio": 1.817,
+  "place": "כנסיית הבשורה, נצרת",
+  "caption": "הכנסייה הישנה.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68589646"
+ },
+ {
+  "id": "f8717199a4",
+  "year": 2009,
+  "lat": 31.0725,
+  "lon": 35.3982,
+  "ratio": 1.5,
+  "place": "ליד נווה זוהר",
+  "caption": "מחנה העובדים הנטוש בסדום.",
+  "credit": "Lizzy Shaanan, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52292599"
+ },
+ {
+  "id": "3595630de9",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.409,
+  "place": "הגושרים",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143659087"
+ },
+ {
+  "id": "6398558799",
+  "year": 2023,
+  "lat": 32.8896,
+  "lon": 35.5147,
+  "ratio": 1.333,
+  "place": "כחל",
+  "caption": "המושב ב-2023.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=131364716"
+ },
+ {
+  "id": "3a2c8464a8",
+  "year": 1951,
+  "lat": 32.0687,
+  "lon": 34.769,
+  "ratio": 1.0,
+  "place": "שוק הכרמל, תל אביב",
+  "caption": "יום קניות בשוק.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112983434"
+ }
+]

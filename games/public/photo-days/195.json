@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d2eb39d8f4",
+  "year": 1957,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 0.98,
+  "place": "גינוסר",
+  "caption": "בקעת גינוסר.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659632"
+ },
+ {
+  "id": "59f1642f6e",
+  "year": 1948,
+  "lat": 31.885,
+  "lon": 34.8586,
+  "ratio": 1.613,
+  "place": "נען",
+  "caption": "הפלמ\"ח בקיבוץ.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113075812"
+ },
+ {
+  "id": "829e27392d",
+  "year": 2009,
+  "lat": 31.8082,
+  "lon": 34.6369,
+  "ratio": 1.333,
+  "place": "רצועת חוף אשדוד",
+  "caption": "חופי העיר אשדוד.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52684573"
+ },
+ {
+  "id": "39c8ca13f4",
+  "year": 1971,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.506,
+  "place": "נמל יפו",
+  "caption": "שיפוץ הנמל.",
+  "credit": "ראובן אברמוביץ ציפס, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000003173"
+ },
+ {
+  "id": "b060d000b4",
+  "year": 2022,
+  "lat": 32.8222,
+  "lon": 34.9919,
+  "ratio": 1.778,
+  "place": "בית שומאכר, חיפה",
+  "caption": "מבנה במושבה הגרמנית בחיפה.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117972863"
+ }
+]

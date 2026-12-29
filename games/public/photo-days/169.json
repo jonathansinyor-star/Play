@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8e36b61485",
+  "year": 1958,
+  "lat": 30.6668,
+  "lon": 34.7615,
+  "ratio": 1.035,
+  "place": "נחל צין",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114037719"
+ },
+ {
+  "id": "b764344660",
+  "year": 1940,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.341,
+  "place": "גינוסר",
+  "caption": "חקלאות בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=126637326"
+ },
+ {
+  "id": "9bcb00d5bd",
+  "year": 2008,
+  "lat": 31.596,
+  "lon": 34.6383,
+  "ratio": 1.494,
+  "place": "ליד גברעם",
+  "caption": "משאבת נפט בחלץ.",
+  "credit": "AVRAM GRAICER, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36311355"
+ },
+ {
+  "id": "8e10c7aec7",
+  "year": 1985,
+  "lat": 31.7803,
+  "lon": 34.6222,
+  "ratio": 1.544,
+  "place": "מצודת אשדוד ים",
+  "caption": "המצודה על חוף אשדוד.",
+  "credit": "Daniel Ventura, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004629"
+ },
+ {
+  "id": "f411283f1f",
+  "year": 2023,
+  "lat": 31.8009,
+  "lon": 35.125,
+  "ratio": 1.333,
+  "place": "עין חמד",
+  "caption": "שרידים עתיקים.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=134357712"
+ }
+]

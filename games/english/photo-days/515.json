@@ -1,0 +1,67 @@
+[
+ {
+  "id": "810f1d0d17",
+  "year": 2021,
+  "lat": 32.0849,
+  "lon": 34.7725,
+  "ratio": 0.75,
+  "place": "Ben Yehuda Street, Tel Aviv",
+  "caption": "Street in Tel Aviv.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=104165342"
+ },
+ {
+  "id": "63a5d0cb65",
+  "year": 1976,
+  "lat": 31.2277,
+  "lon": 34.2846,
+  "ratio": 1.5,
+  "place": "Kerem Shalom",
+  "caption": "Everyday life in the kibbutz.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150220330"
+ },
+ {
+  "id": "eb68a42baf",
+  "year": 1939,
+  "lat": 32.3818,
+  "lon": 34.8769,
+  "ratio": 1.344,
+  "place": "Kfar Vitkin",
+  "caption": "Camels carrying fodder across the Alexander stream.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275304"
+ },
+ {
+  "id": "445361e15d",
+  "year": 2012,
+  "lat": 32.4399,
+  "lon": 35.4976,
+  "ratio": 1.5,
+  "place": "Tel Te'omim",
+  "caption": "Mount Gilboa seen from the west.",
+  "credit": "Idobi, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=18653004"
+ },
+ {
+  "id": "3641db2590",
+  "year": 1950,
+  "lat": 32.7021,
+  "lon": 35.2977,
+  "ratio": 1.076,
+  "place": "Basilica of the Annunciation, Nazareth",
+  "caption": "The church in 1950.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113306827"
+ }
+]

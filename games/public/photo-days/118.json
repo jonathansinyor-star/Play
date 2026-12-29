@@ -1,0 +1,67 @@
+[
+ {
+  "id": "829c0d0ffb",
+  "year": 2021,
+  "lat": 32.7894,
+  "lon": 35.5369,
+  "ratio": 0.562,
+  "place": "בית אלומות, טבריה",
+  "caption": "הבניין ב-2021.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=111062283"
+ },
+ {
+  "id": "a09416ed9c",
+  "year": 1950,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 0.991,
+  "place": "כיכר ב' בנובמבר, תל אביב",
+  "caption": "כיכר בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809599"
+ },
+ {
+  "id": "46b6ec92ee",
+  "year": 2008,
+  "lat": 30.7989,
+  "lon": 35.2436,
+  "ratio": 2.381,
+  "place": "עין חצבה",
+  "caption": "צומת עין חצבה בכביש 90.",
+  "credit": "Raffaele Esposito, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34976409"
+ },
+ {
+  "id": "d810735804",
+  "year": 1938,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.408,
+  "place": "גבעת ברנר",
+  "caption": "שרידי אוהל אחרי סערת חורף.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275235"
+ },
+ {
+  "id": "2359a03677",
+  "year": 2012,
+  "lat": 31.7817,
+  "lon": 35.1907,
+  "ratio": 1.333,
+  "place": "המכללה האקדמית לחינוך ע\"ש דוד ילין, ירושלים",
+  "caption": "המקום ב-2012.",
+  "credit": "leah tzur, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36102729"
+ }
+]

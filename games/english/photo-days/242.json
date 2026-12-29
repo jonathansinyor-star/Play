@@ -1,0 +1,67 @@
+[
+ {
+  "id": "32be7d3e04",
+  "year": 1951,
+  "lat": 32.8121,
+  "lon": 35.0306,
+  "ratio": 1.0,
+  "place": "Kishon Port, Haifa",
+  "caption": "The Kishon stream.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113656297"
+ },
+ {
+  "id": "23e9afabb7",
+  "year": 1944,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 1.493,
+  "place": "Manara",
+  "caption": "The dairy barn.",
+  "credit": "Lazar Diner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154197564"
+ },
+ {
+  "id": "39719e491a",
+  "year": 2015,
+  "lat": 31.7768,
+  "lon": 35.2161,
+  "ratio": 1.333,
+  "place": "National Institutions House, Jerusalem",
+  "caption": "Building in downtown Jerusalem, on King George Street.",
+  "credit": "Morany84, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44166098"
+ },
+ {
+  "id": "e0fa900fe0",
+  "year": 2004,
+  "lat": 31.4563,
+  "lon": 35.3806,
+  "ratio": 1.333,
+  "place": "Ein Gedi",
+  "caption": "Ibexes on the Arugot trail.",
+  "credit": "buzzard525, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=37662766"
+ },
+ {
+  "id": "4d68a21d8f",
+  "year": 2019,
+  "lat": 32.765,
+  "lon": 35.3209,
+  "ratio": 1.333,
+  "place": "Tziporit Interchange",
+  "caption": "The interchange in 2019.",
+  "credit": "Gal Ben David, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=75873959"
+ }
+]

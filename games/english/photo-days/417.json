@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c84a9253b8",
+  "year": 1960,
+  "lat": 32.5056,
+  "lon": 35.4478,
+  "ratio": 1.009,
+  "place": "Gan HaShlosha National Park",
+  "caption": "Visitors relaxing by the water.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65414381"
+ },
+ {
+  "id": "a7e25e3642",
+  "year": 1943,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.182,
+  "place": "Beit Zera",
+  "caption": "The kibbutz in 1943.",
+  "credit": "Unknown author, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152974056"
+ },
+ {
+  "id": "b73a07a403",
+  "year": 2014,
+  "lat": 31.25,
+  "lon": 34.7997,
+  "ratio": 1.333,
+  "place": "Beersheba City Hall",
+  "caption": "City Hall from another angle.",
+  "credit": "Nati Buchnik, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36069264"
+ },
+ {
+  "id": "439b477ae1",
+  "year": 1970,
+  "lat": 32.0964,
+  "lon": 34.7837,
+  "ratio": 1.5,
+  "place": "Bar-Yehuda bridge, Tel Aviv",
+  "caption": "The bridge in north Tel Aviv.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149908227"
+ },
+ {
+  "id": "4c6bb24ddb",
+  "year": 2021,
+  "lat": 32.2436,
+  "lon": 34.8258,
+  "ratio": 1.333,
+  "place": "Hof HaSharon National Park",
+  "caption": "The park in 2021.",
+  "credit": "Gensha, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=110850721"
+ }
+]

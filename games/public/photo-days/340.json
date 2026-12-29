@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bd57056ced",
+  "year": 1957,
+  "lat": 31.6131,
+  "lon": 34.8983,
+  "ratio": 0.99,
+  "place": "בית גוברין - מרשה",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113942298"
+ },
+ {
+  "id": "f61b16a51b",
+  "year": 1939,
+  "lat": 33.0876,
+  "lon": 35.1735,
+  "ratio": 0.667,
+  "place": "חניתה",
+  "caption": "מגדל השמירה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59246431"
+ },
+ {
+  "id": "8677f0d16c",
+  "year": 2016,
+  "lat": 29.5264,
+  "lon": 34.937,
+  "ratio": 1.333,
+  "place": "ריף הדולפינים, אילת",
+  "caption": "דולפין באילת.",
+  "credit": "מוניר טלבי ובניו, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94948895"
+ },
+ {
+  "id": "dde825aa3f",
+  "year": 1975,
+  "lat": 32.0681,
+  "lon": 34.7701,
+  "ratio": 0.704,
+  "place": "נחלת בנימין, תל אביב",
+  "caption": "ממתינים לאוטובוס.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000003292"
+ },
+ {
+  "id": "b6bdf95ee0",
+  "year": 2022,
+  "lat": 32.8423,
+  "lon": 35.42,
+  "ratio": 2.03,
+  "place": "הר הקוץ",
+  "caption": "המקום ב-2022.",
+  "credit": "Yitzchak M, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116199823"
+ }
+]

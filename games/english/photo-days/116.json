@@ -1,0 +1,67 @@
+[
+ {
+  "id": "edee737e0a",
+  "year": 1948,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 1.464,
+  "place": "Manara",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142952406"
+ },
+ {
+  "id": "4e18953258",
+  "year": 2021,
+  "lat": 32.5519,
+  "lon": 35.4364,
+  "ratio": 0.562,
+  "place": "Beit HaShita",
+  "caption": "The two-story guard post and the museum.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=101322957"
+ },
+ {
+  "id": "d50d9f6e8f",
+  "year": 1957,
+  "lat": 33.0228,
+  "lon": 35.5776,
+  "ratio": 1.019,
+  "place": "Ayelet HaShahar",
+  "caption": "The kibbutz in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113936799"
+ },
+ {
+  "id": "7777e06abd",
+  "year": 1969,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 1.0,
+  "place": "Atlit",
+  "caption": "General view.",
+  "credit": "Dov Dafnai, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000934"
+ },
+ {
+  "id": "e77c7a0cb1",
+  "year": 2010,
+  "lat": 31.7884,
+  "lon": 35.1997,
+  "ratio": 0.75,
+  "place": "Jerusalem Chords Bridge",
+  "caption": "The footpath across the bridge.",
+  "credit": "Mokagi, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=10500510"
+ }
+]

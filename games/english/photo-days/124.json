@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ff015d6f2c",
+  "year": 2022,
+  "lat": 31.7324,
+  "lon": 34.8374,
+  "ratio": 1.254,
+  "place": "Kfar Menahem",
+  "caption": "The kibbutz in 2022.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=121202363"
+ },
+ {
+  "id": "c04bf230f8",
+  "year": 2013,
+  "lat": 32.4127,
+  "lon": 34.9046,
+  "ratio": 1.504,
+  "place": "Near Hadera",
+  "caption": "Aerial view.",
+  "credit": "Amos Meron, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30190043"
+ },
+ {
+  "id": "d123dd289b",
+  "year": 1952,
+  "lat": 32.0687,
+  "lon": 34.769,
+  "ratio": 0.969,
+  "place": "Carmel Market, Tel Aviv",
+  "caption": "Shopping at the market.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114087812"
+ },
+ {
+  "id": "0f8aa74ba6",
+  "year": 1968,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.361,
+  "place": "Hamadia",
+  "caption": "The watchtower.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173670597"
+ },
+ {
+  "id": "eed7a82d21",
+  "year": 1935,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.5,
+  "place": "Nazareth",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59177823"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "13231437ec",
+  "year": 1965,
+  "lat": 33.2075,
+  "lon": 35.57,
+  "ratio": 0.811,
+  "place": "קריית שמונה",
+  "caption": "משחק כדורגל על גבעה בעיר הצעירה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:101998_kiryat_shmona_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "8e8f900591",
+  "year": 2015,
+  "lat": 32.029,
+  "lon": 34.822,
+  "ratio": 1.5,
+  "place": "פארק אריאל שרון",
+  "caption": "פארק ירוק על הר הזבל לשעבר בחירייה.",
+  "credit": "arie tennbaum, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_45208_Park-Ariel_Sharon.JPG"
+ },
+ {
+  "id": "0bd6e5675a",
+  "year": 1996,
+  "lat": 31.04,
+  "lon": 35.37,
+  "ratio": 1.5,
+  "place": "מפעלי ים המלח, סדום",
+  "caption": "עשן מעל המפעל במדבר.",
+  "credit": "Yaakov Saar, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_The_Dead_Sea_works_in_Sodom.jpg"
+ },
+ {
+  "id": "06c9de3e1e",
+  "year": 1938,
+  "lat": 31.7766,
+  "lon": 35.2272,
+  "ratio": 1.35,
+  "place": "שער יפו, ירושלים",
+  "caption": "השער סגור, 17 באוקטובר, בזמן המרד הערבי.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019709578/"
+ },
+ {
+  "id": "f616d29453",
+  "year": 1980,
+  "lat": 32.1045,
+  "lon": 34.808,
+  "ratio": 0.639,
+  "place": "לונה פארק, תל אביב",
+  "caption": "הגלגל הענק מעל דוכני הפלאפל והגלידה.",
+  "credit": "Moshe Milner, Government Press Office, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Ferris_Wheel.jpg"
+ }
+]

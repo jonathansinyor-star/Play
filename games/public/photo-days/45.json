@@ -1,0 +1,67 @@
+[
+ {
+  "id": "faa3b426e5",
+  "year": 2016,
+  "lat": 31.7095,
+  "lon": 34.9706,
+  "ratio": 1.78,
+  "place": "תל ירמות",
+  "caption": "שרידים עתיקים.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=51522187"
+ },
+ {
+  "id": "ca3d84fab6",
+  "year": 2006,
+  "lat": 31.7806,
+  "lon": 35.2152,
+  "ratio": 1.333,
+  "place": "שערי חסד, ירושלים",
+  "caption": "השכונה ב-2006.",
+  "credit": "zeevveez, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=36201363"
+ },
+ {
+  "id": "5b322a06e2",
+  "year": 2017,
+  "lat": 32.5856,
+  "lon": 35.2417,
+  "ratio": 1.778,
+  "place": "ליד ניר יפה",
+  "caption": "מבט מהאוויר.",
+  "credit": "Sbl770, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=64733570"
+ },
+ {
+  "id": "53797d7774",
+  "year": 1933,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.296,
+  "place": "יפו",
+  "caption": "החוף בין יפו לתל אביב.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546192"
+ },
+ {
+  "id": "7f7aa3df8f",
+  "year": 1950,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.026,
+  "place": "עין גב",
+  "caption": "הקיבוץ ב-1950.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113728947"
+ }
+]

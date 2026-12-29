@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2d8d28bf8c",
+  "year": 1934,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.31,
+  "place": "Jaffa Port",
+  "caption": "Building the port's quay.",
+  "credit": "Matson Collection, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67194098"
+ },
+ {
+  "id": "ecc50503fc",
+  "year": 2023,
+  "lat": 33.044,
+  "lon": 35.4144,
+  "ratio": 1.333,
+  "place": "Kfar Bar'am",
+  "caption": "The village in 2023.",
+  "credit": "David Peled, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=131685166"
+ },
+ {
+  "id": "eabf8e58e7",
+  "year": 2013,
+  "lat": 30.7551,
+  "lon": 35.1601,
+  "ratio": 1.506,
+  "place": "Near Ein Hatzeva",
+  "caption": "A firing range by the road.",
+  "credit": "Sarah Murray, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35027823"
+ },
+ {
+  "id": "91731fb785",
+  "year": 1964,
+  "lat": 32.718,
+  "lon": 35.5719,
+  "ratio": 0.985,
+  "place": "Khirbet Kerak",
+  "caption": "A view of the Sea of Galilee.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66520561"
+ },
+ {
+  "id": "78a7993cbc",
+  "year": 1955,
+  "lat": 33.0728,
+  "lon": 35.2144,
+  "ratio": 0.984,
+  "place": "Nahal Betzet",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113692818"
+ }
+]

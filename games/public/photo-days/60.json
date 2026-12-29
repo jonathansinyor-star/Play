@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6e188ae2fd",
+  "year": 2022,
+  "lat": 32.67,
+  "lon": 35.0393,
+  "ratio": 1.778,
+  "place": "חורבת סומקה",
+  "caption": "שרידים עתיקים.",
+  "credit": "sbitiev, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=115579855"
+ },
+ {
+  "id": "93e844e683",
+  "year": 2013,
+  "lat": 32.0778,
+  "lon": 34.806,
+  "ratio": 0.661,
+  "place": "מגדל משה אביב, רמת גן",
+  "caption": "המגדל ב-2013.",
+  "credit": "Lahavcalev, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28452341"
+ },
+ {
+  "id": "2732c01d95",
+  "year": 1953,
+  "lat": 32.8143,
+  "lon": 34.998,
+  "ratio": 0.995,
+  "place": "קולנוע מאי, חיפה",
+  "caption": "קולנוע מאי.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113790177"
+ },
+ {
+  "id": "ea33ed058d",
+  "year": 1949,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 1.06,
+  "place": "צפת",
+  "caption": "חורבות בית כנסת.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150608591"
+ },
+ {
+  "id": "fed30bccc7",
+  "year": 1963,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.463,
+  "place": "אשדות יעקב מאוחד",
+  "caption": "בננות.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152269446"
+ }
+]

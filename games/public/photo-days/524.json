@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1326fd3fdb",
+  "year": 1934,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.268,
+  "place": "נמל יפו",
+  "caption": "בניית רציף הנמל.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67193954"
+ },
+ {
+  "id": "ebc896482d",
+  "year": 2024,
+  "lat": 31.7712,
+  "lon": 35.1865,
+  "ratio": 2.222,
+  "place": "המרכז הרפואי שערי צדק, ירושלים",
+  "caption": "ארובת בית החולים.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=149236528"
+ },
+ {
+  "id": "d829b47914",
+  "year": 1965,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.581,
+  "place": "בית זרע",
+  "caption": "מפעל ארקל בבנייה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153300659"
+ },
+ {
+  "id": "81d6881c6e",
+  "year": 1960,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 1.508,
+  "place": "גן שמואל",
+  "caption": "כוורנים ליד הכוורות.",
+  "credit": "יצחק איזנשטרק, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=181244224"
+ },
+ {
+  "id": "7a407acaef",
+  "year": 2009,
+  "lat": 32.7934,
+  "lon": 35.052,
+  "ratio": 1.5,
+  "place": "הלבניות, חיפה",
+  "caption": "הלבניות של מפרץ חיפה.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28852690"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6c78fe5ad8",
+  "year": 2015,
+  "lat": 30.9373,
+  "lon": 35.0429,
+  "ratio": 1.333,
+  "place": "ליד ירוחם",
+  "caption": "נוף.",
+  "credit": "ekeidar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59639199"
+ },
+ {
+  "id": "24ec1c1a09",
+  "year": 1946,
+  "lat": 32.7903,
+  "lon": 34.9912,
+  "ratio": 1.012,
+  "place": "בית הספר הריאלי העברי בחיפה",
+  "caption": "בית הספר הריאלי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70546934"
+ },
+ {
+  "id": "98e9ec3b23",
+  "year": 1959,
+  "lat": 29.6528,
+  "lon": 34.9322,
+  "ratio": 0.988,
+  "place": "עמודי עמרם",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113930075"
+ },
+ {
+  "id": "0ee2a6e09f",
+  "year": 2018,
+  "lat": 31.7122,
+  "lon": 34.8451,
+  "ratio": 1.333,
+  "place": "תחנת הכוח דליה",
+  "caption": "תחנת כח המופעלת בגז.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=72145568"
+ },
+ {
+  "id": "49540781a2",
+  "year": 1971,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.387,
+  "place": "בית השיטה",
+  "caption": "ילדי כיתה א'.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163083106"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1662289323",
+  "year": 1970,
+  "lat": 33.2789,
+  "lon": 35.5767,
+  "ratio": 0.977,
+  "place": "מטולה",
+  "caption": "המושבה הצפונית בארץ.",
+  "credit": "צלמי קק\"ל, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000976"
+ },
+ {
+  "id": "8b4333523b",
+  "year": 1956,
+  "lat": 31.2328,
+  "lon": 34.9867,
+  "ratio": 0.984,
+  "place": "תל עירא",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113982856"
+ },
+ {
+  "id": "ef9c83a7c0",
+  "year": 1948,
+  "lat": 32.055,
+  "lon": 34.7562,
+  "ratio": 1.002,
+  "place": "כיכר השעון, יפו",
+  "caption": "רחוב ומגדל השעון.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66590770"
+ },
+ {
+  "id": "a4870a2741",
+  "year": 2024,
+  "lat": 32.8152,
+  "lon": 35.4072,
+  "ratio": 2.222,
+  "place": "ליד עיילבון",
+  "caption": "היישוב ב-2024.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=145227039"
+ },
+ {
+  "id": "f977deb3b1",
+  "year": 2009,
+  "lat": 32.8303,
+  "lon": 34.9817,
+  "ratio": 1.504,
+  "place": "תחנת הרכבת חיפה – בת גלים",
+  "caption": "תחנת הרכבת ב-2009.",
+  "credit": "David King, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276550"
+ }
+]

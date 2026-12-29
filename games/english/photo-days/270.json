@@ -1,0 +1,67 @@
+[
+ {
+  "id": "641f00bead",
+  "year": 2016,
+  "lat": 32.3407,
+  "lon": 34.8755,
+  "ratio": 1.76,
+  "place": "Einstein Interchange, Netanya",
+  "caption": "Interchange on road 2, near Netanya.",
+  "credit": "Netanya Municipality, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59354527"
+ },
+ {
+  "id": "84bfc0b5f9",
+  "year": 1957,
+  "lat": 33.2217,
+  "lon": 35.5431,
+  "ratio": 1.011,
+  "place": "Hunin Fortress",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113936793"
+ },
+ {
+  "id": "50fe6ee467",
+  "year": 1938,
+  "lat": 31.7815,
+  "lon": 35.2176,
+  "ratio": 0.824,
+  "place": "Ben Yehuda Street, Jerusalem",
+  "caption": "Ben Yehuda Street.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149909114"
+ },
+ {
+  "id": "d97fa7e8c8",
+  "year": 2006,
+  "lat": 32.0452,
+  "lon": 34.7513,
+  "ratio": 0.665,
+  "place": "Ajami Water Tower, Jaffa",
+  "caption": "The tower in 2006.",
+  "credit": "Gad Shperer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22078797"
+ },
+ {
+  "id": "9382c31c6d",
+  "year": 2024,
+  "lat": 31.2412,
+  "lon": 34.7884,
+  "ratio": 1.778,
+  "place": "Museum of Islamic and Near Eastern Cultures, Beersheba",
+  "caption": "The museum in 2024.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=147522089"
+ }
+]

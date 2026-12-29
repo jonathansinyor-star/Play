@@ -1,0 +1,67 @@
+[
+ {
+  "id": "402abfe546",
+  "year": 2023,
+  "lat": 31.7497,
+  "lon": 34.9755,
+  "ratio": 1.778,
+  "place": "Tel Bet Shemesh",
+  "caption": "Ancient remains.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=134071317"
+ },
+ {
+  "id": "e3bc454809",
+  "year": 1957,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 0.69,
+  "place": "Nahal Oz",
+  "caption": "A guard tower.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150718441"
+ },
+ {
+  "id": "122f0c41c0",
+  "year": 1970,
+  "lat": 33.2478,
+  "lon": 35.5483,
+  "ratio": 1.5,
+  "place": "Misgav Am",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149716850"
+ },
+ {
+  "id": "52c710e1db",
+  "year": 1938,
+  "lat": 32.7225,
+  "lon": 35.5643,
+  "ratio": 1.303,
+  "place": "Kinneret",
+  "caption": "A mounted settlement policeman.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149397327"
+ },
+ {
+  "id": "f0d5e66b90",
+  "year": 2009,
+  "lat": 32.6863,
+  "lon": 35.3905,
+  "ratio": 1.333,
+  "place": "Mount Tabor",
+  "caption": "The parking lot at the top.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52577790"
+ }
+]

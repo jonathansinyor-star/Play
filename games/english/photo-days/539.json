@@ -1,0 +1,67 @@
+[
+ {
+  "id": "eaedb92182",
+  "year": 2015,
+  "lat": 32.0603,
+  "lon": 34.8258,
+  "ratio": 1.78,
+  "place": "Ramat Gan",
+  "caption": "HaBiluim Street.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=43307524"
+ },
+ {
+  "id": "163428119c",
+  "year": 1950,
+  "lat": 31.3503,
+  "lon": 34.4026,
+  "ratio": 1.502,
+  "place": "Ein HaShlosha",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142546949"
+ },
+ {
+  "id": "77d84c00bf",
+  "year": 2023,
+  "lat": 31.7173,
+  "lon": 34.6721,
+  "ratio": 1.778,
+  "place": "Near Masu'ot Yitzhak",
+  "caption": "Vine cuttings.",
+  "credit": "gavze, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130906966"
+ },
+ {
+  "id": "4f534b5742",
+  "year": 1970,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.987,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1970.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727129"
+ },
+ {
+  "id": "1a3712cb3d",
+  "year": 1946,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.5,
+  "place": "HaZore'a",
+  "caption": "The members' houses.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288516"
+ }
+]

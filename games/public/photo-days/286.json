@@ -1,0 +1,67 @@
+[
+ {
+  "id": "417ac69c18",
+  "year": 2022,
+  "lat": 32.1125,
+  "lon": 34.8017,
+  "ratio": 1.333,
+  "place": "אוניברסיטת תל אביב",
+  "caption": "גרם המדרגות בספרייה.",
+  "credit": "Saifunny, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=122962566"
+ },
+ {
+  "id": "f310e18cf6",
+  "year": 1959,
+  "lat": 29.5328,
+  "lon": 34.8903,
+  "ratio": 0.991,
+  "place": "נחל גשרון",
+  "caption": "חריתות סלע בנחל גשרון.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114034719"
+ },
+ {
+  "id": "7e6c4077ae",
+  "year": 2007,
+  "lat": 31.6767,
+  "lon": 34.8886,
+  "ratio": 0.75,
+  "place": "מערות לוזית",
+  "caption": "המקום ב-2007.",
+  "credit": "ראובן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36244587"
+ },
+ {
+  "id": "59277a1714",
+  "year": 2016,
+  "lat": 31.7518,
+  "lon": 35.1927,
+  "ratio": 1.778,
+  "place": "פיס ארנה ירושלים",
+  "caption": "ההיכל באוקטובר.",
+  "credit": "Little Savage, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52001726"
+ },
+ {
+  "id": "a0079e5f40",
+  "year": 1946,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.0,
+  "place": "כפר גלעדי",
+  "caption": "בית ההבראה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533538"
+ }
+]

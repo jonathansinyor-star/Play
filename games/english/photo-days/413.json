@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b2edd4da32",
+  "year": 1948,
+  "lat": 32.5598,
+  "lon": 35.395,
+  "ratio": 1.456,
+  "place": "Beit Shturman museum",
+  "caption": "The museum in 1948.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308892"
+ },
+ {
+  "id": "b7560cff38",
+  "year": 2011,
+  "lat": 32.0734,
+  "lon": 34.7794,
+  "ratio": 1.506,
+  "place": "Ya'akov Garden, Tel Aviv",
+  "caption": "Garden in Tel Aviv.",
+  "credit": "Ron Henzel, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=15476570"
+ },
+ {
+  "id": "76c561d613",
+  "year": 1958,
+  "lat": 30.6128,
+  "lon": 34.8017,
+  "ratio": 1.023,
+  "place": "Mitzpe Ramon",
+  "caption": "The town in 1958.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114031481"
+ },
+ {
+  "id": "04e3cef4e2",
+  "year": 2020,
+  "lat": 31.3159,
+  "lon": 34.596,
+  "ratio": 1.778,
+  "place": "ADI Negev - Nahalat Eran",
+  "caption": "The village in 2020.",
+  "credit": "ADI Negev-Nahalat Eran, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=91246051"
+ },
+ {
+  "id": "a2818ff1ac",
+  "year": 1985,
+  "lat": 32.8121,
+  "lon": 35.0306,
+  "ratio": 1.439,
+  "place": "Kishon Port, Haifa",
+  "caption": "The Kishon stream and the fishing harbor.",
+  "credit": "Yigal Shatz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004295"
+ }
+]

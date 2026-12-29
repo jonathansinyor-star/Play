@@ -1,0 +1,67 @@
+[
+ {
+  "id": "65b02e1ca3",
+  "year": 2021,
+  "lat": 32.0964,
+  "lon": 34.8083,
+  "ratio": 0.75,
+  "place": "Sheva Tahanot, Tel Aviv",
+  "caption": "Archaeological site in Tel Aviv.",
+  "credit": "Lg.eg.ag, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=100473042"
+ },
+ {
+  "id": "75baebce15",
+  "year": 2014,
+  "lat": 31.7674,
+  "lon": 35.2234,
+  "ratio": 1.333,
+  "place": "Templer communal hall, Jerusalem",
+  "caption": "The Templers communal hall, in the German Colony in Jerusalem.",
+  "credit": "Hadaxy, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36234252"
+ },
+ {
+  "id": "d38e368ddd",
+  "year": 1955,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.523,
+  "place": "Ein Gev",
+  "caption": "Tourist buses in the parking lot.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143988647"
+ },
+ {
+  "id": "6e986c2832",
+  "year": 1970,
+  "lat": 31.4704,
+  "lon": 34.5349,
+  "ratio": 1.174,
+  "place": "Sa'ad",
+  "caption": "In the playground.",
+  "credit": "David Israel, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155282935"
+ },
+ {
+  "id": "fdd24fc7a1",
+  "year": 1938,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.5,
+  "place": "Ma'abarot",
+  "caption": "The kibbutz in 1938.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270262"
+ }
+]

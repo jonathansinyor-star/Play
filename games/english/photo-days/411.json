@@ -1,0 +1,67 @@
+[
+ {
+  "id": "565b063136",
+  "year": 2014,
+  "lat": 31.789,
+  "lon": 35.2044,
+  "ratio": 1.333,
+  "place": "Jaffa Road, Jerusalem",
+  "caption": "October in the city.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146326236"
+ },
+ {
+  "id": "9c309e297c",
+  "year": 1930,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 0.618,
+  "place": "Tel Yosef",
+  "caption": "In the orchard.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146302024"
+ },
+ {
+  "id": "8eb9c6d422",
+  "year": 2007,
+  "lat": 32.0983,
+  "lon": 34.7916,
+  "ratio": 1.333,
+  "place": "Yarkon Bridge, Tel Aviv",
+  "caption": "Yarkon Park.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35534986"
+ },
+ {
+  "id": "9bc76d9d14",
+  "year": 1956,
+  "lat": 33.0484,
+  "lon": 35.4876,
+  "ratio": 0.989,
+  "place": "Rehaniya",
+  "caption": "The village in 1956.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114056907"
+ },
+ {
+  "id": "cf114c1c67",
+  "year": 2026,
+  "lat": 31.5065,
+  "lon": 34.5535,
+  "ratio": 1.333,
+  "place": "Armistice houses",
+  "caption": "The building in 2026.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=204547282"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "96878801c9",
+  "year": 2011,
+  "lat": 29.5403,
+  "lon": 34.9474,
+  "ratio": 1.333,
+  "place": "אילת",
+  "caption": "היישוב ב-2011.",
+  "credit": "cosmopolitan-views, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53189728"
+ },
+ {
+  "id": "734b078421",
+  "year": 1942,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.504,
+  "place": "גינוסר",
+  "caption": "המכבסה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127052058"
+ },
+ {
+  "id": "aaef787011",
+  "year": 1964,
+  "lat": 32.0805,
+  "lon": 34.7738,
+  "ratio": 1.165,
+  "place": "רחוב דיזנגוף, תל אביב",
+  "caption": "פינת גורדון, ערב יום העצמאות.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40135763"
+ },
+ {
+  "id": "0d0861faf6",
+  "year": 1957,
+  "lat": 31.0261,
+  "lon": 35.0639,
+  "ratio": 0.985,
+  "place": "ממשית",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010200"
+ },
+ {
+  "id": "e9813fead9",
+  "year": 2021,
+  "lat": 31.7826,
+  "lon": 35.1028,
+  "ratio": 1.333,
+  "place": "ליד גבעת יערים",
+  "caption": "המושב ב-2021.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112306961"
+ }
+]

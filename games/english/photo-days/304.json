@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4027a25172",
+  "year": 1937,
+  "lat": 32.0519,
+  "lon": 34.7594,
+  "ratio": 1.379,
+  "place": "Alhambra Cinema, Jaffa",
+  "caption": "The Alhambra cinema.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66506070"
+ },
+ {
+  "id": "8065053b0c",
+  "year": 2013,
+  "lat": 31.9075,
+  "lon": 34.8092,
+  "ratio": 1.439,
+  "place": "Clore Garden of Science, Rehovot",
+  "caption": "A nearly full-size dinosaur model.",
+  "credit": "MathKnight and Zachi Evenor, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=27353880"
+ },
+ {
+  "id": "655bb1fc52",
+  "year": 1964,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 0.996,
+  "place": "Old City of Acre",
+  "caption": "The square in front of the caravanserai.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65110552"
+ },
+ {
+  "id": "1b1fe09367",
+  "year": 1959,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.026,
+  "place": "Tel Katzir",
+  "caption": "The kibbutz in 1959.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113671489"
+ },
+ {
+  "id": "c2e775867c",
+  "year": 2024,
+  "lat": 32.3472,
+  "lon": 34.8985,
+  "ratio": 1.778,
+  "place": "Kfar Yedidia",
+  "caption": "The moshav in 2024.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=151213687"
+ }
+]

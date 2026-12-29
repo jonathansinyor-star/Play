@@ -1,0 +1,67 @@
+[
+ {
+  "id": "111c7dc9e2",
+  "year": 2025,
+  "lat": 32.9223,
+  "lon": 35.0705,
+  "ratio": 0.75,
+  "place": "עכו העתיקה",
+  "caption": "היישוב ב-2025.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=163086847"
+ },
+ {
+  "id": "e13b8822a5",
+  "year": 2011,
+  "lat": 32.8811,
+  "lon": 35.5751,
+  "ratio": 1.333,
+  "place": "בית הכנסת בכפר נחום",
+  "caption": "גומחה מגולפת בבית הכנסת העתיק.",
+  "credit": "Ian Scott, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35350764"
+ },
+ {
+  "id": "8aec64dcfe",
+  "year": 1933,
+  "lat": 32.6825,
+  "lon": 35.3244,
+  "ratio": 1.591,
+  "place": "אכסאל",
+  "caption": "בית ותנור אפייה בכפר.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546389"
+ },
+ {
+  "id": "4a0fa2efc6",
+  "year": 1955,
+  "lat": 32.1335,
+  "lon": 34.8292,
+  "ratio": 0.976,
+  "place": "הכפר הירוק",
+  "caption": "בית הספר החקלאי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114021715"
+ },
+ {
+  "id": "acede2dbc1",
+  "year": 1967,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 1.621,
+  "place": "נחל עוז",
+  "caption": "בתחילת הדרך.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142538694"
+ }
+]

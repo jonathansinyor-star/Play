@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dc08191591",
+  "year": 1958,
+  "lat": 31.7805,
+  "lon": 35.2218,
+  "ratio": 1.5,
+  "place": "בניין ג'נרלי, ירושלים",
+  "caption": "מצעד ותיקי ההגנה ביום העצמאות.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52592603"
+ },
+ {
+  "id": "964e2efdb8",
+  "year": 1948,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 0.789,
+  "place": "הר-טוב",
+  "caption": "אנשי פלמ\"ח מציבים שלט בתחנת המשטרה.",
+  "credit": "Israeli GPO photographer, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=115567654"
+ },
+ {
+  "id": "e5f4bbebaa",
+  "year": 2020,
+  "lat": 33.0605,
+  "lon": 35.2475,
+  "ratio": 1.333,
+  "place": "גורנות הגליל",
+  "caption": "בניית בית הספר היסודי.",
+  "credit": "Batka-gorets, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=92436287"
+ },
+ {
+  "id": "dbe2936ad4",
+  "year": 1964,
+  "lat": 33.2075,
+  "lon": 35.5697,
+  "ratio": 1.504,
+  "place": "קריית שמונה",
+  "caption": "מבט כללי.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149399711"
+ },
+ {
+  "id": "f50f672ff4",
+  "year": 2015,
+  "lat": 32.0845,
+  "lon": 34.8048,
+  "ratio": 0.562,
+  "place": "מגדל מנורה מבטחים, רמת גן",
+  "caption": "המגדל בבנייה, ביוני.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=43307566"
+ }
+]

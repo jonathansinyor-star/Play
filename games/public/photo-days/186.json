@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3c5b8d9fa0",
+  "year": 1962,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.019,
+  "place": "עין חרוד",
+  "caption": "הקיבוץ ב-1962.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729075"
+ },
+ {
+  "id": "b2068e009a",
+  "year": 1944,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 1.0,
+  "place": "מנרה",
+  "caption": "בניית מבנים.",
+  "credit": "הנדלר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154197548"
+ },
+ {
+  "id": "33957b9530",
+  "year": 1964,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.467,
+  "place": "נהריה",
+  "caption": "כרכרה רתומה לסוס במרכז העיר.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151174998"
+ },
+ {
+  "id": "c66c2380df",
+  "year": 2023,
+  "lat": 32.0591,
+  "lon": 34.8058,
+  "ratio": 1.257,
+  "place": "כיכר לבנה, תל אביב",
+  "caption": "פסל סביבתי מאת דני קרוון.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=140931670"
+ },
+ {
+  "id": "79e5b85aaf",
+  "year": 2011,
+  "lat": 32.4983,
+  "lon": 34.8907,
+  "ratio": 1.506,
+  "place": "ההיפודרום המערבי קיסריה",
+  "caption": "המקום ב-2011.",
+  "credit": "DerHexer , Wikimedia Commons, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=21635943"
+ }
+]

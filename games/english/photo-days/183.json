@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fa1e4118f1",
+  "year": 1937,
+  "lat": 32.6796,
+  "lon": 35.5778,
+  "ratio": 0.667,
+  "place": "Afikim",
+  "caption": "Ploughing.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59265166"
+ },
+ {
+  "id": "c642be95d7",
+  "year": 2022,
+  "lat": 32.3787,
+  "lon": 34.9836,
+  "ratio": 0.564,
+  "place": "HaMa'apil",
+  "caption": "The kibbutz in 2022.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=120530051"
+ },
+ {
+  "id": "3b00a86465",
+  "year": 1950,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.573,
+  "place": "Hamadia",
+  "caption": "The cowshed.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=172134724"
+ },
+ {
+  "id": "4273f920d7",
+  "year": 1964,
+  "lat": 31.7803,
+  "lon": 35.2156,
+  "ratio": 1.0,
+  "place": "Frumin House, Jerusalem",
+  "caption": "The Knesset during the prime minister's address.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40906727"
+ },
+ {
+  "id": "0aa7f7f62c",
+  "year": 2012,
+  "lat": 32.7897,
+  "lon": 35.0183,
+  "ratio": 0.75,
+  "place": "Neve Sha'anan water tower, Haifa",
+  "caption": "The tower in 2012.",
+  "credit": "Eneemann@gmail.com, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21964051"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "292121e8e8",
+  "year": 1957,
+  "lat": 31.7735,
+  "lon": 35.217,
+  "ratio": 1.052,
+  "place": "Schocken Library",
+  "caption": "The site in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995378"
+ },
+ {
+  "id": "ed71cb8134",
+  "year": 2010,
+  "lat": 32.1308,
+  "lon": 34.8411,
+  "ratio": 1.5,
+  "place": "Hakefar Hayarok interchange",
+  "caption": "The interchange in 2010.",
+  "credit": "Idobi ( talk ), Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9663231"
+ },
+ {
+  "id": "d8addf9ca4",
+  "year": 1944,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.017,
+  "place": "Degania Bet",
+  "caption": "The kibbutz in 1944.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70503019"
+ },
+ {
+  "id": "4dc1d2d028",
+  "year": 2021,
+  "lat": 32.5581,
+  "lon": 35.3675,
+  "ratio": 1.778,
+  "place": "Geva",
+  "caption": "The kibbutz in 2021.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=101346978"
+ },
+ {
+  "id": "29f2a2c8b2",
+  "year": 1997,
+  "lat": 32.7045,
+  "lon": 35.4045,
+  "ratio": 1.5,
+  "place": "Kadoorie Agricultural High School",
+  "caption": "Aerial view.",
+  "credit": "Doron Horovitz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22806813"
+ }
+]

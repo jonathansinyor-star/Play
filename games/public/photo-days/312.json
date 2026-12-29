@@ -1,0 +1,67 @@
+[
+ {
+  "id": "67d06b159d",
+  "year": 2025,
+  "lat": 32.5045,
+  "lon": 35.1242,
+  "ratio": 1.5,
+  "place": "ליד קציר",
+  "caption": "שכונה באום אל-פחם.",
+  "credit": "Moataz1997, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=172414421"
+ },
+ {
+  "id": "304fc89f90",
+  "year": 1966,
+  "lat": 32.6058,
+  "lon": 35.3073,
+  "ratio": 1.517,
+  "place": "מרחביה",
+  "caption": "ילדים משחקים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151345193"
+ },
+ {
+  "id": "1e5f6d3eb5",
+  "year": 1950,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 0.957,
+  "place": "כיכר ב' בנובמבר, תל אביב",
+  "caption": "כיכר בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809563"
+ },
+ {
+  "id": "0503562e3f",
+  "year": 1934,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.361,
+  "place": "כפר גלעדי",
+  "caption": "עיזה ותיש מהעדר.",
+  "credit": "יוסף שוייג, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155032755"
+ },
+ {
+  "id": "6160fad3ff",
+  "year": 2013,
+  "lat": 31.2487,
+  "lon": 34.7964,
+  "ratio": 1.339,
+  "place": "בית כנסת הפירמידה, באר שבע",
+  "caption": "בית כנסת בבאר שבע.",
+  "credit": "Ord12, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28434361"
+ }
+]

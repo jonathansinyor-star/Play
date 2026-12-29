@@ -1,0 +1,67 @@
+[
+ {
+  "id": "93bf164544",
+  "year": 1955,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.417,
+  "place": "Ein Gev",
+  "caption": "The vineyard north of the farm.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143988663"
+ },
+ {
+  "id": "0481f434fa",
+  "year": 2014,
+  "lat": 31.9643,
+  "lon": 34.8078,
+  "ratio": 1.333,
+  "place": "London Hotel, Rishon LeZion",
+  "caption": "The building in 2014.",
+  "credit": "Itarclisr, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36363037"
+ },
+ {
+  "id": "42216677d0",
+  "year": 1974,
+  "lat": 31.7767,
+  "lon": 35.2056,
+  "ratio": 1.5,
+  "place": "Knesset building, Jerusalem",
+  "caption": "The Knesset above the fog in the Valley of the Cross.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003457"
+ },
+ {
+  "id": "94f8152847",
+  "year": 1946,
+  "lat": 32.6672,
+  "lon": 35.4486,
+  "ratio": 1.467,
+  "place": "Kfar Kisch",
+  "caption": "Putting up the first hut.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149485042"
+ },
+ {
+  "id": "004ccefdc4",
+  "year": 2025,
+  "lat": 32.5096,
+  "lon": 35.4753,
+  "ratio": 1.333,
+  "place": "Near Mesilot",
+  "caption": "The Kantara bridge.",
+  "credit": "Tsur Halamish, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=176029984"
+ }
+]

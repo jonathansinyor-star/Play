@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ca2855ab06",
+  "year": 1960,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.662,
+  "place": "בית השיטה",
+  "caption": "תיקון בגדים במחסן.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163123579"
+ },
+ {
+  "id": "e37be2f0c8",
+  "year": 2019,
+  "lat": 32.8065,
+  "lon": 34.9855,
+  "ratio": 1.333,
+  "place": "חיפה",
+  "caption": "היישוב ב-2019.",
+  "credit": "Alexander Yampolsky, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=124580224"
+ },
+ {
+  "id": "1b1c78df8f",
+  "year": 1946,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.5,
+  "place": "כפר בלום",
+  "caption": "תאואים חוצים את הירדן.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288572"
+ },
+ {
+  "id": "0cd786b1ca",
+  "year": 2013,
+  "lat": 31.6894,
+  "lon": 34.6711,
+  "ratio": 1.5,
+  "place": "בית הסביל",
+  "caption": "אתר ארכאולוגי בחבל לכיש.",
+  "credit": "Gilda1234, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29025967"
+ },
+ {
+  "id": "d78997082b",
+  "year": 1975,
+  "lat": 31.963,
+  "lon": 34.8035,
+  "ratio": 1.611,
+  "place": "גן המושבה, ראשון לציון",
+  "caption": "פארק עירוני מרכזי בראשון לציון.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142509048"
+ }
+]

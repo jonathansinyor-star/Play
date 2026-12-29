@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d3de81c08e",
+  "year": 1954,
+  "lat": 32.4961,
+  "lon": 35.4989,
+  "ratio": 0.981,
+  "place": "בית שאן",
+  "caption": "חקלאות בעמק.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113316745"
+ },
+ {
+  "id": "342f4e9ee0",
+  "year": 1985,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.359,
+  "place": "יפו",
+  "caption": "הכניסה הצפונית.",
+  "credit": "ראובן אברמוביץ, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004712"
+ },
+ {
+  "id": "353a9fafcb",
+  "year": 1945,
+  "lat": 31.782,
+  "lon": 35.2196,
+  "ratio": 1.008,
+  "place": "כיכר ציון, ירושלים",
+  "caption": "רחוב יפו ליד הכיכר.",
+  "credit": "JNF, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59287188"
+ },
+ {
+  "id": "581ca39a68",
+  "year": 2009,
+  "lat": 32.8119,
+  "lon": 35.0019,
+  "ratio": 1.504,
+  "place": "נמל חיפה",
+  "caption": "נמל ימי בחיפה, ישראל, על חוף הים התיכון.",
+  "credit": "David King, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276522"
+ },
+ {
+  "id": "f2688413b3",
+  "year": 2022,
+  "lat": 31.0705,
+  "lon": 35.3524,
+  "ratio": 1.333,
+  "place": "מישור עמיעז",
+  "caption": "מישור הממוקם בדרום מדבר יהודה.",
+  "credit": "hatul, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116734959"
+ }
+]

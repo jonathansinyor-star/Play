@@ -1,0 +1,67 @@
+[
+ {
+  "id": "55ab81ef78",
+  "year": 1946,
+  "lat": 32.804,
+  "lon": 34.989,
+  "ratio": 1.41,
+  "place": "חיפה",
+  "caption": "מבט מהכרמל אל העיר, הנמל והמפרץ, במאי.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019704294/"
+ },
+ {
+  "id": "b38eeb7eda",
+  "year": 1920,
+  "lat": 31.2405,
+  "lon": 34.788,
+  "ratio": 1.227,
+  "place": "באר שבע",
+  "caption": "קבלת פנים לנציב העליון הרברט סמואל, 16 בנובמבר.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019700793/"
+ },
+ {
+  "id": "e0db4c6b0e",
+  "year": 1931,
+  "lat": 31.7785,
+  "lon": 35.23,
+  "ratio": 1.427,
+  "place": "ירושלים",
+  "caption": "ספינת האוויר גרף צפלין מעל העיר העתיקה, 11 באפריל. ברקע הר הזיתים.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019696219/"
+ },
+ {
+  "id": "d2da008995",
+  "year": 1939,
+  "lat": 31.955,
+  "lon": 34.785,
+  "ratio": 1.425,
+  "place": "ראשון לציון",
+  "caption": "בציר ענבים בכרמים שמדרום־מערב למושבה, באוגוסט.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019710531/"
+ },
+ {
+  "id": "148fcbeb8a",
+  "year": 1936,
+  "lat": 32.056,
+  "lon": 34.754,
+  "ratio": 1.297,
+  "place": "יפו",
+  "caption": "הרחוב החדש לאורך הים, חסום בגדרות תיל בזמן המרד הערבי.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019708813/"
+ }
+]

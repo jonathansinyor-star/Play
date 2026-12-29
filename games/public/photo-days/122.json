@@ -1,0 +1,67 @@
+[
+ {
+  "id": "07480abb4d",
+  "year": 1956,
+  "lat": 31.4667,
+  "lon": 35.3944,
+  "ratio": 0.985,
+  "place": "עין גדי",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113961881"
+ },
+ {
+  "id": "7b977d1d4c",
+  "year": 2017,
+  "lat": 32.4437,
+  "lon": 34.9512,
+  "ratio": 1.407,
+  "place": "תחנת הרכבת חדרה – מזרח",
+  "caption": "תחנת הרכבת הישנה.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58519439"
+ },
+ {
+  "id": "f35c41fc00",
+  "year": 1949,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.481,
+  "place": "לביא",
+  "caption": "הבהמות במשק.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144223104"
+ },
+ {
+  "id": "59d5fb5662",
+  "year": 2015,
+  "lat": 32.8117,
+  "lon": 35.005,
+  "ratio": 0.708,
+  "place": "מוזיאון רכבת ישראל, חיפה",
+  "caption": "מוזיאון הרכבת הלאומי.",
+  "credit": "Loza1976, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44185565"
+ },
+ {
+  "id": "ecf1c7d327",
+  "year": 1985,
+  "lat": 31.6314,
+  "lon": 34.7111,
+  "ratio": 1.39,
+  "place": "חבל לכיש",
+  "caption": "משפחת חקלאים מעבירה ציוד לשדה.",
+  "credit": "ענבי טלי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001395"
+ }
+]

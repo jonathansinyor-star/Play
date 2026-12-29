@@ -1,0 +1,67 @@
+[
+ {
+  "id": "59a53146a9",
+  "year": 1958,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 0.988,
+  "place": "Port of Haifa",
+  "caption": "The Medrano Circus arriving at the port.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733707"
+ },
+ {
+  "id": "e75da3740f",
+  "year": 2019,
+  "lat": 29.5419,
+  "lon": 34.9388,
+  "ratio": 1.333,
+  "place": "Love Square, Eilat",
+  "caption": "Eilat's love sign.",
+  "credit": "Franzium, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=85866387"
+ },
+ {
+  "id": "a7b0548bf1",
+  "year": 2009,
+  "lat": 31.245,
+  "lon": 34.8406,
+  "ratio": 0.75,
+  "place": "Tel Be'er Sheva, Beersheba",
+  "caption": "The water system at Tel Be'er Sheva.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7424805"
+ },
+ {
+  "id": "cc58446017",
+  "year": 1964,
+  "lat": 31.7714,
+  "lon": 35.2243,
+  "ratio": 0.991,
+  "place": "Mishkenot Sha'ananim, Jerusalem",
+  "caption": "Landscape.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66511074"
+ },
+ {
+  "id": "54902c35d2",
+  "year": 1934,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 1.0,
+  "place": "Safed",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151013573"
+ }
+]

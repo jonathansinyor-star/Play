@@ -1,0 +1,67 @@
+[
+ {
+  "id": "35123ad297",
+  "year": 2014,
+  "lat": 32.0933,
+  "lon": 34.8656,
+  "ratio": 1.509,
+  "place": "עופר הקניון הגדול, פתח תקווה",
+  "caption": "מרכז קניות בפתח תקווה.",
+  "credit": "Dvirraz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31094810"
+ },
+ {
+  "id": "442c9f3a8f",
+  "year": 1965,
+  "lat": 31.4239,
+  "lon": 34.4897,
+  "ratio": 1.02,
+  "place": "בארי",
+  "caption": "שלולית של מי שיטפונות.",
+  "credit": "דוד הירשפלד, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154262138"
+ },
+ {
+  "id": "35cb173e76",
+  "year": 1950,
+  "lat": 31.7856,
+  "lon": 35.2122,
+  "ratio": 1.489,
+  "place": "שוק מחנה יהודה",
+  "caption": "שוק מחנה יהודה.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52451160"
+ },
+ {
+  "id": "288997aceb",
+  "year": 1946,
+  "lat": 32.4702,
+  "lon": 35.5024,
+  "ratio": 1.332,
+  "place": "עין הנצי\"ב",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146669332"
+ },
+ {
+  "id": "94f64b85f4",
+  "year": 2022,
+  "lat": 32.8248,
+  "lon": 35.4999,
+  "ratio": 1.729,
+  "place": "הר ארבל",
+  "caption": "מבט כללי.",
+  "credit": "mosherf, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114147232"
+ }
+]

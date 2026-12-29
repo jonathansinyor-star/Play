@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5ab31b3a6b",
+  "year": 2020,
+  "lat": 31.238,
+  "lon": 34.3425,
+  "ratio": 1.333,
+  "place": "סופה",
+  "caption": "בונים עפיפונים בקיבוץ.",
+  "credit": "Segevmatuf, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113141915"
+ },
+ {
+  "id": "0e50512928",
+  "year": 1924,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.543,
+  "place": "בית זרע",
+  "caption": "הרפת והבהמות.",
+  "credit": "ארושקס צבי אורון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154993025"
+ },
+ {
+  "id": "66aa8f8504",
+  "year": 2016,
+  "lat": 32.3193,
+  "lon": 34.8711,
+  "ratio": 1.778,
+  "place": "המכללה האקדמית לחברה ואמנויות, נתניה",
+  "caption": "המקום ב-2016.",
+  "credit": "Shirleysegal, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=54243688"
+ },
+ {
+  "id": "a79f5aa1b0",
+  "year": 1975,
+  "lat": 32.5663,
+  "lon": 34.94,
+  "ratio": 1.48,
+  "place": "מעיין צבי",
+  "caption": "חדר האוכל החדש מבפנים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=170549267"
+ },
+ {
+  "id": "bd6b8bb714",
+  "year": 1959,
+  "lat": 30.5029,
+  "lon": 34.6392,
+  "ratio": 1.032,
+  "place": "הר רמון",
+  "caption": "הר במדבר נגב בדרום.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114032367"
+ }
+]

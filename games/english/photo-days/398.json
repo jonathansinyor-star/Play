@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ecf3f1d681",
+  "year": 1953,
+  "lat": 33.0436,
+  "lon": 35.4141,
+  "ratio": 0.994,
+  "place": "Kfar Bar'am",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113937711"
+ },
+ {
+  "id": "54e35fb16d",
+  "year": 2013,
+  "lat": 32.2485,
+  "lon": 34.9265,
+  "ratio": 1.509,
+  "place": "Tel Mond",
+  "caption": "The town in 2013.",
+  "credit": "Asher aloni, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28560996"
+ },
+ {
+  "id": "dc20c1a1e0",
+  "year": 1995,
+  "lat": 31.7808,
+  "lon": 35.2036,
+  "ratio": 1.5,
+  "place": "Supreme Court of Israel building, Jerusalem",
+  "caption": "The Supreme Court with a hotel behind it.",
+  "credit": "Tsvika Israeli, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004390"
+ },
+ {
+  "id": "75729cf4ac",
+  "year": 2025,
+  "lat": 32.0322,
+  "lon": 34.7835,
+  "ratio": 1.333,
+  "place": "Mikveh Israel's Palms Boulevard",
+  "caption": "The street in 2025.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=174816714"
+ },
+ {
+  "id": "157a670d03",
+  "year": 1944,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.007,
+  "place": "Beit Keshet",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149838892"
+ }
+]

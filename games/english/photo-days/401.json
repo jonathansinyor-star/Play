@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b4ddd8ff16",
+  "year": 1950,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 0.982,
+  "place": "November 2 Square, Tel Aviv",
+  "caption": "Square in Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809529"
+ },
+ {
+  "id": "5dafc151b3",
+  "year": 2009,
+  "lat": 31.245,
+  "lon": 34.8406,
+  "ratio": 1.333,
+  "place": "Tel Be'er Sheva, Beersheba",
+  "caption": "The site in 2009.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7424778"
+ },
+ {
+  "id": "ee173af105",
+  "year": 1964,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 0.985,
+  "place": "Old City of Acre",
+  "caption": "The harbor and the caravanserai's tower.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65403588"
+ },
+ {
+  "id": "27d74af818",
+  "year": 2024,
+  "lat": 31.5894,
+  "lon": 34.6021,
+  "ratio": 1.333,
+  "place": "Gvar'am",
+  "caption": "Landscape.",
+  "credit": "Yitzchak M, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=157150617"
+ },
+ {
+  "id": "6abb632b4e",
+  "year": 1935,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 0.736,
+  "place": "Tel Yosef",
+  "caption": "Digging wells.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146302437"
+ }
+]

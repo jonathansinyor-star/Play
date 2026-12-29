@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7d3fa0ce5b",
+  "year": 1952,
+  "lat": 32.0748,
+  "lon": 34.788,
+  "ratio": 1.467,
+  "place": "הקריה, תל אביב",
+  "caption": "מתחם בתל אביב המשמש את צה\"ל ומשרד הביטחון.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114101770"
+ },
+ {
+  "id": "758bd83bec",
+  "year": 2014,
+  "lat": 31.8933,
+  "lon": 34.769,
+  "ratio": 1.778,
+  "place": "תל שלף",
+  "caption": "שרידים עתיקים.",
+  "credit": "ekeidar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59638970"
+ },
+ {
+  "id": "73aac21a23",
+  "year": 1939,
+  "lat": 32.4958,
+  "lon": 35.4749,
+  "ratio": 0.667,
+  "place": "מסילות",
+  "caption": "בניית תעלת השקיה מבטון.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59246634"
+ },
+ {
+  "id": "b8a10e9b67",
+  "year": 1964,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.5,
+  "place": "כפר בלום",
+  "caption": "העמסת אספסת מיובשת.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40210217"
+ },
+ {
+  "id": "4ecb41fdaa",
+  "year": 2019,
+  "lat": 32.8149,
+  "lon": 35.4071,
+  "ratio": 1.333,
+  "place": "ליד עיילבון",
+  "caption": "בקעת בית נטופה מוצפת, באפריל.",
+  "credit": "Shayshal2, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=78106340"
+ }
+]

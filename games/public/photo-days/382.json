@@ -1,0 +1,67 @@
+[
+ {
+  "id": "acd888d8c4",
+  "year": 1948,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.628,
+  "place": "נצרת",
+  "caption": "בימי מלחמת העצמאות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112967188"
+ },
+ {
+  "id": "68fa691d7a",
+  "year": 2009,
+  "lat": 31.8092,
+  "lon": 34.6392,
+  "ratio": 1.333,
+  "place": "גן אלישבע, אשדוד",
+  "caption": "פארק עירוני באשדוד.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52689168"
+ },
+ {
+  "id": "9fefcb2015",
+  "year": 1964,
+  "lat": 32.9199,
+  "lon": 35.069,
+  "ratio": 0.989,
+  "place": "חאן אל-עומדאן, עכו",
+  "caption": "החצר הפנימית של ח'אן אל-עומדאן.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65110431"
+ },
+ {
+  "id": "a5fd32691f",
+  "year": 2022,
+  "lat": 32.7825,
+  "lon": 35.6386,
+  "ratio": 1.778,
+  "place": "עין גב",
+  "caption": "בית הדואר בקיבוץ.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117215132"
+ },
+ {
+  "id": "0a33483028",
+  "year": 1962,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.338,
+  "place": "נמל התעופה בן-גוריון",
+  "caption": "בן-גוריון וגולדה מאיר מקבלים את הנשיא בן-צבי.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808971"
+ }
+]

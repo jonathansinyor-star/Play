@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ec95061fe6",
+  "year": 1972,
+  "lat": 31.7721,
+  "lon": 35.208,
+  "ratio": 1.5,
+  "place": "מנזר המצלבה, ירושלים",
+  "caption": "חגיגות המימונה.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003393"
+ },
+ {
+  "id": "d46f1713a3",
+  "year": 2013,
+  "lat": 32.8799,
+  "lon": 35.4958,
+  "ratio": 1.333,
+  "place": "מצודת חוקוק",
+  "caption": "מצודת חוקוק.",
+  "credit": "Til2dude, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28538773"
+ },
+ {
+  "id": "2818d889ef",
+  "year": 2023,
+  "lat": 32.7178,
+  "lon": 35.4386,
+  "ratio": 1.118,
+  "place": "כפר כמא",
+  "caption": "היישוב ב-2023.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=135605569"
+ },
+ {
+  "id": "9061cd48d1",
+  "year": 1959,
+  "lat": 29.7878,
+  "lon": 34.9889,
+  "ratio": 1.006,
+  "place": "בקעת תמנע",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114103733"
+ },
+ {
+  "id": "fdacd0e829",
+  "year": 1935,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.676,
+  "place": "תל יוסף",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149398286"
+ }
+]

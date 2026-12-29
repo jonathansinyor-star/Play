@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a1a76511b8",
+  "year": 1955,
+  "lat": 31.335,
+  "lon": 34.3958,
+  "ratio": 0.984,
+  "place": "נירים",
+  "caption": "הקיבוץ ב-1955.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113689999"
+ },
+ {
+  "id": "7a6ddff2a2",
+  "year": 1973,
+  "lat": 32.1662,
+  "lon": 34.8429,
+  "ratio": 1.423,
+  "place": "בית האזרח, הרצליה",
+  "caption": "תהלוכת יום הזיכרון.",
+  "credit": "לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=200162217"
+ },
+ {
+  "id": "8ffc4b1a6d",
+  "year": 2017,
+  "lat": 33.0429,
+  "lon": 35.5292,
+  "ratio": 1.78,
+  "place": "ליד עלמה",
+  "caption": "האתר הארכאולוגי קציון.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=57427131"
+ },
+ {
+  "id": "633ac2c05f",
+  "year": 2011,
+  "lat": 31.8048,
+  "lon": 35.1631,
+  "ratio": 1.509,
+  "place": "ליד מוצא, ירושלים",
+  "caption": "עמק הארזים אחרי השקיעה.",
+  "credit": "Zoharby, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=15998167"
+ },
+ {
+  "id": "1bbee9fe84",
+  "year": 1926,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.622,
+  "place": "עין חרוד",
+  "caption": "ניקוי צמר ואריגה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146667858"
+ }
+]

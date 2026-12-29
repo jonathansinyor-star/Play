@@ -1,0 +1,67 @@
+[
+ {
+  "id": "69f71c2ca5",
+  "year": 1952,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.639,
+  "place": "תל יוסף",
+  "caption": "צמד סוסים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=132994265"
+ },
+ {
+  "id": "0e349fb9b3",
+  "year": 2024,
+  "lat": 31.7489,
+  "lon": 35.0673,
+  "ratio": 1.778,
+  "place": "דיר א-שיח'",
+  "caption": "שרידים עתיקים.",
+  "credit": "hatul, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148209409"
+ },
+ {
+  "id": "9375a63982",
+  "year": 2006,
+  "lat": 33.1031,
+  "lon": 35.6069,
+  "ratio": 1.333,
+  "place": "ליד גונן",
+  "caption": "הקיבוץ ב-2006.",
+  "credit": "RonAlmog, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35258908"
+ },
+ {
+  "id": "31f64da0d1",
+  "year": 2012,
+  "lat": 32.832,
+  "lon": 34.9853,
+  "ratio": 0.822,
+  "place": "מנזר זאווארא, חיפה",
+  "caption": "אגף צדדי של המנזר.",
+  "credit": "Eneemann@gmail.com, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21967275"
+ },
+ {
+  "id": "8ec73a4579",
+  "year": 1933,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.468,
+  "place": "נמל יפו",
+  "caption": "פריקת שקי קמח מסירות.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546187"
+ }
+]

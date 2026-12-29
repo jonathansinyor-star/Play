@@ -1,0 +1,67 @@
+[
+ {
+  "id": "05111793a7",
+  "year": 1946,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 1.206,
+  "place": "Atlit",
+  "caption": "Immigrants on the train from Haifa port.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59295703"
+ },
+ {
+  "id": "4d227ba178",
+  "year": 2024,
+  "lat": 31.6504,
+  "lon": 35.0027,
+  "ratio": 1.333,
+  "place": "Adullam",
+  "caption": "The town in 2024.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=155058712"
+ },
+ {
+  "id": "b1cf2ad891",
+  "year": 1991,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 1.285,
+  "place": "Makhtesh Ramon National Park",
+  "caption": "Landscape.",
+  "credit": "Doron Horovitz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001505"
+ },
+ {
+  "id": "07a63a0632",
+  "year": 1952,
+  "lat": 32.4203,
+  "lon": 35.0422,
+  "ratio": 1.019,
+  "place": "Baqa al-Gharbiyye",
+  "caption": "The town in 1952.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113937302"
+ },
+ {
+  "id": "38ff4d2cbb",
+  "year": 2013,
+  "lat": 32.9228,
+  "lon": 35.0714,
+  "ratio": 1.333,
+  "place": "Suk al-Abjad, Acre",
+  "caption": "The building in 2013.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28611114"
+ }
+]

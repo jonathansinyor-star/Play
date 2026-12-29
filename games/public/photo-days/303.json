@@ -1,0 +1,67 @@
+[
+ {
+  "id": "280bdc3fec",
+  "year": 2007,
+  "lat": 32.085,
+  "lon": 34.8019,
+  "ratio": 1.872,
+  "place": "מתחם הבורסה",
+  "caption": "המקום ב-2007.",
+  "credit": "משה מילנר, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808261"
+ },
+ {
+  "id": "3501acbaba",
+  "year": 2023,
+  "lat": 33.172,
+  "lon": 35.6121,
+  "ratio": 1.583,
+  "place": "כפר בלום",
+  "caption": "חצר הקיבוץ.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=128800609"
+ },
+ {
+  "id": "83ffa01131",
+  "year": 1953,
+  "lat": 31.0261,
+  "lon": 35.0639,
+  "ratio": 1.515,
+  "place": "ממשית",
+  "caption": "היישוב ב-1953.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114029362"
+ },
+ {
+  "id": "db5bc88bfd",
+  "year": 1939,
+  "lat": 33.0636,
+  "lon": 35.2205,
+  "ratio": 1.493,
+  "place": "אילון",
+  "caption": "מכונית משוריינת מביאה מים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152185360"
+ },
+ {
+  "id": "a9fc0ccd4d",
+  "year": 2013,
+  "lat": 31.7925,
+  "lon": 35.1641,
+  "ratio": 1.333,
+  "place": "בית הכנסת העתיק מוצא",
+  "caption": "בית הכנסת ב-2013.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28433273"
+ }
+]

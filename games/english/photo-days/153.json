@@ -1,0 +1,67 @@
+[
+ {
+  "id": "836ffacdea",
+  "year": 1944,
+  "lat": 32.3425,
+  "lon": 34.9122,
+  "ratio": 1.494,
+  "place": "Ruppin Academic Center, Hadera",
+  "caption": "A tractor demonstration for students.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59281565"
+ },
+ {
+  "id": "f8fbb59d54",
+  "year": 2011,
+  "lat": 32.0484,
+  "lon": 34.7932,
+  "ratio": 0.664,
+  "place": "Hatikva Quarter, Tel Aviv",
+  "caption": "The neighborhood in 2011.",
+  "credit": "Anatoli Axelrod, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53152334"
+ },
+ {
+  "id": "74929d80a7",
+  "year": 1951,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.611,
+  "place": "Beit HaShita",
+  "caption": "Building a new neighborhood.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163157137"
+ },
+ {
+  "id": "8c73e58e66",
+  "year": 1970,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.446,
+  "place": "Ashdot Ya'akov Meuhad",
+  "caption": "Building shelters.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152014239"
+ },
+ {
+  "id": "e79702101a",
+  "year": 2022,
+  "lat": 31.9824,
+  "lon": 34.9379,
+  "ratio": 0.564,
+  "place": "Near Shoham",
+  "caption": "Ancient remains.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=128137217"
+ }
+]

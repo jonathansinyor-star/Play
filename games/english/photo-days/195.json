@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d2eb39d8f4",
+  "year": 1957,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 0.98,
+  "place": "Ginosar",
+  "caption": "The Ginosar valley.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659632"
+ },
+ {
+  "id": "59f1642f6e",
+  "year": 1948,
+  "lat": 31.885,
+  "lon": 34.8586,
+  "ratio": 1.613,
+  "place": "Na'an",
+  "caption": "The Palmach at the kibbutz.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113075812"
+ },
+ {
+  "id": "829e27392d",
+  "year": 2009,
+  "lat": 31.8082,
+  "lon": 34.6369,
+  "ratio": 1.333,
+  "place": "Ashdod Shoreline",
+  "caption": "The beach in 2009.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52684573"
+ },
+ {
+  "id": "39c8ca13f4",
+  "year": 1971,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.506,
+  "place": "Jaffa Port",
+  "caption": "Renovating the port.",
+  "credit": "Reuven Abramovich, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000003173"
+ },
+ {
+  "id": "b060d000b4",
+  "year": 2022,
+  "lat": 32.8222,
+  "lon": 34.9919,
+  "ratio": 1.778,
+  "place": "Beit Shumacher, Haifa",
+  "caption": "The building in 2022.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117972863"
+ }
+]

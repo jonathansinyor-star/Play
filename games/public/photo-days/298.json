@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9c58f0c8d2",
+  "year": 2025,
+  "lat": 31.7766,
+  "lon": 35.2267,
+  "ratio": 1.5,
+  "place": "הרכבת הקלה בירושלים",
+  "caption": "הרכבת הקלה, 21 בדצמבר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185219944"
+ },
+ {
+  "id": "9bd70fe1d9",
+  "year": 1939,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.282,
+  "place": "דפנה",
+  "caption": "יום העלייה לקרקע.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154005419"
+ },
+ {
+  "id": "86b67faa1f",
+  "year": 1950,
+  "lat": 32.0655,
+  "lon": 34.777,
+  "ratio": 1.46,
+  "place": "שדרות רוטשילד, תל אביב",
+  "caption": "משטרת ישראל בשדרה.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113351464"
+ },
+ {
+  "id": "f52490252e",
+  "year": 2014,
+  "lat": 30.9815,
+  "lon": 35.2987,
+  "ratio": 1.333,
+  "place": "נחל תמר",
+  "caption": "נוף.",
+  "credit": "ekeidar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=58018129"
+ },
+ {
+  "id": "60dccb0140",
+  "year": 1985,
+  "lat": 31.7803,
+  "lon": 34.6222,
+  "ratio": 1.46,
+  "place": "מצודת אשדוד ים",
+  "caption": "המצודה על חוף אשדוד.",
+  "credit": "Daniel Ventura, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004630"
+ }
+]

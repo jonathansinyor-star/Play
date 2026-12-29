@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fdfadcca36",
+  "year": 1933,
+  "lat": 32.0549,
+  "lon": 34.7555,
+  "ratio": 1.24,
+  "place": "Mahmoudiya Mosque, Jaffa",
+  "caption": "A street with the mosque's minaret.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546190"
+ },
+ {
+  "id": "c743af0961",
+  "year": 1956,
+  "lat": 31.3833,
+  "lon": 34.8656,
+  "ratio": 0.984,
+  "place": "Tel el Khuweilfe",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113652132"
+ },
+ {
+  "id": "d658460cc3",
+  "year": 2014,
+  "lat": 32.1138,
+  "lon": 34.9186,
+  "ratio": 1.509,
+  "place": "Yarkon national park",
+  "caption": "The park in 2014.",
+  "credit": "Dvirraz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31221551"
+ },
+ {
+  "id": "2030c84d0e",
+  "year": 2007,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 1.333,
+  "place": "Makhtesh Ramon National Park",
+  "caption": "General view.",
+  "credit": "SuperJew, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=20705223"
+ },
+ {
+  "id": "211350d9ea",
+  "year": 2019,
+  "lat": 32.7392,
+  "lon": 35.1556,
+  "ratio": 2.131,
+  "place": "Basmat Tab'un",
+  "caption": "The Zippori stream.",
+  "credit": "Ariel Manor, cropped, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=80746108"
+ }
+]

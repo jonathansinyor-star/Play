@@ -1,0 +1,67 @@
+[
+ {
+  "id": "92d5a99bac",
+  "year": 1958,
+  "lat": 30.88,
+  "lon": 34.63,
+  "ratio": 1.245,
+  "place": "שבטה",
+  "caption": "כינוס החברה לחקירת הארץ.",
+  "credit": "Myself, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=4320259"
+ },
+ {
+  "id": "6559471580",
+  "year": 1949,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.006,
+  "place": "עין גב",
+  "caption": "הקיבוץ ב-1949.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729009"
+ },
+ {
+  "id": "3eb2329519",
+  "year": 2012,
+  "lat": 32.0841,
+  "lon": 34.8721,
+  "ratio": 1.333,
+  "place": "חדר האוכל של גבעת השלושה, פתח תקווה",
+  "caption": "מבנה בקיבוץ גבעת השלושה, שנחנך ב-1939.",
+  "credit": "Meir Feder, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29007886"
+ },
+ {
+  "id": "11e14658a1",
+  "year": 2020,
+  "lat": 32.7663,
+  "lon": 35.0647,
+  "ratio": 1.5,
+  "place": "פארק האגמים, נשר",
+  "caption": "אגם במחצבה ישנה.",
+  "credit": "דקל טנצר דובר העירייה, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=107251439"
+ },
+ {
+  "id": "49856bbe4a",
+  "year": 2006,
+  "lat": 31.7856,
+  "lon": 35.2122,
+  "ratio": 1.535,
+  "place": "שוק מחנה יהודה",
+  "caption": "חנות תבלינים בשוק.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807457"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f6a79aabae",
+  "year": 2009,
+  "lat": 33.2338,
+  "lon": 35.5773,
+  "ratio": 0.667,
+  "place": "האריה השואג",
+  "caption": "פסל האריה השואג.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28545179"
+ },
+ {
+  "id": "1c5a154767",
+  "year": 1957,
+  "lat": 31.6131,
+  "lon": 34.8983,
+  "ratio": 0.984,
+  "place": "בית גוברין - מרשה",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113942292"
+ },
+ {
+  "id": "7c543da3f9",
+  "year": 1972,
+  "lat": 31.7725,
+  "lon": 35.2042,
+  "ratio": 1.5,
+  "place": "מוזיאון ישראל, ירושלים",
+  "caption": "המוזיאון הלאומי של מדינת ישראל בירושלים.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003388"
+ },
+ {
+  "id": "9a51eb46fa",
+  "year": 2022,
+  "lat": 32.5181,
+  "lon": 35.5208,
+  "ratio": 0.562,
+  "place": "חמדיה",
+  "caption": "עמדת השער.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116636897"
+ },
+ {
+  "id": "f2b76f8748",
+  "year": 1948,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 0.997,
+  "place": "יפו",
+  "caption": "רחוב עם חנויות, רוכלים וקונים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66569472"
+ }
+]

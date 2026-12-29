@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2230a64714",
+  "year": 1950,
+  "lat": 32.0729,
+  "lon": 34.771,
+  "ratio": 0.964,
+  "place": "בית ביאליק, תל אביב",
+  "caption": "המוזיאון ב-1950.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809492"
+ },
+ {
+  "id": "3165979c2a",
+  "year": 2022,
+  "lat": 31.7596,
+  "lon": 35.2155,
+  "ratio": 0.75,
+  "place": "פארק המסילה בירושלים",
+  "caption": "עמדת שמירה ישנה.",
+  "credit": "דוד פלד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=115161093"
+ },
+ {
+  "id": "202054dde5",
+  "year": 1964,
+  "lat": 33.0436,
+  "lon": 35.4141,
+  "ratio": 0.985,
+  "place": "כפר ברעם",
+  "caption": "שרידים עתיקים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65185158"
+ },
+ {
+  "id": "bac9d8ef9a",
+  "year": 1948,
+  "lat": 32.89,
+  "lon": 35.4083,
+  "ratio": 0.995,
+  "place": "מע'אר",
+  "caption": "רוכב דרוזי.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65425031"
+ },
+ {
+  "id": "27cc0314ac",
+  "year": 2013,
+  "lat": 32.8183,
+  "lon": 34.9936,
+  "ratio": 0.667,
+  "place": "כנסיית יוחנן הקדוש, חיפה",
+  "caption": "כנסייה אנגליקנית בחיפה.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28921547"
+ }
+]

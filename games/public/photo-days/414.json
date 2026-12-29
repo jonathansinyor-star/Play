@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3f4531d27a",
+  "year": 1948,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.002,
+  "place": "נהריה",
+  "caption": "נוף.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66564937"
+ },
+ {
+  "id": "d52ce73066",
+  "year": 2010,
+  "lat": 32.0618,
+  "lon": 34.7669,
+  "ratio": 1.622,
+  "place": "נווה צדק, תל אביב",
+  "caption": "אחד מבתי התאומים של שלוש.",
+  "credit": "Filberg, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28647595"
+ },
+ {
+  "id": "67e815c458",
+  "year": 1970,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 0.696,
+  "place": "חולתה",
+  "caption": "גן הירק.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151104442"
+ },
+ {
+  "id": "2dda92e1a8",
+  "year": 2017,
+  "lat": 31.3077,
+  "lon": 34.4927,
+  "ratio": 2.0,
+  "place": "גן לאומי אשכול",
+  "caption": "גן לאומי במועצה האזורית מרחבים.",
+  "credit": "Nis101, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63090623"
+ },
+ {
+  "id": "71e93c8c19",
+  "year": 1950,
+  "lat": 31.823,
+  "lon": 34.8935,
+  "ratio": 1.474,
+  "place": "יער חולדה",
+  "caption": "המקום ב-1950.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308284"
+ }
+]

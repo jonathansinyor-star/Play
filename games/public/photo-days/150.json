@@ -1,0 +1,67 @@
+[
+ {
+  "id": "47465cc316",
+  "year": 1939,
+  "lat": 33.0876,
+  "lon": 35.1735,
+  "ratio": 1.251,
+  "place": "חניתה",
+  "caption": "תחנת שאיבת מים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275369"
+ },
+ {
+  "id": "990f04e8e6",
+  "year": 1956,
+  "lat": 33.1147,
+  "lon": 35.5561,
+  "ratio": 1.013,
+  "place": "מצודת כ\"ח",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114030792"
+ },
+ {
+  "id": "1eca7a64f0",
+  "year": 2017,
+  "lat": 32.116,
+  "lon": 34.7984,
+  "ratio": 1.948,
+  "place": "רמת אביב, תל אביב",
+  "caption": "מבט מהאוויר.",
+  "credit": "אור פ, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=64052195"
+ },
+ {
+  "id": "4982ab6955",
+  "year": 2013,
+  "lat": 31.6646,
+  "lon": 34.6837,
+  "ratio": 0.667,
+  "place": "מגדל המים",
+  "caption": "מכל אגירת מים ומגדל תצפית ואיתות.",
+  "credit": "Gilda1234, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29025489"
+ },
+ {
+  "id": "2dd62f3325",
+  "year": 1964,
+  "lat": 31.7761,
+  "lon": 35.2235,
+  "ratio": 0.994,
+  "place": "ממילא, ירושלים",
+  "caption": "נוף.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66511056"
+ }
+]

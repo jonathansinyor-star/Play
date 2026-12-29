@@ -1,0 +1,67 @@
+[
+ {
+  "id": "125c3ed854",
+  "year": 2007,
+  "lat": 31.1059,
+  "lon": 34.8191,
+  "ratio": 1.333,
+  "place": "Near Ramat Hovav",
+  "caption": "Landscape.",
+  "credit": "brewbooks, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35078852"
+ },
+ {
+  "id": "e155b1a671",
+  "year": 1952,
+  "lat": 32.4203,
+  "lon": 35.0422,
+  "ratio": 1.0,
+  "place": "Baqa al-Gharbiyye",
+  "caption": "The town in 1952.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113937288"
+ },
+ {
+  "id": "5f5d8bcb08",
+  "year": 1912,
+  "lat": 31.7864,
+  "lon": 35.2101,
+  "ratio": 1.5,
+  "place": "Jaffa Road, Jerusalem",
+  "caption": "Looking from Jaffa Road toward the Old City.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59129154"
+ },
+ {
+  "id": "9cb8aea427",
+  "year": 2011,
+  "lat": 31.8589,
+  "lon": 34.9194,
+  "ratio": 1.333,
+  "place": "Gezer, Jerusalem",
+  "caption": "Ancient remains.",
+  "credit": "Mujaddara, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53582721"
+ },
+ {
+  "id": "f7df0071b3",
+  "year": 2025,
+  "lat": 32.8214,
+  "lon": 34.9913,
+  "ratio": 1.5,
+  "place": "Bahá'í Terraces",
+  "caption": "Garden terraces around the Shrine of the Báb on Mount Carmel in Haifa.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=175267357"
+ }
+]

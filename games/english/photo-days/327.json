@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0bffc0c142",
+  "year": 1951,
+  "lat": 32.5,
+  "lon": 34.9,
+  "ratio": 1.013,
+  "place": "Caesarea",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113656784"
+ },
+ {
+  "id": "bf5b508ff6",
+  "year": 2024,
+  "lat": 32.037,
+  "lon": 34.7465,
+  "ratio": 1.333,
+  "place": "Peres Center for Peace & Innovation, Jaffa",
+  "caption": "Israeli organization for the promotion of peace and innovation.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=149224245"
+ },
+ {
+  "id": "b6c70468fb",
+  "year": 1935,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.427,
+  "place": "Kfar Giladi",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143809232"
+ },
+ {
+  "id": "1f5c4afa32",
+  "year": 2002,
+  "lat": 32.7095,
+  "lon": 35.4994,
+  "ratio": 1.333,
+  "place": "Yavne'el",
+  "caption": "General view.",
+  "credit": "Ben Herzberg, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=1330196"
+ },
+ {
+  "id": "5b80c318aa",
+  "year": 2011,
+  "lat": 31.2777,
+  "lon": 34.4809,
+  "ratio": 1.667,
+  "place": "Tell el-Far'ah",
+  "caption": "The Besor stream.",
+  "credit": "ekeidar, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53564749"
+ }
+]

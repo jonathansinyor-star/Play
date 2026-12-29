@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f7603eb38a",
+  "year": 1927,
+  "lat": 32.2163,
+  "lon": 34.9377,
+  "ratio": 1.163,
+  "place": "Ramat HaKovesh",
+  "caption": "General view.",
+  "credit": "DANIEL KAPLAN, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59176449"
+ },
+ {
+  "id": "00ec304156",
+  "year": 1987,
+  "lat": 32.6078,
+  "lon": 35.2897,
+  "ratio": 1.502,
+  "place": "Afula",
+  "caption": "Near Afula, in May.",
+  "credit": "Barbara Ann Spengler, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004920"
+ },
+ {
+  "id": "6300a2b3bc",
+  "year": 2024,
+  "lat": 31.7664,
+  "lon": 34.6324,
+  "ratio": 0.753,
+  "place": "Hanukkiah Square, Ashdod",
+  "caption": "The square in 2024.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=157117547"
+ },
+ {
+  "id": "aabb8bcf5f",
+  "year": 2013,
+  "lat": 32.5042,
+  "lon": 35.0818,
+  "ratio": 1.504,
+  "place": "Near Ar'ara",
+  "caption": "Aerial view.",
+  "credit": "Amos Meron, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30190822"
+ },
+ {
+  "id": "25735fb78b",
+  "year": 1950,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.288,
+  "place": "Ginosar",
+  "caption": "Work in the field.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=126637316"
+ }
+]

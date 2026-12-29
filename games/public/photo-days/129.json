@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c9a00972ad",
+  "year": 1946,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.455,
+  "place": "עין גב",
+  "caption": "יציאה להפלגה מהחוף.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144438749"
+ },
+ {
+  "id": "923ef2b778",
+  "year": 2010,
+  "lat": 32.9405,
+  "lon": 35.0792,
+  "ratio": 1.494,
+  "place": "ליד בוסתן הגליל",
+  "caption": "המושב ב-2010.",
+  "credit": "Jean-David & Anne-Laure, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=40389581"
+ },
+ {
+  "id": "7829ce3f70",
+  "year": 1994,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.371,
+  "place": "נמל חיפה",
+  "caption": "חנוכת האנדרטה לחללי המשחתת אילת.",
+  "credit": "אודי דביר, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004365"
+ },
+ {
+  "id": "8c95e55111",
+  "year": 1950,
+  "lat": 32.082,
+  "lon": 34.7681,
+  "ratio": 0.964,
+  "place": "הבית האדום, תל אביב",
+  "caption": "בניין לשעבר בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809505"
+ },
+ {
+  "id": "f0fee409ec",
+  "year": 2026,
+  "lat": 31.7584,
+  "lon": 35.2217,
+  "ratio": 2.166,
+  "place": "בקעה, ירושלים",
+  "caption": "השכונה ב-2026.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=205134875"
+ }
+]

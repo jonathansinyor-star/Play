@@ -1,0 +1,67 @@
+[
+ {
+  "id": "422ba41e93",
+  "year": 1950,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 0.982,
+  "place": "Jaffa",
+  "caption": "The neighborhood in 1950.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745571"
+ },
+ {
+  "id": "7b3df97962",
+  "year": 2017,
+  "lat": 31.9035,
+  "lon": 34.9832,
+  "ratio": 1.78,
+  "place": "Modi'in-Maccabim-Re'ut",
+  "caption": "The ruins at Ashun.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=60036822"
+ },
+ {
+  "id": "51f4920247",
+  "year": 1966,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.517,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1966.",
+  "credit": "Shalom Nakar, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127087148"
+ },
+ {
+  "id": "9d6c497bbb",
+  "year": 1958,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 0.994,
+  "place": "Port of Haifa",
+  "caption": "The Medrano Circus arriving at the port.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733730"
+ },
+ {
+  "id": "81fe8760da",
+  "year": 2008,
+  "lat": 32.9431,
+  "lon": 35.0797,
+  "ratio": 1.333,
+  "place": "Bustan HaGalil",
+  "caption": "The moshav in 2008.",
+  "credit": "Pazit Polak, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47880506"
+ }
+]

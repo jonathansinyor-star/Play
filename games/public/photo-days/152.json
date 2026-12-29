@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1a9782397",
+  "year": 2021,
+  "lat": 32.7901,
+  "lon": 35.0278,
+  "ratio": 1.778,
+  "place": "תחנת צ'ק פוסט, חיפה",
+  "caption": "המקום ב-2021.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=116967556"
+ },
+ {
+  "id": "648b18dd2f",
+  "year": 1975,
+  "lat": 32.9795,
+  "lon": 35.5435,
+  "ratio": 1.54,
+  "place": "חצור הגלילית",
+  "caption": "מבט כללי.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150085102"
+ },
+ {
+  "id": "5f7d5bc973",
+  "year": 1937,
+  "lat": 31.779,
+  "lon": 35.2253,
+  "ratio": 1.386,
+  "place": "כיכר צה\"ל, ירושלים",
+  "caption": "דרך יפו, במבט מהדואר המרכזי.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67198092"
+ },
+ {
+  "id": "d6c0e49a11",
+  "year": 1956,
+  "lat": 31.7625,
+  "lon": 34.7272,
+  "ratio": 1.392,
+  "place": "בסיס חצור",
+  "caption": "הטייס עמוס לפידות לפני טיסה.",
+  "credit": "Bamahane photographer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=88999432"
+ },
+ {
+  "id": "5d1c730cbf",
+  "year": 2015,
+  "lat": 31.9641,
+  "lon": 34.805,
+  "ratio": 1.5,
+  "place": "בית הפקידות בראשון לציון",
+  "caption": "ביתו של הפקיד הראשי של הברון רוטשילד.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44152702"
+ }
+]

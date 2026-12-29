@@ -1,0 +1,67 @@
+[
+ {
+  "id": "83fcb2881b",
+  "year": 1946,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.546,
+  "place": "Beit Keshet",
+  "caption": "The security building and first dining room.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149430819"
+ },
+ {
+  "id": "38fb602762",
+  "year": 2008,
+  "lat": 32.7885,
+  "lon": 34.9686,
+  "ratio": 1.504,
+  "place": "Near Haifa",
+  "caption": "The building with a snake sculpture on its dome.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276742"
+ },
+ {
+  "id": "08c54ec3b6",
+  "year": 2022,
+  "lat": 31.781,
+  "lon": 35.2131,
+  "ratio": 1.498,
+  "place": "Ben Yehuda Street, Jerusalem",
+  "caption": "The street in 2022.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=125386438"
+ },
+ {
+  "id": "d13e8a6d56",
+  "year": 1988,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.435,
+  "place": "Masada",
+  "caption": "The site in 1988.",
+  "credit": "Iijjccoo, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000004611"
+ },
+ {
+  "id": "1b67609b81",
+  "year": 1950,
+  "lat": 32.1793,
+  "lon": 34.8034,
+  "ratio": 1.489,
+  "place": "Sharon Hotel, Herzliya",
+  "caption": "The hotel lounge with Shalom Sebba's tiled wall.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70846561"
+ }
+]

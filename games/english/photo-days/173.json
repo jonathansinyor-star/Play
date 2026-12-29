@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d5fffcc16a",
+  "year": 2023,
+  "lat": 31.786,
+  "lon": 35.0949,
+  "ratio": 1.5,
+  "place": "Eitanim mountain",
+  "caption": "The site in 2023.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130302244"
+ },
+ {
+  "id": "75ece434ca",
+  "year": 2009,
+  "lat": 31.8095,
+  "lon": 34.6387,
+  "ratio": 1.333,
+  "place": "Ashdod",
+  "caption": "A park near the beach.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52689602"
+ },
+ {
+  "id": "c9e65d4671",
+  "year": 1946,
+  "lat": 33.1868,
+  "lon": 35.6224,
+  "ratio": 1.494,
+  "place": "Sde Nehemia",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149394780"
+ },
+ {
+  "id": "bf52409b5c",
+  "year": 1975,
+  "lat": 33.0228,
+  "lon": 35.5776,
+  "ratio": 1.519,
+  "place": "Ayelet HaShahar",
+  "caption": "The dining hall building.",
+  "credit": "Yaakov Saar, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149637131"
+ },
+ {
+  "id": "e8c3b86deb",
+  "year": 1952,
+  "lat": 32.0732,
+  "lon": 34.7732,
+  "ratio": 0.981,
+  "place": "Meir Park, Tel Aviv",
+  "caption": "Garden in Tel Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113180780"
+ }
+]

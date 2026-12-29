@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f3ae828b79",
+  "year": 2007,
+  "lat": 31.7877,
+  "lon": 35.2143,
+  "ratio": 1.333,
+  "place": "Kerem Avraham, Jerusalem",
+  "caption": "A yeshiva on Rashi Street.",
+  "credit": "Yaakov, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=3258498"
+ },
+ {
+  "id": "7fc36cfb42",
+  "year": 2023,
+  "lat": 31.9024,
+  "lon": 35.0101,
+  "ratio": 2.166,
+  "place": "Central business district of Modiin",
+  "caption": "The business center.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=133863732"
+ },
+ {
+  "id": "a520cf0a43",
+  "year": 1958,
+  "lat": 30.9889,
+  "lon": 34.9339,
+  "ratio": 1.022,
+  "place": "Yeruham",
+  "caption": "The town in 1958.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114123202"
+ },
+ {
+  "id": "bdaeb31685",
+  "year": 1938,
+  "lat": 33.0876,
+  "lon": 35.1735,
+  "ratio": 1.5,
+  "place": "Hanita",
+  "caption": "Signaling building instructions as the kibbutz went up.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59179939"
+ },
+ {
+  "id": "46c317802f",
+  "year": 2014,
+  "lat": 32.0832,
+  "lon": 34.8195,
+  "ratio": 1.333,
+  "place": "Avraham Krinitzi Museum, Ramat Gan",
+  "caption": "The museum in 2014.",
+  "credit": "Shaak, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36268762"
+ }
+]

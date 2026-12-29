@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d35edca263",
+  "year": 2016,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.5,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 2016.",
+  "credit": "Adam Yahav, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52643657"
+ },
+ {
+  "id": "27ad392bbd",
+  "year": 1958,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 1.024,
+  "place": "Makhtesh Ramon National Park",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010108"
+ },
+ {
+  "id": "0bd4224b26",
+  "year": 1948,
+  "lat": 32.1952,
+  "lon": 34.8068,
+  "ratio": 1.019,
+  "place": "Arsuf",
+  "caption": "Ancient remains.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593239"
+ },
+ {
+  "id": "745ea16c9b",
+  "year": 1967,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.502,
+  "place": "Masada",
+  "caption": "Young American visitors at Masada.",
+  "credit": "Moshe Milner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=89174684"
+ },
+ {
+  "id": "4dc5e729a7",
+  "year": 2023,
+  "lat": 31.8038,
+  "lon": 35.1284,
+  "ratio": 1.498,
+  "place": "Hemed interchange",
+  "caption": "The interchange in 2023.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=129450282"
+ }
+]

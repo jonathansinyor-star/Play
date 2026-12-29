@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3e87558b80",
+  "year": 1990,
+  "lat": 31.9686,
+  "lon": 34.9006,
+  "ratio": 1.596,
+  "place": "Jisr Jindas, Lod",
+  "caption": "The railway bridge from the British Mandate.",
+  "credit": "Daniel Ventura, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004768"
+ },
+ {
+  "id": "eae6d4b99d",
+  "year": 1933,
+  "lat": 32.8078,
+  "lon": 34.9982,
+  "ratio": 0.669,
+  "place": "Hadar HaCarmel, Haifa",
+  "caption": "The corner of Arlozorov and Nordau.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59299966"
+ },
+ {
+  "id": "d9a0a05674",
+  "year": 2022,
+  "lat": 32.6633,
+  "lon": 35.5564,
+  "ratio": 1.778,
+  "place": "Menahemia",
+  "caption": "The village in 2022.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116638946"
+ },
+ {
+  "id": "23bbe8bed9",
+  "year": 1950,
+  "lat": 32.4613,
+  "lon": 35.0067,
+  "ratio": 1.5,
+  "place": "Ein Shemer",
+  "caption": "Final touches for Sukkot at the immigrants' camp.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22806664"
+ },
+ {
+  "id": "dbfac78b62",
+  "year": 2011,
+  "lat": 31.7711,
+  "lon": 35.1816,
+  "ratio": 1.333,
+  "place": "Mount Herzl, Jerusalem",
+  "caption": "A view from the light rail window.",
+  "credit": "Djampa, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=18408094"
+ }
+]

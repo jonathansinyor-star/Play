@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6c75edbb09",
+  "year": 1953,
+  "lat": 32.8272,
+  "lon": 35.4892,
+  "ratio": 1.019,
+  "place": "Khirbet Wadi Hamam",
+  "caption": "Bedouins at Wadi Hamam.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114004171"
+ },
+ {
+  "id": "305b944920",
+  "year": 1948,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.023,
+  "place": "Jaffa",
+  "caption": "Tel Aviv seen from Jaffa.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593110"
+ },
+ {
+  "id": "8717865b55",
+  "year": 1969,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.523,
+  "place": "Tel Yosef",
+  "caption": "The clothing store.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146403991"
+ },
+ {
+  "id": "1960ea2ddf",
+  "year": 2009,
+  "lat": 31.7933,
+  "lon": 35.1971,
+  "ratio": 1.333,
+  "place": "Etz Chaim, Jerusalem",
+  "caption": "Lifta.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35532504"
+ },
+ {
+  "id": "6232289220",
+  "year": 2023,
+  "lat": 31.8962,
+  "lon": 34.8133,
+  "ratio": 1.562,
+  "place": "Dondikov House, Rehovot",
+  "caption": "The building in 2023.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=138451303"
+ }
+]

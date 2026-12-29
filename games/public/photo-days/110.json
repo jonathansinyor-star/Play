@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f06847e1a6",
+  "year": 1937,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.676,
+  "place": "חולתה",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151539758"
+ },
+ {
+  "id": "7109544ae0",
+  "year": 2023,
+  "lat": 31.7515,
+  "lon": 35.1859,
+  "ratio": 1.333,
+  "place": "הגן הטכנולוגי מלחה",
+  "caption": "פארק היי-טק בשכונת מלחה, ירושלים.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130920539"
+ },
+ {
+  "id": "7cfca898a7",
+  "year": 2016,
+  "lat": 32.7017,
+  "lon": 35.2979,
+  "ratio": 0.667,
+  "place": "כנסיית יוסף הקדוש, נצרת",
+  "caption": "הכנסייה ב-2016.",
+  "credit": "Dennis G. Jarvis, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=58837917"
+ },
+ {
+  "id": "d93b7737b7",
+  "year": 1990,
+  "lat": 32.8294,
+  "lon": 34.9833,
+  "ratio": 1.494,
+  "place": "מרכזית בת גלים, חיפה",
+  "caption": "החניון התחתון של התחנה המרכזית.",
+  "credit": "דני גולדשמידט, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004776"
+ },
+ {
+  "id": "a45b587138",
+  "year": 1952,
+  "lat": 32.4203,
+  "lon": 35.0422,
+  "ratio": 1.045,
+  "place": "באקה אל-גרבייה",
+  "caption": "היישוב ב-1952.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113937216"
+ }
+]

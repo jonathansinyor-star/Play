@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9d0b7eff3d",
+  "year": 1933,
+  "lat": 32.881,
+  "lon": 35.5754,
+  "ratio": 1.517,
+  "place": "Capernaum synagogue",
+  "caption": "Ancient remains.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68589766"
+ },
+ {
+  "id": "be2dd199ca",
+  "year": 2024,
+  "lat": 33.0345,
+  "lon": 35.3255,
+  "ratio": 1.333,
+  "place": "Elkosh",
+  "caption": "Ancient remains.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=156656836"
+ },
+ {
+  "id": "155d1fb54c",
+  "year": 1951,
+  "lat": 32.0748,
+  "lon": 34.788,
+  "ratio": 1.031,
+  "place": "HaKirya, Tel Aviv",
+  "caption": "Election day.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112982450"
+ },
+ {
+  "id": "686eff3764",
+  "year": 2015,
+  "lat": 31.8961,
+  "lon": 34.8122,
+  "ratio": 0.667,
+  "place": "Rehovot Yosefzon House",
+  "caption": "Rehovot's first house.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44151680"
+ },
+ {
+  "id": "a17ad19fc4",
+  "year": 1964,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 0.99,
+  "place": "Old City of Acre",
+  "caption": "Two children in the shade of an archway.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65186361"
+ }
+]

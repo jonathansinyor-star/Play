@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f29351833f",
+  "year": 1947,
+  "lat": 31.7761,
+  "lon": 35.2235,
+  "ratio": 1.055,
+  "place": "Mamilla, Jerusalem",
+  "caption": "The customs building, blown up and later restored.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9860725"
+ },
+ {
+  "id": "ea831a8727",
+  "year": 1966,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.558,
+  "place": "Beit Zera",
+  "caption": "The Arkal factory, before there was a road.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153300663"
+ },
+ {
+  "id": "1e3c610023",
+  "year": 2013,
+  "lat": 32.4793,
+  "lon": 35.456,
+  "ratio": 1.339,
+  "place": "Near Reshafim",
+  "caption": "The kibbutz in 2013.",
+  "credit": "Iditbenshoshan, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52581615"
+ },
+ {
+  "id": "336aa1b8aa",
+  "year": 1952,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 0.998,
+  "place": "Atlit",
+  "caption": "The village in 1952.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113717230"
+ },
+ {
+  "id": "8a8756b784",
+  "year": 2024,
+  "lat": 31.801,
+  "lon": 34.6416,
+  "ratio": 1.5,
+  "place": "Beit Otzar, Ashdod",
+  "caption": "Office building in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=146308242"
+ }
+]

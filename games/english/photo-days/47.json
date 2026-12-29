@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9a751605cd",
+  "year": 2022,
+  "lat": 32.9718,
+  "lon": 35.4963,
+  "ratio": 1.339,
+  "place": "Bet Busel, Safed",
+  "caption": "The building in 2022.",
+  "credit": "Yaniv v, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=120737884"
+ },
+ {
+  "id": "219a22b367",
+  "year": 1934,
+  "lat": 32.8172,
+  "lon": 35.0017,
+  "ratio": 0.667,
+  "place": "Downtown, Haifa",
+  "caption": "A narrow street downtown.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301494"
+ },
+ {
+  "id": "5b0e018756",
+  "year": 2014,
+  "lat": 31.8072,
+  "lon": 34.6361,
+  "ratio": 1.778,
+  "place": "Ashdod Shoreline",
+  "caption": "The beach in 2014.",
+  "credit": "Yudkey, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59692843"
+ },
+ {
+  "id": "cd7a532e1c",
+  "year": 1950,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 0.995,
+  "place": "Allenby Street, Tel Aviv",
+  "caption": "A demonstration over the economy.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114090022"
+ },
+ {
+  "id": "4c37cccda6",
+  "year": 2007,
+  "lat": 31.785,
+  "lon": 35.2251,
+  "ratio": 0.75,
+  "place": "Shivtei Yisrael Street, Jerusalem",
+  "caption": "The street in 2007.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35533364"
+ }
+]

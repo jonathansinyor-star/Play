@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cd832ed3de",
+  "year": 2015,
+  "lat": 32.0746,
+  "lon": 34.7915,
+  "ratio": 1.5,
+  "place": "מחלף השלום",
+  "caption": "מחלף בתל אביב-יפו.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=42564069"
+ },
+ {
+  "id": "3efc025778",
+  "year": 1939,
+  "lat": 32.5903,
+  "lon": 35.0775,
+  "ratio": 1.456,
+  "place": "דליה",
+  "caption": "החצר הפנימית.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275581"
+ },
+ {
+  "id": "814a844477",
+  "year": 1950,
+  "lat": 29.6672,
+  "lon": 34.9142,
+  "ratio": 0.981,
+  "place": "הרי אילת",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113324972"
+ },
+ {
+  "id": "02ea735bcc",
+  "year": 2000,
+  "lat": 31.7681,
+  "lon": 35.1628,
+  "ratio": 0.75,
+  "place": "כנסיית יוחנן בהרים",
+  "caption": "כנסייה נוצרית קתולית השוכנת במעלה הגבעה בצפונה של שכונת עין כרם.",
+  "credit": "Atlas Nini, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21906369"
+ },
+ {
+  "id": "d3407b8d29",
+  "year": 2023,
+  "lat": 31.8006,
+  "lon": 34.6524,
+  "ratio": 1.5,
+  "place": "המרכז לנוער ע\"ש קופף, אשדוד",
+  "caption": "מרכז קהילתי לנוער באשדוד.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142468162"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a859bf2a14",
+  "year": 1964,
+  "lat": 31.7815,
+  "lon": 35.2176,
+  "ratio": 0.667,
+  "place": "רחוב בן-יהודה, ירושלים",
+  "caption": "נחתים אמריקאים נכנסים לעיר בצעדת ארבעת הימים.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=89173819"
+ },
+ {
+  "id": "a6444948cd",
+  "year": 2008,
+  "lat": 32.1686,
+  "lon": 34.8277,
+  "ratio": 1.279,
+  "place": "פארק הרצליה",
+  "caption": "הפארק ב-2008.",
+  "credit": "RonAlmog, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35253935"
+ },
+ {
+  "id": "b207072bfb",
+  "year": 2021,
+  "lat": 30.6103,
+  "lon": 34.7766,
+  "ratio": 1.333,
+  "place": "חוות האלפקות",
+  "caption": "מכונה לעיבוד צמר אלפקות.",
+  "credit": "Oronbb, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=179395143"
+ },
+ {
+  "id": "73fd3fa6b7",
+  "year": 1952,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.5,
+  "place": "נהריה",
+  "caption": "משפחה מקדמת את האב בשובו הביתה.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6686233"
+ },
+ {
+  "id": "4c454febba",
+  "year": 1946,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.0,
+  "place": "כפר גלעדי",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533469"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "08406b048a",
+  "year": 1957,
+  "lat": 32.881,
+  "lon": 35.5754,
+  "ratio": 1.006,
+  "place": "בית הכנסת בכפר נחום",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113947814"
+ },
+ {
+  "id": "2ff573df1b",
+  "year": 2024,
+  "lat": 31.8124,
+  "lon": 34.639,
+  "ratio": 2.222,
+  "place": "חוף מי עמי, אשדוד",
+  "caption": "החוף ב-2024.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=147350997"
+ },
+ {
+  "id": "10020f596e",
+  "year": 2011,
+  "lat": 31.2455,
+  "lon": 34.7975,
+  "ratio": 2.0,
+  "place": "קריית הממשלה באר שבע",
+  "caption": "בניין משרדים בבאר שבע.",
+  "credit": "Eddau, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14495462"
+ },
+ {
+  "id": "089981bef7",
+  "year": 1945,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.747,
+  "place": "עין חרוד",
+  "caption": "מחסן הבגדים והתופרת.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146782609"
+ },
+ {
+  "id": "07ee5123de",
+  "year": 1984,
+  "lat": 32.0689,
+  "lon": 34.7748,
+  "ratio": 1.615,
+  "place": "רחוב שינקין, תל אביב",
+  "caption": "חגיגת פורים ברחוב.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142864872"
+ }
+]

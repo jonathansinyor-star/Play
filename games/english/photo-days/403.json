@@ -1,0 +1,67 @@
+[
+ {
+  "id": "eb83f89e49",
+  "year": 1959,
+  "lat": 32.6708,
+  "lon": 34.9663,
+  "ratio": 1.02,
+  "place": "El Wad",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114031835"
+ },
+ {
+  "id": "a78a2bf2c1",
+  "year": 1977,
+  "lat": 32.975,
+  "lon": 35.6039,
+  "ratio": 1.435,
+  "place": "Kfar HaNassi",
+  "caption": "In front of the dining room.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150186546"
+ },
+ {
+  "id": "12cf27dd5a",
+  "year": 1933,
+  "lat": 32.8281,
+  "lon": 34.9668,
+  "ratio": 1.283,
+  "place": "Stella Maris Light, Haifa",
+  "caption": "The lighthouse in Haifa.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546530"
+ },
+ {
+  "id": "2a21f3530b",
+  "year": 2018,
+  "lat": 32.1006,
+  "lon": 34.8269,
+  "ratio": 1.778,
+  "place": "Ayalon Mall, Ramat Gan",
+  "caption": "A café in the mall.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67338391"
+ },
+ {
+  "id": "4fb03997df",
+  "year": 2013,
+  "lat": 31.5728,
+  "lon": 34.7634,
+  "ratio": 1.333,
+  "place": "Even Shmuel",
+  "caption": "The village in 2013.",
+  "credit": "Oyoyoy, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29494505"
+ }
+]

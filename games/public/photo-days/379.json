@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e92965668d",
+  "year": 1940,
+  "lat": 32.7781,
+  "lon": 35.0231,
+  "ratio": 0.995,
+  "place": "הפקולטה לארכיטקטורה ובינוי ערים, חיפה",
+  "caption": "בניין הטכניון.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70429814"
+ },
+ {
+  "id": "e2c0666247",
+  "year": 2020,
+  "lat": 32.3239,
+  "lon": 34.8706,
+  "ratio": 1.333,
+  "place": "תחנת הרכבת נתניה",
+  "caption": "עגורן רכבת ישן.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=91332385"
+ },
+ {
+  "id": "d16083021d",
+  "year": 1951,
+  "lat": 32.0805,
+  "lon": 34.7738,
+  "ratio": 0.981,
+  "place": "רחוב דיזנגוף, תל אביב",
+  "caption": "רחוב בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113813559"
+ },
+ {
+  "id": "654334b9b7",
+  "year": 2008,
+  "lat": 32.8808,
+  "lon": 35.575,
+  "ratio": 1.494,
+  "place": "כפר נחום",
+  "caption": "היישוב ב-2008.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5284823"
+ },
+ {
+  "id": "ae6870d8c7",
+  "year": 1998,
+  "lat": 32.5133,
+  "lon": 34.8968,
+  "ratio": 0.664,
+  "place": "אמות המים של קיסריה",
+  "caption": "אמת המים הרומית.",
+  "credit": "isawnyu, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004621"
+ }
+]

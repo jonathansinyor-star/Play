@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0dce679796",
+  "year": 2009,
+  "lat": 31.7876,
+  "lon": 35.222,
+  "ratio": 1.598,
+  "place": "רחוב מאה שערים, ירושלים",
+  "caption": "הרחוב ב-2009.",
+  "credit": "Kyle Taylor, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=38442209"
+ },
+ {
+  "id": "d2b213a6d0",
+  "year": 2024,
+  "lat": 32.06,
+  "lon": 34.781,
+  "ratio": 1.332,
+  "place": "נווה שאנן, תל אביב",
+  "caption": "ציור קיר של חתולים.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=152634514"
+ },
+ {
+  "id": "dd2f1bb5de",
+  "year": 1948,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.63,
+  "place": "נצרת",
+  "caption": "בימי מלחמת העצמאות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112967156"
+ },
+ {
+  "id": "681c6c68fe",
+  "year": 1956,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.483,
+  "place": "לביא",
+  "caption": "פרדה בעבודה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144282333"
+ },
+ {
+  "id": "174d2f762a",
+  "year": 1967,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.441,
+  "place": "עין גב",
+  "caption": "יציאה להקפת הכינרת במפרשיות.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144438768"
+ }
+]

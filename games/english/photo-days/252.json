@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e5a476f3f7",
+  "year": 2008,
+  "lat": 32.1638,
+  "lon": 34.8161,
+  "ratio": 1.504,
+  "place": "Herzliya",
+  "caption": "A sculpture made of power pylons by the station.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276186"
+ },
+ {
+  "id": "638e6c98f6",
+  "year": 2007,
+  "lat": 31.2554,
+  "lon": 35.2115,
+  "ratio": 1.493,
+  "place": "Arad",
+  "caption": "Driving through the town.",
+  "credit": "brewbooks, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35078942"
+ },
+ {
+  "id": "e92c198194",
+  "year": 1953,
+  "lat": 30.8742,
+  "lon": 34.7892,
+  "ratio": 0.994,
+  "place": "Ben-Gurion's Hut",
+  "caption": "Ben-Gurion's hut.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112757111"
+ },
+ {
+  "id": "9eeb78d37d",
+  "year": 2024,
+  "lat": 31.7932,
+  "lon": 34.653,
+  "ratio": 1.5,
+  "place": "Menachem Begin Boulevard, Ashdod",
+  "caption": "The boulevard in a long exposure.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145597242"
+ },
+ {
+  "id": "ed24a07e21",
+  "year": 1936,
+  "lat": 31.7805,
+  "lon": 35.2218,
+  "ratio": 1.456,
+  "place": "Zion Square, Jerusalem",
+  "caption": "Zion Square.",
+  "credit": "David Seri, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=29025978"
+ }
+]

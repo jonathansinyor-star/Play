@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4493192f5c",
+  "year": 2013,
+  "lat": 31.6477,
+  "lon": 34.6821,
+  "ratio": 1.333,
+  "place": "Fort Yoav",
+  "caption": "The site in 2013.",
+  "credit": "AVRAMGR, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44138476"
+ },
+ {
+  "id": "5a7f6be2c3",
+  "year": 2023,
+  "lat": 32.6148,
+  "lon": 35.357,
+  "ratio": 0.75,
+  "place": "Near Nein",
+  "caption": "Landscape.",
+  "credit": "Hilik Agmon, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=129307710"
+ },
+ {
+  "id": "2edd480157",
+  "year": 1974,
+  "lat": 31.7796,
+  "lon": 35.2112,
+  "ratio": 0.667,
+  "place": "Sha'arei Hesed, Jerusalem",
+  "caption": "A lane in the neighborhood.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003451"
+ },
+ {
+  "id": "648f5efebe",
+  "year": 1953,
+  "lat": 31.2333,
+  "lon": 34.6625,
+  "ratio": 1.012,
+  "place": "Israeli Air Force flight course",
+  "caption": "A two-seat Meteor training jet.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113742402"
+ },
+ {
+  "id": "83e7557aee",
+  "year": 1948,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 1.023,
+  "place": "Daliyat al-Karmel",
+  "caption": "A stonecutter at work.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593219"
+ }
+]

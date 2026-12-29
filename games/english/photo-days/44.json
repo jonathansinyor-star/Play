@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cb96daa880",
+  "year": 1957,
+  "lat": 31.0261,
+  "lon": 35.0639,
+  "ratio": 0.981,
+  "place": "Mamshit",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010213"
+ },
+ {
+  "id": "94eaa95811",
+  "year": 1945,
+  "lat": 32.8111,
+  "lon": 35.0053,
+  "ratio": 1.494,
+  "place": "Haifa East railway station",
+  "caption": "A passenger train at the station.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59287704"
+ },
+ {
+  "id": "678e27c427",
+  "year": 1983,
+  "lat": 33.0961,
+  "lon": 35.5505,
+  "ratio": 1.513,
+  "place": "Ramot Naftali Fortress",
+  "caption": "Palmach fighter Netiva Ben Yehuda at the fort.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000001309"
+ },
+ {
+  "id": "de5a5d7223",
+  "year": 2023,
+  "lat": 31.7444,
+  "lon": 35.081,
+  "ratio": 1.498,
+  "place": "Har Giyyora",
+  "caption": "Landscape.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128841753"
+ },
+ {
+  "id": "d92d6032d7",
+  "year": 2011,
+  "lat": 32.053,
+  "lon": 34.7905,
+  "ratio": 1.507,
+  "place": "Hatikva Market, Tel Aviv",
+  "caption": "The site in 2011.",
+  "credit": "Anatoli Axelrod, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53132023"
+ }
+]

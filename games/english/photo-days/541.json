@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a288f48bf4",
+  "year": 2007,
+  "lat": 32.9372,
+  "lon": 35.0807,
+  "ratio": 1.504,
+  "place": "Near Acre",
+  "caption": "The Hospitaller knights' dining hall.",
+  "credit": "israeltourism, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47606375"
+ },
+ {
+  "id": "8b6ca493be",
+  "year": 2026,
+  "lat": 31.4492,
+  "lon": 34.6535,
+  "ratio": 2.109,
+  "place": "Mabu'im",
+  "caption": "The village in 2026.",
+  "credit": "Yosef Ben Melamed, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=183102068"
+ },
+ {
+  "id": "967fda27af",
+  "year": 2012,
+  "lat": 31.7858,
+  "lon": 35.2136,
+  "ratio": 1.5,
+  "place": "Ottoman Municipal Hospital, Jerusalem",
+  "caption": "The building in 2012.",
+  "credit": "Freeyoni, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22050436"
+ },
+ {
+  "id": "f447921146",
+  "year": 1944,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 1.494,
+  "place": "Atlit",
+  "caption": "Young immigrants from Persia at the camp.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59281309"
+ },
+ {
+  "id": "1b780bde6e",
+  "year": 1952,
+  "lat": 32.6594,
+  "lon": 35.11,
+  "ratio": 0.987,
+  "place": "Yokneam Illit",
+  "caption": "The town in 1952.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113352331"
+ }
+]

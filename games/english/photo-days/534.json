@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7c16e978f7",
+  "year": 2023,
+  "lat": 31.7994,
+  "lon": 34.6524,
+  "ratio": 1.333,
+  "place": "Old Ashdod Police Station",
+  "caption": "Old Israel Police station.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=139839039"
+ },
+ {
+  "id": "b38939a000",
+  "year": 1949,
+  "lat": 31.5019,
+  "lon": 34.5644,
+  "ratio": 0.977,
+  "place": "Mefalsim",
+  "caption": "The kibbutz in 1949.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113768418"
+ },
+ {
+  "id": "dd46a79469",
+  "year": 2008,
+  "lat": 32.981,
+  "lon": 35.5719,
+  "ratio": 1.333,
+  "place": "Rosh Pina Airport",
+  "caption": "Aerial view.",
+  "credit": "YM, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=15531946"
+ },
+ {
+  "id": "9e341c7b03",
+  "year": 1951,
+  "lat": 32.05,
+  "lon": 34.7833,
+  "ratio": 1.0,
+  "place": "Hatikva Quarter, Tel Aviv",
+  "caption": "The neighborhood in 1951.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113736192"
+ },
+ {
+  "id": "11f66c9303",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.304,
+  "place": "HaGoshrim",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143660091"
+ }
+]

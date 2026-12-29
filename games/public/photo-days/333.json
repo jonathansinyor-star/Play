@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bb71637bc8",
+  "year": 2023,
+  "lat": 31.7883,
+  "lon": 35.2028,
+  "ratio": 1.333,
+  "place": "התחנה המרכזית של ירושלים",
+  "caption": "מרכז התחבורה הציבורית הראשי בירושלים.",
+  "credit": "אנונימי 06428, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142921277"
+ },
+ {
+  "id": "65a8e0351e",
+  "year": 1948,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.004,
+  "place": "נהריה",
+  "caption": "שרידים עתיקים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66564796"
+ },
+ {
+  "id": "7c0f65d74a",
+  "year": 1975,
+  "lat": 33.2467,
+  "lon": 35.5982,
+  "ratio": 1.5,
+  "place": "יובל",
+  "caption": "בית ומגדל שמירה.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149690289"
+ },
+ {
+  "id": "5335028dc5",
+  "year": 2008,
+  "lat": 32.7892,
+  "lon": 34.9861,
+  "ratio": 1.504,
+  "place": "כיכר ספר, חיפה",
+  "caption": "כיכר הספר ברכס הכרמל.",
+  "credit": "David King, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276970"
+ },
+ {
+  "id": "68a850e7fb",
+  "year": 1950,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 0.783,
+  "place": "תל יוסף",
+  "caption": "אווירה בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146301152"
+ }
+]

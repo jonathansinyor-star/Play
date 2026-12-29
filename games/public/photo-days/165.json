@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f92f2d7700",
+  "year": 2017,
+  "lat": 32.087,
+  "lon": 34.7898,
+  "ratio": 1.333,
+  "place": "תל אביב-יפו",
+  "caption": "בניין בסוף שדרות בן-גוריון, ליד הטיילת.",
+  "credit": "Rhododendrites, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=57393429"
+ },
+ {
+  "id": "b6ff5dd465",
+  "year": 1953,
+  "lat": 31.9587,
+  "lon": 34.8395,
+  "ratio": 0.99,
+  "place": "צריפין",
+  "caption": "בסיס צה\"ל.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113783101"
+ },
+ {
+  "id": "f59c8c007e",
+  "year": 1968,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.38,
+  "place": "דפנה",
+  "caption": "הקיבוץ ב-1968.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144170313"
+ },
+ {
+  "id": "369dcd7a49",
+  "year": 1945,
+  "lat": 32.9799,
+  "lon": 35.4989,
+  "ratio": 1.5,
+  "place": "ביריה",
+  "caption": "הגליל העליון במבט מהקיבוץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59284323"
+ },
+ {
+  "id": "80f62f6444",
+  "year": 2014,
+  "lat": 31.7523,
+  "lon": 35.1719,
+  "ratio": 1.333,
+  "place": "גבעת משואה, ירושלים",
+  "caption": "השכונה ב-2014.",
+  "credit": "Šlomo, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=36274672"
+ }
+]

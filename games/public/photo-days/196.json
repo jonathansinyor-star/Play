@@ -1,0 +1,67 @@
+[
+ {
+  "id": "032e7c92c1",
+  "year": 1964,
+  "lat": 32.9211,
+  "lon": 35.0883,
+  "ratio": 0.974,
+  "place": "תל עכו",
+  "caption": "בעלי חיים במרעה ליד גבעת נפוליאון.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65110860"
+ },
+ {
+  "id": "913c5ebe9c",
+  "year": 1960,
+  "lat": 32.5056,
+  "lon": 35.4478,
+  "ratio": 0.992,
+  "place": "גן השלושה",
+  "caption": "נופשים ליד המים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65414359"
+ },
+ {
+  "id": "be302524c2",
+  "year": 2008,
+  "lat": 29.7781,
+  "lon": 34.979,
+  "ratio": 1.494,
+  "place": "ליד סמר",
+  "caption": "אדוות חול בחולות כסוי.",
+  "credit": "Hezi Yizhaq, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=71977253"
+ },
+ {
+  "id": "e67efcac3e",
+  "year": 1948,
+  "lat": 31.6609,
+  "lon": 34.6831,
+  "ratio": 0.981,
+  "place": "נגבה",
+  "caption": "הקיבוץ ב-1948.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113690926"
+ },
+ {
+  "id": "d950fe797c",
+  "year": 2020,
+  "lat": 32.6419,
+  "lon": 34.9242,
+  "ratio": 1.778,
+  "place": "חוף דור-הבונים",
+  "caption": "האי מול החוף.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=98821627"
+ }
+]

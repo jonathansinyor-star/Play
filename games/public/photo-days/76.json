@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f36d6cbd26",
+  "year": 1978,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 0.669,
+  "place": "גינוסר",
+  "caption": "הקיבוץ ב-1978.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142552164"
+ },
+ {
+  "id": "147c28a737",
+  "year": 2020,
+  "lat": 32.947,
+  "lon": 35.1815,
+  "ratio": 1.333,
+  "place": "גני אל מונא",
+  "caption": "גן הנצחה דרוזי.",
+  "credit": "ניר ודל, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=92625817"
+ },
+ {
+  "id": "3922d80f4b",
+  "year": 1947,
+  "lat": 32.8083,
+  "lon": 35.0002,
+  "ratio": 1.013,
+  "place": "רחוב הרצל, חיפה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70547363"
+ },
+ {
+  "id": "a5ca29a7eb",
+  "year": 1950,
+  "lat": 32.0698,
+  "lon": 34.7705,
+  "ratio": 1.351,
+  "place": "כיכר מגן-דוד, תל אביב",
+  "caption": "הכיכר ב-1950.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114089892"
+ },
+ {
+  "id": "5d24d683aa",
+  "year": 2012,
+  "lat": 31.7881,
+  "lon": 35.2199,
+  "ratio": 0.75,
+  "place": "רחוב מאה שערים, ירושלים",
+  "caption": "חנות צעצועים צבעונית.",
+  "credit": "Djampa, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=38238357"
+ }
+]

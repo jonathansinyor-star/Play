@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b06119f408",
+  "year": 2009,
+  "lat": 31.7772,
+  "lon": 35.2273,
+  "ratio": 1.333,
+  "place": "Mamilla, Jerusalem",
+  "caption": "A restaurant courtyard.",
+  "credit": "Djampa, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=18482052"
+ },
+ {
+  "id": "cbc8f4cdf8",
+  "year": 1964,
+  "lat": 33.2411,
+  "lon": 35.6088,
+  "ratio": 0.981,
+  "place": "Ma'ayan Baruch",
+  "caption": "The kibbutz in 1964.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113766676"
+ },
+ {
+  "id": "61e7c40e6e",
+  "year": 2017,
+  "lat": 31.0394,
+  "lon": 34.98,
+  "ratio": 0.562,
+  "place": "Near Dimona",
+  "caption": "The Halmonit nature reserve.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73367213"
+ },
+ {
+  "id": "eac6732b85",
+  "year": 1960,
+  "lat": 32.8194,
+  "lon": 35.1223,
+  "ratio": 1.329,
+  "place": "Police Studies Centre",
+  "caption": "A salute to the new police flag.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=12524548"
+ },
+ {
+  "id": "f1ff9c448e",
+  "year": 1948,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.019,
+  "place": "Jaffa",
+  "caption": "Ruins from the battle for the city.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65427883"
+ }
+]

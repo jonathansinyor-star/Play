@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f7803e2687",
+  "year": 1955,
+  "lat": 32.1335,
+  "lon": 34.8292,
+  "ratio": 0.989,
+  "place": "הכפר הירוק",
+  "caption": "בית הספר החקלאי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114021686"
+ },
+ {
+  "id": "bfc3086ba6",
+  "year": 2011,
+  "lat": 31.8126,
+  "lon": 34.6416,
+  "ratio": 1.506,
+  "place": "רחוב הטיילת, אשדוד",
+  "caption": "הרחוב ב-2011.",
+  "credit": "Anatoli Axelrod, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53333720"
+ },
+ {
+  "id": "2db69db99c",
+  "year": 2021,
+  "lat": 31.8091,
+  "lon": 35.1041,
+  "ratio": 1.775,
+  "place": "כנסיית גבירתנו של ארון הברית",
+  "caption": "הכנסייה ב-2021.",
+  "credit": "israel zeller, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=106312362"
+ },
+ {
+  "id": "0c05943a7b",
+  "year": 1964,
+  "lat": 32.9227,
+  "lon": 35.0703,
+  "ratio": 0.991,
+  "place": "מסגד אל אנס, עכו",
+  "caption": "הכניסה למסגד.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65185364"
+ },
+ {
+  "id": "0ebe522f73",
+  "year": 1939,
+  "lat": 32.4219,
+  "lon": 35.5283,
+  "ratio": 1.5,
+  "place": "טירת צבי",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59180936"
+ }
+]

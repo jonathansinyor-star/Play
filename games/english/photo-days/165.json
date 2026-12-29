@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f92f2d7700",
+  "year": 2017,
+  "lat": 32.087,
+  "lon": 34.7898,
+  "ratio": 1.333,
+  "place": "Tel Aviv",
+  "caption": "A building at the end of Ben Gurion Boulevard, by the promenade.",
+  "credit": "Rhododendrites, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=57393429"
+ },
+ {
+  "id": "b6ff5dd465",
+  "year": 1953,
+  "lat": 31.9587,
+  "lon": 34.8395,
+  "ratio": 0.99,
+  "place": "Tzrifin",
+  "caption": "An army base.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113783101"
+ },
+ {
+  "id": "f59c8c007e",
+  "year": 1968,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.38,
+  "place": "Dafna",
+  "caption": "The kibbutz in 1968.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144170313"
+ },
+ {
+  "id": "369dcd7a49",
+  "year": 1945,
+  "lat": 32.9799,
+  "lon": 35.4989,
+  "ratio": 1.5,
+  "place": "Birya",
+  "caption": "The Upper Galilee seen from the kibbutz.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59284323"
+ },
+ {
+  "id": "80f62f6444",
+  "year": 2014,
+  "lat": 31.7523,
+  "lon": 35.1719,
+  "ratio": 1.333,
+  "place": "Givat Massuah, Jerusalem",
+  "caption": "The neighborhood in 2014.",
+  "credit": "Šlomo, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=36274672"
+ }
+]

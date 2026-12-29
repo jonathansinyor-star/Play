@@ -1,0 +1,67 @@
+[
+ {
+  "id": "419df96f15",
+  "year": 1965,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.646,
+  "place": "Tel Yosef",
+  "caption": "Packing pears.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146302446"
+ },
+ {
+  "id": "5a8b7fbe87",
+  "year": 1951,
+  "lat": 32.0622,
+  "lon": 34.77,
+  "ratio": 0.979,
+  "place": "Lilienblum Street, Tel Aviv-Yafo",
+  "caption": "Street in Tel Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114091019"
+ },
+ {
+  "id": "cd997c6a0b",
+  "year": 1934,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.385,
+  "place": "Kfar Giladi",
+  "caption": "General view.",
+  "credit": "Joseph Schweig, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155032754"
+ },
+ {
+  "id": "9bd67419a2",
+  "year": 2014,
+  "lat": 32.3517,
+  "lon": 35.015,
+  "ratio": 1.778,
+  "place": "Utopia park, Israel",
+  "caption": "The park's musical fountain.",
+  "credit": "Юкатан, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=34780576"
+ },
+ {
+  "id": "aab9489313",
+  "year": 2023,
+  "lat": 32.8277,
+  "lon": 34.9693,
+  "ratio": 1.775,
+  "place": "Stella Maris Light, Haifa",
+  "caption": "The tower in 2023.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=136725799"
+ }
+]

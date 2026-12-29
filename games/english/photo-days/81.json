@@ -1,0 +1,67 @@
+[
+ {
+  "id": "55e9d5beb3",
+  "year": 1973,
+  "lat": 32.4702,
+  "lon": 35.5024,
+  "ratio": 1.469,
+  "place": "Ein HaNatziv",
+  "caption": "Building the dining room.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146639241"
+ },
+ {
+  "id": "477118d9ca",
+  "year": 2024,
+  "lat": 32.084,
+  "lon": 34.8676,
+  "ratio": 1.775,
+  "place": "Rosa Cohen Agrucultural School, Petah Tikva",
+  "caption": "The agricultural school farm in Petah Tikva.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=147504118"
+ },
+ {
+  "id": "bfb80f8737",
+  "year": 1954,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.448,
+  "place": "Nahariya",
+  "caption": "Near the grocery store at the crossing.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150294259"
+ },
+ {
+  "id": "d14ea118a5",
+  "year": 2008,
+  "lat": 32.9666,
+  "lon": 35.5052,
+  "ratio": 0.75,
+  "place": "Safed",
+  "caption": "The artists' quarter.",
+  "credit": "upyernoz, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34976127"
+ },
+ {
+  "id": "ccc8339507",
+  "year": 1934,
+  "lat": 32.8281,
+  "lon": 34.9668,
+  "ratio": 1.494,
+  "place": "Stella Maris Light, Haifa",
+  "caption": "The monastery and lighthouse.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6660005"
+ }
+]

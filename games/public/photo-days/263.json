@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c57615d42c",
+  "year": 2009,
+  "lat": 30.8565,
+  "lon": 34.8233,
+  "ratio": 1.333,
+  "place": "ליד שדה בוקר",
+  "caption": "נוף.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=8319580"
+ },
+ {
+  "id": "b4797dab05",
+  "year": 2007,
+  "lat": 32.0535,
+  "lon": 34.7642,
+  "ratio": 1.508,
+  "place": "תל אביב-יפו",
+  "caption": "שוק הכרמל.",
+  "credit": "Dan, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=70177278"
+ },
+ {
+  "id": "6f3fa35f2e",
+  "year": 1917,
+  "lat": 31.7765,
+  "lon": 35.2277,
+  "ratio": 1.5,
+  "place": "שער יפו, ירושלים",
+  "caption": "קצינים בריטים ונכבדי העיר עם ראש העיר חוסייני.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59133305"
+ },
+ {
+  "id": "626ab92119",
+  "year": 1962,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 0.998,
+  "place": "עכו העתיקה",
+  "caption": "היישוב ב-1962.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113708616"
+ },
+ {
+  "id": "b3901c3375",
+  "year": 2023,
+  "lat": 32.6888,
+  "lon": 35.1976,
+  "ratio": 1.778,
+  "place": "נהלל",
+  "caption": "מבט כללי.",
+  "credit": "דוידי ורדי, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=130015005"
+ }
+]

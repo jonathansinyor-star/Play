@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0bffc0c142",
+  "year": 1951,
+  "lat": 32.5,
+  "lon": 34.9,
+  "ratio": 1.013,
+  "place": "קיסריה",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113656784"
+ },
+ {
+  "id": "bf5b508ff6",
+  "year": 2024,
+  "lat": 32.037,
+  "lon": 34.7465,
+  "ratio": 1.333,
+  "place": "מרכז פרס לשלום ולחדשנות, יפו",
+  "caption": "מרכז ללא כוונת רווח הפועל בתחום קידום השלום במזרח התיכון על פי חזונו של שמעון פרס.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=149224245"
+ },
+ {
+  "id": "b6c70468fb",
+  "year": 1935,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.427,
+  "place": "כפר גלעדי",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143809232"
+ },
+ {
+  "id": "1f5c4afa32",
+  "year": 2002,
+  "lat": 32.7095,
+  "lon": 35.4994,
+  "ratio": 1.333,
+  "place": "יבנאל",
+  "caption": "מבט כללי.",
+  "credit": "Ben Herzberg, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=1330196"
+ },
+ {
+  "id": "5b80c318aa",
+  "year": 2011,
+  "lat": 31.2777,
+  "lon": 34.4809,
+  "ratio": 1.667,
+  "place": "תל אל-פארעה",
+  "caption": "נחל הבשור.",
+  "credit": "ekeidar, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53564749"
+ }
+]

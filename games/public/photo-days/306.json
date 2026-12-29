@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a1ffe2e944",
+  "year": 2019,
+  "lat": 31.8094,
+  "lon": 34.9503,
+  "ratio": 1.778,
+  "place": "הראל",
+  "caption": "שרפה ליד הקיבוץ.",
+  "credit": "זאב זמיר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=79679909"
+ },
+ {
+  "id": "5cffd1de8e",
+  "year": 1970,
+  "lat": 32.823,
+  "lon": 34.9953,
+  "ratio": 1.395,
+  "place": "ממגורות דגון, חיפה",
+  "caption": "הבסיס במלחמת ההתשה, עם רשת נגד צוללים.",
+  "credit": "אוסף מוזיאון ההעפלה וחיל הים, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=65223178"
+ },
+ {
+  "id": "6cdf5cccaf",
+  "year": 2008,
+  "lat": 32.7116,
+  "lon": 35.573,
+  "ratio": 1.333,
+  "place": "ירדנית",
+  "caption": "נהר הירדן.",
+  "credit": "Ocean Star, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=49644062"
+ },
+ {
+  "id": "a87f90f5ea",
+  "year": 1950,
+  "lat": 31.7778,
+  "lon": 35.2161,
+  "ratio": 1.417,
+  "place": "בית הכנסת ישורון, ירושלים",
+  "caption": "יום העצמאות השני.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112718921"
+ },
+ {
+  "id": "ca610422ca",
+  "year": 1949,
+  "lat": 31.5019,
+  "lon": 34.5644,
+  "ratio": 0.97,
+  "place": "מפלסים",
+  "caption": "הקיבוץ ב-1949.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113768465"
+ }
+]

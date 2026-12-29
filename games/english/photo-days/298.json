@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9c58f0c8d2",
+  "year": 2025,
+  "lat": 31.7766,
+  "lon": 35.2267,
+  "ratio": 1.5,
+  "place": "Jerusalem Light Rail",
+  "caption": "The light rail, 21 December.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185219944"
+ },
+ {
+  "id": "9bd70fe1d9",
+  "year": 1939,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.282,
+  "place": "Dafna",
+  "caption": "The day the settlement was founded.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154005419"
+ },
+ {
+  "id": "86b67faa1f",
+  "year": 1950,
+  "lat": 32.0655,
+  "lon": 34.777,
+  "ratio": 1.46,
+  "place": "Rothschild Boulevard, Tel Aviv",
+  "caption": "Police on the boulevard.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113351464"
+ },
+ {
+  "id": "f52490252e",
+  "year": 2014,
+  "lat": 30.9815,
+  "lon": 35.2987,
+  "ratio": 1.333,
+  "place": "Nachal Tamar",
+  "caption": "Landscape.",
+  "credit": "ekeidar, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=58018129"
+ },
+ {
+  "id": "60dccb0140",
+  "year": 1985,
+  "lat": 31.7803,
+  "lon": 34.6222,
+  "ratio": 1.46,
+  "place": "Minat al-Qal'a, Ashdod",
+  "caption": "The fortress on Ashdod's shore.",
+  "credit": "Daniel Ventura, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004630"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2b55f6bb98",
+  "year": 1933,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 0.799,
+  "place": "Port of Haifa",
+  "caption": "The quay.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59299812"
+ },
+ {
+  "id": "5c735b3a67",
+  "year": 2016,
+  "lat": 32.7875,
+  "lon": 35.5406,
+  "ratio": 1.778,
+  "place": "Zidani mosque, Tiberias",
+  "caption": "The mosque in 2016.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52473012"
+ },
+ {
+  "id": "fa7fdf3366",
+  "year": 1955,
+  "lat": 33.0436,
+  "lon": 35.4141,
+  "ratio": 0.976,
+  "place": "Kfar Bar'am",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113937752"
+ },
+ {
+  "id": "b53b679f2e",
+  "year": 2006,
+  "lat": 31.7717,
+  "lon": 35.2286,
+  "ratio": 1.42,
+  "place": "Mount Zion, Jerusalem",
+  "caption": "The site in 2006.",
+  "credit": "Sandra Cohen-Rose and Colin Rose, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003929"
+ },
+ {
+  "id": "23214c4cae",
+  "year": 2024,
+  "lat": 32.0612,
+  "lon": 34.805,
+  "ratio": 0.75,
+  "place": "HaShalom road, Tel Aviv",
+  "caption": "The road in January.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144007467"
+ }
+]

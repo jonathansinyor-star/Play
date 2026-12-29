@@ -1,0 +1,67 @@
+[
+ {
+  "id": "451fa48e3f",
+  "year": 1995,
+  "lat": 30.6231,
+  "lon": 34.7944,
+  "ratio": 1.387,
+  "place": "Near Mitzpe Ramon",
+  "caption": "The town in 1995.",
+  "credit": "Eric Van Hensbergen, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=132487452"
+ },
+ {
+  "id": "bbeb3e7144",
+  "year": 1952,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 0.982,
+  "place": "Manara",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142953726"
+ },
+ {
+  "id": "9ecf7b72b1",
+  "year": 1940,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.354,
+  "place": "Nir David",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59277198"
+ },
+ {
+  "id": "bb76ae7e5d",
+  "year": 2010,
+  "lat": 31.7646,
+  "lon": 34.9615,
+  "ratio": 1.498,
+  "place": "Tzora",
+  "caption": "Landscape.",
+  "credit": "Mujaddara, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53250880"
+ },
+ {
+  "id": "c10084822b",
+  "year": 2022,
+  "lat": 31.7964,
+  "lon": 35.1273,
+  "ratio": 1.498,
+  "place": "Ein Naqquba",
+  "caption": "General view.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=124475320"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "29f2a5112e",
+  "year": 1948,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 1.03,
+  "place": "דאלית אל-כרמל",
+  "caption": "איש דרוזי יורה באוויר, וילדים אוטמים אוזניים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593206"
+ },
+ {
+  "id": "93c3ea1cd3",
+  "year": 2023,
+  "lat": 31.7678,
+  "lon": 34.7808,
+  "ratio": 1.778,
+  "place": "ליד חפץ חיים",
+  "caption": "המחסן המרכזי בחוות הזרעים.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=133174328"
+ },
+ {
+  "id": "df71e5e1cf",
+  "year": 1960,
+  "lat": 31.2407,
+  "lon": 34.7878,
+  "ratio": 0.995,
+  "place": "העיר העתיקה של באר שבע",
+  "caption": "אישה בדואית משוחחת ברחוב.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66532494"
+ },
+ {
+  "id": "2123c730f4",
+  "year": 1971,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.653,
+  "place": "תל יוסף",
+  "caption": "חג היובל, טיול לתל יוסף הישנה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146264544"
+ },
+ {
+  "id": "a7ab3325e2",
+  "year": 2014,
+  "lat": 32.0336,
+  "lon": 34.8189,
+  "ratio": 1.506,
+  "place": "אל-ח'ירייה",
+  "caption": "היישוב ב-2014.",
+  "credit": "udi Steinwell, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=33362654"
+ }
+]

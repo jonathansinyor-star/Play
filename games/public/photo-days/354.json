@@ -1,0 +1,67 @@
+[
+ {
+  "id": "be5cf19255",
+  "year": 1955,
+  "lat": 31.335,
+  "lon": 34.3958,
+  "ratio": 0.976,
+  "place": "נירים",
+  "caption": "הקיבוץ ב-1955.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113692803"
+ },
+ {
+  "id": "176e564725",
+  "year": 1970,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.394,
+  "place": "חמדיה",
+  "caption": "איסוף בצל והעמסה על משאית.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173756697"
+ },
+ {
+  "id": "71d8b46543",
+  "year": 1937,
+  "lat": 32.6677,
+  "lon": 35.554,
+  "ratio": 1.407,
+  "place": "מנחמיה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149192759"
+ },
+ {
+  "id": "b7b8031454",
+  "year": 2016,
+  "lat": 31.7688,
+  "lon": 35.229,
+  "ratio": 1.333,
+  "place": "הר ציון, ירושלים",
+  "caption": "המקום ב-2016.",
+  "credit": "Reg81, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112614140"
+ },
+ {
+  "id": "09766513a6",
+  "year": 2024,
+  "lat": 32.075,
+  "lon": 34.7799,
+  "ratio": 1.778,
+  "place": "שדרות ח\"ן, תל אביב",
+  "caption": "השדרה בספטמבר.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153696061"
+ }
+]

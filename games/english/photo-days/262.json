@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1151e8f6f5",
+  "year": 2009,
+  "lat": 31.2392,
+  "lon": 34.79,
+  "ratio": 1.333,
+  "place": "KKL Street, Beersheba",
+  "caption": "The street in 2009.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7423055"
+ },
+ {
+  "id": "221bdf60e0",
+  "year": 1946,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.5,
+  "place": "Givat Brenner",
+  "caption": "The Rimon canning factory.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288479"
+ },
+ {
+  "id": "fd776d8405",
+  "year": 1964,
+  "lat": 31.7717,
+  "lon": 35.2286,
+  "ratio": 0.985,
+  "place": "Mount Zion, Jerusalem",
+  "caption": "A visitor at King David's Tomb.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65112845"
+ },
+ {
+  "id": "1e547caa5b",
+  "year": 2017,
+  "lat": 32.116,
+  "lon": 34.7984,
+  "ratio": 1.333,
+  "place": "Neve Avivim, Tel Aviv",
+  "caption": "The neighborhood in 2017.",
+  "credit": "Or P, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58432625"
+ },
+ {
+  "id": "f2b8295e61",
+  "year": 1958,
+  "lat": 32.8218,
+  "lon": 34.9966,
+  "ratio": 1.006,
+  "place": "Plumer Square, Haifa",
+  "caption": "The square in 1958.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113734136"
+ }
+]

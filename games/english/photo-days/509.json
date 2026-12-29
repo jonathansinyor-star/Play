@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ca03498acb",
+  "year": 1934,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.485,
+  "place": "Kiryat Chaim, Haifa",
+  "caption": "Levelling the sand.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301205"
+ },
+ {
+  "id": "89eb20f4e6",
+  "year": 2021,
+  "lat": 32.7645,
+  "lon": 35.2303,
+  "ratio": 1.333,
+  "place": "Hamovil interchange",
+  "caption": "The interchange in 2021.",
+  "credit": "Gal Ben David, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=110684168"
+ },
+ {
+  "id": "4ed92f8ce9",
+  "year": 2014,
+  "lat": 31.596,
+  "lon": 34.6383,
+  "ratio": 1.333,
+  "place": "Near Gvar'am",
+  "caption": "An oil pump in the fields.",
+  "credit": "Gefen Gilboa, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36224169"
+ },
+ {
+  "id": "60dad1ade8",
+  "year": 1972,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.655,
+  "place": "Tel Yosef",
+  "caption": "The metal factory.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146173416"
+ },
+ {
+  "id": "e2855d6488",
+  "year": 1960,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.458,
+  "place": "Hulata",
+  "caption": "In the kitchen, by the dishwasher.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151540423"
+ }
+]

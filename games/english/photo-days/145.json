@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ccfed25710",
+  "year": 1969,
+  "lat": 31.8071,
+  "lon": 34.6525,
+  "ratio": 1.399,
+  "place": "Ashdod Public Library",
+  "caption": "The public library from outside.",
+  "credit": "Municipality of Ashdod, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=132429405"
+ },
+ {
+  "id": "901be10a47",
+  "year": 1945,
+  "lat": 32.8111,
+  "lon": 35.0053,
+  "ratio": 1.5,
+  "place": "Haifa East railway station",
+  "caption": "A passenger train at the station.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59284461"
+ },
+ {
+  "id": "c442bc3b08",
+  "year": 2022,
+  "lat": 32.6067,
+  "lon": 35.2869,
+  "ratio": 1.778,
+  "place": "Great synagogue \"Beth Shalom\", Afula",
+  "caption": "A synagogue in Afula.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=127713420"
+ },
+ {
+  "id": "de2f6a9f6d",
+  "year": 2014,
+  "lat": 32.0637,
+  "lon": 34.7781,
+  "ratio": 1.5,
+  "place": "British Custom's House on HaRakevet Street, Tel Aviv",
+  "caption": "The building in 2014.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36187543"
+ },
+ {
+  "id": "d888253c67",
+  "year": 1958,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.021,
+  "place": "Givat Brenner",
+  "caption": "The kibbutz in 1958.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113731635"
+ }
+]

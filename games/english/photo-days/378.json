@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a04c5d9714",
+  "year": 1988,
+  "lat": 32.0549,
+  "lon": 34.7511,
+  "ratio": 1.333,
+  "place": "Jaffa Port Custom's House",
+  "caption": "The old customs house.",
+  "credit": "Reuven Abramovich, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004711"
+ },
+ {
+  "id": "bce9af4b81",
+  "year": 2014,
+  "lat": 32.8274,
+  "lon": 34.9697,
+  "ratio": 0.667,
+  "place": "Stella Maris, Haifa",
+  "caption": "The neighborhood in 2014.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36226779"
+ },
+ {
+  "id": "1ffbc7101b",
+  "year": 2023,
+  "lat": 33.0177,
+  "lon": 35.568,
+  "ratio": 0.75,
+  "place": "Tel Hazor",
+  "caption": "Archaeological excavation.",
+  "credit": "Imhotep tep, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153171626"
+ },
+ {
+  "id": "8332865ba0",
+  "year": 1955,
+  "lat": 31.5697,
+  "lon": 34.6159,
+  "ratio": 0.978,
+  "place": "Heletz oil field",
+  "caption": "The Heletz oil field.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113977197"
+ },
+ {
+  "id": "e916107d76",
+  "year": 1938,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.381,
+  "place": "Beit Zera",
+  "caption": "An armored car.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152646957"
+ }
+]

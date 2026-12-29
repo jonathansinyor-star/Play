@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4e4cf01457",
+  "year": 2021,
+  "lat": 33.0091,
+  "lon": 35.3936,
+  "ratio": 1.332,
+  "place": "Near Kfar Hoshen",
+  "caption": "Ancient remains.",
+  "credit": "hatul, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=108362755"
+ },
+ {
+  "id": "82125acada",
+  "year": 1987,
+  "lat": 31.8036,
+  "lon": 34.6421,
+  "ratio": 1.89,
+  "place": "Rogosin Street, Ashdod",
+  "caption": "A street café.",
+  "credit": "Municipality of Ashdod, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=133870586"
+ },
+ {
+  "id": "0f5713aba1",
+  "year": 1950,
+  "lat": 32.0698,
+  "lon": 34.7705,
+  "ratio": 0.981,
+  "place": "Magen David Square, Tel Aviv",
+  "caption": "Independence Day in the square.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113808363"
+ },
+ {
+  "id": "f4fafe7622",
+  "year": 2011,
+  "lat": 29.7886,
+  "lon": 34.9529,
+  "ratio": 1.5,
+  "place": "Near Samar",
+  "caption": "Landscape.",
+  "credit": "Chmee2, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=16162819"
+ },
+ {
+  "id": "38e14ca697",
+  "year": 1924,
+  "lat": 31.8323,
+  "lon": 34.8834,
+  "ratio": 1.542,
+  "place": "Hulda",
+  "caption": "Ploughing.",
+  "credit": "Jewish National Fund photographers, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=180851239"
+ }
+]

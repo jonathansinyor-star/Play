@@ -1,0 +1,67 @@
+[
+ {
+  "id": "92605a3fa6",
+  "year": 2015,
+  "lat": 32.0893,
+  "lon": 34.772,
+  "ratio": 0.761,
+  "place": "רחוב הירקון, תל אביב",
+  "caption": "רחוב הירקון בתל אביב.",
+  "credit": "Ludvig14, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52271153"
+ },
+ {
+  "id": "c2def8a05a",
+  "year": 1962,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.0,
+  "place": "עין חרוד",
+  "caption": "מוזיאון בית שטורמן.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729052"
+ },
+ {
+  "id": "3f350e8192",
+  "year": 2021,
+  "lat": 32.6914,
+  "lon": 35.5465,
+  "ratio": 1.778,
+  "place": "ליד אלומות",
+  "caption": "עמק הירדן.",
+  "credit": "דוידי ורדי, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=126244759"
+ },
+ {
+  "id": "52278f74d3",
+  "year": 1925,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.596,
+  "place": "כפר גלעדי",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143810463"
+ },
+ {
+  "id": "066c2f5bf0",
+  "year": 1976,
+  "lat": 31.2277,
+  "lon": 34.2846,
+  "ratio": 1.519,
+  "place": "כרם שלום",
+  "caption": "חיי היום-יום בקיבוץ.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150221123"
+ }
+]

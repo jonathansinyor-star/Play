@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3ea4c4a0a1",
+  "year": 1953,
+  "lat": 32.7813,
+  "lon": 34.9934,
+  "ratio": 1.038,
+  "place": "הפנימייה הצבאית לפיקוד, חיפה",
+  "caption": "חניכי הפנימייה הצבאית.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308144"
+ },
+ {
+  "id": "a769cae9b7",
+  "year": 1995,
+  "lat": 31.7808,
+  "lon": 35.2036,
+  "ratio": 1.5,
+  "place": "בניין בית המשפט העליון, ירושלים",
+  "caption": "בית המשפט העליון והכנסת בלילה.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001559"
+ },
+ {
+  "id": "78402db05c",
+  "year": 1946,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.5,
+  "place": "תל יוסף",
+  "caption": "פסלים בקיבוץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288831"
+ },
+ {
+  "id": "e1bae2c1f8",
+  "year": 2015,
+  "lat": 32.087,
+  "lon": 34.7704,
+  "ratio": 0.853,
+  "place": "הבית המשוגע, תל אביב",
+  "caption": "בית מגורים משותף ברחוב הירקון בתל אביב.",
+  "credit": "Ludvig14, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52208676"
+ },
+ {
+  "id": "2d6132d7de",
+  "year": 2024,
+  "lat": 29.5208,
+  "lon": 34.9267,
+  "ratio": 1.778,
+  "place": "נחל שלמה",
+  "caption": "נחל בהרי אילת.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=145756210"
+ }
+]

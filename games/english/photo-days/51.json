@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bf1867ff2f",
+  "year": 1993,
+  "lat": 32.7866,
+  "lon": 35.5432,
+  "ratio": 1.5,
+  "place": "Sea Mosque, Tiberias",
+  "caption": "The mosque in the old town.",
+  "credit": "Doron Horovitz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003990"
+ },
+ {
+  "id": "6ad36a96dc",
+  "year": 1940,
+  "lat": 32.1856,
+  "lon": 34.8219,
+  "ratio": 1.515,
+  "place": "Kfar Shmaryahu",
+  "caption": "The old water tower.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151975405"
+ },
+ {
+  "id": "2b018c7b2d",
+  "year": 2017,
+  "lat": 32.7042,
+  "lon": 35.2126,
+  "ratio": 1.333,
+  "place": "Shimron",
+  "caption": "Archaeological excavation.",
+  "credit": "Hanay, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63487271"
+ },
+ {
+  "id": "c738fd8a6d",
+  "year": 2025,
+  "lat": 32.9359,
+  "lon": 35.454,
+  "ratio": 1.333,
+  "place": "Amirim",
+  "caption": "General view.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=165491710"
+ },
+ {
+  "id": "b22a093ff8",
+  "year": 1954,
+  "lat": 30.2833,
+  "lon": 34.75,
+  "ratio": 0.984,
+  "place": "Har Karkom",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113975604"
+ }
+]

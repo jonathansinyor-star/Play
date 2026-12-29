@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ca65bbb37c",
+  "year": 1959,
+  "lat": 31.7907,
+  "lon": 35.2021,
+  "ratio": 1.5,
+  "place": "Ministry of Health, Jerusalem",
+  "caption": "Dr. Jonas Salk at the virus laboratory.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=203703245"
+ },
+ {
+  "id": "fbfddd197b",
+  "year": 1900,
+  "lat": 31.9275,
+  "lon": 34.8625,
+  "ratio": 0.746,
+  "place": "Ramla",
+  "caption": "The White Tower.",
+  "credit": "Matson Collection, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66450356"
+ },
+ {
+  "id": "4e05a74d2f",
+  "year": 1969,
+  "lat": 32.6786,
+  "lon": 35.2444,
+  "ratio": 1.609,
+  "place": "Migdal HaEmek",
+  "caption": "The town in 1969.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=91046041"
+ },
+ {
+  "id": "790842ccd4",
+  "year": 2021,
+  "lat": 32.5744,
+  "lon": 34.9531,
+  "ratio": 1.493,
+  "place": "Zichron Yaakov",
+  "caption": "The town center.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=127324008"
+ },
+ {
+  "id": "a418e3a7de",
+  "year": 2014,
+  "lat": 32.8227,
+  "lon": 34.992,
+  "ratio": 1.5,
+  "place": "Dick house, Haifa",
+  "caption": "The building in 2014.",
+  "credit": "Zeev Kopel, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36043790"
+ }
+]

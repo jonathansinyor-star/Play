@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fee090dd08",
+  "year": 2021,
+  "lat": 31.2566,
+  "lon": 34.7951,
+  "ratio": 0.75,
+  "place": "Drawers building, Beersheba",
+  "caption": "The tower in 2021.",
+  "credit": "Savta Dina MiKastina, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=105286530"
+ },
+ {
+  "id": "374d4d1c2c",
+  "year": 1957,
+  "lat": 29.5322,
+  "lon": 34.9404,
+  "ratio": 1.5,
+  "place": "Port of Eilat",
+  "caption": "A Danish ship and a navy vessel.",
+  "credit": "GPO photographer, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=12258302"
+ },
+ {
+  "id": "6b814113b8",
+  "year": 2009,
+  "lat": 31.7671,
+  "lon": 35.1624,
+  "ratio": 1.333,
+  "place": "Near Ora",
+  "caption": "An old house with a Star of David.",
+  "credit": "zeevveez, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=36200666"
+ },
+ {
+  "id": "026c1ec10e",
+  "year": 1967,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 0.976,
+  "place": "Dafna",
+  "caption": "Shavuot at the kibbutz.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113726687"
+ },
+ {
+  "id": "781f1459f8",
+  "year": 1936,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.542,
+  "place": "HaZore'a",
+  "caption": "The first concrete building, the kitchen.",
+  "credit": "Asher Benari, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145434218"
+ }
+]

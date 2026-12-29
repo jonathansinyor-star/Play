@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d9a3af98ca",
+  "year": 1973,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.538,
+  "place": "Hulata",
+  "caption": "The cotton field.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151139496"
+ },
+ {
+  "id": "caa03b2be2",
+  "year": 1957,
+  "lat": 31.1495,
+  "lon": 35.3366,
+  "ratio": 1.026,
+  "place": "Zeron Ascent",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113955753"
+ },
+ {
+  "id": "55374579e8",
+  "year": 2013,
+  "lat": 31.9114,
+  "lon": 34.8143,
+  "ratio": 1.339,
+  "place": "Pardes Minkov, Rehovot",
+  "caption": "The site in 2013.",
+  "credit": "Eladbe, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28410066"
+ },
+ {
+  "id": "c4946cf875",
+  "year": 2023,
+  "lat": 31.8063,
+  "lon": 34.662,
+  "ratio": 1.333,
+  "place": "Ashdod Campus of the Sami Shamoon Academic College of Engineering",
+  "caption": "Academic campus in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=132332522"
+ },
+ {
+  "id": "5c98da0d84",
+  "year": 1931,
+  "lat": 31.7758,
+  "lon": 35.2288,
+  "ratio": 1.422,
+  "place": "Kishle, Jerusalem",
+  "caption": "Aerial view.",
+  "credit": "American Colony (Jerusalem), Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=53135917"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dcac526b2b",
+  "year": 1972,
+  "lat": 32.1125,
+  "lon": 34.805,
+  "ratio": 0.667,
+  "place": "Tel Aviv University",
+  "caption": "An egg race on Students' Day.",
+  "credit": "Doron Horovitz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807032"
+ },
+ {
+  "id": "96a1de3b50",
+  "year": 1950,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 0.986,
+  "place": "Tel Katzir",
+  "caption": "The kibbutz in 1950.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113818599"
+ },
+ {
+  "id": "30dff124f9",
+  "year": 2009,
+  "lat": 31.2419,
+  "lon": 34.7878,
+  "ratio": 1.333,
+  "place": "Beersheba",
+  "caption": "The town in 2009.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7422766"
+ },
+ {
+  "id": "577d9a2e68",
+  "year": 1947,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.03,
+  "place": "Kiryat Chaim, Haifa",
+  "caption": "The health clinic.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70549487"
+ },
+ {
+  "id": "61da5892c6",
+  "year": 2020,
+  "lat": 31.8396,
+  "lon": 34.7148,
+  "ratio": 1.778,
+  "place": "Pleshet Junction",
+  "caption": "Railway junction near Ashdod.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=94274897"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ed539e81b1",
+  "year": 1979,
+  "lat": 31.2373,
+  "lon": 34.3571,
+  "ratio": 1.531,
+  "place": "ניר יצחק",
+  "caption": "מבט כללי.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150294255"
+ },
+ {
+  "id": "e0e7cf7131",
+  "year": 2015,
+  "lat": 32.0894,
+  "lon": 34.8854,
+  "ratio": 1.5,
+  "place": "בית גוטמן-בכר, פתח תקווה",
+  "caption": "מבנה מלבני טיט וקש, נבנה בכספי דוד מאיר גוטמן ומאוחר יותר נמכר למשפחת בכר מבולגריה.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43271389"
+ },
+ {
+  "id": "51bbdda23a",
+  "year": 2018,
+  "lat": 32.8691,
+  "lon": 35.4225,
+  "ratio": 1.333,
+  "place": "טפחות",
+  "caption": "מבט מהאוויר.",
+  "credit": "Yuv.h, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73560958"
+ },
+ {
+  "id": "39e7ce9e43",
+  "year": 1949,
+  "lat": 31.5019,
+  "lon": 34.5644,
+  "ratio": 0.926,
+  "place": "מפלסים",
+  "caption": "הקיבוץ ב-1949.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113768462"
+ },
+ {
+  "id": "78a0d125ec",
+  "year": 1952,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 0.975,
+  "place": "גבעת ברנר",
+  "caption": "טקס זיכרון של הפלמ\"ח.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112741169"
+ }
+]

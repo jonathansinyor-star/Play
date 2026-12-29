@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e21a3d4e07",
+  "year": 1958,
+  "lat": 31.8124,
+  "lon": 34.6465,
+  "ratio": 1.494,
+  "place": "רובע א', אשדוד",
+  "caption": "העיר החדשה בין החולות.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=61111475"
+ },
+ {
+  "id": "1768e11bcb",
+  "year": 2005,
+  "lat": 32.0367,
+  "lon": 34.8778,
+  "ratio": 1.333,
+  "place": "יהוד",
+  "caption": "היישוב ב-2005.",
+  "credit": "Pazit Polak, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47880997"
+ },
+ {
+  "id": "1b05daf215",
+  "year": 2009,
+  "lat": 31.7486,
+  "lon": 35.2236,
+  "ratio": 1.333,
+  "place": "בית עגנון, ירושלים",
+  "caption": "הכניסה לבית עגנון.",
+  "credit": "Isaac shweky, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21687902"
+ },
+ {
+  "id": "fced2bdf17",
+  "year": 1922,
+  "lat": 32.6058,
+  "lon": 35.3073,
+  "ratio": 1.666,
+  "place": "מרחביה",
+  "caption": "בתחילת הדרך.",
+  "credit": "Ya'ackov Ben-Dov, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=60574904"
+ },
+ {
+  "id": "24942ab6e1",
+  "year": 2017,
+  "lat": 33.1084,
+  "lon": 35.5994,
+  "ratio": 1.498,
+  "place": "ליד רמות נפתלי",
+  "caption": "נוף עמק החולה.",
+  "credit": "Meydan Mor Alon, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73025537"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4b462f897e",
+  "year": 1988,
+  "lat": 31.7731,
+  "lon": 35.2075,
+  "ratio": 1.639,
+  "place": "Valley of the Cross",
+  "caption": "A Mimouna celebration.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142436570"
+ },
+ {
+  "id": "1517324024",
+  "year": 1958,
+  "lat": 32.1662,
+  "lon": 34.8429,
+  "ratio": 1.773,
+  "place": "Beit HaEzrach, Herzliya",
+  "caption": "The Citizens' House on its completion.",
+  "credit": "Palphot, Herzliya, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=200066038"
+ },
+ {
+  "id": "7d6e99acfa",
+  "year": 2024,
+  "lat": 33.0109,
+  "lon": 35.2669,
+  "ratio": 1.333,
+  "place": "Tarshiha Ottoman Governor's House",
+  "caption": "The building in 2024.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=145248187"
+ },
+ {
+  "id": "381efbb040",
+  "year": 2014,
+  "lat": 32.03,
+  "lon": 34.9361,
+  "ratio": 1.509,
+  "place": "Giv'at Ko'ah",
+  "caption": "The moshav in 2014.",
+  "credit": "Dvirraz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31094814"
+ },
+ {
+  "id": "8637282b69",
+  "year": 1946,
+  "lat": 32.5486,
+  "lon": 35.3558,
+  "ratio": 1.354,
+  "place": "Well of Harod",
+  "caption": "The Harod stream.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59297278"
+ }
+]

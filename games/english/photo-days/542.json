@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8a272f687c",
+  "year": 1954,
+  "lat": 32.7042,
+  "lon": 35.1281,
+  "ratio": 0.981,
+  "place": "Beit She'arim necropolis",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113320463"
+ },
+ {
+  "id": "d797648806",
+  "year": 2017,
+  "lat": 32.0962,
+  "lon": 34.8859,
+  "ratio": 1.778,
+  "place": "Petah Tikva",
+  "caption": "An old Mercury Comet.",
+  "credit": "Юкатан, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=54922080"
+ },
+ {
+  "id": "38bbd3e361",
+  "year": 2009,
+  "lat": 31.4111,
+  "lon": 35.3794,
+  "ratio": 1.506,
+  "place": "Near Ein Gedi",
+  "caption": "The Dead Sea.",
+  "credit": "Ted Chi, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=45793175"
+ },
+ {
+  "id": "19615c75b8",
+  "year": 1949,
+  "lat": 31.7864,
+  "lon": 35.2101,
+  "ratio": 1.489,
+  "place": "Jaffa Road, Jerusalem",
+  "caption": "The site of an explosion in the city center.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52335855"
+ },
+ {
+  "id": "1d5527f190",
+  "year": 2002,
+  "lat": 31.0379,
+  "lon": 34.7177,
+  "ratio": 1.333,
+  "place": "Mitzpe Revivim",
+  "caption": "A plane beside the fort.",
+  "credit": "NadavBloch, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43216457"
+ }
+]

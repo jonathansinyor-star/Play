@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dc08191591",
+  "year": 1958,
+  "lat": 31.7805,
+  "lon": 35.2218,
+  "ratio": 1.5,
+  "place": "Generali Building, Jerusalem",
+  "caption": "Haganah veterans parading on Independence Day.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52592603"
+ },
+ {
+  "id": "964e2efdb8",
+  "year": 1948,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 0.789,
+  "place": "Hartuv",
+  "caption": "Palmach members putting up a sign at the police station.",
+  "credit": "Israeli GPO photographer, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=115567654"
+ },
+ {
+  "id": "e5f4bbebaa",
+  "year": 2020,
+  "lat": 33.0605,
+  "lon": 35.2475,
+  "ratio": 1.333,
+  "place": "Gornot HaGalil",
+  "caption": "The primary school under construction.",
+  "credit": "Batka-gorets, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=92436287"
+ },
+ {
+  "id": "dbe2936ad4",
+  "year": 1964,
+  "lat": 33.2075,
+  "lon": 35.5697,
+  "ratio": 1.504,
+  "place": "Kiryat Shmona",
+  "caption": "General view.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149399711"
+ },
+ {
+  "id": "f50f672ff4",
+  "year": 2015,
+  "lat": 32.0845,
+  "lon": 34.8048,
+  "ratio": 0.562,
+  "place": "Menora Mivtakhim Tower, Ramat Gan",
+  "caption": "The tower under construction, in June.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=43307566"
+ }
+]

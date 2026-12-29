@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fc05090036",
+  "year": 1933,
+  "lat": 32.6825,
+  "lon": 35.3244,
+  "ratio": 1.684,
+  "place": "אכסאל",
+  "caption": "תנורי אפייה בכפר.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546367"
+ },
+ {
+  "id": "eb1d04adcc",
+  "year": 1958,
+  "lat": 31.7739,
+  "lon": 35.2219,
+  "ratio": 1.294,
+  "place": "אצטדיון ימק\"א, ירושלים",
+  "caption": "סיום צעדת ארבעת הימים באצטדיון.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=11644068"
+ },
+ {
+  "id": "f957c9cf79",
+  "year": 2012,
+  "lat": 33.0566,
+  "lon": 35.6003,
+  "ratio": 1.5,
+  "place": "יסוד המעלה",
+  "caption": "המושב ב-2012.",
+  "credit": "Levanal, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21858085"
+ },
+ {
+  "id": "0619fab463",
+  "year": 1970,
+  "lat": 32.8291,
+  "lon": 34.9939,
+  "ratio": 1.361,
+  "place": "בסיס חיפה",
+  "caption": "סירות טילים ליד הרציף.",
+  "credit": "קודקוד צהוב, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=46506527"
+ },
+ {
+  "id": "1f61e45471",
+  "year": 2020,
+  "lat": 30.5064,
+  "lon": 34.6427,
+  "ratio": 1.333,
+  "place": "הר רמון",
+  "caption": "האנדרטה לצוות מעבורת החלל קולומביה.",
+  "credit": "hatul, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=90677304"
+ }
+]

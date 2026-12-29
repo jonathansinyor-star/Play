@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6818fc6c9f",
+  "year": 1956,
+  "lat": 31.4724,
+  "lon": 35.3815,
+  "ratio": 1.573,
+  "place": "David Stream",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113658884"
+ },
+ {
+  "id": "cc42ce9c0c",
+  "year": 2024,
+  "lat": 32.1138,
+  "lon": 34.807,
+  "ratio": 1.072,
+  "place": "Near Bnei Brak",
+  "caption": "Tel Aviv University's nanotechnology building.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=153304178"
+ },
+ {
+  "id": "2639d78804",
+  "year": 2009,
+  "lat": 32.79,
+  "lon": 35.0044,
+  "ratio": 1.504,
+  "place": "Haifa",
+  "caption": "The Carmel tunnels nearing completion.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276831"
+ },
+ {
+  "id": "6f05709e23",
+  "year": 1946,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 0.976,
+  "place": "Beit HaShita",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70526274"
+ },
+ {
+  "id": "706080a602",
+  "year": 2006,
+  "lat": 32.9144,
+  "lon": 35.2826,
+  "ratio": 1.4,
+  "place": "ORT Braude College of Engineering",
+  "caption": "Aerial view.",
+  "credit": "Panoramico.co.il, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=6671936"
+ }
+]

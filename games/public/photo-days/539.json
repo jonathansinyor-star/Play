@@ -1,0 +1,67 @@
+[
+ {
+  "id": "eaedb92182",
+  "year": 2015,
+  "lat": 32.0603,
+  "lon": 34.8258,
+  "ratio": 1.78,
+  "place": "רמת גן",
+  "caption": "רחוב הביל\"ויים.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=43307524"
+ },
+ {
+  "id": "163428119c",
+  "year": 1950,
+  "lat": 31.3503,
+  "lon": 34.4026,
+  "ratio": 1.502,
+  "place": "עין השלושה",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142546949"
+ },
+ {
+  "id": "77d84c00bf",
+  "year": 2023,
+  "lat": 31.7173,
+  "lon": 34.6721,
+  "ratio": 1.778,
+  "place": "ליד משואות יצחק",
+  "caption": "זמורות גפן.",
+  "credit": "gavze, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130906966"
+ },
+ {
+  "id": "4f534b5742",
+  "year": 1970,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.987,
+  "place": "דגניה א",
+  "caption": "הקיבוץ ב-1970.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727129"
+ },
+ {
+  "id": "1a3712cb3d",
+  "year": 1946,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.5,
+  "place": "הזורע",
+  "caption": "בתי החברים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288516"
+ }
+]

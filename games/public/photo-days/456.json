@@ -1,0 +1,67 @@
+[
+ {
+  "id": "28e418c930",
+  "year": 1950,
+  "lat": 32.7608,
+  "lon": 35.0454,
+  "ratio": 1.613,
+  "place": "גבעת נשר",
+  "caption": "טקס שבועות ליד האנדרטה.",
+  "credit": "Shalom Strassberg, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=110172293"
+ },
+ {
+  "id": "4c8c55c516",
+  "year": 2015,
+  "lat": 33.0214,
+  "lon": 35.4542,
+  "ratio": 2.21,
+  "place": "ג׳ש, צפת",
+  "caption": "היישוב ב-2015.",
+  "credit": "Вячеслав Ребров, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59479486"
+ },
+ {
+  "id": "9a951d29fc",
+  "year": 1943,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 1.378,
+  "place": "מנרה",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142952409"
+ },
+ {
+  "id": "6e4d3fe7f0",
+  "year": 1964,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.5,
+  "place": "תל קציר",
+  "caption": "מבט כללי.",
+  "credit": "Moshe Pridan (National Photo Collection), ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40101124"
+ },
+ {
+  "id": "a8eedaaead",
+  "year": 2021,
+  "lat": 31.8544,
+  "lon": 34.8383,
+  "ratio": 1.778,
+  "place": "מזכרת בתיה",
+  "caption": "היישוב ב-2021.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=104632645"
+ }
+]

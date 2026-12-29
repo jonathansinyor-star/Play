@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4444822149",
+  "year": 1952,
+  "lat": 32.4203,
+  "lon": 35.0422,
+  "ratio": 1.018,
+  "place": "באקה אל-גרבייה",
+  "caption": "היישוב ב-1952.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113937137"
+ },
+ {
+  "id": "42b528bbb6",
+  "year": 1970,
+  "lat": 33.2478,
+  "lon": 35.5483,
+  "ratio": 1.5,
+  "place": "משגב עם",
+  "caption": "ילדים ליד בית הילדים.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149716848"
+ },
+ {
+  "id": "677734fb7d",
+  "year": 2026,
+  "lat": 32.0647,
+  "lon": 34.7819,
+  "ratio": 0.667,
+  "place": "בית רקנאטי, תל אביב",
+  "caption": "בית מגורים בתל אביב.",
+  "credit": "Oren Rozen, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=188250566"
+ },
+ {
+  "id": "ba6049a5ef",
+  "year": 1933,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.466,
+  "place": "נצרת",
+  "caption": "ילדים מריעים.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546395"
+ },
+ {
+  "id": "fafe8bcfb4",
+  "year": 2014,
+  "lat": 33.1138,
+  "lon": 35.5276,
+  "ratio": 1.5,
+  "place": "תל קדש",
+  "caption": "שרידים עתיקים.",
+  "credit": "Natalinasser, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44204793"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c4e4c8ce7a",
+  "year": 1976,
+  "lat": 31.2277,
+  "lon": 34.2846,
+  "ratio": 1.519,
+  "place": "כרם שלום",
+  "caption": "חיי היום-יום בקיבוץ.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150221124"
+ },
+ {
+  "id": "3cc0869cb0",
+  "year": 1925,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.596,
+  "place": "כפר גלעדי",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143810452"
+ },
+ {
+  "id": "f7ea5d96a7",
+  "year": 1952,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.722,
+  "place": "תל יוסף",
+  "caption": "תרנגולות מטילות.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146173419"
+ },
+ {
+  "id": "c0f715b7e4",
+  "year": 2019,
+  "lat": 31.7592,
+  "lon": 35.2219,
+  "ratio": 1.778,
+  "place": "בקעה, ירושלים",
+  "caption": "השכונה ב-2019.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=79887728"
+ },
+ {
+  "id": "6f0dd33222",
+  "year": 2012,
+  "lat": 31.2627,
+  "lon": 34.8048,
+  "ratio": 1.333,
+  "place": "אוניברסיטת בן-גוריון בנגב, באר שבע",
+  "caption": "אוניברסיטה בבאר שבע.",
+  "credit": "Amirber, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=18218654"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9a751605cd",
+  "year": 2022,
+  "lat": 32.9718,
+  "lon": 35.4963,
+  "ratio": 1.339,
+  "place": "בית בוסל, צפת",
+  "caption": "בית חולים בריטי לשימוש היהודים מ-1904 עד 1912.",
+  "credit": "Yaniv v, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=120737884"
+ },
+ {
+  "id": "219a22b367",
+  "year": 1934,
+  "lat": 32.8172,
+  "lon": 35.0017,
+  "ratio": 0.667,
+  "place": "העיר התחתית, חיפה",
+  "caption": "סמטה בעיר התחתית.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301494"
+ },
+ {
+  "id": "5b0e018756",
+  "year": 2014,
+  "lat": 31.8072,
+  "lon": 34.6361,
+  "ratio": 1.778,
+  "place": "רצועת חוף אשדוד",
+  "caption": "חופי העיר אשדוד.",
+  "credit": "יודקה, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59692843"
+ },
+ {
+  "id": "cd7a532e1c",
+  "year": 1950,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 0.995,
+  "place": "רחוב אלנבי, תל אביב",
+  "caption": "הפגנה על המצב הכלכלי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114090022"
+ },
+ {
+  "id": "4c37cccda6",
+  "year": 2007,
+  "lat": 31.785,
+  "lon": 35.2251,
+  "ratio": 0.75,
+  "place": "רחוב שבטי ישראל, ירושלים",
+  "caption": "הרחוב ב-2007.",
+  "credit": "RonAlmog, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35533364"
+ }
+]

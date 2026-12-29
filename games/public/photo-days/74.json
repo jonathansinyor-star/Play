@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8abb580203",
+  "year": 2023,
+  "lat": 32.3513,
+  "lon": 34.9642,
+  "ratio": 1.0,
+  "place": "ליד בורגתא",
+  "caption": "הנחל בדרכו לים.",
+  "credit": "VELOCITY_club, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=131971167"
+ },
+ {
+  "id": "cb6848f7c4",
+  "year": 1953,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.709,
+  "place": "תל יוסף",
+  "caption": "שבועות בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=132576689"
+ },
+ {
+  "id": "c2df452e60",
+  "year": 2014,
+  "lat": 33.115,
+  "lon": 35.5567,
+  "ratio": 1.332,
+  "place": "מוזיאון הרעות",
+  "caption": "המוזיאון ב-2014.",
+  "credit": "Liron Dorfman, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73499715"
+ },
+ {
+  "id": "35749fb4bd",
+  "year": 1935,
+  "lat": 31.885,
+  "lon": 34.8586,
+  "ratio": 0.667,
+  "place": "נען",
+  "caption": "תעלת השקיה בין המטעים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270429"
+ },
+ {
+  "id": "5ae9332619",
+  "year": 2006,
+  "lat": 31.7689,
+  "lon": 35.1622,
+  "ratio": 1.333,
+  "place": "ליד בית זית",
+  "caption": "בתים בעין כרם.",
+  "credit": "Mozesy2k, ויקישיתוף",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/?curid=706460"
+ }
+]

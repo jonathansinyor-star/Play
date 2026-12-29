@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8c0f430c05",
+  "year": 1980,
+  "lat": 33.0252,
+  "lon": 35.2596,
+  "ratio": 1.5,
+  "place": "מעיליא",
+  "caption": "איסוף שמן זית בבית הבד.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000001244"
+ },
+ {
+  "id": "bd90794f5e",
+  "year": 1957,
+  "lat": 32.1003,
+  "lon": 34.8242,
+  "ratio": 1.489,
+  "place": "אצטדיון רמת גן",
+  "caption": "מרוץ מריצות באצטדיון.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807022"
+ },
+ {
+  "id": "2cd972ec79",
+  "year": 2024,
+  "lat": 31.8128,
+  "lon": 34.9542,
+  "ratio": 0.75,
+  "place": "הראל",
+  "caption": "הקיבוץ ב-2024.",
+  "credit": "Inas.khateeb, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=156337482"
+ },
+ {
+  "id": "d581312c5d",
+  "year": 1943,
+  "lat": 31.0396,
+  "lon": 34.7183,
+  "ratio": 1.354,
+  "place": "מצפה רביבים",
+  "caption": "אוהלים, מערות ומבנה מבוצר בקיבוץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279157"
+ },
+ {
+  "id": "65d3fc0565",
+  "year": 2011,
+  "lat": 32.9219,
+  "lon": 35.0686,
+  "ratio": 0.75,
+  "place": "עכו העתיקה",
+  "caption": "איסוף אשפה בעיר העתיקה.",
+  "credit": "Mattes, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=16170108"
+ }
+]

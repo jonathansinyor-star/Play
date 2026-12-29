@@ -1,0 +1,67 @@
+[
+ {
+  "id": "511adb2a27",
+  "year": 1947,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.523,
+  "place": "כפר בלום",
+  "caption": "הקיבוץ ב-1947.",
+  "credit": "לזר דונר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=90400847"
+ },
+ {
+  "id": "bf75c859f2",
+  "year": 2024,
+  "lat": 31.786,
+  "lon": 34.6314,
+  "ratio": 1.5,
+  "place": "מרכז מסחרי רובע י\"א",
+  "caption": "המרכז המסחרי, באפריל.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=147480066"
+ },
+ {
+  "id": "1d9be3b717",
+  "year": 1950,
+  "lat": 31.3503,
+  "lon": 34.4026,
+  "ratio": 1.39,
+  "place": "עין השלושה",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142546965"
+ },
+ {
+  "id": "4ebdc77a32",
+  "year": 2012,
+  "lat": 32.9121,
+  "lon": 35.5633,
+  "ratio": 1.333,
+  "place": "כורזים",
+  "caption": "היישוב ב-2012.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=30192231"
+ },
+ {
+  "id": "52cb7a32a7",
+  "year": 1970,
+  "lat": 32.09,
+  "lon": 34.8675,
+  "ratio": 1.5,
+  "place": "בית חולים בילינסון, פתח תקווה",
+  "caption": "בית חולים בפתח תקווה, חלק מהמרכז הרפואי רבין.",
+  "credit": "פרץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000964"
+ }
+]

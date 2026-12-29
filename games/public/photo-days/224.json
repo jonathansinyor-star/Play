@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c44e1f6c14",
+  "year": 2025,
+  "lat": 31.9825,
+  "lon": 34.7959,
+  "ratio": 1.412,
+  "place": "עטרת שלמה, ראשון לציון",
+  "caption": "מוסד תורני חרדי.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=168534933"
+ },
+ {
+  "id": "b0fb84f60b",
+  "year": 1972,
+  "lat": 31.7793,
+  "lon": 35.2263,
+  "ratio": 0.667,
+  "place": "השער החדש, ירושלים",
+  "caption": "השער החדש בחומת העיר.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003374"
+ },
+ {
+  "id": "8bda483bca",
+  "year": 1958,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.637,
+  "place": "אשדות יעקב מאוחד",
+  "caption": "בריכת השחייה הושלמה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152227640"
+ },
+ {
+  "id": "ae517801b1",
+  "year": 1948,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.007,
+  "place": "נהריה",
+  "caption": "שרידים עתיקים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66563755"
+ },
+ {
+  "id": "f453378258",
+  "year": 2016,
+  "lat": 32.8147,
+  "lon": 35.4839,
+  "ratio": 1.5,
+  "place": "ליד כפר חיטים",
+  "caption": "נוף.",
+  "credit": "Nis101, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52659120"
+ }
+]

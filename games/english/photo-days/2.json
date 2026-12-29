@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ecfd6f9de7",
+  "year": 1921,
+  "lat": 31.7781,
+  "lon": 35.235,
+  "ratio": 1.272,
+  "place": "Temple Mount, Jerusalem",
+  "caption": "The Dome of the Rock in the snow.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019692024/"
+ },
+ {
+  "id": "060bb15ef4",
+  "year": 1932,
+  "lat": 32.056,
+  "lon": 34.778,
+  "ratio": 1.285,
+  "place": "Tel Aviv",
+  "caption": "The Levant Fair, before it moved to the north of the city.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019705969/"
+ },
+ {
+  "id": "0a64c8c5b5",
+  "year": 1940,
+  "lat": 31.2385,
+  "lon": 34.792,
+  "ratio": 1.438,
+  "place": "Beersheba",
+  "caption": "Market day, in January.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019710778/"
+ },
+ {
+  "id": "376d0c3672",
+  "year": 1936,
+  "lat": 32.052,
+  "lon": 34.75,
+  "ratio": 1.405,
+  "place": "Jaffa port",
+  "caption": "Cargo boats moored behind the new breakwater.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019709021/"
+ },
+ {
+  "id": "ff3ee2450a",
+  "year": 1943,
+  "lat": 31.7743,
+  "lon": 35.2229,
+  "ratio": 1.434,
+  "place": "King David Hotel, Jerusalem",
+  "caption": "The hotel garden in the snow, 30 January.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019704810/"
+ }
+]

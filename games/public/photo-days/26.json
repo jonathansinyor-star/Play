@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b010398fc9",
+  "year": 2005,
+  "lat": 29.551,
+  "lon": 34.959,
+  "ratio": 1.333,
+  "place": "המרינה, אילת",
+  "caption": "לגונה מלאה סירות ומלונות מסביב.",
+  "credit": "Tango7000, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat2.jpg"
+ },
+ {
+  "id": "2c45e10897",
+  "year": 1969,
+  "lat": 32.0975,
+  "lon": 34.7825,
+  "ratio": 1.52,
+  "place": "גשר אבן גבירול, תל אביב",
+  "caption": "הגשר החדש מעל הירקון בזמן הבנייה, ולפניו סירות משוטים.",
+  "credit": "משה מילנר לעמ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:116045_tel_aviv_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "808a47e5ce",
+  "year": 2024,
+  "lat": 31.15,
+  "lon": 35.368,
+  "ratio": 1.501,
+  "place": "חוף נווה זוהר, ים המלח",
+  "caption": "רחיפה מעל המים השטוחים, ומלונות ברקע.",
+  "credit": "ליזי שאנן, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:119600_paragliding_along_the_coast_of_the_dead_sea_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "14c22c7a95",
+  "year": 1985,
+  "lat": 32.9193,
+  "lon": 35.0713,
+  "ratio": 1.51,
+  "place": "נמל הדייגים, עכו",
+  "caption": "סירות ויאכטות, ומאחוריהן העיר העתיקה.",
+  "credit": "Gerd Eichmann, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Akko-04-Hafen-Boote-1985-gje.jpg"
+ },
+ {
+  "id": "0a7fe255c2",
+  "year": 2019,
+  "lat": 31.7858,
+  "lon": 35.2127,
+  "ratio": 1.499,
+  "place": "רחוב יפו, ירושלים",
+  "caption": "הרכבת הקלה ליד שוק מחנה יהודה.",
+  "credit": "Bahnfrend, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:JLR_22,_Jaffa_Street,_2019_(02).jpg"
+ }
+]

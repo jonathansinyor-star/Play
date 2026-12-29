@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ee52827bd0",
+  "year": 2009,
+  "lat": 30.8333,
+  "lon": 34.811,
+  "ratio": 1.333,
+  "place": "Near Sde Boker",
+  "caption": "Hod Akev.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=8287525"
+ },
+ {
+  "id": "154bd3250b",
+  "year": 1943,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.478,
+  "place": "Beit Zera",
+  "caption": "The kibbutz in 1943.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152944544"
+ },
+ {
+  "id": "313189d36b",
+  "year": 2021,
+  "lat": 32.6568,
+  "lon": 35.032,
+  "ratio": 1.333,
+  "place": "Near Daliyat al-Karmel",
+  "caption": "A lookout over the landscape.",
+  "credit": "Adam Dax, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=99756706"
+ },
+ {
+  "id": "82ea29e232",
+  "year": 1954,
+  "lat": 32.6078,
+  "lon": 35.2897,
+  "ratio": 0.982,
+  "place": "Afula",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113926639"
+ },
+ {
+  "id": "ec44d05804",
+  "year": 1969,
+  "lat": 32.1878,
+  "lon": 34.8057,
+  "ratio": 1.415,
+  "place": "Sidna Ali Mosque, Herzliya",
+  "caption": "The mosque on the cliff.",
+  "credit": "Dafnai Ish Shalom, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000933"
+ }
+]

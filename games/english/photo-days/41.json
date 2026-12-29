@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f0fa4edacb",
+  "year": 1957,
+  "lat": 31.7803,
+  "lon": 35.2156,
+  "ratio": 1.5,
+  "place": "Frumin House, Jerusalem",
+  "caption": "David Ben-Gurion speaking in the Knesset.",
+  "credit": "National Photo Archive, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=3274482"
+ },
+ {
+  "id": "55a355aea8",
+  "year": 2017,
+  "lat": 32.3594,
+  "lon": 34.995,
+  "ratio": 0.75,
+  "place": "Ometz",
+  "caption": "The site of Qaqun.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=89118710"
+ },
+ {
+  "id": "9917f512ac",
+  "year": 2007,
+  "lat": 32.9372,
+  "lon": 35.0807,
+  "ratio": 1.143,
+  "place": "Near Acre",
+  "caption": "Aerial view.",
+  "credit": "israeltourism, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47606358"
+ },
+ {
+  "id": "0d0a0394f6",
+  "year": 2013,
+  "lat": 32.083,
+  "lon": 34.7919,
+  "ratio": 1.333,
+  "place": "Arlozorov Street, Tel Aviv",
+  "caption": "Street in Tel Aviv.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=31245088"
+ },
+ {
+  "id": "e56825a799",
+  "year": 1913,
+  "lat": 32.7048,
+  "lon": 35.5655,
+  "ratio": 1.662,
+  "place": "Bitaniya Tachtit",
+  "caption": "The farm beside the Jordan.",
+  "credit": "Bitmuna and Kinneret Museum collections, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31588336"
+ }
+]

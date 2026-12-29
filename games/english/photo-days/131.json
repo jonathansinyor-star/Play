@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8a14a40ba6",
+  "year": 1951,
+  "lat": 31.5922,
+  "lon": 34.6127,
+  "ratio": 1.481,
+  "place": "Gvar'am",
+  "caption": "A kibbutz member.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142458988"
+ },
+ {
+  "id": "942728540b",
+  "year": 2021,
+  "lat": 31.9532,
+  "lon": 34.7847,
+  "ratio": 1.778,
+  "place": "Ein Hakore Interchange, Rishon LeZion",
+  "caption": "Aerial view.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=110366806"
+ },
+ {
+  "id": "3ee5e39cb7",
+  "year": 1933,
+  "lat": 32.7069,
+  "lon": 35.2947,
+  "ratio": 1.393,
+  "place": "Basilica of Jesus the Adolescent, Nazareth",
+  "caption": "General view.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68589645"
+ },
+ {
+  "id": "003ff036e6",
+  "year": 1970,
+  "lat": 32.4719,
+  "lon": 35.4812,
+  "ratio": 0.674,
+  "place": "Shluhot",
+  "caption": "The kibbutz in 1970.",
+  "credit": "Menachem Lotan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000962"
+ },
+ {
+  "id": "32b256334c",
+  "year": 2012,
+  "lat": 33.0982,
+  "lon": 35.5111,
+  "ratio": 1.333,
+  "place": "Malkia",
+  "caption": "The kibbutz in 2012.",
+  "credit": "Nitzana, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21544925"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dcce89bb8b",
+  "year": 1947,
+  "lat": 32.8078,
+  "lon": 34.9982,
+  "ratio": 0.984,
+  "place": "הדר הכרמל, חיפה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70547360"
+ },
+ {
+  "id": "de03e83fdf",
+  "year": 2011,
+  "lat": 31.7206,
+  "lon": 34.8205,
+  "ratio": 1.5,
+  "place": "ליד כפר מנחם",
+  "caption": "גמל לבן.",
+  "credit": "Mujaddara, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53220800"
+ },
+ {
+  "id": "5ca6300e6f",
+  "year": 2020,
+  "lat": 32.2072,
+  "lon": 34.8189,
+  "ratio": 1.333,
+  "place": "פארק דינה",
+  "caption": "פסלים בגן.",
+  "credit": "דוד ממי, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=110337477"
+ },
+ {
+  "id": "44d350e12b",
+  "year": 1964,
+  "lat": 33.0581,
+  "lon": 35.3425,
+  "ratio": 1.5,
+  "place": "בירנית",
+  "caption": "הבתים הראשונים בהיאחזות הנח\"ל.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40725082"
+ },
+ {
+  "id": "fb22c88d90",
+  "year": 1955,
+  "lat": 33.2478,
+  "lon": 35.5483,
+  "ratio": 1.142,
+  "place": "משגב עם",
+  "caption": "הקיבוץ ב-1955.",
+  "credit": "פריץ שלזינגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154714221"
+ }
+]

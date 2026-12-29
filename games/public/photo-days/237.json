@@ -1,0 +1,67 @@
+[
+ {
+  "id": "deff05f8fc",
+  "year": 1973,
+  "lat": 32.4719,
+  "lon": 35.4812,
+  "ratio": 1.575,
+  "place": "שלוחות",
+  "caption": "חגיגת הכנסת ספר תורה.",
+  "credit": "מנחם לוטן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001074"
+ },
+ {
+  "id": "b8d3385b64",
+  "year": 2021,
+  "lat": 32.7173,
+  "lon": 35.4061,
+  "ratio": 1.775,
+  "place": "בית קשת",
+  "caption": "הקיבוץ ב-2021.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=107694147"
+ },
+ {
+  "id": "5cbd74f855",
+  "year": 1951,
+  "lat": 32.0333,
+  "lon": 34.7833,
+  "ratio": 0.976,
+  "place": "מקוה ישראל",
+  "caption": "בית הספר החקלאי.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113737689"
+ },
+ {
+  "id": "7dd7d30f11",
+  "year": 1946,
+  "lat": 32.6783,
+  "lon": 34.9312,
+  "ratio": 0.988,
+  "place": "נווה ים",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70542894"
+ },
+ {
+  "id": "ba0e68b09d",
+  "year": 2015,
+  "lat": 33.0084,
+  "lon": 35.1391,
+  "ratio": 1.333,
+  "place": "תל כברי",
+  "caption": "שרידים עתיקים.",
+  "credit": "Henry Pelgrift, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43992261"
+ }
+]

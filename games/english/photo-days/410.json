@@ -1,0 +1,67 @@
+[
+ {
+  "id": "445630313f",
+  "year": 1950,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 1.006,
+  "place": "Nahal Oz",
+  "caption": "The kibbutz in 1950.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113691430"
+ },
+ {
+  "id": "7b05151210",
+  "year": 2017,
+  "lat": 32.1749,
+  "lon": 34.8174,
+  "ratio": 1.502,
+  "place": "Herzliya",
+  "caption": "The artists' residence.",
+  "credit": "LLHZ2805, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62963036"
+ },
+ {
+  "id": "3c7450e446",
+  "year": 1983,
+  "lat": 32.9795,
+  "lon": 35.5435,
+  "ratio": 1.5,
+  "place": "Hatzor HaGlilit",
+  "caption": "General view.",
+  "credit": "Hananya Herman, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001307"
+ },
+ {
+  "id": "45d5478b26",
+  "year": 2008,
+  "lat": 32.7538,
+  "lon": 35.2818,
+  "ratio": 1.504,
+  "place": "Near Reineh",
+  "caption": "The ancient main street at Sepphoris.",
+  "credit": "Amos Gal, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52136055"
+ },
+ {
+  "id": "469f6f7d3d",
+  "year": 1912,
+  "lat": 31.7721,
+  "lon": 35.2263,
+  "ratio": 1.5,
+  "place": "Sultan's Pool, Jerusalem",
+  "caption": "Herds of sheep and camels in the pool.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59129182"
+ }
+]

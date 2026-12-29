@@ -1,0 +1,67 @@
+[
+ {
+  "id": "411de44e5c",
+  "year": 2009,
+  "lat": 29.9698,
+  "lon": 35.0299,
+  "ratio": 1.333,
+  "place": "Near Grofit",
+  "caption": "Landscape.",
+  "credit": "Chadica, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35295202"
+ },
+ {
+  "id": "53f176aca9",
+  "year": 1957,
+  "lat": 32.8122,
+  "lon": 35.4825,
+  "ratio": 0.984,
+  "place": "Arbel synagogue",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659341"
+ },
+ {
+  "id": "820388263c",
+  "year": 1982,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.585,
+  "place": "Ein Gev",
+  "caption": "New caravans at the holiday village.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144047930"
+ },
+ {
+  "id": "983aeecae4",
+  "year": 2023,
+  "lat": 31.7253,
+  "lon": 35.1174,
+  "ratio": 1.498,
+  "place": "Ein Koby",
+  "caption": "The site in 2023.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128031787"
+ },
+ {
+  "id": "a49e0364d2",
+  "year": 1940,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.373,
+  "place": "Hulata",
+  "caption": "Carrying reeds from Lake Hula.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276836"
+ }
+]

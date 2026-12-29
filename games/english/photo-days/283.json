@@ -1,0 +1,67 @@
+[
+ {
+  "id": "edd3d94af5",
+  "year": 2020,
+  "lat": 31.2723,
+  "lon": 34.7784,
+  "ratio": 1.333,
+  "place": "Conch Arena, Beersheba",
+  "caption": "Sports arena in Be'er Sheva.",
+  "credit": "Mehasel HaAgadot, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=90039203"
+ },
+ {
+  "id": "032c2e0b83",
+  "year": 1934,
+  "lat": 32.82,
+  "lon": 34.9906,
+  "ratio": 0.667,
+  "place": "German Colony, Haifa",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301224"
+ },
+ {
+  "id": "a2010a4bbb",
+  "year": 1957,
+  "lat": 32.6174,
+  "lon": 34.9164,
+  "ratio": 0.981,
+  "place": "Dora",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113955179"
+ },
+ {
+  "id": "e27f9e1108",
+  "year": 2015,
+  "lat": 32.0734,
+  "lon": 34.78,
+  "ratio": 1.5,
+  "place": "Heichal HaTarbut, Tel Aviv",
+  "caption": "Concert hall in Tel Aviv.",
+  "credit": "Ori Lubin, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52284238"
+ },
+ {
+  "id": "4424a32261",
+  "year": 1970,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 1.007,
+  "place": "Port of Ashdod",
+  "caption": "The site in 1970.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714929"
+ }
+]

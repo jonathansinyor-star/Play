@@ -1,0 +1,67 @@
+[
+ {
+  "id": "52c4990960",
+  "year": 2014,
+  "lat": 32.7212,
+  "lon": 35.411,
+  "ratio": 1.333,
+  "place": "חנות תגרים",
+  "caption": "שרידים עתיקים.",
+  "credit": "Hanay, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36013372"
+ },
+ {
+  "id": "f40514c52b",
+  "year": 1964,
+  "lat": 32.718,
+  "lon": 35.5719,
+  "ratio": 0.985,
+  "place": "תל בית ירח",
+  "caption": "מבט כללי.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=73854200"
+ },
+ {
+  "id": "fc08707d0e",
+  "year": 2024,
+  "lat": 31.1949,
+  "lon": 34.8079,
+  "ratio": 1.333,
+  "place": "ליד באר שבע",
+  "caption": "יישוב בדואי מדרום לבאר שבע.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=149254554"
+ },
+ {
+  "id": "df8a88af38",
+  "year": 1961,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 1.561,
+  "place": "נחל עוז",
+  "caption": "מבט כללי.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154476183"
+ },
+ {
+  "id": "846d0f6ae4",
+  "year": 1948,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.002,
+  "place": "נמל התעופה בן-גוריון",
+  "caption": "ביקורת דרכונים בשדה התעופה.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66563679"
+ }
+]

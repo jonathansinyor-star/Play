@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f58acf4f93",
+  "year": 2013,
+  "lat": 32.8126,
+  "lon": 35.004,
+  "ratio": 1.432,
+  "place": "מתחם אל-פאשה, חיפה",
+  "caption": "מתחם מבנים בחיפה.",
+  "credit": "איריס2014, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36058605"
+ },
+ {
+  "id": "11b7472540",
+  "year": 1953,
+  "lat": 32.975,
+  "lon": 35.6039,
+  "ratio": 1.587,
+  "place": "כפר הנשיא",
+  "caption": "מבט כללי.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150186540"
+ },
+ {
+  "id": "40315199b4",
+  "year": 2020,
+  "lat": 33.1151,
+  "lon": 35.5568,
+  "ratio": 0.75,
+  "place": "מוזיאון הרעות",
+  "caption": "המוזיאון ב-2020.",
+  "credit": "אריאל מנור, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=96907589"
+ },
+ {
+  "id": "2a36a8350b",
+  "year": 1965,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.425,
+  "place": "חמדיה",
+  "caption": "פורים בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173413492"
+ },
+ {
+  "id": "217a9f7eb9",
+  "year": 1937,
+  "lat": 31.7317,
+  "lon": 34.836,
+  "ratio": 0.683,
+  "place": "כפר מנחם",
+  "caption": "עבודה במגדל קידוח מים.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149546347"
+ }
+]

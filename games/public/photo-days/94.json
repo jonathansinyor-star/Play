@@ -1,0 +1,67 @@
+[
+ {
+  "id": "45e9f3a8a6",
+  "year": 1950,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.344,
+  "place": "עין גב",
+  "caption": "פירמידת ילדים במופע התעמלות.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144442837"
+ },
+ {
+  "id": "7554914ec5",
+  "year": 2017,
+  "lat": 32.1698,
+  "lon": 34.8161,
+  "ratio": 1.333,
+  "place": "בית דבור, הרצליה",
+  "caption": "מבנה היסטורי בהרצליה.",
+  "credit": "LLHZ2805, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63350859"
+ },
+ {
+  "id": "b46b12ae52",
+  "year": 1939,
+  "lat": 32.4402,
+  "lon": 35.515,
+  "ratio": 1.5,
+  "place": "שדה אליהו",
+  "caption": "הקמת גדר ביטחון.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149361914"
+ },
+ {
+  "id": "c22fbb8ed4",
+  "year": 1971,
+  "lat": 32.4613,
+  "lon": 35.0067,
+  "ratio": 1.622,
+  "place": "עין שמר",
+  "caption": "קורס דאייה של הגדנ\"ע.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142358463"
+ },
+ {
+  "id": "97b323d3bd",
+  "year": 2015,
+  "lat": 32.3424,
+  "lon": 34.8601,
+  "ratio": 1.5,
+  "place": "בית הבאר, נתניה",
+  "caption": "בית הבאר.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43165496"
+ }
+]

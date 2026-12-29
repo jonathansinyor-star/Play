@@ -1,0 +1,67 @@
+[
+ {
+  "id": "769d476ce2",
+  "year": 1953,
+  "lat": 32.7813,
+  "lon": 34.9934,
+  "ratio": 0.994,
+  "place": "הפנימייה הצבאית לפיקוד, חיפה",
+  "caption": "חניכי הפנימייה הצבאית.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113307686"
+ },
+ {
+  "id": "f1781527cf",
+  "year": 1931,
+  "lat": 32.7049,
+  "lon": 35.5876,
+  "ratio": 1.345,
+  "place": "צמח",
+  "caption": "מבט מהאוויר.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=16865987"
+ },
+ {
+  "id": "3c3e175811",
+  "year": 2014,
+  "lat": 30.7696,
+  "lon": 35.1799,
+  "ratio": 1.506,
+  "place": "ליד עין חצבה",
+  "caption": "שטח אש לצד הכביש.",
+  "credit": "Sarah Murray, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35027893"
+ },
+ {
+  "id": "23b94e515b",
+  "year": 2007,
+  "lat": 32.1585,
+  "lon": 34.8423,
+  "ratio": 1.333,
+  "place": "הרצליה",
+  "caption": "הביאנלה.",
+  "credit": "RonAlmog, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35254286"
+ },
+ {
+  "id": "1d9647ba77",
+  "year": 2025,
+  "lat": 32.0377,
+  "lon": 34.7478,
+  "ratio": 1.249,
+  "place": "מסגד ג'באליה, תל אביב",
+  "caption": "המסגד ביפו.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=158405064"
+ }
+]

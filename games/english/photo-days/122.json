@@ -1,0 +1,67 @@
+[
+ {
+  "id": "07480abb4d",
+  "year": 1956,
+  "lat": 31.4667,
+  "lon": 35.3944,
+  "ratio": 0.985,
+  "place": "Ein Gedi",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113961881"
+ },
+ {
+  "id": "7b977d1d4c",
+  "year": 2017,
+  "lat": 32.4437,
+  "lon": 34.9512,
+  "ratio": 1.407,
+  "place": "Hadera East railway station",
+  "caption": "The old railway station.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58519439"
+ },
+ {
+  "id": "f35c41fc00",
+  "year": 1949,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.481,
+  "place": "Lavi",
+  "caption": "The farm animals.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144223104"
+ },
+ {
+  "id": "59d5fb5662",
+  "year": 2015,
+  "lat": 32.8117,
+  "lon": 35.005,
+  "ratio": 0.708,
+  "place": "Israel Railway Museum, Haifa",
+  "caption": "The museum in 2015.",
+  "credit": "Loza1976, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44185565"
+ },
+ {
+  "id": "ecf1c7d327",
+  "year": 1985,
+  "lat": 31.6314,
+  "lon": 34.7111,
+  "ratio": 1.39,
+  "place": "Hevel Lakhish",
+  "caption": "A farming family on an ordinary day.",
+  "credit": "Inbi Tali, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001395"
+ }
+]

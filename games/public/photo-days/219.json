@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2e8cecf292",
+  "year": 2026,
+  "lat": 32.8056,
+  "lon": 35.0073,
+  "ratio": 1.0,
+  "place": "חיפה",
+  "caption": "כיכר פייסל.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=198395148"
+ },
+ {
+  "id": "11a19c1b75",
+  "year": 1960,
+  "lat": 32.5056,
+  "lon": 35.4478,
+  "ratio": 0.982,
+  "place": "גן השלושה",
+  "caption": "נופשים ליד המים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65414371"
+ },
+ {
+  "id": "cd8d908597",
+  "year": 2008,
+  "lat": 32.1662,
+  "lon": 34.8428,
+  "ratio": 1.344,
+  "place": "בית האזרח, הרצליה",
+  "caption": "התיאטרון בהרצליה.",
+  "credit": "דוד שי, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=4872079"
+ },
+ {
+  "id": "8bf9a8fdf5",
+  "year": 1998,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.494,
+  "place": "נמל יפו",
+  "caption": "נמל בחופה של יפו.",
+  "credit": "ראובן אברמוביץ ציפס, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004748"
+ },
+ {
+  "id": "2a9b3308a8",
+  "year": 1946,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.0,
+  "place": "גבעת ברנר",
+  "caption": "שכונת הוותיקים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59296667"
+ }
+]

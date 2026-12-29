@@ -1,0 +1,67 @@
+[
+ {
+  "id": "aa4bbe50d6",
+  "year": 1974,
+  "lat": 31.4516,
+  "lon": 34.5136,
+  "ratio": 1.293,
+  "place": "Alumim",
+  "caption": "The kibbutz's first cows.",
+  "credit": "Cyril Young, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=159452427"
+ },
+ {
+  "id": "4f68e8f6c1",
+  "year": 2012,
+  "lat": 31.9641,
+  "lon": 34.8049,
+  "ratio": 1.504,
+  "place": "Rishon LeZion well",
+  "caption": "The site in 2012.",
+  "credit": "NataliaSil, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21496009"
+ },
+ {
+  "id": "f8b48edbb4",
+  "year": 2023,
+  "lat": 31.7592,
+  "lon": 35.2155,
+  "ratio": 1.498,
+  "place": "Greek Colony, Jerusalem",
+  "caption": "The neighborhood in 2023.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128657896"
+ },
+ {
+  "id": "78887dc07e",
+  "year": 1938,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 0.667,
+  "place": "Ein Harod",
+  "caption": "Children walking to the first fruits festival.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59269791"
+ },
+ {
+  "id": "315807da06",
+  "year": 1960,
+  "lat": 32.6765,
+  "lon": 35.2244,
+  "ratio": 1.5,
+  "place": "Yifat",
+  "caption": "The kibbutz in 1960.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=22088479"
+ }
+]

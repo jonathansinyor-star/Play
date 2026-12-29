@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0dc0946c40",
+  "year": 2012,
+  "lat": 33.0514,
+  "lon": 35.4143,
+  "ratio": 1.333,
+  "place": "כפר ברעם",
+  "caption": "היישוב ב-2012.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=30192280"
+ },
+ {
+  "id": "38eb6532b8",
+  "year": 2021,
+  "lat": 32.705,
+  "lon": 35.5656,
+  "ratio": 1.778,
+  "place": "ביתניה תחתית",
+  "caption": "חווה חקלאית שנוסדה ב-1913 על ידי יק\"א, ממערב לנהר הירדן ומדרום לחוות כנרת ליד דגניה א.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112307659"
+ },
+ {
+  "id": "ffa03db7bb",
+  "year": 1957,
+  "lat": 31.3003,
+  "lon": 34.424,
+  "ratio": 1.07,
+  "place": "מקאם שיח' נוראן",
+  "caption": "הבניין ב-1957.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114009797"
+ },
+ {
+  "id": "0d72fb3816",
+  "year": 1970,
+  "lat": 32.0603,
+  "lon": 34.7786,
+  "ratio": 1.511,
+  "place": "התחנה המרכזית הישנה של תל אביב",
+  "caption": "מוכרי עיתונים בתחנה המרכזית.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151041558"
+ },
+ {
+  "id": "2f41c7eaf2",
+  "year": 1940,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 0.988,
+  "place": "דפנה",
+  "caption": "חורבות ליד הקיבוץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70418829"
+ }
+]

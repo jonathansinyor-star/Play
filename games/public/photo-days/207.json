@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bb5d5eb15b",
+  "year": 2013,
+  "lat": 33.0756,
+  "lon": 35.2752,
+  "ratio": 1.5,
+  "place": "שומרה",
+  "caption": "הכפר איקרית.",
+  "credit": "OObner, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36358537"
+ },
+ {
+  "id": "c03d2520e2",
+  "year": 2022,
+  "lat": 31.8967,
+  "lon": 34.8167,
+  "ratio": 1.778,
+  "place": "בית העם ברחובות",
+  "caption": "הבניין ב-2022.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130450561"
+ },
+ {
+  "id": "782d1a26ff",
+  "year": 1959,
+  "lat": 32.1029,
+  "lon": 34.831,
+  "ratio": 1.339,
+  "place": "תחנת הרכבת בני ברק – רמת החייל",
+  "caption": "תחנת הרכבת.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=140752120"
+ },
+ {
+  "id": "214753be84",
+  "year": 1934,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.302,
+  "place": "עין חרוד",
+  "caption": "חריש.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301178"
+ },
+ {
+  "id": "d3e6588a8a",
+  "year": 1970,
+  "lat": 32.4368,
+  "lon": 34.9183,
+  "ratio": 1.5,
+  "place": "רחוב הרברט סמואל, חדרה",
+  "caption": "רחוב מרכזי בעיר חדרה.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150920433"
+ }
+]

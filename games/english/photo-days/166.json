@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ce695dd45c",
+  "year": 1985,
+  "lat": 31.45,
+  "lon": 35.3833,
+  "ratio": 1.511,
+  "place": "Ein Gedi",
+  "caption": "Salt rocks on the shore.",
+  "credit": "Gerd Eichmann, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004585"
+ },
+ {
+  "id": "3074e51d9a",
+  "year": 2009,
+  "lat": 32.9571,
+  "lon": 35.4931,
+  "ratio": 1.333,
+  "place": "Rebecca Sieff Hospital, Safed",
+  "caption": "Ziv Hospital at night.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53882141"
+ },
+ {
+  "id": "9762fcace0",
+  "year": 1950,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 0.952,
+  "place": "Jaffa",
+  "caption": "The neighborhood in 1950.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745667"
+ },
+ {
+  "id": "72bc09f8d2",
+  "year": 1948,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.993,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1948.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113726993"
+ },
+ {
+  "id": "fd73383e75",
+  "year": 2024,
+  "lat": 31.7876,
+  "lon": 34.6396,
+  "ratio": 1.5,
+  "place": "Herzl Boulevard bus lane, Ashdod",
+  "caption": "Bus lane in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=153081397"
+ }
+]

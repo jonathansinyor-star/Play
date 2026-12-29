@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2bc4f49178",
+  "year": 2009,
+  "lat": 32.0437,
+  "lon": 34.7518,
+  "ratio": 0.75,
+  "place": "Ajami, Jaffa",
+  "caption": "A decorated house.",
+  "credit": "Shaula Haitner, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=8775526"
+ },
+ {
+  "id": "5bf3c51852",
+  "year": 2025,
+  "lat": 31.7993,
+  "lon": 34.6332,
+  "ratio": 1.327,
+  "place": "HaKshatot Beach, Ashdod",
+  "caption": "General view.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=164142757"
+ },
+ {
+  "id": "e95eb07620",
+  "year": 1963,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.293,
+  "place": "Nir David",
+  "caption": "Shavuot at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148975826"
+ },
+ {
+  "id": "3c895304ce",
+  "year": 1939,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 1.66,
+  "place": "Ein HaShofet",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275247"
+ },
+ {
+  "id": "f4921aa285",
+  "year": 1955,
+  "lat": 31.7767,
+  "lon": 35.2053,
+  "ratio": 0.995,
+  "place": "Knesset",
+  "caption": "David Ben-Gurion.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112898389"
+ }
+]

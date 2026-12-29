@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4054a207a0",
+  "year": 2009,
+  "lat": 31.7714,
+  "lon": 35.2243,
+  "ratio": 1.499,
+  "place": "משכנות שאננים, ירושלים",
+  "caption": "מבט כללי.",
+  "credit": "עמי בן עמרם, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9570923"
+ },
+ {
+  "id": "a4f8657a3c",
+  "year": 1926,
+  "lat": 32.5161,
+  "lon": 35.4303,
+  "ratio": 1.439,
+  "place": "בית אלפא",
+  "caption": "העדר.",
+  "credit": "יעקב בן דוד, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=179883364"
+ },
+ {
+  "id": "363115ad42",
+  "year": 2026,
+  "lat": 31.533,
+  "lon": 34.828,
+  "ratio": 1.778,
+  "place": "ליד לכיש",
+  "caption": "המושב ב-2026.",
+  "credit": "ifree123, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=188782190"
+ },
+ {
+  "id": "341a759976",
+  "year": 1952,
+  "lat": 32.0655,
+  "lon": 34.777,
+  "ratio": 0.992,
+  "place": "שדרות רוטשילד, תל אביב",
+  "caption": "פליטים יהודים מעיראק.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113321867"
+ },
+ {
+  "id": "4711d1d5e8",
+  "year": 1995,
+  "lat": 32.8121,
+  "lon": 35.0306,
+  "ratio": 1.508,
+  "place": "נמל הקישון, חיפה",
+  "caption": "אוניית מחפר מעמיקה את הנמל.",
+  "credit": "יוחנן שפיר רמות השבים, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001566"
+ }
+]

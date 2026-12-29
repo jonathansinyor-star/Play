@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a37696e73b",
+  "year": 1942,
+  "lat": 31.7787,
+  "lon": 35.225,
+  "ratio": 1.48,
+  "place": "מלון פאסט, ירושלים",
+  "caption": "יום אנזא\"ק מול המלון.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=64041597"
+ },
+ {
+  "id": "88b7d192f0",
+  "year": 1964,
+  "lat": 32.7363,
+  "lon": 35.1538,
+  "ratio": 1.5,
+  "place": "בסמת טבעון",
+  "caption": "בית חדש בבנייה בכפר הבדואי.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40379616"
+ },
+ {
+  "id": "e21e2fb5ac",
+  "year": 2025,
+  "lat": 32.9666,
+  "lon": 35.1203,
+  "ratio": 1.333,
+  "place": "נס עמים",
+  "caption": "המושב ב-2025.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=164994927"
+ },
+ {
+  "id": "f803f082df",
+  "year": 2009,
+  "lat": 31.4186,
+  "lon": 35.3808,
+  "ratio": 1.333,
+  "place": "ספא עין גדי",
+  "caption": "המקום ב-2009.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7431325"
+ },
+ {
+  "id": "889a04e511",
+  "year": 1950,
+  "lat": 32.1103,
+  "lon": 34.8204,
+  "ratio": 0.97,
+  "place": "הדר יוסף, תל אביב",
+  "caption": "השכונה ב-1950.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113146280"
+ }
+]

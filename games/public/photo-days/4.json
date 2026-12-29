@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a75daaf5fd",
+  "year": 1979,
+  "lat": 32.701,
+  "lon": 35.2975,
+  "ratio": 1.489,
+  "place": "נצרת",
+  "caption": "רחוב עמוס במרכז העיר.",
+  "credit": "Willy Pragher, נחתך, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nazareth-_Stra%C3%9Fenbilder_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113413a.jpg"
+ },
+ {
+  "id": "6cc398f2f8",
+  "year": 1937,
+  "lat": 31.7805,
+  "lon": 35.2215,
+  "ratio": 1.387,
+  "place": "רחוב יפו, ירושלים",
+  "caption": "הריסת בניין רוסי ברחוב הראשי של העיר.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019707379/"
+ },
+ {
+  "id": "a9bc88a040",
+  "year": 2004,
+  "lat": 32.074,
+  "lon": 34.7915,
+  "ratio": 1.504,
+  "place": "מגדלי עזריאלי, תל אביב",
+  "caption": "המגדל העגול והמשולש, לפני שנבנה המגדל המרובע.",
+  "credit": "Justin McIntosh, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Azrieli_Towers.jpg"
+ },
+ {
+  "id": "16b8921428",
+  "year": 1966,
+  "lat": 32.165,
+  "lon": 34.797,
+  "ratio": 1.442,
+  "place": "חוף הרצליה",
+  "caption": "חוף מלא סככות ומתרחצים.",
+  "credit": "צילום עיתונות, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:123617_herzliya_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "d782cb9ba1",
+  "year": 2019,
+  "lat": 33.024,
+  "lon": 35.446,
+  "ratio": 1.616,
+  "place": "ג׳ש (גוש חלב)",
+  "caption": "כנסיית מאר מארון בכפר שבגליל.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jish-Gush-Halav-614.jpg"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f4622fb2d3",
+  "year": 1959,
+  "lat": 31.2588,
+  "lon": 34.8015,
+  "ratio": 1.494,
+  "place": "Soroka Medical Center, Beersheba",
+  "caption": "The Negev's central hospital.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14583751"
+ },
+ {
+  "id": "829dceb8e0",
+  "year": 2021,
+  "lat": 31.0621,
+  "lon": 35.0202,
+  "ratio": 0.75,
+  "place": "Age of Science",
+  "caption": "Sculpture by Igael Tumarkin.",
+  "credit": "Talmoryair, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=106304908"
+ },
+ {
+  "id": "17f27fe962",
+  "year": 2013,
+  "lat": 32.8094,
+  "lon": 35.0431,
+  "ratio": 1.5,
+  "place": "Haifa International Airport",
+  "caption": "The site in 2013.",
+  "credit": "Oyoyoy, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=26723334"
+ },
+ {
+  "id": "1162c6a3b7",
+  "year": 1972,
+  "lat": 31.7729,
+  "lon": 35.2295,
+  "ratio": 0.667,
+  "place": "Zion Gate, Jerusalem",
+  "caption": "Zion Gate in the Old City wall.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003382"
+ },
+ {
+  "id": "ab25eb530c",
+  "year": 1946,
+  "lat": 32.4702,
+  "lon": 35.5024,
+  "ratio": 1.535,
+  "place": "Ein HaNatziv",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146669328"
+ }
+]

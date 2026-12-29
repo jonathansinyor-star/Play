@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0098f48847",
+  "year": 2022,
+  "lat": 31.7726,
+  "lon": 35.1074,
+  "ratio": 1.333,
+  "place": "Har Etan",
+  "caption": "Landscape.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=125658765"
+ },
+ {
+  "id": "0ba90eca38",
+  "year": 2016,
+  "lat": 30.0496,
+  "lon": 35.0285,
+  "ratio": 1.778,
+  "place": "Neot Smadar Art Center",
+  "caption": "The kibbutz art center.",
+  "credit": "Ilan Guy, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=143801343"
+ },
+ {
+  "id": "28e0b5846c",
+  "year": 1935,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 0.693,
+  "place": "Tel Yosef",
+  "caption": "The start of the school year.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146200661"
+ },
+ {
+  "id": "e3b3672d60",
+  "year": 2007,
+  "lat": 32.6739,
+  "lon": 35.2908,
+  "ratio": 1.333,
+  "place": "Near Yafa an-Naseriyye",
+  "caption": "General view.",
+  "credit": "James Emery, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35133040"
+ },
+ {
+  "id": "eead83f417",
+  "year": 1955,
+  "lat": 32.8096,
+  "lon": 35.3325,
+  "ratio": 0.991,
+  "place": "Beit Netofa Valley",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113942958"
+ }
+]

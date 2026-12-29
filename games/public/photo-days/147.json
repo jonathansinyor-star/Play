@@ -1,0 +1,67 @@
+[
+ {
+  "id": "54938b9013",
+  "year": 1953,
+  "lat": 32.8291,
+  "lon": 34.9939,
+  "ratio": 1.846,
+  "place": "בסיס חיפה",
+  "caption": "ספינת טורפדו של חיל הים.",
+  "credit": "תא\"ל ניר מאור מוזיאון ההעפלה וחיל הים חיפה, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=38008952"
+ },
+ {
+  "id": "9705880fd9",
+  "year": 1974,
+  "lat": 31.7796,
+  "lon": 35.2112,
+  "ratio": 1.5,
+  "place": "שערי חסד, ירושלים",
+  "caption": "רחוב דיסקין.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003449"
+ },
+ {
+  "id": "b546993c62",
+  "year": 2008,
+  "lat": 32.7022,
+  "lon": 35.2974,
+  "ratio": 1.494,
+  "place": "כנסיית הבשורה, נצרת",
+  "caption": "בזילקה קתולית-פרנציסקנית בעיר נצרת.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5511990"
+ },
+ {
+  "id": "ef3aedd19d",
+  "year": 1948,
+  "lat": 32.493,
+  "lon": 35.5506,
+  "ratio": 0.97,
+  "place": "מעוז חיים",
+  "caption": "הקיבוץ ב-1948.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113767480"
+ },
+ {
+  "id": "858e343d5c",
+  "year": 2024,
+  "lat": 31.7986,
+  "lon": 34.6343,
+  "ratio": 1.5,
+  "place": "פארק אשדוד-ים",
+  "caption": "הפארק העירוני הגדול בעיר אשדוד.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144976541"
+ }
+]

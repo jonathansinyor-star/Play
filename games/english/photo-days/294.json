@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bf1e35d6f1",
+  "year": 1943,
+  "lat": 32.4911,
+  "lon": 35.5311,
+  "ratio": 1.03,
+  "place": "Neve Eitan",
+  "caption": "The kibbutz in 1943.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70489015"
+ },
+ {
+  "id": "13031dccfe",
+  "year": 2005,
+  "lat": 31.3874,
+  "lon": 34.4446,
+  "ratio": 1.336,
+  "place": "Tell Jemmeh",
+  "caption": "The site in 2005.",
+  "credit": "Abraham, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=27319460"
+ },
+ {
+  "id": "23333d00cf",
+  "year": 2023,
+  "lat": 31.9587,
+  "lon": 34.9343,
+  "ratio": 1.267,
+  "place": "Kerem Ben Shemen",
+  "caption": "The village in 2023.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=131213589"
+ },
+ {
+  "id": "b9a85b5866",
+  "year": 2011,
+  "lat": 32.0592,
+  "lon": 34.8052,
+  "ratio": 1.506,
+  "place": "Edith Wolfson Park, Tel Aviv",
+  "caption": "Park in Tel Aviv.",
+  "credit": "Anatoli Axelrod, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53208184"
+ },
+ {
+  "id": "acb9e51f5e",
+  "year": 1957,
+  "lat": 32.9769,
+  "lon": 35.3344,
+  "ratio": 0.671,
+  "place": "Peki'in",
+  "caption": "On a street in the village.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150610715"
+ }
+]

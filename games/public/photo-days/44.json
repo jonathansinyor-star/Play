@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cb96daa880",
+  "year": 1957,
+  "lat": 31.0261,
+  "lon": 35.0639,
+  "ratio": 0.981,
+  "place": "ממשית",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010213"
+ },
+ {
+  "id": "94eaa95811",
+  "year": 1945,
+  "lat": 32.8111,
+  "lon": 35.0053,
+  "ratio": 1.494,
+  "place": "תחנת הרכבת חיפה מזרח",
+  "caption": "רכבת נוסעים בתחנה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59287704"
+ },
+ {
+  "id": "678e27c427",
+  "year": 1983,
+  "lat": 33.0961,
+  "lon": 35.5505,
+  "ratio": 1.513,
+  "place": "מצודת רמות נפתלי",
+  "caption": "נתיבה בן-יהודה, לוחמת הפלמ\"ח, במצודה.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000001309"
+ },
+ {
+  "id": "de5a5d7223",
+  "year": 2023,
+  "lat": 31.7444,
+  "lon": 35.081,
+  "ratio": 1.498,
+  "place": "הר גיורא",
+  "caption": "נוף.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128841753"
+ },
+ {
+  "id": "d92d6032d7",
+  "year": 2011,
+  "lat": 32.053,
+  "lon": 34.7905,
+  "ratio": 1.507,
+  "place": "שוק התקווה, תל אביב",
+  "caption": "שוק בתל אביב.",
+  "credit": "Anatoli Axelrod, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53132023"
+ }
+]

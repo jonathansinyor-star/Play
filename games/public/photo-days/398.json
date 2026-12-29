@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ecf3f1d681",
+  "year": 1953,
+  "lat": 33.0436,
+  "lon": 35.4141,
+  "ratio": 0.994,
+  "place": "כפר ברעם",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113937711"
+ },
+ {
+  "id": "54e35fb16d",
+  "year": 2013,
+  "lat": 32.2485,
+  "lon": 34.9265,
+  "ratio": 1.509,
+  "place": "תל מונד",
+  "caption": "היישוב ב-2013.",
+  "credit": "Asher aloni, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28560996"
+ },
+ {
+  "id": "dc20c1a1e0",
+  "year": 1995,
+  "lat": 31.7808,
+  "lon": 35.2036,
+  "ratio": 1.5,
+  "place": "בניין בית המשפט העליון, ירושלים",
+  "caption": "בית המשפט העליון, ומאחוריו מלון.",
+  "credit": "Tsvika Israeli, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004390"
+ },
+ {
+  "id": "75729cf4ac",
+  "year": 2025,
+  "lat": 32.0322,
+  "lon": 34.7835,
+  "ratio": 1.333,
+  "place": "שדרת הדקלים",
+  "caption": "שדרת הדקלים המובילה לשער ירושלים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=174816714"
+ },
+ {
+  "id": "157a670d03",
+  "year": 1944,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.007,
+  "place": "בית קשת",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149838892"
+ }
+]

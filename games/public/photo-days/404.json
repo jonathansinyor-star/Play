@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bc7d9639f4",
+  "year": 2023,
+  "lat": 31.7964,
+  "lon": 34.648,
+  "ratio": 1.333,
+  "place": "סנטר פארק, אשדוד",
+  "caption": "השכונה ב-2023.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=140045305"
+ },
+ {
+  "id": "a5207d2bc5",
+  "year": 1948,
+  "lat": 32.0785,
+  "lon": 34.7666,
+  "ratio": 1.354,
+  "place": "אלטלנה",
+  "caption": "האונייה אלטלנה בוערת.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004288"
+ },
+ {
+  "id": "4650e88bdb",
+  "year": 2009,
+  "lat": 31.2667,
+  "lon": 34.8206,
+  "ratio": 1.333,
+  "place": "אנדרטת חטיבת הנגב, באר שבע",
+  "caption": "פסל של דני קרוון.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7424399"
+ },
+ {
+  "id": "fdcd170345",
+  "year": 2006,
+  "lat": 31.7673,
+  "lon": 35.2046,
+  "ratio": 1.333,
+  "place": "קריית שמואל, ירושלים",
+  "caption": "שדרות הרצוג.",
+  "credit": "zeevveez, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=36201358"
+ },
+ {
+  "id": "b6fabfdd19",
+  "year": 1958,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 0.78,
+  "place": "הר-טוב",
+  "caption": "מפעל המלט והרי יהודה.",
+  "credit": "Myself, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=4321342"
+ }
+]
