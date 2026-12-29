@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3117db4ea4",
+  "year": 2026,
+  "lat": 32.1063,
+  "lon": 34.7819,
+  "ratio": 1.063,
+  "place": "Sde Dov Airport, Tel Aviv",
+  "caption": "The old control tower.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=196223828"
+ },
+ {
+  "id": "3be0dbf50c",
+  "year": 1964,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.655,
+  "place": "Port of Haifa",
+  "caption": "A summer cruise leaving the port.",
+  "credit": "Yosef Shen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=50151761"
+ },
+ {
+  "id": "da0a9dd5d7",
+  "year": 1935,
+  "lat": 31.885,
+  "lon": 34.8586,
+  "ratio": 1.5,
+  "place": "Na'an",
+  "caption": "Irrigating a field before planting.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270423"
+ },
+ {
+  "id": "50b02046b4",
+  "year": 2011,
+  "lat": 31.7742,
+  "lon": 35.1803,
+  "ratio": 1.333,
+  "place": "Mount Herzl, Jerusalem",
+  "caption": "Site of Israel's national cemetery in Jerusalem.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35196237"
+ },
+ {
+  "id": "0e4dfd94ae",
+  "year": 1960,
+  "lat": 31.7821,
+  "lon": 34.6694,
+  "ratio": 1.485,
+  "place": "Ad Halom Bridge, Ashdod",
+  "caption": "The railway bridge and pillbox.",
+  "credit": "Roni Koenigsberg, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000002295"
+ }
+]

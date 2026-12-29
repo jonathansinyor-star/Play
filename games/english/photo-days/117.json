@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c7fa554940",
+  "year": 1947,
+  "lat": 32.8078,
+  "lon": 34.9982,
+  "ratio": 1.021,
+  "place": "Hadar HaCarmel, Haifa",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70547346"
+ },
+ {
+  "id": "be2128d8b7",
+  "year": 1958,
+  "lat": 29.7878,
+  "lon": 34.9889,
+  "ratio": 1.061,
+  "place": "Timna valley",
+  "caption": "The site in 1958.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114103405"
+ },
+ {
+  "id": "65003d01a4",
+  "year": 2012,
+  "lat": 33.0982,
+  "lon": 35.5111,
+  "ratio": 1.333,
+  "place": "Malkia Quarry",
+  "caption": "The site in 2012.",
+  "credit": "Budown, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21544657"
+ },
+ {
+  "id": "06640f5bc6",
+  "year": 1964,
+  "lat": 31.8047,
+  "lon": 35.1125,
+  "ratio": 0.989,
+  "place": "Abu Ghosh",
+  "caption": "General view.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65419417"
+ },
+ {
+  "id": "464c3d157c",
+  "year": 2018,
+  "lat": 31.2049,
+  "lon": 34.4556,
+  "ratio": 1.5,
+  "place": "Mitzpe Gvulot",
+  "caption": "The security house.",
+  "credit": "Nokedam, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=72625752"
+ }
+]

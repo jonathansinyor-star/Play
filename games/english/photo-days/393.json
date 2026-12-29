@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2a1ec19e69",
+  "year": 2012,
+  "lat": 31.764,
+  "lon": 35.2231,
+  "ratio": 1.5,
+  "place": "Monastery of Sisters of St. Borromeo, Jerusalem",
+  "caption": "The monastery in 2012.",
+  "credit": "RostStephanov, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22026150"
+ },
+ {
+  "id": "974c4f7589",
+  "year": 1922,
+  "lat": 32.6058,
+  "lon": 35.3073,
+  "ratio": 1.528,
+  "place": "Merhavia",
+  "caption": "The first days of the settlement.",
+  "credit": "Ya'ackov Ben-Dov, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=60575080"
+ },
+ {
+  "id": "192d3e6b8e",
+  "year": 1953,
+  "lat": 32.8272,
+  "lon": 35.4892,
+  "ratio": 1.031,
+  "place": "Khirbet Wadi Hamam",
+  "caption": "Bedouins at Wadi Hamam.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114004168"
+ },
+ {
+  "id": "df7b02e7ad",
+  "year": 2025,
+  "lat": 33.0058,
+  "lon": 35.0993,
+  "ratio": 1.333,
+  "place": "Near Mazra'a",
+  "caption": "The entrance to Nahariya at night.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=163108668"
+ },
+ {
+  "id": "520c0670e2",
+  "year": 1963,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.261,
+  "place": "Nir David",
+  "caption": "Shavuot at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148975823"
+ }
+]

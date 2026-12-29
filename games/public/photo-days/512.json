@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bc289d49f1",
+  "year": 2010,
+  "lat": 31.757,
+  "lon": 35.2126,
+  "ratio": 1.408,
+  "place": "מקור חיים, ירושלים",
+  "caption": "מסילת הרכבת הישנה.",
+  "credit": "RonAlmog, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35532802"
+ },
+ {
+  "id": "84a5e50730",
+  "year": 2007,
+  "lat": 31.3636,
+  "lon": 35.4295,
+  "ratio": 1.506,
+  "place": "ליד עין גדי",
+  "caption": "תצורות מלח בים המלח, מבט ממסוק.",
+  "credit": "Godot13, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=23868802"
+ },
+ {
+  "id": "8e43fe289b",
+  "year": 1948,
+  "lat": 32.5853,
+  "lon": 35.1844,
+  "ratio": 1.54,
+  "place": "תל מגידו",
+  "caption": "תל מגידו במלחמת העצמאות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112982997"
+ },
+ {
+  "id": "d0af24e159",
+  "year": 2019,
+  "lat": 32.6047,
+  "lon": 35.5522,
+  "ratio": 0.75,
+  "place": "גשר הרכבת הטורקי על נחל תבור",
+  "caption": "הגשר ב-2019.",
+  "credit": "Ariel Manor, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=80745294"
+ },
+ {
+  "id": "ddae085ed4",
+  "year": 1951,
+  "lat": 32.0734,
+  "lon": 34.771,
+  "ratio": 0.988,
+  "place": "בית העיר תל אביב-יפו",
+  "caption": "בית העיר בתל אביב.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112737176"
+ }
+]

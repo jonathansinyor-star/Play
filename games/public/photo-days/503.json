@@ -1,0 +1,67 @@
+[
+ {
+  "id": "691c42cc8f",
+  "year": 2014,
+  "lat": 32.7182,
+  "lon": 35.3944,
+  "ratio": 1.494,
+  "place": "צריף בן צבי",
+  "caption": "צריף המגורים בו התגורר עם משפחתו נשיא המדינה יצחק בן צבי במשך 26 שנה.",
+  "credit": "Limor Noah, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36370613"
+ },
+ {
+  "id": "fcb1c7ff3f",
+  "year": 2019,
+  "lat": 31.2582,
+  "lon": 34.8182,
+  "ratio": 1.5,
+  "place": "מתחם תחזוקה ותפעול של רכבת ישראל בבאר שבע",
+  "caption": "המקום ב-2019.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=120021925"
+ },
+ {
+  "id": "c19b98791d",
+  "year": 1971,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.442,
+  "place": "אשדות יעקב מאוחד",
+  "caption": "בית הספר.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152243573"
+ },
+ {
+  "id": "075395711d",
+  "year": 1955,
+  "lat": 33.0728,
+  "lon": 35.2144,
+  "ratio": 0.978,
+  "place": "נחל בצת",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114034565"
+ },
+ {
+  "id": "12508144a2",
+  "year": 1944,
+  "lat": 31.7765,
+  "lon": 35.2277,
+  "ratio": 1.429,
+  "place": "שער יפו, ירושלים",
+  "caption": "הריסת מבנים ליד שער יפו.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=2239243"
+ }
+]

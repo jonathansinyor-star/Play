@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a59e56b439",
+  "year": 2012,
+  "lat": 32.822,
+  "lon": 34.9916,
+  "ratio": 0.667,
+  "place": "Oliphant house, Haifa",
+  "caption": "The building in 2012.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21349049"
+ },
+ {
+  "id": "839f24c826",
+  "year": 1938,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 0.667,
+  "place": "Ein HaShofet",
+  "caption": "A building fortified by the kibbutz members.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59179813"
+ },
+ {
+  "id": "693a10ec74",
+  "year": 1963,
+  "lat": 31.2277,
+  "lon": 34.2846,
+  "ratio": 0.711,
+  "place": "Kerem Shalom",
+  "caption": "A field near the kibbutz.",
+  "credit": "Efraim Orni, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153518520"
+ },
+ {
+  "id": "97e511d967",
+  "year": 1956,
+  "lat": 31.4617,
+  "lon": 35.3997,
+  "ratio": 0.984,
+  "place": "Arugot Stream",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114033729"
+ },
+ {
+  "id": "81cc47c806",
+  "year": 2022,
+  "lat": 32.7214,
+  "lon": 35.4436,
+  "ratio": 1.778,
+  "place": "Circassian Heritage Center",
+  "caption": "The Circassian Heritage Center in Kfar-Kama.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=127948521"
+ }
+]

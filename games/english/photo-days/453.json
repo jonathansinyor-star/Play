@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c07591c119",
+  "year": 1950,
+  "lat": 32.055,
+  "lon": 34.7562,
+  "ratio": 0.967,
+  "place": "Jaffa Clock Tower",
+  "caption": "Square in Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113744383"
+ },
+ {
+  "id": "ac234df48e",
+  "year": 1970,
+  "lat": 31.7775,
+  "lon": 35.2244,
+  "ratio": 1.669,
+  "place": "Stern House",
+  "caption": "The Michael Stern house in Mamilla.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003353"
+ },
+ {
+  "id": "61df9746e8",
+  "year": 2016,
+  "lat": 31.2394,
+  "lon": 34.6644,
+  "ratio": 1.685,
+  "place": "Hatzerim",
+  "caption": "A fighter jet taking off.",
+  "credit": "Oren Rozen, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68941266"
+ },
+ {
+  "id": "29f3dbe9b7",
+  "year": 1938,
+  "lat": 32.493,
+  "lon": 35.5506,
+  "ratio": 1.477,
+  "place": "Maoz Haim",
+  "caption": "Cows in the barn.",
+  "credit": "Tim Gidal, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153974213"
+ },
+ {
+  "id": "25b4819235",
+  "year": 2019,
+  "lat": 31.8179,
+  "lon": 34.7275,
+  "ratio": 1.333,
+  "place": "Kvutzat Yavne",
+  "caption": "The kibbutz in 2019.",
+  "credit": "Hadar Zecharia, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113072561"
+ }
+]

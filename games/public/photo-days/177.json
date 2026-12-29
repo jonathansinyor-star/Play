@@ -1,0 +1,67 @@
+[
+ {
+  "id": "785a48a6d6",
+  "year": 2021,
+  "lat": 32.6581,
+  "lon": 35.5785,
+  "ratio": 1.775,
+  "place": "אשדות יעקב איחוד",
+  "caption": "הקיבוץ ב-2021.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=113931765"
+ },
+ {
+  "id": "2b258e3891",
+  "year": 1951,
+  "lat": 32.5011,
+  "lon": 34.8923,
+  "ratio": 1.008,
+  "place": "קיסריה",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113656817"
+ },
+ {
+  "id": "3f1c6c1d99",
+  "year": 2007,
+  "lat": 31.7789,
+  "lon": 35.19,
+  "ratio": 1.333,
+  "place": "בית הכרם, ירושלים",
+  "caption": "נוף.",
+  "credit": "Hovev, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=2989799"
+ },
+ {
+  "id": "b4555ff75f",
+  "year": 1933,
+  "lat": 32.0724,
+  "lon": 34.7866,
+  "ratio": 1.49,
+  "place": "שרונה, תל אביב",
+  "caption": "המושבה הטמפלרית.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546159"
+ },
+ {
+  "id": "25fd9bf385",
+  "year": 2008,
+  "lat": 32.9151,
+  "lon": 35.3031,
+  "ratio": 1.504,
+  "place": "ליד נחף",
+  "caption": "היישוב ב-2008.",
+  "credit": "Zvika Monar, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54551128"
+ }
+]

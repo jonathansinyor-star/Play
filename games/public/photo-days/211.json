@@ -1,0 +1,67 @@
+[
+ {
+  "id": "acc472f7e9",
+  "year": 1965,
+  "lat": 31.75,
+  "lon": 35.2167,
+  "ratio": 1.286,
+  "place": "תלפיות, ירושלים",
+  "caption": "מלון גני יהודה, מול השטח הירדני.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149908214"
+ },
+ {
+  "id": "4217978b4a",
+  "year": 2019,
+  "lat": 32.7933,
+  "lon": 35.1445,
+  "ratio": 1.778,
+  "place": "אושא",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "שועל, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=79697659"
+ },
+ {
+  "id": "fa91a844c3",
+  "year": 2013,
+  "lat": 32.177,
+  "lon": 34.8288,
+  "ratio": 1.504,
+  "place": "שדה התעופה הרצליה",
+  "caption": "מבט מהאוויר.",
+  "credit": "Amos Meron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30192040"
+ },
+ {
+  "id": "ce99c19ff8",
+  "year": 1947,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 1.463,
+  "place": "עין השופט",
+  "caption": "מבט מהאוויר.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151819742"
+ },
+ {
+  "id": "b149a9da5b",
+  "year": 1954,
+  "lat": 32.7193,
+  "lon": 34.9692,
+  "ratio": 1.494,
+  "place": "כפר צבי סיטרין",
+  "caption": "עולים לומדים מקצוע.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114003829"
+ }
+]

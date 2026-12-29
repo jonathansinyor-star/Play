@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4e61b2655d",
+  "year": 2013,
+  "lat": 32.1946,
+  "lon": 34.8314,
+  "ratio": 1.506,
+  "place": "Ra'anana",
+  "caption": "Aerial view.",
+  "credit": "Asaf Sagi, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29219816"
+ },
+ {
+  "id": "b40f610e9f",
+  "year": 1934,
+  "lat": 32.6106,
+  "lon": 35.2903,
+  "ratio": 1.5,
+  "place": "Afula old railway station",
+  "caption": "Welcoming the first Youth Aliyah group.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59274809"
+ },
+ {
+  "id": "08741b76a9",
+  "year": 2006,
+  "lat": 31.7592,
+  "lon": 35.1638,
+  "ratio": 1.333,
+  "place": "Kiryat Menachem, Jerusalem",
+  "caption": "Moshav Ora seen from the Russian monastery.",
+  "credit": "adibash, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=40433322"
+ },
+ {
+  "id": "2fce150666",
+  "year": 1954,
+  "lat": 33.0784,
+  "lon": 35.211,
+  "ratio": 0.99,
+  "place": "Adamit",
+  "caption": "Work in the field.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113706868"
+ },
+ {
+  "id": "869438ba86",
+  "year": 2023,
+  "lat": 32.3311,
+  "lon": 34.8508,
+  "ratio": 1.778,
+  "place": "Ester cinema, Netanya",
+  "caption": "Movie theater in Netanya.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128861764"
+ }
+]

@@ -18,12 +18,14 @@ with English at `/en/`.
 - Five photos of Israel a day. Pin the place on a street map and choose a year from 1900 to 2026.
 - Up to 5,000 points for the place and 5,000 for the year. The distances are shrunk from the world to
   Israel (340 km). See `src/photo/scoring.ts`.
-- The photos, places, years and captions are in `tools/photos.json`. There are 162, from 1917 to
-  2024: 26 days, and 32 for the rooms. After day 26 they repeat. From day 3 on, every day mixes old and new
-  photos, colour and black and white. The spots were placed by hand from the named place, so a few can be
-  some hundred metres off.
+- The photos, places, years and captions are in `tools/photos.json`. There are 3,022, from 1900 to
+  2026: 548 days, and 282 for the rooms. After day 548 they repeat. From day 27 on, every day takes one photo
+  from each fifth of the years, in five different parts of the country, and a place stays away for about two weeks.
+- Most spots come from the photo's own coordinates or from the named place on Wikidata, so some can be a few
+  hundred metres off, or up to a few kilometres for a photo that only names a town. "Near" says so.
+- Both languages use one copy of the photos: the English build looks for them in `../photos`.
 - To change the photos, edit that list, then run `python3 tools/photos.py FOLDER` with the cropped
-  originals, and `node tools/room-data.mjs`.
+  originals, and `node tools/room-data.mjs 0010_name.sql`.
 - The street map is one file (`public/map/israel.pmtiles`), made by `tools/map_tiles.py`. A host that refuses
   that file type (a claude.ai page does) needs a build with `VITE_MAP_AS_TEXT=yes` and `map/israel.json`:
   a list of base64 pieces, each made from a multiple of 3 bytes.

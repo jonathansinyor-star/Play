@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bd8bb375df",
+  "year": 2022,
+  "lat": 31.8959,
+  "lon": 34.9202,
+  "ratio": 0.462,
+  "place": "ליד כפר שמואל",
+  "caption": "המושב ב-2022.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=119412045"
+ },
+ {
+  "id": "70672d8c2d",
+  "year": 1948,
+  "lat": 32.7897,
+  "lon": 35.5247,
+  "ratio": 1.002,
+  "place": "טבריה",
+  "caption": "חמי טבריה על שפת הכינרת.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65427053"
+ },
+ {
+  "id": "1d4132a76f",
+  "year": 2013,
+  "lat": 32.6622,
+  "lon": 35.3621,
+  "ratio": 1.504,
+  "place": "ליד דברת",
+  "caption": "מבט מהאוויר.",
+  "credit": "Amos Meron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30194888"
+ },
+ {
+  "id": "2f5b00cf0b",
+  "year": 1955,
+  "lat": 32.3877,
+  "lon": 34.912,
+  "ratio": 1.5,
+  "place": "ישיבת בני עקיבא כפר הרא\"ה",
+  "caption": "הישיבה באוגוסט.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=8987472"
+ },
+ {
+  "id": "bc9ee38278",
+  "year": 1995,
+  "lat": 31.8041,
+  "lon": 34.6337,
+  "ratio": 1.373,
+  "place": "אשדוד",
+  "caption": "היישוב ב-1995.",
+  "credit": "Eric Van Hensbergen, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004981"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9f224930c9",
+  "year": 1950,
+  "lat": 32.0698,
+  "lon": 34.7705,
+  "ratio": 1.37,
+  "place": "Magen David Square, Tel Aviv",
+  "caption": "Square in Tel Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114089894"
+ },
+ {
+  "id": "003a0cf9ff",
+  "year": 1944,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 1.529,
+  "place": "Atlit",
+  "caption": "Refugees from Europe on the train from Haifa port.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279731"
+ },
+ {
+  "id": "5cd980831b",
+  "year": 2025,
+  "lat": 31.3791,
+  "lon": 34.8421,
+  "ratio": 1.333,
+  "place": "Near Lahav",
+  "caption": "The kibbutz in 2025.",
+  "credit": "bentzy, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=177776563"
+ },
+ {
+  "id": "039ff89c5d",
+  "year": 2003,
+  "lat": 32.4973,
+  "lon": 34.8904,
+  "ratio": 1.581,
+  "place": "Caesarea Hippodrome",
+  "caption": "A horse show at Passover.",
+  "credit": "Ami Ben Amram, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000005453"
+ },
+ {
+  "id": "9f42526ba7",
+  "year": 2014,
+  "lat": 30.881,
+  "lon": 34.6311,
+  "ratio": 1.778,
+  "place": "Shivta",
+  "caption": "Ancient remains.",
+  "credit": "ekeidar, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=58823183"
+ }
+]

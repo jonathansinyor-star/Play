@@ -1,0 +1,67 @@
+[
+ {
+  "id": "92e834c472",
+  "year": 1964,
+  "lat": 32.9199,
+  "lon": 35.069,
+  "ratio": 0.995,
+  "place": "Khan al-Umdan, Acre",
+  "caption": "The inner courtyard of the caravanserai.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65110390"
+ },
+ {
+  "id": "a0cd08175f",
+  "year": 2012,
+  "lat": 32.0646,
+  "lon": 34.838,
+  "ratio": 1.502,
+  "place": "Bar Ilan Interchange, Ramat Gan",
+  "caption": "Aerial view.",
+  "credit": "Sharshar, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=20987385"
+ },
+ {
+  "id": "1770de4d1a",
+  "year": 1960,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 0.667,
+  "place": "Beit Zera",
+  "caption": "Workers in the kibbutz industry.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154952493"
+ },
+ {
+  "id": "dd92e28bf5",
+  "year": 1940,
+  "lat": 32.5663,
+  "lon": 34.94,
+  "ratio": 1.31,
+  "place": "Ma'ayan Tzvi",
+  "caption": "The laundry and washing on the line.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=170176814"
+ },
+ {
+  "id": "f4cec20d85",
+  "year": 2023,
+  "lat": 33.1753,
+  "lon": 35.6162,
+  "ratio": 1.778,
+  "place": "Amir",
+  "caption": "Aerial view.",
+  "credit": "De Roaster, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=152421673"
+ }
+]

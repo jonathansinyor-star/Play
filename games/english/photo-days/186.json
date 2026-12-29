@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3c5b8d9fa0",
+  "year": 1962,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.019,
+  "place": "Ein Harod",
+  "caption": "The kibbutz in 1962.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729075"
+ },
+ {
+  "id": "b2068e009a",
+  "year": 1944,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 1.0,
+  "place": "Manara",
+  "caption": "Putting up buildings.",
+  "credit": "Handler, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154197548"
+ },
+ {
+  "id": "33957b9530",
+  "year": 1964,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.467,
+  "place": "Nahariya",
+  "caption": "A horse-drawn carriage in the town center.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151174998"
+ },
+ {
+  "id": "c66c2380df",
+  "year": 2023,
+  "lat": 32.0591,
+  "lon": 34.8058,
+  "ratio": 1.257,
+  "place": "Kikar Levana, Tel Aviv",
+  "caption": "Sculpture by Dani Karavan.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=140931670"
+ },
+ {
+  "id": "79e5b85aaf",
+  "year": 2011,
+  "lat": 32.4983,
+  "lon": 34.8907,
+  "ratio": 1.506,
+  "place": "Caesarea Hippodrome",
+  "caption": "Ancient Roman hippodrome in Caesarea.",
+  "credit": "DerHexer , Wikimedia Commons, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=21635943"
+ }
+]

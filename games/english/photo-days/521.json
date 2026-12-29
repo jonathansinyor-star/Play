@@ -1,0 +1,67 @@
+[
+ {
+  "id": "98622c5f74",
+  "year": 2025,
+  "lat": 31.9627,
+  "lon": 34.804,
+  "ratio": 1.471,
+  "place": "Gan HaMoshava, Rishon LeZion",
+  "caption": "Park in Rishon LeZion.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=170731670"
+ },
+ {
+  "id": "f606fadf3d",
+  "year": 1958,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.5,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1958.",
+  "credit": "Shalom Nakar, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127286720"
+ },
+ {
+  "id": "e57059cd3e",
+  "year": 1939,
+  "lat": 32.5161,
+  "lon": 35.4303,
+  "ratio": 1.42,
+  "place": "Beit Alfa",
+  "caption": "Aerial view.",
+  "credit": "Keren Hayesod, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=179883347"
+ },
+ {
+  "id": "990591563a",
+  "year": 2014,
+  "lat": 31.2417,
+  "lon": 34.7862,
+  "ratio": 1.504,
+  "place": "Bedouin school, Beersheba",
+  "caption": "The building in 2014.",
+  "credit": "Ilya Printz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36102285"
+ },
+ {
+  "id": "d5dc73304b",
+  "year": 2005,
+  "lat": 31.3874,
+  "lon": 34.4446,
+  "ratio": 1.336,
+  "place": "Tell Jemmeh",
+  "caption": "Archaeological excavation.",
+  "credit": "Abraham, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=27319464"
+ }
+]

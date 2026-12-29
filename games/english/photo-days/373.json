@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5db99e6e3f",
+  "year": 2014,
+  "lat": 31.4667,
+  "lon": 35.3944,
+  "ratio": 1.509,
+  "place": "Ein Gedi",
+  "caption": "The site in 2014.",
+  "credit": "Dvirraz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31221320"
+ },
+ {
+  "id": "c276083939",
+  "year": 1972,
+  "lat": 31.7856,
+  "lon": 35.2122,
+  "ratio": 1.5,
+  "place": "Mahane Yehuda Market",
+  "caption": "The market.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003396"
+ },
+ {
+  "id": "d2b13742b9",
+  "year": 1946,
+  "lat": 31.6328,
+  "lon": 34.8478,
+  "ratio": 1.5,
+  "place": "Gal On",
+  "caption": "Work in the field.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59295407"
+ },
+ {
+  "id": "a0d3696e96",
+  "year": 2021,
+  "lat": 32.7825,
+  "lon": 35.0292,
+  "ratio": 1.333,
+  "place": "Check Post, Haifa",
+  "caption": "The site in 2021.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=100099862"
+ },
+ {
+  "id": "2767cd842b",
+  "year": 1957,
+  "lat": 32.8122,
+  "lon": 35.4825,
+  "ratio": 0.979,
+  "place": "Arbel synagogue",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659325"
+ }
+]

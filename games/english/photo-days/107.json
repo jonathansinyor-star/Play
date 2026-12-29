@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a440d6b1a1",
+  "year": 1951,
+  "lat": 32.8102,
+  "lon": 34.9964,
+  "ratio": 1.012,
+  "place": "Old Technion building, Haifa",
+  "caption": "The Technion building.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113012877"
+ },
+ {
+  "id": "f6f0ca9a47",
+  "year": 2019,
+  "lat": 31.2598,
+  "lon": 34.8105,
+  "ratio": 1.333,
+  "place": "Be'er Sheva – North Railway Station, Beersheba",
+  "caption": "Railway station in Beersheba.",
+  "credit": "Begin LaShilton, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=75929516"
+ },
+ {
+  "id": "33debdc5cd",
+  "year": 1968,
+  "lat": 30.6668,
+  "lon": 34.7615,
+  "ratio": 1.367,
+  "place": "Nahal Zin",
+  "caption": "David Ben-Gurion looking out over the desert.",
+  "credit": "COHEN FRITZ, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=84359504"
+ },
+ {
+  "id": "6b86897f0a",
+  "year": 2015,
+  "lat": 30.9533,
+  "lon": 35.0257,
+  "ratio": 1.333,
+  "place": "Coloured Sands",
+  "caption": "Colorful sand formations in Makhtesh Gadol, Negev desert.",
+  "credit": "ekeidar, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59639165"
+ },
+ {
+  "id": "123ffa3778",
+  "year": 1934,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.268,
+  "place": "Jaffa Port",
+  "caption": "Building the port's quay.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67193913"
+ }
+]

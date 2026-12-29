@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6e07369518",
+  "year": 1950,
+  "lat": 32.1003,
+  "lon": 34.8242,
+  "ratio": 1.515,
+  "place": "אצטדיון רמת גן",
+  "caption": "חיילות בטקס הנעילה של המכבייה השלישית.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=25428916"
+ },
+ {
+  "id": "7ffd037d00",
+  "year": 2008,
+  "lat": 32.7033,
+  "lon": 35.2967,
+  "ratio": 1.494,
+  "place": "נצרת",
+  "caption": "כנסיית בית הכנסת.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5507168"
+ },
+ {
+  "id": "3e64fa9916",
+  "year": 1970,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.99,
+  "place": "דגניה א",
+  "caption": "הקיבוץ ב-1970.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727116"
+ },
+ {
+  "id": "2ef3da2b2a",
+  "year": 2023,
+  "lat": 31.7945,
+  "lon": 35.1701,
+  "ratio": 1.775,
+  "place": "הבית האדום, ירושלים",
+  "caption": "מבנה ישן במתחם הבית האדום.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=133204950"
+ },
+ {
+  "id": "9230de9027",
+  "year": 1946,
+  "lat": 33.0636,
+  "lon": 35.2205,
+  "ratio": 1.494,
+  "place": "אילון",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149635156"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dc53d2325b",
+  "year": 2023,
+  "lat": 31.6835,
+  "lon": 34.9342,
+  "ratio": 1.333,
+  "place": "ליד עזקה",
+  "caption": "נוף באזור עזקה.",
+  "credit": "zstadler, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=129702470"
+ },
+ {
+  "id": "a9309c2dae",
+  "year": 1941,
+  "lat": 32.3963,
+  "lon": 34.9306,
+  "ratio": 0.995,
+  "place": "גבעת חיים",
+  "caption": "הקיבוץ ב-1941.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70443297"
+ },
+ {
+  "id": "500c992870",
+  "year": 1950,
+  "lat": 31.7805,
+  "lon": 35.2218,
+  "ratio": 1.5,
+  "place": "בניין ג'נרלי, ירושלים",
+  "caption": "מבט על ירושלים.",
+  "credit": "Théodore Brauner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52451902"
+ },
+ {
+  "id": "9ac9d6f2a3",
+  "year": 2016,
+  "lat": 32.7044,
+  "lon": 35.5933,
+  "ratio": 1.778,
+  "place": "מעגן",
+  "caption": "הקיבוץ ב-2016.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52474388"
+ },
+ {
+  "id": "c0141f6d7a",
+  "year": 1999,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.427,
+  "place": "נמל יפו",
+  "caption": "נמל בחופה של יפו.",
+  "credit": "ראובן אברמוביץ ציפס, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004756"
+ }
+]

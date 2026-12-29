@@ -1,0 +1,67 @@
+[
+ {
+  "id": "56328e2fd6",
+  "year": 2020,
+  "lat": 31.7866,
+  "lon": 35.2244,
+  "ratio": 1.5,
+  "place": "בתי אונגרין, ירושלים",
+  "caption": "השכונה ב-2020.",
+  "credit": "שמואל דקל, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=110986509"
+ },
+ {
+  "id": "d014b7840b",
+  "year": 1950,
+  "lat": 32.0586,
+  "lon": 34.7707,
+  "ratio": 0.924,
+  "place": "רחוב הרצל, תל אביב",
+  "caption": "רחוב בתל אביב.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114089020"
+ },
+ {
+  "id": "c9d56a8e9d",
+  "year": 1966,
+  "lat": 32.6834,
+  "lon": 35.5985,
+  "ratio": 1.662,
+  "place": "מסדה",
+  "caption": "בניית בית ארלוזורוב.",
+  "credit": "יוסף שן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=158411319"
+ },
+ {
+  "id": "db04afa952",
+  "year": 2008,
+  "lat": 32.707,
+  "lon": 35.3016,
+  "ratio": 1.336,
+  "place": "כנסיית גבריאל הקדוש, נצרת",
+  "caption": "כנסייה יוונית-אורתודוקסית בנצרת.",
+  "credit": "a driatikus |, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=3554893"
+ },
+ {
+  "id": "69570e24cb",
+  "year": 1939,
+  "lat": 32.3963,
+  "lon": 34.9306,
+  "ratio": 1.487,
+  "place": "גבעת חיים",
+  "caption": "רועה עם העדר.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275359"
+ }
+]

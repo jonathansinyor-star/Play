@@ -1,0 +1,67 @@
+[
+ {
+  "id": "08df998cfa",
+  "year": 2025,
+  "lat": 31.7413,
+  "lon": 35.0035,
+  "ratio": 1.778,
+  "place": "Near Beit Shemesh",
+  "caption": "Stalactites in the Soreq Cave.",
+  "credit": "Antanana, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=169852203"
+ },
+ {
+  "id": "27cf883a24",
+  "year": 1940,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.375,
+  "place": "Hulata",
+  "caption": "Weaving reed mats on the lake shore.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276787"
+ },
+ {
+  "id": "9e282e1b9a",
+  "year": 1957,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.523,
+  "place": "Ashdot Ya'akov Meuhad",
+  "caption": "Planting bananas.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152015971"
+ },
+ {
+  "id": "550052e02c",
+  "year": 2010,
+  "lat": 32.0823,
+  "lon": 34.781,
+  "ratio": 1.333,
+  "place": "Tel Aviv City Hall",
+  "caption": "Gan Ha'ir.",
+  "credit": "Anatoli Axelrod, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53293982"
+ },
+ {
+  "id": "c5ef7830bf",
+  "year": 1970,
+  "lat": 32.4219,
+  "lon": 35.5283,
+  "ratio": 1.254,
+  "place": "Tirat Zvi",
+  "caption": "The dining hall and synagogue from the south.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150539687"
+ }
+]

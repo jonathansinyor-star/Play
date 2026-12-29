@@ -1,0 +1,67 @@
+[
+ {
+  "id": "55fc0372e0",
+  "year": 1949,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.744,
+  "place": "Tel Yosef",
+  "caption": "Shavuot at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146266125"
+ },
+ {
+  "id": "5459cf887b",
+  "year": 1964,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.546,
+  "place": "Ashdot Ya'akov Meuhad",
+  "caption": "An exhibition at the school.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152236652"
+ },
+ {
+  "id": "52f48fe86b",
+  "year": 2025,
+  "lat": 32.9231,
+  "lon": 35.0705,
+  "ratio": 0.75,
+  "place": "Jezzar Pasha Mosque, Acre",
+  "caption": "Mosque in Acre, Northern.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=191315544"
+ },
+ {
+  "id": "a1b1bd8313",
+  "year": 1951,
+  "lat": 32.0603,
+  "lon": 34.7786,
+  "ratio": 0.988,
+  "place": "Old Tel Aviv central bus station",
+  "caption": "The central bus station.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113813052"
+ },
+ {
+  "id": "ed915c7284",
+  "year": 2009,
+  "lat": 32.8029,
+  "lon": 34.9848,
+  "ratio": 1.504,
+  "place": "Haifa",
+  "caption": "The film festival.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276765"
+ }
+]

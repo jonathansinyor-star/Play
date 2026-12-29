@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f0fa4edacb",
+  "year": 1957,
+  "lat": 31.7803,
+  "lon": 35.2156,
+  "ratio": 1.5,
+  "place": "בית פרומין, ירושלים",
+  "caption": "דוד בן-גוריון נואם בכנסת.",
+  "credit": "National Photo Archive, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=3274482"
+ },
+ {
+  "id": "55a355aea8",
+  "year": 2017,
+  "lat": 32.3594,
+  "lon": 34.995,
+  "ratio": 0.75,
+  "place": "אומץ",
+  "caption": "תל קאקון.",
+  "credit": "אריאל מנור, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=89118710"
+ },
+ {
+  "id": "9917f512ac",
+  "year": 2007,
+  "lat": 32.9372,
+  "lon": 35.0807,
+  "ratio": 1.143,
+  "place": "ליד עכו",
+  "caption": "מבט מהאוויר.",
+  "credit": "israeltourism, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47606358"
+ },
+ {
+  "id": "0d0a0394f6",
+  "year": 2013,
+  "lat": 32.083,
+  "lon": 34.7919,
+  "ratio": 1.333,
+  "place": "רחוב ארלוזורוב, תל אביב",
+  "caption": "רחוב בתל אביב.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=31245088"
+ },
+ {
+  "id": "e56825a799",
+  "year": 1913,
+  "lat": 32.7048,
+  "lon": 35.5655,
+  "ratio": 1.662,
+  "place": "ביתניה תחתית",
+  "caption": "החווה החקלאית ליד הירדן.",
+  "credit": "מאוספי ביתמונה ומווזיאון המושבה כנרת, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31588336"
+ }
+]

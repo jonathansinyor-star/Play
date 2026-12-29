@@ -1,0 +1,67 @@
+[
+ {
+  "id": "810f1d0d17",
+  "year": 2021,
+  "lat": 32.0849,
+  "lon": 34.7725,
+  "ratio": 0.75,
+  "place": "רחוב בן יהודה, תל אביב",
+  "caption": "הרחוב ב-2021.",
+  "credit": "אריאל מנור, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=104165342"
+ },
+ {
+  "id": "63a5d0cb65",
+  "year": 1976,
+  "lat": 31.2277,
+  "lon": 34.2846,
+  "ratio": 1.5,
+  "place": "כרם שלום",
+  "caption": "חיי היום-יום בקיבוץ.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150220330"
+ },
+ {
+  "id": "eb68a42baf",
+  "year": 1939,
+  "lat": 32.3818,
+  "lon": 34.8769,
+  "ratio": 1.344,
+  "place": "כפר ויתקין",
+  "caption": "גמלים נושאים מספוא דרך נחל אלכסנדר.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275304"
+ },
+ {
+  "id": "445361e15d",
+  "year": 2012,
+  "lat": 32.4399,
+  "lon": 35.4976,
+  "ratio": 1.5,
+  "place": "תל תאומים",
+  "caption": "הגלבוע במבט ממערב.",
+  "credit": "Idobi, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=18653004"
+ },
+ {
+  "id": "3641db2590",
+  "year": 1950,
+  "lat": 32.7021,
+  "lon": 35.2977,
+  "ratio": 1.076,
+  "place": "כנסיית הבשורה, נצרת",
+  "caption": "בזילקה קתולית-פרנציסקנית בעיר נצרת.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113306827"
+ }
+]

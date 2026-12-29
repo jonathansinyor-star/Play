@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0abce886fc",
+  "year": 2012,
+  "lat": 31.4217,
+  "lon": 34.4585,
+  "ratio": 1.611,
+  "place": "Sulfur Quarry of Be'eri",
+  "caption": "The site in 2012.",
+  "credit": "Sagivtal, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21322804"
+ },
+ {
+  "id": "5202326c08",
+  "year": 1946,
+  "lat": 33.0876,
+  "lon": 35.1735,
+  "ratio": 1.004,
+  "place": "Hanita",
+  "caption": "Newly arrived immigrants at the kibbutz.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70544121"
+ },
+ {
+  "id": "2a81ed24b5",
+  "year": 1964,
+  "lat": 31.8124,
+  "lon": 34.6465,
+  "ratio": 0.96,
+  "place": "Rova Alef, Ashdod",
+  "caption": "A school in the new town.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113686255"
+ },
+ {
+  "id": "20978a7d1b",
+  "year": 2022,
+  "lat": 32.6814,
+  "lon": 35.1514,
+  "ratio": 1.778,
+  "place": "Kfar Yehoshua",
+  "caption": "The school.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=126743723"
+ },
+ {
+  "id": "e9a35079e1",
+  "year": 1952,
+  "lat": 31.783,
+  "lon": 35.2237,
+  "ratio": 1.5,
+  "place": "Kol Yisrael",
+  "caption": "Actors in the radio studio.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=71695855"
+ }
+]

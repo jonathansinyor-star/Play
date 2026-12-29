@@ -1,0 +1,67 @@
+[
+ {
+  "id": "81dcae6f63",
+  "year": 2019,
+  "lat": 32.8222,
+  "lon": 34.9974,
+  "ratio": 1.39,
+  "place": "Haifa – Merkaz HaShmona Railway Station",
+  "caption": "Railway station in Haifa.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=139547611"
+ },
+ {
+  "id": "d588a69dcc",
+  "year": 1937,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 0.662,
+  "place": "Beit Zera",
+  "caption": "General view.",
+  "credit": "Rudi Weissenstein, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154993018"
+ },
+ {
+  "id": "be5e2bdd88",
+  "year": 1958,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 0.906,
+  "place": "Beit HaShita",
+  "caption": "Picking cotton by hand.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163379170"
+ },
+ {
+  "id": "e907de6c31",
+  "year": 1964,
+  "lat": 31.7758,
+  "lon": 35.2169,
+  "ratio": 1.483,
+  "place": "Heichal Shlomo, Jerusalem",
+  "caption": "Rabbi Goren after the Chief Rabbinate elections.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40057884"
+ },
+ {
+  "id": "d812ca3984",
+  "year": 2013,
+  "lat": 32.3755,
+  "lon": 34.9073,
+  "ratio": 1.504,
+  "place": "Elyashiv",
+  "caption": "Aerial view.",
+  "credit": "Amos Meron, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30190035"
+ }
+]

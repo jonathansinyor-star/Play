@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b9826fc48f",
+  "year": 1955,
+  "lat": 31.7803,
+  "lon": 35.2156,
+  "ratio": 1.494,
+  "place": "Frumin House, Jerusalem",
+  "caption": "Ben-Gurion leaving a Knesset session.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14462231"
+ },
+ {
+  "id": "c2fc658107",
+  "year": 1947,
+  "lat": 31.5194,
+  "lon": 34.5809,
+  "ratio": 1.404,
+  "place": "Nir Am",
+  "caption": "The water pipe crossing the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=72357397"
+ },
+ {
+  "id": "e5a8885244",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.293,
+  "place": "HaGoshrim",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143659092"
+ },
+ {
+  "id": "ec1dc16c56",
+  "year": 2024,
+  "lat": 32.0748,
+  "lon": 34.8784,
+  "ratio": 2.222,
+  "place": "Kfar Ganim, Petah Tikva",
+  "caption": "The neighborhood in 2024.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=146307185"
+ },
+ {
+  "id": "94350de8cc",
+  "year": 2013,
+  "lat": 32.7997,
+  "lon": 35.0116,
+  "ratio": 0.75,
+  "place": "Halisa, Haifa",
+  "caption": "The neighborhood in 2013.",
+  "credit": "Shual, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29738992"
+ }
+]

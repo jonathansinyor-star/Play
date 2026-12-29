@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e0263077b9",
+  "year": 1947,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.408,
+  "place": "אקסודוס",
+  "caption": "אוניית המעפילים אקסודוס.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=72349557"
+ },
+ {
+  "id": "3fc2fb3c3f",
+  "year": 2018,
+  "lat": 31.7876,
+  "lon": 35.216,
+  "ratio": 1.333,
+  "place": "זיכרון משה, ירושלים",
+  "caption": "השכונה ב-2018.",
+  "credit": "קפדניקו, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73706944"
+ },
+ {
+  "id": "47fbe16c5c",
+  "year": 1952,
+  "lat": 32.082,
+  "lon": 34.7681,
+  "ratio": 1.458,
+  "place": "הבית האדום, תל אביב",
+  "caption": "הבית האדום, בית מפלגת פועלי ארץ ישראל.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112982520"
+ },
+ {
+  "id": "f3c27f1e99",
+  "year": 2017,
+  "lat": 32.8147,
+  "lon": 35.4839,
+  "ratio": 1.499,
+  "place": "ארבל",
+  "caption": "היישוב ב-2017.",
+  "credit": "Ofer Blanc, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=72783255"
+ },
+ {
+  "id": "0592c6e736",
+  "year": 1970,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.357,
+  "place": "חמדיה",
+  "caption": "עדר הפרות.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173749811"
+ }
+]

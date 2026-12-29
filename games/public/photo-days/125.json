@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a1d7a27321",
+  "year": 2013,
+  "lat": 32.8323,
+  "lon": 34.9812,
+  "ratio": 1.333,
+  "place": "טחנת הרוח הטמפלרית, חיפה",
+  "caption": "הבניין ב-2013.",
+  "credit": "Akivab, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28977697"
+ },
+ {
+  "id": "87d5a848cd",
+  "year": 1968,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 0.711,
+  "place": "בית זרע",
+  "caption": "חדר האוכל הישן.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152646987"
+ },
+ {
+  "id": "05939834f1",
+  "year": 1911,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.342,
+  "place": "נמל יפו",
+  "caption": "סירות ממתינות להעלות נוסעים לחוף.",
+  "credit": "G.E. Franklin, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=7468407"
+ },
+ {
+  "id": "194e046032",
+  "year": 2020,
+  "lat": 32.1951,
+  "lon": 34.8065,
+  "ratio": 1.333,
+  "place": "אפולוניה",
+  "caption": "שרידים עתיקים.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=96907873"
+ },
+ {
+  "id": "4e1276ea88",
+  "year": 1951,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.5,
+  "place": "גינוסר",
+  "caption": "עבודה בשדה.",
+  "credit": "שלום נקר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127286738"
+ }
+]

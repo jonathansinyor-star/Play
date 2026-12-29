@@ -1,0 +1,67 @@
+[
+ {
+  "id": "649b21bcb5",
+  "year": 1965,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 0.995,
+  "place": "Hamadia",
+  "caption": "The sheepfold.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173413500"
+ },
+ {
+  "id": "417d12dce7",
+  "year": 2017,
+  "lat": 31.7684,
+  "lon": 35.2132,
+  "ratio": 1.0,
+  "place": "Kiryat Shmuel, Jerusalem",
+  "caption": "HaPalmach Street.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=54941663"
+ },
+ {
+  "id": "5fe393f7ce",
+  "year": 2014,
+  "lat": 31.2464,
+  "lon": 34.7829,
+  "ratio": 1.498,
+  "place": "Youth Center, Beersheba",
+  "caption": "Community center in Beersheba.",
+  "credit": "xiquinhosilva, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=50775853"
+ },
+ {
+  "id": "fae1005db1",
+  "year": 1950,
+  "lat": 32.0528,
+  "lon": 34.7903,
+  "ratio": 1.322,
+  "place": "Hatikva Market, Tel Aviv",
+  "caption": "The neighborhood market.",
+  "credit": "Hans Pinn, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151627188"
+ },
+ {
+  "id": "9bb13cd6c6",
+  "year": 1946,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.008,
+  "place": "Dafna",
+  "caption": "Aerial view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533053"
+ }
+]

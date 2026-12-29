@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a21f7ca2a5",
+  "year": 1984,
+  "lat": 32.0689,
+  "lon": 34.7748,
+  "ratio": 1.639,
+  "place": "Sheinkin Street, Tel Aviv",
+  "caption": "A Purim street party.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142864818"
+ },
+ {
+  "id": "a88a6ace7c",
+  "year": 1912,
+  "lat": 31.7778,
+  "lon": 35.2206,
+  "ratio": 1.378,
+  "place": "Mamilla Pool, Jerusalem",
+  "caption": "View of Jerusalem with the pool in front.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59206190"
+ },
+ {
+  "id": "57093e29d3",
+  "year": 2016,
+  "lat": 33.2386,
+  "lon": 35.5766,
+  "ratio": 0.562,
+  "place": "Tel Hai Roaring Lion Monument",
+  "caption": "The site in 2016.",
+  "credit": "Itayweiss, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52301152"
+ },
+ {
+  "id": "9947402407",
+  "year": 1952,
+  "lat": 29.7111,
+  "lon": 34.9791,
+  "ratio": 1.007,
+  "place": "Be'er Ora",
+  "caption": "The youth corps camp in the desert.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113931293"
+ },
+ {
+  "id": "9f5e798ad1",
+  "year": 2018,
+  "lat": 32.7186,
+  "lon": 35.0019,
+  "ratio": 1.778,
+  "place": "Near Beit Oren",
+  "caption": "The Oren stream.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73367688"
+ }
+]

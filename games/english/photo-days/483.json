@@ -1,0 +1,67 @@
+[
+ {
+  "id": "78f6360841",
+  "year": 2021,
+  "lat": 32.0635,
+  "lon": 34.7768,
+  "ratio": 2.158,
+  "place": "British Custom's House on HaRakevet Street, Tel Aviv",
+  "caption": "The building in 2021.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=113696368"
+ },
+ {
+  "id": "0b60d1547a",
+  "year": 1950,
+  "lat": 31.7721,
+  "lon": 35.2263,
+  "ratio": 1.006,
+  "place": "Sultan's Pool, Jerusalem",
+  "caption": "The pool, the Hinnom Valley and Mount Zion.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113989413"
+ },
+ {
+  "id": "202fcd1023",
+  "year": 2009,
+  "lat": 32.9574,
+  "lon": 35.4957,
+  "ratio": 1.333,
+  "place": "Safed",
+  "caption": "The shopping area in the south of town.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52659467"
+ },
+ {
+  "id": "68635589d5",
+  "year": 1973,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 0.982,
+  "place": "Dan",
+  "caption": "A poultry training house.",
+  "credit": "Israel Sinai, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154004203"
+ },
+ {
+  "id": "290b0ccedd",
+  "year": 1949,
+  "lat": 31.7643,
+  "lon": 34.9672,
+  "ratio": 1.5,
+  "place": "Tzora",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149397342"
+ }
+]

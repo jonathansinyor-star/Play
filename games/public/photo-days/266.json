@@ -1,0 +1,67 @@
+[
+ {
+  "id": "26f960bfca",
+  "year": 2010,
+  "lat": 32.9044,
+  "lon": 35.4942,
+  "ratio": 1.333,
+  "place": "ליד כחל",
+  "caption": "שביל נחל עמוד.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54090737"
+ },
+ {
+  "id": "a901b0daf3",
+  "year": 2026,
+  "lat": 32.5671,
+  "lon": 34.9188,
+  "ratio": 1.322,
+  "place": "ליד מעיין צבי",
+  "caption": "גבעת הצבעונים.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=184662726"
+ },
+ {
+  "id": "8686e64b04",
+  "year": 1950,
+  "lat": 32.8083,
+  "lon": 35.0002,
+  "ratio": 1.415,
+  "place": "רחוב הרצל, חיפה",
+  "caption": "רחוב בעיר חיפה.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308288"
+ },
+ {
+  "id": "dfb217e1de",
+  "year": 1950,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 0.934,
+  "place": "רחוב אלנבי, תל אביב",
+  "caption": "רחוב מרכזי בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809525"
+ },
+ {
+  "id": "152ba968ea",
+  "year": 1969,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.536,
+  "place": "עין גב",
+  "caption": "מרפסת המסעדה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144484929"
+ }
+]

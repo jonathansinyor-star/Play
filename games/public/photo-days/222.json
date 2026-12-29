@@ -1,0 +1,67 @@
+[
+ {
+  "id": "60f600e3d1",
+  "year": 1956,
+  "lat": 31.3833,
+  "lon": 34.8656,
+  "ratio": 0.982,
+  "place": "תל חליף",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113652493"
+ },
+ {
+  "id": "6e132f5868",
+  "year": 1968,
+  "lat": 31.525,
+  "lon": 34.5969,
+  "ratio": 1.0,
+  "place": "שדרות",
+  "caption": "מבט כללי.",
+  "credit": "דפנאי איש שלום, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000857"
+ },
+ {
+  "id": "c22c49a58d",
+  "year": 1947,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.712,
+  "place": "בית קשת",
+  "caption": "הלול.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149841114"
+ },
+ {
+  "id": "fd265961db",
+  "year": 2015,
+  "lat": 31.5955,
+  "lon": 34.8994,
+  "ratio": 1.333,
+  "place": "מרשה",
+  "caption": "שרידים עתיקים.",
+  "credit": "עומר מרקובסקי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63325230"
+ },
+ {
+  "id": "a925d9288c",
+  "year": 2017,
+  "lat": 32.0433,
+  "lon": 34.7472,
+  "ratio": 1.778,
+  "place": "מדרון יפו",
+  "caption": "טיילת יפו.",
+  "credit": "שאולה הייטנר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=64486152"
+ }
+]

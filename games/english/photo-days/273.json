@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9a5b0a6aa5",
+  "year": 2007,
+  "lat": 32.7858,
+  "lon": 34.9622,
+  "ratio": 0.67,
+  "place": "IEC Tower, Haifa",
+  "caption": "The Electric Company building, in October.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=6967620"
+ },
+ {
+  "id": "2b2854e3f6",
+  "year": 1950,
+  "lat": 32.0501,
+  "lon": 34.7589,
+  "ratio": 0.981,
+  "place": "Sderot Yerushalayim, Jaffa",
+  "caption": "Street in Tel Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113096110"
+ },
+ {
+  "id": "c1cb0f5550",
+  "year": 1945,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.371,
+  "place": "Ein Harod",
+  "caption": "The clothing store and seamstress.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146781478"
+ },
+ {
+  "id": "569e318c48",
+  "year": 2016,
+  "lat": 31.3186,
+  "lon": 34.5245,
+  "ratio": 1.778,
+  "place": "Near Urim",
+  "caption": "The finish line of a cycling race.",
+  "credit": "Eran Tal, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=62410916"
+ },
+ {
+  "id": "9e5ad19d95",
+  "year": 2024,
+  "lat": 32.1325,
+  "lon": 34.9228,
+  "ratio": 1.775,
+  "place": "Neve Yarak",
+  "caption": "The new village office.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=148395520"
+ }
+]

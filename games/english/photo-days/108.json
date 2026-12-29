@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a8a36718dd",
+  "year": 2012,
+  "lat": 32.8151,
+  "lon": 34.9843,
+  "ratio": 1.506,
+  "place": "HaZiyonut Avenue, Haifa",
+  "caption": "The street in 2012.",
+  "credit": "Eviatar Bach, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=20367237"
+ },
+ {
+  "id": "71ff1b678c",
+  "year": 1924,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 1.481,
+  "place": "Gan Samuel",
+  "caption": "A pool in the kibbutz yard.",
+  "credit": "Jewish National Fund photographers, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=181246156"
+ },
+ {
+  "id": "3cfea3965e",
+  "year": 1976,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 1.5,
+  "place": "Allenby Street, Tel Aviv",
+  "caption": "Buying Rosh Hashanah greeting cards.",
+  "credit": "Yaakov Saar, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001154"
+ },
+ {
+  "id": "419bf33464",
+  "year": 1957,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.922,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1957.",
+  "credit": "Benno Rothenberg, cropped, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113953989"
+ },
+ {
+  "id": "3f969af6e1",
+  "year": 2017,
+  "lat": 32.6871,
+  "lon": 35.3904,
+  "ratio": 1.5,
+  "place": "Mount Tabor",
+  "caption": "General view.",
+  "credit": "Liorca, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62632433"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "90d54aa6dc",
+  "year": 1924,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.467,
+  "place": "דגניה ב׳",
+  "caption": "מבט כללי.",
+  "credit": "צלמי קק\"ל, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152403939"
+ },
+ {
+  "id": "9abad152d8",
+  "year": 1966,
+  "lat": 31.9638,
+  "lon": 34.8049,
+  "ratio": 0.684,
+  "place": "מגדל המים בראשון לציון",
+  "caption": "מגדל המים.",
+  "credit": "ניצה וולפנזון, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22098659"
+ },
+ {
+  "id": "56614bc824",
+  "year": 1956,
+  "lat": 31.2328,
+  "lon": 34.9867,
+  "ratio": 0.98,
+  "place": "תל עירא",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113982897"
+ },
+ {
+  "id": "bda377df5f",
+  "year": 2024,
+  "lat": 31.8132,
+  "lon": 34.646,
+  "ratio": 1.327,
+  "place": "בית אריה קלנג, אשדוד",
+  "caption": "חזית הבית, בספטמבר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=153180186"
+ },
+ {
+  "id": "b353262c87",
+  "year": 2010,
+  "lat": 31.7966,
+  "lon": 35.2123,
+  "ratio": 1.333,
+  "place": "קריית צאנז, ירושלים",
+  "caption": "השכונה ב-2010.",
+  "credit": "Ranbar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=10537491"
+ }
+]

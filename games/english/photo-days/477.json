@@ -1,0 +1,67 @@
+[
+ {
+  "id": "68febc8451",
+  "year": 1934,
+  "lat": 32.8267,
+  "lon": 34.9703,
+  "ratio": 1.5,
+  "place": "Stella Maris Monastery, Haifa",
+  "caption": "The monastery on Mount Carmel.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275447"
+ },
+ {
+  "id": "97c7d9aece",
+  "year": 1953,
+  "lat": 32.1025,
+  "lon": 34.7922,
+  "ratio": 0.994,
+  "place": "Ramat Aviv Hotel, Tel Aviv",
+  "caption": "The hotel in Ramat Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114055655"
+ },
+ {
+  "id": "562ebacc2d",
+  "year": 1975,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.496,
+  "place": "Beit HaShita",
+  "caption": "In the kindergarten.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163119400"
+ },
+ {
+  "id": "bbd27c5442",
+  "year": 2013,
+  "lat": 33.0382,
+  "lon": 35.3594,
+  "ratio": 1.5,
+  "place": "Near Hurfeish",
+  "caption": "Mount Adir covered in snow.",
+  "credit": "Yazmir Boris, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=35674545"
+ },
+ {
+  "id": "776f8511b8",
+  "year": 2017,
+  "lat": 31.7373,
+  "lon": 34.6287,
+  "ratio": 0.75,
+  "place": "Shikmim Field School",
+  "caption": "The Nitzanim palace.",
+  "credit": "TaBaZzz, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63411160"
+ }
+]

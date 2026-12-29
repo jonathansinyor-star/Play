@@ -1,0 +1,67 @@
+[
+ {
+  "id": "75cdbcdb61",
+  "year": 2011,
+  "lat": 31.8095,
+  "lon": 34.6383,
+  "ratio": 1.506,
+  "place": "La Mimunia, Ashdod",
+  "caption": "Palace in Ashdod, used as function hall.",
+  "credit": "Anatoli Axelrod, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53316248"
+ },
+ {
+  "id": "84072ae4e2",
+  "year": 1942,
+  "lat": 32.0644,
+  "lon": 34.7722,
+  "ratio": 1.004,
+  "place": "Great Synagogue, Tel Aviv",
+  "caption": "Women volunteers of the British Army, 15 March.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70458404"
+ },
+ {
+  "id": "5ddd7002d9",
+  "year": 2022,
+  "lat": 30.8559,
+  "lon": 34.7877,
+  "ratio": 1.333,
+  "place": "Midreshet Ben-Gurion",
+  "caption": "General view.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116597516"
+ },
+ {
+  "id": "68f7fff912",
+  "year": 1955,
+  "lat": 31.5697,
+  "lon": 34.6159,
+  "ratio": 0.744,
+  "place": "Heletz oil field",
+  "caption": "Waving the flag on an oil tank.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151975399"
+ },
+ {
+  "id": "4f2846fb8f",
+  "year": 2007,
+  "lat": 32.8218,
+  "lon": 35.1805,
+  "ratio": 0.75,
+  "place": "Near I'billin",
+  "caption": "The village in 2007.",
+  "credit": "James Emery, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35132466"
+ }
+]

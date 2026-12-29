@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0b3e662fcc",
+  "year": 2009,
+  "lat": 31.7382,
+  "lon": 34.7089,
+  "ratio": 1.333,
+  "place": "Batani Police Station",
+  "caption": "The site in 2009.",
+  "credit": "Itzik Mozan, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=51974928"
+ },
+ {
+  "id": "acbbb1cd7e",
+  "year": 2019,
+  "lat": 30.9619,
+  "lon": 35.1986,
+  "ratio": 1.333,
+  "place": "HaMakhtesh HaKatan",
+  "caption": "Aerial view.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=76597017"
+ },
+ {
+  "id": "f8f5c33015",
+  "year": 1950,
+  "lat": 32.8243,
+  "lon": 35.5166,
+  "ratio": 0.993,
+  "place": "Al-Majdal",
+  "caption": "Arab residents of Majdal under the military administration.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112997637"
+ },
+ {
+  "id": "7cb9303fe4",
+  "year": 1970,
+  "lat": 31.6697,
+  "lon": 34.9506,
+  "ratio": 1.5,
+  "place": "Givat Yeshayahu",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151632109"
+ },
+ {
+  "id": "2f5992debe",
+  "year": 1945,
+  "lat": 32.8102,
+  "lon": 34.9964,
+  "ratio": 0.966,
+  "place": "Old Technion building, Haifa",
+  "caption": "The Technion building.",
+  "credit": "Zoltan Kluger, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70515372"
+ }
+]

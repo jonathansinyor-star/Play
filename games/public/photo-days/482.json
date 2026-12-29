@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b705e20bc2",
+  "year": 2023,
+  "lat": 31.1844,
+  "lon": 34.5003,
+  "ratio": 1.778,
+  "place": "ליד צאלים",
+  "caption": "בית הביטחון הישן של קיבוץ אורים.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142495904"
+ },
+ {
+  "id": "50a2e3a655",
+  "year": 1952,
+  "lat": 31.4667,
+  "lon": 35.3944,
+  "ratio": 1.019,
+  "place": "עין גדי",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113356103"
+ },
+ {
+  "id": "b31ff1f9d1",
+  "year": 2013,
+  "lat": 32.4019,
+  "lon": 34.9036,
+  "ratio": 1.504,
+  "place": "גאולי תימן",
+  "caption": "מבט מהאוויר.",
+  "credit": "Amos Meron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30190039"
+ },
+ {
+  "id": "6b99b7090f",
+  "year": 1967,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 1.529,
+  "place": "כפר סאלד",
+  "caption": "מבט כללי.",
+  "credit": "משה מילנר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150653749"
+ },
+ {
+  "id": "1b8a0656e2",
+  "year": 1933,
+  "lat": 31.7765,
+  "lon": 35.2277,
+  "ratio": 0.837,
+  "place": "שער יפו, ירושלים",
+  "caption": "סבל ליד השער.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546232"
+ }
+]

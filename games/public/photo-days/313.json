@@ -1,0 +1,67 @@
+[
+ {
+  "id": "df42c08868",
+  "year": 1950,
+  "lat": 32.0549,
+  "lon": 34.7555,
+  "ratio": 0.988,
+  "place": "מסגד מחמודיה, יפו",
+  "caption": "המסגד ב-1950.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745615"
+ },
+ {
+  "id": "90101c67dc",
+  "year": 2011,
+  "lat": 32.9219,
+  "lon": 35.0731,
+  "ratio": 1.333,
+  "place": "חומות עכו",
+  "caption": "שרידים עתיקים.",
+  "credit": "Mujaddara, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53221120"
+ },
+ {
+  "id": "f500fbcfc2",
+  "year": 1936,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.571,
+  "place": "הזורע",
+  "caption": "המכונות הראשונות בנגרייה.",
+  "credit": "אשר בנארי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145433122"
+ },
+ {
+  "id": "6f2cdbf0d0",
+  "year": 2022,
+  "lat": 30.8738,
+  "lon": 34.7875,
+  "ratio": 1.241,
+  "place": "מלון קדמא",
+  "caption": "המלון ב-2022.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116598102"
+ },
+ {
+  "id": "0d3fd74770",
+  "year": 1975,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 0.633,
+  "place": "בית השיטה",
+  "caption": "חצר גן הילדים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163119397"
+ }
+]

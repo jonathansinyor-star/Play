@@ -1,0 +1,67 @@
+[
+ {
+  "id": "77a20a0d2e",
+  "year": 2020,
+  "lat": 31.236,
+  "lon": 34.8055,
+  "ratio": 1.333,
+  "place": "גשר הרכבת הטורקי על נחל באר שבע",
+  "caption": "הגשר בפארק נחל באר שבע.",
+  "credit": "פופי סאן המזוייפת, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=97866005"
+ },
+ {
+  "id": "d72a34a472",
+  "year": 2008,
+  "lat": 32.8114,
+  "lon": 34.9853,
+  "ratio": 1.253,
+  "place": "מקדש הבאב, חיפה",
+  "caption": "מקדש הבאב.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5541689"
+ },
+ {
+  "id": "64c21d2e32",
+  "year": 1941,
+  "lat": 32.3963,
+  "lon": 34.9306,
+  "ratio": 0.995,
+  "place": "גבעת חיים",
+  "caption": "הקיבוץ ב-1941.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70443282"
+ },
+ {
+  "id": "957b355469",
+  "year": 1958,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 1.021,
+  "place": "מכתש רמון",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010110"
+ },
+ {
+  "id": "33f933c876",
+  "year": 1972,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 0.675,
+  "place": "דן",
+  "caption": "יום חברה בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143399138"
+ }
+]

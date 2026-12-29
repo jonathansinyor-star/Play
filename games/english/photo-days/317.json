@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5015e94cfe",
+  "year": 2012,
+  "lat": 31.148,
+  "lon": 35.346,
+  "ratio": 1.333,
+  "place": "Zeron Ascent",
+  "caption": "The site in 2012.",
+  "credit": "vivali, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54608952"
+ },
+ {
+  "id": "5a64330ebe",
+  "year": 1997,
+  "lat": 32.9219,
+  "lon": 35.0761,
+  "ratio": 1.439,
+  "place": "Naval Officers School of Acre",
+  "caption": "At the naval officers' school.",
+  "credit": "Ofra Stein, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004332"
+ },
+ {
+  "id": "af6421c8ae",
+  "year": 2021,
+  "lat": 32.7731,
+  "lon": 35.0176,
+  "ratio": 1.778,
+  "place": "Technion Elyon station, Haifa",
+  "caption": "The site in 2021.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=116967572"
+ },
+ {
+  "id": "02e6ea257f",
+  "year": 1947,
+  "lat": 31.7792,
+  "lon": 35.2036,
+  "ratio": 1.342,
+  "place": "Wohl Rose Park, Jerusalem",
+  "caption": "The public works offices.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9860553"
+ },
+ {
+  "id": "e9a1a5c9f5",
+  "year": 1956,
+  "lat": 32.0838,
+  "lon": 34.7983,
+  "ratio": 1.462,
+  "place": "Tel Aviv – Savidor Central railway station",
+  "caption": "The railway station.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151219440"
+ }
+]

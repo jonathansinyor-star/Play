@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a374dfd083",
+  "year": 1979,
+  "lat": 31.2277,
+  "lon": 34.2846,
+  "ratio": 1.519,
+  "place": "כרם שלום",
+  "caption": "חיי היום-יום בקיבוץ.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150221121"
+ },
+ {
+  "id": "e1eb15ee8b",
+  "year": 2018,
+  "lat": 31.7908,
+  "lon": 35.2196,
+  "ratio": 1.333,
+  "place": "ישיבת קמניץ, ירושלים",
+  "caption": "ישיבה חרדית בירושלים שנוסדה על ידי הרב משה ברנשטיין.",
+  "credit": "קפדניקו, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73706523"
+ },
+ {
+  "id": "ddca8ab2d8",
+  "year": 1949,
+  "lat": 31.335,
+  "lon": 34.3958,
+  "ratio": 1.449,
+  "place": "נירים",
+  "caption": "הקיבוץ ב-1949.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114046492"
+ },
+ {
+  "id": "cfa0f6d0b2",
+  "year": 1950,
+  "lat": 32.05,
+  "lon": 34.7833,
+  "ratio": 0.969,
+  "place": "שכונת התקווה, תל אביב",
+  "caption": "השכונה ב-1950.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112999650"
+ },
+ {
+  "id": "d074d9c94b",
+  "year": 2013,
+  "lat": 32.7897,
+  "lon": 35.0053,
+  "ratio": 1.333,
+  "place": "מחלף רופין, חיפה",
+  "caption": "מחלף בעיר חיפה.",
+  "credit": "תומר, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30740802"
+ }
+]

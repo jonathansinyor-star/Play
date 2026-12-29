@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cfdccb0b11",
+  "year": 1955,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.453,
+  "place": "עין גב",
+  "caption": "ילדים שטים בסירות פח במעגן.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143988650"
+ },
+ {
+  "id": "003449e5f4",
+  "year": 2013,
+  "lat": 32.805,
+  "lon": 34.9696,
+  "ratio": 0.667,
+  "place": "ג'אמע סיידנא מחמוד, חיפה",
+  "caption": "מסגד סיידנא מחמוד.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28832326"
+ },
+ {
+  "id": "deb0f8d77d",
+  "year": 2020,
+  "lat": 32.548,
+  "lon": 34.915,
+  "ratio": 1.333,
+  "place": "ג׳סר א־זרקא",
+  "caption": "היישוב ב-2020.",
+  "credit": "אריאל מנור, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=104984715"
+ },
+ {
+  "id": "1fc0816192",
+  "year": 1933,
+  "lat": 32.6863,
+  "lon": 35.3929,
+  "ratio": 1.366,
+  "place": "הר תבור",
+  "caption": "הר תבור והכפר דבוריה.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546375"
+ },
+ {
+  "id": "afd2e025bd",
+  "year": 1999,
+  "lat": 31.7869,
+  "lon": 35.2222,
+  "ratio": 1.5,
+  "place": "מאה שערים, ירושלים",
+  "caption": "גברים חרדים מחופשים בפורים.",
+  "credit": "Mark Neyman, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004056"
+ }
+]

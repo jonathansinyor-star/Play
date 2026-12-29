@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8417d2a7c9",
+  "year": 1969,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.544,
+  "place": "Hamadia",
+  "caption": "Building work.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173749796"
+ },
+ {
+  "id": "60a9a572d1",
+  "year": 1956,
+  "lat": 31.3833,
+  "lon": 34.8656,
+  "ratio": 0.979,
+  "place": "Tel el Khuweilfe",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113655001"
+ },
+ {
+  "id": "8bc1835286",
+  "year": 2018,
+  "lat": 33.0489,
+  "lon": 35.1019,
+  "ratio": 1.81,
+  "place": "Akhzivland",
+  "caption": "Eli Avivi's museum in Akhzivland.",
+  "credit": "David Shay, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68442364"
+ },
+ {
+  "id": "3ec95632cd",
+  "year": 1946,
+  "lat": 31.5064,
+  "lon": 34.6454,
+  "ratio": 1.494,
+  "place": "Dorot",
+  "caption": "The mess after a British arms search.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59296085"
+ },
+ {
+  "id": "d3fa2e70c0",
+  "year": 2008,
+  "lat": 32.8249,
+  "lon": 34.9626,
+  "ratio": 0.665,
+  "place": "Haifa",
+  "caption": "The Ein HaYam neighborhood.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276651"
+ }
+]

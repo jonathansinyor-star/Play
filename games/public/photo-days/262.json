@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1151e8f6f5",
+  "year": 2009,
+  "lat": 31.2392,
+  "lon": 34.79,
+  "ratio": 1.333,
+  "place": "מדרחוב קרן קיימת לישראל, באר שבע",
+  "caption": "הרחוב ב-2009.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7423055"
+ },
+ {
+  "id": "221bdf60e0",
+  "year": 1946,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.5,
+  "place": "גבעת ברנר",
+  "caption": "מפעל השימורים רימון.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288479"
+ },
+ {
+  "id": "fd776d8405",
+  "year": 1964,
+  "lat": 31.7717,
+  "lon": 35.2286,
+  "ratio": 0.985,
+  "place": "הר ציון, ירושלים",
+  "caption": "מבקרת בקבר דוד המלך.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65112845"
+ },
+ {
+  "id": "1e547caa5b",
+  "year": 2017,
+  "lat": 32.116,
+  "lon": 34.7984,
+  "ratio": 1.333,
+  "place": "נווה אביבים, תל אביב",
+  "caption": "השכונה ב-2017.",
+  "credit": "אור פ, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58432625"
+ },
+ {
+  "id": "f2b8295e61",
+  "year": 1958,
+  "lat": 32.8218,
+  "lon": 34.9966,
+  "ratio": 1.006,
+  "place": "כיכר פלומר, חיפה",
+  "caption": "הכיכר ב-1958.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113734136"
+ }
+]

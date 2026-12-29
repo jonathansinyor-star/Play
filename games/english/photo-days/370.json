@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c3463d7793",
+  "year": 2008,
+  "lat": 31.685,
+  "lon": 34.556,
+  "ratio": 1.504,
+  "place": "Ashkelon",
+  "caption": "The marina.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34722291"
+ },
+ {
+  "id": "26299d1353",
+  "year": 1951,
+  "lat": 32.0768,
+  "lon": 34.766,
+  "ratio": 0.987,
+  "place": "Tel Aviv Promenade",
+  "caption": "The city beach.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112982432"
+ },
+ {
+  "id": "fae79d5fe7",
+  "year": 2021,
+  "lat": 29.753,
+  "lon": 34.8995,
+  "ratio": 1.333,
+  "place": "Maale Sayarim",
+  "caption": "The site in 2021.",
+  "credit": "Rubi232, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=109272935"
+ },
+ {
+  "id": "706a4b40b2",
+  "year": 1934,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.5,
+  "place": "Degania Alef",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59184487"
+ },
+ {
+  "id": "0a07a7997b",
+  "year": 1971,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.455,
+  "place": "Nir David",
+  "caption": "A social day at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148488916"
+ }
+]

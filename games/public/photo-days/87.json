@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8da7ea5743",
+  "year": 1933,
+  "lat": 32.6825,
+  "lon": 35.3244,
+  "ratio": 1.477,
+  "place": "אכסאל",
+  "caption": "שביל בין שיחי צבר.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546396"
+ },
+ {
+  "id": "31ba90e52a",
+  "year": 1950,
+  "lat": 31.7767,
+  "lon": 35.2161,
+  "ratio": 1.118,
+  "place": "בית המוסדות הלאומיים, ירושלים",
+  "caption": "מבנה בשכונת רחביה שבירושלים, ברחוב המלך ג'ורג' פינת רחוב הקרן הקיימת לישראל.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112954126"
+ },
+ {
+  "id": "ad6fc0f8ed",
+  "year": 1973,
+  "lat": 32.4719,
+  "lon": 35.4812,
+  "ratio": 0.636,
+  "place": "שלוחות",
+  "caption": "חגיגת הכנסת ספר תורה.",
+  "credit": "מנחם לוטן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001073"
+ },
+ {
+  "id": "8b49a636d2",
+  "year": 2024,
+  "lat": 31.918,
+  "lon": 35.0011,
+  "ratio": 2.166,
+  "place": "מודיעין־מכבים־רעות",
+  "caption": "היישוב ב-2024.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148960514"
+ },
+ {
+  "id": "70a9568643",
+  "year": 2015,
+  "lat": 32.0923,
+  "lon": 34.7917,
+  "ratio": 1.333,
+  "place": "מגדלי אקירוב, תל אביב",
+  "caption": "גורדי שחקים בתל אביב.",
+  "credit": "shaula haitner, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=42258759"
+ }
+]

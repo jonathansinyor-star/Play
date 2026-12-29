@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3117db4ea4",
+  "year": 2026,
+  "lat": 32.1063,
+  "lon": 34.7819,
+  "ratio": 1.063,
+  "place": "נמל התעופה דב הוז, תל אביב",
+  "caption": "מגדל הפיקוח הישן.",
+  "credit": "Israel Preker, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=196223828"
+ },
+ {
+  "id": "3be0dbf50c",
+  "year": 1964,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.655,
+  "place": "נמל חיפה",
+  "caption": "יציאה לשיט קיץ מהנמל.",
+  "credit": "Yosef Shen, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=50151761"
+ },
+ {
+  "id": "da0a9dd5d7",
+  "year": 1935,
+  "lat": 31.885,
+  "lon": 34.8586,
+  "ratio": 1.5,
+  "place": "נען",
+  "caption": "השקיית שדה לפני שתילה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270423"
+ },
+ {
+  "id": "50b02046b4",
+  "year": 2011,
+  "lat": 31.7742,
+  "lon": 35.1803,
+  "ratio": 1.333,
+  "place": "הר הרצל, ירושלים",
+  "caption": "הר בירושלים המשמש כבית הקברות הלאומי של.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35196237"
+ },
+ {
+  "id": "0e4dfd94ae",
+  "year": 1960,
+  "lat": 31.7821,
+  "lon": 34.6694,
+  "ratio": 1.485,
+  "place": "גשר עד הלום, אשדוד",
+  "caption": "גשר הרכבת ועמדת השמירה.",
+  "credit": "רוני קניגסברג, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000002295"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "12146c192f",
+  "year": 2022,
+  "lat": 32.9894,
+  "lon": 35.5708,
+  "ratio": 0.562,
+  "place": "Mahanayim",
+  "caption": "The granary tower.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116156310"
+ },
+ {
+  "id": "f09c4dc66b",
+  "year": 2016,
+  "lat": 32.575,
+  "lon": 34.9487,
+  "ratio": 1.504,
+  "place": "Langa Estate, Zichron Yaakov",
+  "caption": "The site in 2016.",
+  "credit": "Ehud Halperin, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52592921"
+ },
+ {
+  "id": "e2c17a805b",
+  "year": 1963,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 0.989,
+  "place": "Ben Gurion Airport",
+  "caption": "Soldiers with flags at the airport.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66511926"
+ },
+ {
+  "id": "18ddd8a1f7",
+  "year": 1939,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.5,
+  "place": "Givat Brenner",
+  "caption": "The carpentry workshop.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59269913"
+ },
+ {
+  "id": "3cd1ffbc03",
+  "year": 1954,
+  "lat": 31.2399,
+  "lon": 34.7962,
+  "ratio": 1.342,
+  "place": "Beersheba bedouin market",
+  "caption": "Bedouin market day.",
+  "credit": "Fritz Cohen, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=22522994"
+ }
+]

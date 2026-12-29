@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a09091e98c",
+  "year": 2013,
+  "lat": 32.847,
+  "lon": 35.1144,
+  "ratio": 1.775,
+  "place": "שמורת עין אפק",
+  "caption": "תל אפק.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36109846"
+ },
+ {
+  "id": "9609a939bc",
+  "year": 1946,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.0,
+  "place": "כפר גלעדי",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533468"
+ },
+ {
+  "id": "49bd687ae4",
+  "year": 1953,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.48,
+  "place": "בית השיטה",
+  "caption": "יציקת בטון בלילה בבניית הרפת.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163225895"
+ },
+ {
+  "id": "26c68883f1",
+  "year": 2006,
+  "lat": 31.7721,
+  "lon": 35.208,
+  "ratio": 1.506,
+  "place": "מנזר המצלבה, ירושלים",
+  "caption": "מנזר מבוצר השוכן בעמק המצלבה בירושלים.",
+  "credit": "Sandra Cohen-Rose and Colin Rose, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003932"
+ },
+ {
+  "id": "e246ce21eb",
+  "year": 2020,
+  "lat": 32.0619,
+  "lon": 34.7673,
+  "ratio": 1.309,
+  "place": "רחוב ליליינבלום, תל אביב",
+  "caption": "רחוב בתל אביב.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=88257995"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3b5e581db3",
+  "year": 1953,
+  "lat": 31.959,
+  "lon": 34.9278,
+  "ratio": 1.476,
+  "place": "כפר הנוער בן שמן",
+  "caption": "כפר הנוער.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113943955"
+ },
+ {
+  "id": "d91b616d50",
+  "year": 2009,
+  "lat": 31.7904,
+  "lon": 35.1984,
+  "ratio": 1.333,
+  "place": "רוממה, ירושלים",
+  "caption": "כביש 50 צפונה, מחלף גבעת שאול.",
+  "credit": "Ori~, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=5934704"
+ },
+ {
+  "id": "93aa48cd8d",
+  "year": 2024,
+  "lat": 31.7975,
+  "lon": 34.6355,
+  "ratio": 1.5,
+  "place": "מצפה אמפי אשדוד",
+  "caption": "מצפה בפארק אשדוד-ים, הצופה אל אמפי אשדוד.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144976545"
+ },
+ {
+  "id": "9e418e1678",
+  "year": 2006,
+  "lat": 32.9086,
+  "lon": 35.2819,
+  "ratio": 1.504,
+  "place": "ליד מג׳ד אל־כרום",
+  "caption": "נוף.",
+  "credit": "Zvika Monar, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54264602"
+ },
+ {
+  "id": "14d97153ae",
+  "year": 1945,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.096,
+  "place": "הזורע",
+  "caption": "מבט כללי.",
+  "credit": "דר' יעקב רוזנר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154031117"
+ }
+]

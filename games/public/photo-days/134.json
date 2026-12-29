@@ -1,0 +1,67 @@
+[
+ {
+  "id": "92f71c2746",
+  "year": 1952,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.521,
+  "place": "נהריה",
+  "caption": "תושבי המעברה בנהריה.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149717877"
+ },
+ {
+  "id": "a0ac5072ac",
+  "year": 1935,
+  "lat": 31.736,
+  "lon": 34.7238,
+  "ratio": 0.667,
+  "place": "באר טוביה",
+  "caption": "העמסת כדי חלב.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59273794"
+ },
+ {
+  "id": "9996b836ca",
+  "year": 2009,
+  "lat": 29.5514,
+  "lon": 34.9547,
+  "ratio": 1.333,
+  "place": "קניון מול הים, אילת",
+  "caption": "הקניון, ליד שדה התעופה הישן.",
+  "credit": "someone10x, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=38374438"
+ },
+ {
+  "id": "4643aeb0bb",
+  "year": 1976,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.598,
+  "place": "מעברות",
+  "caption": "חג העומר בפסח.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142537289"
+ },
+ {
+  "id": "63a2df3627",
+  "year": 2022,
+  "lat": 32.1728,
+  "lon": 34.8875,
+  "ratio": 1.778,
+  "place": "תחנת הרכבת רעננה דרום",
+  "caption": "התחנה במאי.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=118109544"
+ }
+]

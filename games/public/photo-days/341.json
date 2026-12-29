@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d1cb25cd19",
+  "year": 1959,
+  "lat": 31.7667,
+  "lon": 35.2167,
+  "ratio": 1.493,
+  "place": "טלביה, ירושלים",
+  "caption": "שגריר ארצות הברית מחלק חתימות לילדים.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=88295798"
+ },
+ {
+  "id": "5217f4c90f",
+  "year": 2015,
+  "lat": 31.4175,
+  "lon": 34.5911,
+  "ratio": 1.778,
+  "place": "נתיבות",
+  "caption": "היישוב ב-2015.",
+  "credit": "יודקה, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=59431814"
+ },
+ {
+  "id": "08fdbca34c",
+  "year": 1964,
+  "lat": 32.9199,
+  "lon": 35.069,
+  "ratio": 0.983,
+  "place": "חאן אל-עומדאן, עכו",
+  "caption": "החצר הפנימית של ח'אן אל-עומדאן.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65110342"
+ },
+ {
+  "id": "ecf6b3db01",
+  "year": 2021,
+  "lat": 32.2386,
+  "lon": 34.9167,
+  "ratio": 1.778,
+  "place": "בית העם בחרות",
+  "caption": "בית העם של מושב חרות.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=102128059"
+ },
+ {
+  "id": "f070d7f57c",
+  "year": 1948,
+  "lat": 32.0785,
+  "lon": 34.7666,
+  "ratio": 1.494,
+  "place": "אלטלנה",
+  "caption": "האונייה אלטלנה בוערת.",
+  "credit": "GPO photographer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004290"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "789ab37f29",
+  "year": 2005,
+  "lat": 32.8114,
+  "lon": 34.9958,
+  "ratio": 1.333,
+  "place": "Bahá'í Terraces",
+  "caption": "Garden terraces around the Shrine of the Báb on Mount Carmel in Haifa.",
+  "credit": "Greg Schechter, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=38452644"
+ },
+ {
+  "id": "4c42fb01dc",
+  "year": 1957,
+  "lat": 32.7997,
+  "lon": 35.4597,
+  "ratio": 0.985,
+  "place": "Horns of Hattin",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113685555"
+ },
+ {
+  "id": "e3227f6d8e",
+  "year": 2024,
+  "lat": 31.775,
+  "lon": 35.2024,
+  "ratio": 1.333,
+  "place": "Bible Lands Museum, Jerusalem",
+  "caption": "A model of ancient Jerusalem.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=151224292"
+ },
+ {
+  "id": "4df1fb241e",
+  "year": 1938,
+  "lat": 31.9459,
+  "lon": 34.8756,
+  "ratio": 1.371,
+  "place": "Lod Railway Station",
+  "caption": "A delegation of Arab women leaving for Cairo.",
+  "credit": "American Colony (Jerusalem), Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=51493461"
+ },
+ {
+  "id": "6f295d62d0",
+  "year": 2016,
+  "lat": 31.2626,
+  "lon": 34.8095,
+  "ratio": 0.75,
+  "place": "Beersheba",
+  "caption": "A bridge in the city.",
+  "credit": "Yosef Hataf Segol, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=75764997"
+ }
+]

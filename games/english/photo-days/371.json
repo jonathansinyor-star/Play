@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a31a5262b0",
+  "year": 1971,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.493,
+  "place": "Ein Gev",
+  "caption": "Aerial view.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144480604"
+ },
+ {
+  "id": "a509311db9",
+  "year": 1936,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.29,
+  "place": "Ma'abarot",
+  "caption": "The kibbutz at night.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275287"
+ },
+ {
+  "id": "875e4b6344",
+  "year": 2012,
+  "lat": 32.5061,
+  "lon": 35.4491,
+  "ratio": 1.333,
+  "place": "Gan HaShlosha National Park",
+  "caption": "The Sahne pools.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35450554"
+ },
+ {
+  "id": "24239a5b98",
+  "year": 1957,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 1.016,
+  "place": "Manara",
+  "caption": "The kibbutz in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010578"
+ },
+ {
+  "id": "f388f15ee6",
+  "year": 2020,
+  "lat": 31.8126,
+  "lon": 34.6462,
+  "ratio": 0.732,
+  "place": "Ashdod Light",
+  "caption": "The tower in 2020.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=97512151"
+ }
+]

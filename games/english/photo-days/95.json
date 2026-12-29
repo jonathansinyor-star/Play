@@ -1,0 +1,67 @@
+[
+ {
+  "id": "37deeaa9af",
+  "year": 1934,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 0.789,
+  "place": "Port of Haifa",
+  "caption": "The entrance to the port.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301229"
+ },
+ {
+  "id": "049deaa19f",
+  "year": 2022,
+  "lat": 30.5412,
+  "lon": 35.1616,
+  "ratio": 1.778,
+  "place": "Moa",
+  "caption": "Ancient remains.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=127897968"
+ },
+ {
+  "id": "a101c375a8",
+  "year": 2008,
+  "lat": 32.1682,
+  "lon": 34.8224,
+  "ratio": 1.333,
+  "place": "Herzliya Park",
+  "caption": "The park in 2008.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35254359"
+ },
+ {
+  "id": "8103798a30",
+  "year": 1972,
+  "lat": 29.55,
+  "lon": 34.95,
+  "ratio": 1.491,
+  "place": "Eilat",
+  "caption": "The town in 1972.",
+  "credit": "Keisar Talmon, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000002409"
+ },
+ {
+  "id": "45a9a835d2",
+  "year": 1953,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.408,
+  "place": "Nazareth",
+  "caption": "The town and the Lower Galilee.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112965034"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cd8b655669",
+  "year": 1973,
+  "lat": 30.795,
+  "lon": 34.775,
+  "ratio": 1.5,
+  "place": "עבדת",
+  "caption": "מתנדבים עובדים בכרם ליד עבדת.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807416"
+ },
+ {
+  "id": "a5182590ff",
+  "year": 1956,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 0.981,
+  "place": "נחל עוז",
+  "caption": "הקיבוץ ב-1956.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114036477"
+ },
+ {
+  "id": "8ce7baa67e",
+  "year": 2016,
+  "lat": 32.0547,
+  "lon": 34.7682,
+  "ratio": 1.333,
+  "place": "פלורנטין, תל אביב",
+  "caption": "השכונה ב-2016.",
+  "credit": "TaBaZzz, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63412074"
+ },
+ {
+  "id": "0f720b1511",
+  "year": 1937,
+  "lat": 33.0228,
+  "lon": 35.5776,
+  "ratio": 1.502,
+  "place": "איילת השחר",
+  "caption": "מבנה האבן הראשון.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149637128"
+ },
+ {
+  "id": "6abf644d26",
+  "year": 2018,
+  "lat": 31.767,
+  "lon": 35.2258,
+  "ratio": 1.333,
+  "place": "בית המדפיס הממשלתי, ירושלים",
+  "caption": "הבניין ב-2018.",
+  "credit": "דוד שי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73898329"
+ }
+]

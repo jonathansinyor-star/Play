@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1662289323",
+  "year": 1970,
+  "lat": 33.2789,
+  "lon": 35.5767,
+  "ratio": 0.977,
+  "place": "Metula",
+  "caption": "The country's northernmost town.",
+  "credit": "Jewish National Fund photographers, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000976"
+ },
+ {
+  "id": "8b4333523b",
+  "year": 1956,
+  "lat": 31.2328,
+  "lon": 34.9867,
+  "ratio": 0.984,
+  "place": "Tel Ira",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113982856"
+ },
+ {
+  "id": "ef9c83a7c0",
+  "year": 1948,
+  "lat": 32.055,
+  "lon": 34.7562,
+  "ratio": 1.002,
+  "place": "Jaffa Clock Tower",
+  "caption": "A street with the clock tower.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66590770"
+ },
+ {
+  "id": "a4870a2741",
+  "year": 2024,
+  "lat": 32.8152,
+  "lon": 35.4072,
+  "ratio": 2.222,
+  "place": "Near Eilabun",
+  "caption": "The town in 2024.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=145227039"
+ },
+ {
+  "id": "f977deb3b1",
+  "year": 2009,
+  "lat": 32.8303,
+  "lon": 34.9817,
+  "ratio": 1.504,
+  "place": "Haifa Bat Galim Railway Station",
+  "caption": "Railway station in Haifa.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276550"
+ }
+]

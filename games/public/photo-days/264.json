@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ef69207420",
+  "year": 1956,
+  "lat": 32.1003,
+  "lon": 34.8242,
+  "ratio": 1.5,
+  "place": "אצטדיון רמת גן",
+  "caption": "השוער לב יאשין סופג שער.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=68883438"
+ },
+ {
+  "id": "422d335472",
+  "year": 1963,
+  "lat": 33.1224,
+  "lon": 35.6464,
+  "ratio": 1.027,
+  "place": "גונן",
+  "caption": "הקיבוץ ב-1963.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113732470"
+ },
+ {
+  "id": "cc2cd87131",
+  "year": 1922,
+  "lat": 32.5161,
+  "lon": 35.4303,
+  "ratio": 1.446,
+  "place": "בית אלפא",
+  "caption": "אוהל בעמק יזרעאל.",
+  "credit": "ארכיון זאב וילנאי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=179880416"
+ },
+ {
+  "id": "d8821b1770",
+  "year": 2014,
+  "lat": 32.6644,
+  "lon": 35.1082,
+  "ratio": 1.775,
+  "place": "תל יקנעם",
+  "caption": "אתר ארכאולוגי ביקנעם עילית.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36080945"
+ },
+ {
+  "id": "0ab19bbe6f",
+  "year": 2022,
+  "lat": 32.7222,
+  "lon": 35.5678,
+  "ratio": 1.615,
+  "place": "כנרת",
+  "caption": "היישוב ב-2022.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=122108883"
+ }
+]

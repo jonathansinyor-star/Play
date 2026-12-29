@@ -1,0 +1,67 @@
+[
+ {
+  "id": "621bd3faf9",
+  "year": 1963,
+  "lat": 33.1224,
+  "lon": 35.6464,
+  "ratio": 0.955,
+  "place": "Gonen",
+  "caption": "The kibbutz in 1963.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113732389"
+ },
+ {
+  "id": "f4f9cc972b",
+  "year": 1948,
+  "lat": 32.9214,
+  "lon": 35.2569,
+  "ratio": 1.026,
+  "place": "Majd al-Krum",
+  "caption": "The village square, with children and seated men.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65427604"
+ },
+ {
+  "id": "5ee5bc5c3b",
+  "year": 2019,
+  "lat": 32.1053,
+  "lon": 34.8086,
+  "ratio": 1.228,
+  "place": "Eurovision Song Contest 2019",
+  "caption": "A Eurovision semi-final rehearsal.",
+  "credit": "Martin Fjellanger, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=79031959"
+ },
+ {
+  "id": "1f4881b336",
+  "year": 2015,
+  "lat": 32.5972,
+  "lon": 35.2286,
+  "ratio": 1.5,
+  "place": "Megiddo Airport",
+  "caption": "The old control tower.",
+  "credit": "Liorca, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62922930"
+ },
+ {
+  "id": "32661041f7",
+  "year": 1954,
+  "lat": 31.7805,
+  "lon": 35.2218,
+  "ratio": 0.922,
+  "place": "Generali Building, Jerusalem",
+  "caption": "The Generali Building on Jaffa Road.",
+  "credit": "Fritz Shlezinger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52340652"
+ }
+]

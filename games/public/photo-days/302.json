@@ -1,0 +1,67 @@
+[
+ {
+  "id": "93bf164544",
+  "year": 1955,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.417,
+  "place": "עין גב",
+  "caption": "הכרם בצפון המשק.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143988663"
+ },
+ {
+  "id": "0481f434fa",
+  "year": 2014,
+  "lat": 31.9643,
+  "lon": 34.8078,
+  "ratio": 1.333,
+  "place": "בית גורדון - מלון לונדון, ראשון לציון",
+  "caption": "ביתו של אברהם זאב גורדון, לימים מלון לונדון.",
+  "credit": "Itarclisr, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36363037"
+ },
+ {
+  "id": "42216677d0",
+  "year": 1974,
+  "lat": 31.7767,
+  "lon": 35.2056,
+  "ratio": 1.5,
+  "place": "משכן הכנסת, ירושלים",
+  "caption": "הכנסת מעל הערפל בעמק המצלבה.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003457"
+ },
+ {
+  "id": "94f8152847",
+  "year": 1946,
+  "lat": 32.6672,
+  "lon": 35.4486,
+  "ratio": 1.467,
+  "place": "כפר קיש",
+  "caption": "הקמת הצריף הראשון.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149485042"
+ },
+ {
+  "id": "004ccefdc4",
+  "year": 2025,
+  "lat": 32.5096,
+  "lon": 35.4753,
+  "ratio": 1.333,
+  "place": "ליד מסילות",
+  "caption": "גשר קנטרה.",
+  "credit": "Tsur Halamish, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=176029984"
+ }
+]

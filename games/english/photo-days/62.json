@@ -1,0 +1,67 @@
+[
+ {
+  "id": "32e2a438fd",
+  "year": 1968,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.422,
+  "place": "Ein Gev",
+  "caption": "The Nahal group on parade.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144445918"
+ },
+ {
+  "id": "33dc7b2715",
+  "year": 2009,
+  "lat": 31.8082,
+  "lon": 34.646,
+  "ratio": 1.333,
+  "place": "Rogosin Street, Ashdod",
+  "caption": "The street in 2009.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52685642"
+ },
+ {
+  "id": "1e6cb09122",
+  "year": 1946,
+  "lat": 32.6672,
+  "lon": 35.4486,
+  "ratio": 1.494,
+  "place": "Kfar Kisch",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149485519"
+ },
+ {
+  "id": "b40f5a0ed0",
+  "year": 1959,
+  "lat": 30.88,
+  "lon": 34.63,
+  "ratio": 1.024,
+  "place": "Shivta",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114061662"
+ },
+ {
+  "id": "873bf5fb95",
+  "year": 2017,
+  "lat": 32.5504,
+  "lon": 35.3569,
+  "ratio": 1.333,
+  "place": "Well of Harod",
+  "caption": "Spring on the southern border of the Jezreel Valley.",
+  "credit": "Avisara8, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62721980"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "85c1ede0b7",
+  "year": 2025,
+  "lat": 31.6094,
+  "lon": 34.7749,
+  "ratio": 1.333,
+  "place": "קריית גת",
+  "caption": "בית רחל ופולק.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=159208299"
+ },
+ {
+  "id": "7728e1bc75",
+  "year": 1950,
+  "lat": 32.0644,
+  "lon": 34.777,
+  "ratio": 0.976,
+  "place": "רחוב יהודה הלוי, תל אביב",
+  "caption": "רחוב בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809483"
+ },
+ {
+  "id": "60d7dace2b",
+  "year": 2009,
+  "lat": 32.795,
+  "lon": 35.0025,
+  "ratio": 1.504,
+  "place": "נחל גיבורים",
+  "caption": "מנהרה חדשה מתחת לכרמל.",
+  "credit": "David King, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276817"
+ },
+ {
+  "id": "c20f63b29b",
+  "year": 2003,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.333,
+  "place": "דגניה ב׳",
+  "caption": "מבט כללי.",
+  "credit": "Ben Herzberg, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=1278656"
+ },
+ {
+  "id": "34de27cfb5",
+  "year": 1950,
+  "lat": 31.7825,
+  "lon": 35.2256,
+  "ratio": 1.441,
+  "place": "מוסררה, ירושלים",
+  "caption": "רחוב סנט פול במוסררה.",
+  "credit": "ברכה אור, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=18171930"
+ }
+]

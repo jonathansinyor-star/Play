@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c3f9cb37cd",
+  "year": 2023,
+  "lat": 30.5801,
+  "lon": 34.8806,
+  "ratio": 1.5,
+  "place": "Near Mitzpe Ramon",
+  "caption": "General view.",
+  "credit": "Evgeny Ko, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=129297617"
+ },
+ {
+  "id": "5e6c572be1",
+  "year": 2009,
+  "lat": 30.8494,
+  "lon": 34.7886,
+  "ratio": 1.333,
+  "place": "Midreshet Ben-Gurion",
+  "caption": "Landscape.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7432479"
+ },
+ {
+  "id": "13b1740a4c",
+  "year": 2007,
+  "lat": 32.0968,
+  "lon": 34.7815,
+  "ratio": 1.333,
+  "place": "Tel Aviv",
+  "caption": "Yarkon Park.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35535022"
+ },
+ {
+  "id": "036dcdebd0",
+  "year": 1959,
+  "lat": 32.6078,
+  "lon": 35.2897,
+  "ratio": 1.483,
+  "place": "Afula",
+  "caption": "The new central bus station.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=28133001"
+ },
+ {
+  "id": "c9ad0e7919",
+  "year": 1935,
+  "lat": 32.3818,
+  "lon": 34.8769,
+  "ratio": 1.5,
+  "place": "Kfar Vitkin",
+  "caption": "A farmer with beehives.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59274219"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5eb9bac86d",
+  "year": 1950,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.402,
+  "place": "חמדיה",
+  "caption": "חבר הקיבוץ והסוסה זיקה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=172536077"
+ },
+ {
+  "id": "4ac81f2fb0",
+  "year": 1968,
+  "lat": 31.7761,
+  "lon": 35.2278,
+  "ratio": 0.671,
+  "place": "מגדל דוד, ירושלים",
+  "caption": "המגדל בעיר העתיקה.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151786120"
+ },
+ {
+  "id": "412051ff7e",
+  "year": 1947,
+  "lat": 32.6779,
+  "lon": 35.2418,
+  "ratio": 1.538,
+  "place": "אל-מוג'ידל",
+  "caption": "היישוב ב-1947.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=94902961"
+ },
+ {
+  "id": "8beeaaaae0",
+  "year": 2013,
+  "lat": 32.9655,
+  "lon": 35.6064,
+  "ratio": 0.665,
+  "place": "כפר הנשיא",
+  "caption": "מבט מהאוויר.",
+  "credit": "Amos Meron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30194633"
+ },
+ {
+  "id": "fae29ef092",
+  "year": 2020,
+  "lat": 31.382,
+  "lon": 34.8166,
+  "ratio": 1.778,
+  "place": "מחלף להבים",
+  "caption": "המחלף בבנייה.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=98822554"
+ }
+]

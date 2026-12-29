@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3a9e51606b",
+  "year": 1950,
+  "lat": 32.8139,
+  "lon": 34.9871,
+  "ratio": 1.502,
+  "place": "Bahá'í gardens, Haifa",
+  "caption": "Haifa from Mount Carmel.",
+  "credit": "Unknown author, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=90904074"
+ },
+ {
+  "id": "9d5f2ea02d",
+  "year": 1937,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.5,
+  "place": "HaZore'a",
+  "caption": "A family moving furniture into a tent.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270015"
+ },
+ {
+  "id": "b202ccb28d",
+  "year": 2023,
+  "lat": 31.752,
+  "lon": 35.1926,
+  "ratio": 1.498,
+  "place": "Pais Arena, Jerusalem",
+  "caption": "Multi-purpose sports indoor arena in Jerusalem.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130915010"
+ },
+ {
+  "id": "66455e023d",
+  "year": 2003,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.5,
+  "place": "Jaffa",
+  "caption": "The neighborhood in 2003.",
+  "credit": "Reuven Abramovich, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000005423"
+ },
+ {
+  "id": "92f1360f69",
+  "year": 2008,
+  "lat": 32.8712,
+  "lon": 35.5488,
+  "ratio": 1.494,
+  "place": "Near Ginosar",
+  "caption": "The shore of the Sea of Galilee.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5226680"
+ }
+]

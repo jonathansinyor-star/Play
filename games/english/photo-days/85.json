@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d264e6ed79",
+  "year": 1939,
+  "lat": 31.7864,
+  "lon": 35.2101,
+  "ratio": 1.42,
+  "place": "Jaffa Road, Jerusalem",
+  "caption": "After a protest against the White Paper, in May.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=10480154"
+ },
+ {
+  "id": "0ecbff27b3",
+  "year": 2020,
+  "lat": 33.0478,
+  "lon": 35.2222,
+  "ratio": 1.333,
+  "place": "Montfort Castle",
+  "caption": "Ancient remains.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94884046"
+ },
+ {
+  "id": "6af8a27bb0",
+  "year": 1960,
+  "lat": 31.9275,
+  "lon": 34.8625,
+  "ratio": 1.542,
+  "place": "Ramla",
+  "caption": "The White Mosque.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151856208"
+ },
+ {
+  "id": "8a18e23b42",
+  "year": 2006,
+  "lat": 32.0452,
+  "lon": 34.7513,
+  "ratio": 0.669,
+  "place": "Ajami Water Tower, Jaffa",
+  "caption": "The tower in 2006.",
+  "credit": "Limor Noah, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43799213"
+ },
+ {
+  "id": "08e8111170",
+  "year": 2010,
+  "lat": 33.0566,
+  "lon": 35.6003,
+  "ratio": 1.506,
+  "place": "Dubrovin Farm",
+  "caption": "A re-enactment of early village life.",
+  "credit": "Ehud Hilman, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21998642"
+ }
+]

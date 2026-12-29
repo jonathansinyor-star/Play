@@ -1,0 +1,67 @@
+[
+ {
+  "id": "da88d1fc2f",
+  "year": 1961,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.43,
+  "place": "Tel Yosef",
+  "caption": "Purim at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146263860"
+ },
+ {
+  "id": "17d1607938",
+  "year": 1947,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.508,
+  "place": "Hulata",
+  "caption": "A youth company training.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151314166"
+ },
+ {
+  "id": "32f2b5cf8e",
+  "year": 1964,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.531,
+  "place": "Dan",
+  "caption": "The granary tower.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149880373"
+ },
+ {
+  "id": "e3ef56388c",
+  "year": 2024,
+  "lat": 31.7866,
+  "lon": 34.6464,
+  "ratio": 1.5,
+  "place": "B'nai B'rith–Menachem Begin Intersection, Ashdod",
+  "caption": "The site in 2024.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=152994666"
+ },
+ {
+  "id": "cf55b22dca",
+  "year": 2011,
+  "lat": 32.0522,
+  "lon": 34.753,
+  "ratio": 1.498,
+  "place": "Yefet Street, Jaffa",
+  "caption": "The scouts' Easter procession.",
+  "credit": "Ilan Costica, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=15020217"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "89bad2cd4e",
+  "year": 1955,
+  "lat": 32.6728,
+  "lon": 35.0886,
+  "ratio": 0.981,
+  "place": "קרן הכרמל",
+  "caption": "המנזר במוחרקה.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114002753"
+ },
+ {
+  "id": "c19bc44ed6",
+  "year": 1970,
+  "lat": 33.0522,
+  "lon": 35.4076,
+  "ratio": 1.5,
+  "place": "דוב״ב",
+  "caption": "המקלט ובית הספר.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149690850"
+ },
+ {
+  "id": "849a9827e4",
+  "year": 2015,
+  "lat": 31.7782,
+  "lon": 35.1964,
+  "ratio": 0.6,
+  "place": "המכון ללימודים מתקדמים שליד האוניברסיטה העברית, ירושלים",
+  "caption": "מכון מחקר אקדמי באוניברסיטה העברית בירושלים.",
+  "credit": "Jpbowen, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=44435860"
+ },
+ {
+  "id": "00522d2d33",
+  "year": 2017,
+  "lat": 32.0478,
+  "lon": 34.7658,
+  "ratio": 1.333,
+  "place": "סביל אבו נבוט, יפו",
+  "caption": "סביל בדרך בן צבי.",
+  "credit": "Misterfkv, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63369026"
+ },
+ {
+  "id": "0a7283738b",
+  "year": 1937,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 0.978,
+  "place": "עין גב",
+  "caption": "טיפול בגנרטור של הזרקור שעל המגדל.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143851537"
+ }
+]

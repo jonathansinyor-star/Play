@@ -1,0 +1,67 @@
+[
+ {
+  "id": "05ef93a747",
+  "year": 1909,
+  "lat": 32.8144,
+  "lon": 34.9872,
+  "ratio": 1.333,
+  "place": "Shrine of the Báb, Haifa",
+  "caption": "The shrine before its dome was built.",
+  "credit": "Eric.Coffinet, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5770128"
+ },
+ {
+  "id": "8bd64ecfb3",
+  "year": 1950,
+  "lat": 32.0549,
+  "lon": 34.7555,
+  "ratio": 0.976,
+  "place": "Mahmoudiya Mosque, Jaffa",
+  "caption": "Mosque in Jaffa, Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745217"
+ },
+ {
+  "id": "1883381147",
+  "year": 2017,
+  "lat": 31.4306,
+  "lon": 34.4665,
+  "ratio": 1.78,
+  "place": "Near Be'eri",
+  "caption": "The security house.",
+  "credit": "Zeev Stein, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=139545711"
+ },
+ {
+  "id": "56ff2adaa3",
+  "year": 2020,
+  "lat": 31.8929,
+  "lon": 34.7685,
+  "ratio": 1.521,
+  "place": "Al-Qubayba, Ramla",
+  "caption": "A building at Tel Shalaf.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=97325242"
+ },
+ {
+  "id": "336d971ad2",
+  "year": 1965,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 0.994,
+  "place": "Tel Katzir",
+  "caption": "The kibbutz in 1965.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113818623"
+ }
+]

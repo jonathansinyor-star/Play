@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5cf8fca78f",
+  "year": 1948,
+  "lat": 32.9227,
+  "lon": 35.0703,
+  "ratio": 1.047,
+  "place": "Jezzar Pasha Mosque, Acre",
+  "caption": "The square by the mosque.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593282"
+ },
+ {
+  "id": "16d73cd796",
+  "year": 1965,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.463,
+  "place": "Ginosar",
+  "caption": "The laundry.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127052050"
+ },
+ {
+  "id": "311b924fd5",
+  "year": 2022,
+  "lat": 32.7897,
+  "lon": 35.0183,
+  "ratio": 0.562,
+  "place": "Neve Sha'anan water tower, Haifa",
+  "caption": "The tower in 2022.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=118096779"
+ },
+ {
+  "id": "328ff5e1b3",
+  "year": 2013,
+  "lat": 32.4673,
+  "lon": 35.4279,
+  "ratio": 1.5,
+  "place": "Near Meirav",
+  "caption": "Kibbutz Reshafim, with Beit She'an behind it.",
+  "credit": "Oyoyoy, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=25778917"
+ },
+ {
+  "id": "790c0277f5",
+  "year": 1953,
+  "lat": 30.8742,
+  "lon": 34.7892,
+  "ratio": 0.985,
+  "place": "Ben-Gurion's Hut",
+  "caption": "Ben-Gurion's hut.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112757074"
+ }
+]

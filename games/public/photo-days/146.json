@@ -1,0 +1,67 @@
+[
+ {
+  "id": "43ec584ab1",
+  "year": 2022,
+  "lat": 32.6484,
+  "lon": 35.4699,
+  "ratio": 1.333,
+  "place": "ליד גזית",
+  "caption": "הקיבוץ ב-2022.",
+  "credit": "Zarmi, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114524822"
+ },
+ {
+  "id": "864ae0116c",
+  "year": 1963,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.408,
+  "place": "חמדיה",
+  "caption": "מערכת השקיה בטפטוף.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=172430204"
+ },
+ {
+  "id": "8fcbff1520",
+  "year": 1946,
+  "lat": 32.9893,
+  "lon": 35.5703,
+  "ratio": 1.472,
+  "place": "מחניים",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150653735"
+ },
+ {
+  "id": "bb9aeba760",
+  "year": 1958,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.515,
+  "place": "נמל התעופה בן-גוריון",
+  "caption": "אולם הנוסעים בנמל התעופה לוד.",
+  "credit": "David Eldan, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14546112"
+ },
+ {
+  "id": "7c538c4a2d",
+  "year": 2013,
+  "lat": 33.0447,
+  "lon": 35.2262,
+  "ratio": 1.333,
+  "place": "מבצר המונפורט",
+  "caption": "שרידים עתיקים.",
+  "credit": "V sosnitsky, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43293910"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "10c4ba9f94",
+  "year": 2015,
+  "lat": 32.1114,
+  "lon": 34.8272,
+  "ratio": 1.78,
+  "place": "הדר יוסף, תל אביב",
+  "caption": "השכונה ב-2015.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=43306481"
+ },
+ {
+  "id": "61aa6f5b58",
+  "year": 1956,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.0,
+  "place": "כפר בלום",
+  "caption": "הסכר ליד הקיבוץ.",
+  "credit": "ורנר בראון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154994910"
+ },
+ {
+  "id": "b9b380bb51",
+  "year": 2025,
+  "lat": 32.8053,
+  "lon": 35.4509,
+  "ratio": 1.333,
+  "place": "חיטין",
+  "caption": "רכס קרני חיטין.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=163577247"
+ },
+ {
+  "id": "5f628f81e0",
+  "year": 1917,
+  "lat": 31.7821,
+  "lon": 35.2217,
+  "ratio": 2.041,
+  "place": "מגרש הרוסים, ירושלים",
+  "caption": "מסדר צבאי בכניסת גנרל אלנבי לעיר.",
+  "credit": "המושבה האמריקאית, ירושלים, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=53111884"
+ },
+ {
+  "id": "f64935d929",
+  "year": 1976,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 0.626,
+  "place": "מעברות",
+  "caption": "חג העומר בפסח.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142537143"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "577c514237",
+  "year": 2015,
+  "lat": 32.8227,
+  "lon": 34.992,
+  "ratio": 2.419,
+  "place": "German Colony, Haifa",
+  "caption": "The neighborhood in 2015.",
+  "credit": "Ehud Halperin, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52577945"
+ },
+ {
+  "id": "4d58b640a1",
+  "year": 1957,
+  "lat": 29.7111,
+  "lon": 34.9791,
+  "ratio": 1.471,
+  "place": "Be'er Ora",
+  "caption": "David Ben-Gurion visiting the youth corps base.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6586000"
+ },
+ {
+  "id": "3c76de3006",
+  "year": 1945,
+  "lat": 31.9646,
+  "lon": 34.7279,
+  "ratio": 1.494,
+  "place": "Rishon LeZion-Holon sands",
+  "caption": "Building the Ezra uBitzaron neighborhood.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6326175"
+ },
+ {
+  "id": "644949e031",
+  "year": 1970,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.386,
+  "place": "Beit Zera",
+  "caption": "Workers at the Arkal plant.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153299126"
+ },
+ {
+  "id": "a4c7de10af",
+  "year": 2022,
+  "lat": 32.4977,
+  "lon": 35.4505,
+  "ratio": 1.333,
+  "place": "Shokek",
+  "caption": "The site in 2022.",
+  "credit": "Harel M, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116209377"
+ }
+]

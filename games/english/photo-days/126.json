@@ -1,0 +1,67 @@
+[
+ {
+  "id": "427b0c9eb6",
+  "year": 2011,
+  "lat": 32.7906,
+  "lon": 35.0076,
+  "ratio": 0.75,
+  "place": "Grand Canyon, Haifa",
+  "caption": "The site in 2011.",
+  "credit": "Mattes, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=16168825"
+ },
+ {
+  "id": "89f605a06a",
+  "year": 1966,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.604,
+  "place": "HaGoshrim",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143609864"
+ },
+ {
+  "id": "9a34b7fb14",
+  "year": 1933,
+  "lat": 32.6862,
+  "lon": 35.3929,
+  "ratio": 1.495,
+  "place": "Church of the Transfiguration",
+  "caption": "The Franciscan church and monastery.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546347"
+ },
+ {
+  "id": "aad8b0849a",
+  "year": 2024,
+  "lat": 31.3816,
+  "lon": 34.762,
+  "ratio": 1.498,
+  "place": "Beit Al-Sha'ar",
+  "caption": "The museum in 2024.",
+  "credit": "Findraz, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=176133087"
+ },
+ {
+  "id": "6bc776bd1a",
+  "year": 1952,
+  "lat": 30.795,
+  "lon": 34.775,
+  "ratio": 0.99,
+  "place": "Abdah",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308636"
+ }
+]

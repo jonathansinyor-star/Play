@@ -1,0 +1,67 @@
+[
+ {
+  "id": "691c42cc8f",
+  "year": 2014,
+  "lat": 32.7182,
+  "lon": 35.3944,
+  "ratio": 1.494,
+  "place": "Ben Zvi's hut",
+  "caption": "Building in Beit Keshet.",
+  "credit": "Limor Noah, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36370613"
+ },
+ {
+  "id": "fcb1c7ff3f",
+  "year": 2019,
+  "lat": 31.2582,
+  "lon": 34.8182,
+  "ratio": 1.5,
+  "place": "Israel Railways' workshops in Be'er Sheva, Beersheba",
+  "caption": "Maintenance workshop for the national railway.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=120021925"
+ },
+ {
+  "id": "c19b98791d",
+  "year": 1971,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.442,
+  "place": "Ashdot Ya'akov Meuhad",
+  "caption": "The school.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152243573"
+ },
+ {
+  "id": "075395711d",
+  "year": 1955,
+  "lat": 33.0728,
+  "lon": 35.2144,
+  "ratio": 0.978,
+  "place": "Nahal Betzet",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114034565"
+ },
+ {
+  "id": "12508144a2",
+  "year": 1944,
+  "lat": 31.7765,
+  "lon": 35.2277,
+  "ratio": 1.429,
+  "place": "Jaffa Gate, Jerusalem",
+  "caption": "Demolition by Jaffa Gate.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=2239243"
+ }
+]

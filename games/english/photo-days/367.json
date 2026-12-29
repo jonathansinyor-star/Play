@@ -1,0 +1,67 @@
+[
+ {
+  "id": "caa70ddcc7",
+  "year": 1960,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.417,
+  "place": "Tel Katzir",
+  "caption": "The banana workers.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148459393"
+ },
+ {
+  "id": "e1b09076e6",
+  "year": 1970,
+  "lat": 31.7098,
+  "lon": 34.9451,
+  "ratio": 1.714,
+  "place": "Zekharia",
+  "caption": "General view.",
+  "credit": "Hans Pinn, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000974"
+ },
+ {
+  "id": "4d31b00e6a",
+  "year": 2017,
+  "lat": 30.8343,
+  "lon": 35.0499,
+  "ratio": 2.162,
+  "place": "Har Zin",
+  "caption": "Landscape.",
+  "credit": "Zeev Stein, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=93210583"
+ },
+ {
+  "id": "9886874e54",
+  "year": 2015,
+  "lat": 32.0841,
+  "lon": 34.8148,
+  "ratio": 1.5,
+  "place": "HaYeled Boulevard, Ramat Gan",
+  "caption": "The Vardi-Rosenbaum house.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43682025"
+ },
+ {
+  "id": "031fc29d9f",
+  "year": 1946,
+  "lat": 32.8102,
+  "lon": 34.9964,
+  "ratio": 0.997,
+  "place": "Old Technion building, Haifa",
+  "caption": "The Technion building.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70547290"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b50969068c",
+  "year": 1953,
+  "lat": 31.2333,
+  "lon": 34.6625,
+  "ratio": 0.989,
+  "place": "Israeli Air Force flight course",
+  "caption": "A two-seat Meteor training jet.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113742386"
+ },
+ {
+  "id": "93de3be3b5",
+  "year": 1947,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.354,
+  "place": "Nir David",
+  "caption": "The kibbutz in 1947.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151227913"
+ },
+ {
+  "id": "6a8803c060",
+  "year": 1964,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 1.001,
+  "place": "Daliyat al-Karmel",
+  "caption": "A Druze woman by a bush.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65183167"
+ },
+ {
+  "id": "c412bae73c",
+  "year": 2014,
+  "lat": 31.6187,
+  "lon": 34.6104,
+  "ratio": 2.372,
+  "place": "Talmei Yaffe",
+  "caption": "The entrance to the moshav in spring.",
+  "credit": "Dannychn, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=32258821"
+ },
+ {
+  "id": "419cf7e747",
+  "year": 2023,
+  "lat": 33.2357,
+  "lon": 35.6783,
+  "ratio": 1.333,
+  "place": "Near Dan",
+  "caption": "An overturned Syrian tank in the Banias stream.",
+  "credit": "theipu, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130754056"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3054c4f257",
+  "year": 2019,
+  "lat": 32.6528,
+  "lon": 35.4381,
+  "ratio": 1.333,
+  "place": "Near Kfar Kisch",
+  "caption": "General view.",
+  "credit": "Studio Grafdor / Felipe Holy, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=79656001"
+ },
+ {
+  "id": "a9a1bf908d",
+  "year": 1950,
+  "lat": 32.055,
+  "lon": 34.7561,
+  "ratio": 0.994,
+  "place": "Jaffa Clock Tower",
+  "caption": "The tower in 1950.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745234"
+ },
+ {
+  "id": "b33105ffc3",
+  "year": 1954,
+  "lat": 32.6845,
+  "lon": 35.109,
+  "ratio": 1.002,
+  "place": "Tell Kashish",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113357058"
+ },
+ {
+  "id": "81a52ba916",
+  "year": 1972,
+  "lat": 31.335,
+  "lon": 34.3958,
+  "ratio": 0.608,
+  "place": "Nirim",
+  "caption": "A resident of the kibbutz.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=139333575"
+ },
+ {
+  "id": "f74ed71710",
+  "year": 2012,
+  "lat": 31.6697,
+  "lon": 34.5872,
+  "ratio": 1.78,
+  "place": "Beit Amidim, Ashkelon",
+  "caption": "The building in 2012.",
+  "credit": "Eliada7777, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21421857"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "382aae04ee",
+  "year": 2016,
+  "lat": 32.7067,
+  "lon": 35.595,
+  "ratio": 1.778,
+  "place": "Ma'agan",
+  "caption": "Magan Eden beach.",
+  "credit": "Dalia Shahar, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=61064506"
+ },
+ {
+  "id": "b7ce13ad05",
+  "year": 1964,
+  "lat": 32.1641,
+  "lon": 34.8354,
+  "ratio": 1.39,
+  "place": "Herzliya founders memorial",
+  "caption": "The unveiling of the founders' monument.",
+  "credit": "Photo Studio Limonchik, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=200135613"
+ },
+ {
+  "id": "cfa3582122",
+  "year": 2023,
+  "lat": 31.5244,
+  "lon": 34.5903,
+  "ratio": 1.778,
+  "place": "Sderot",
+  "caption": "The water reservoir in Sderot.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128940502"
+ },
+ {
+  "id": "97d7ff6f18",
+  "year": 1960,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.541,
+  "place": "Port of Haifa",
+  "caption": "The submarines Tanin and Rahav at the pier.",
+  "credit": "Nir Maor, Clandestine Immigration and Naval Museum, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=41009590"
+ },
+ {
+  "id": "c0be1c1ddc",
+  "year": 1931,
+  "lat": 31.7761,
+  "lon": 35.2278,
+  "ratio": 1.273,
+  "place": "Tower of David, Jerusalem",
+  "caption": "A Zeppelin over the Old City.",
+  "credit": "American Colony (Jerusalem), Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=55862148"
+ }
+]

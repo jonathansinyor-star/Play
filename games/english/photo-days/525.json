@@ -1,0 +1,67 @@
+[
+ {
+  "id": "480de1935c",
+  "year": 1950,
+  "lat": 32.8243,
+  "lon": 35.5166,
+  "ratio": 0.988,
+  "place": "Al-Majdal",
+  "caption": "Arab residents of Majdal under the military administration.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113933845"
+ },
+ {
+  "id": "be99297472",
+  "year": 1949,
+  "lat": 31.6609,
+  "lon": 34.6831,
+  "ratio": 0.963,
+  "place": "Negba",
+  "caption": "Hanukkah at the kibbutz.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113291285"
+ },
+ {
+  "id": "769aaac51d",
+  "year": 1973,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.517,
+  "place": "Tel Yosef",
+  "caption": "The new synagogue.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146402425"
+ },
+ {
+  "id": "288c11fc7b",
+  "year": 2013,
+  "lat": 32.9271,
+  "lon": 35.0831,
+  "ratio": 1.494,
+  "place": "Acre",
+  "caption": "The sea wall.",
+  "credit": "Paulina Zet _ Vered Hasharon, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=38435155"
+ },
+ {
+  "id": "06d1accd8e",
+  "year": 2024,
+  "lat": 32.3287,
+  "lon": 34.8566,
+  "ratio": 1.332,
+  "place": "Herzl street, Netanya",
+  "caption": "Graffiti in Netanya's Zion Square.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=151768432"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "01b4871efb",
+  "year": 1956,
+  "lat": 31.4617,
+  "lon": 35.3997,
+  "ratio": 0.992,
+  "place": "Arugot Stream",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114033693"
+ },
+ {
+  "id": "11e50acb6c",
+  "year": 1970,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 0.667,
+  "place": "Safed",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151222670"
+ },
+ {
+  "id": "5806a9c6c1",
+  "year": 2017,
+  "lat": 32.7587,
+  "lon": 35.219,
+  "ratio": 1.778,
+  "place": "Alon HaGalil",
+  "caption": "The village in 2017.",
+  "credit": "David Shay, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=57964945"
+ },
+ {
+  "id": "5e1fa4815c",
+  "year": 1945,
+  "lat": 31.7722,
+  "lon": 35.2288,
+  "ratio": 1.019,
+  "place": "Dormition Church, Jerusalem",
+  "caption": "A Jerusalem landscape.",
+  "credit": "JNF, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59287171"
+ },
+ {
+  "id": "78bbe0e15f",
+  "year": 2008,
+  "lat": 32.0543,
+  "lon": 34.7862,
+  "ratio": 1.333,
+  "place": "Tel Aviv",
+  "caption": "A street in the city.",
+  "credit": "Ocean Star, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=48970037"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "603d7b699f",
+  "year": 1959,
+  "lat": 32.8172,
+  "lon": 35.0017,
+  "ratio": 1.0,
+  "place": "Downtown, Haifa",
+  "caption": "The neighborhood in 1959.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733911"
+ },
+ {
+  "id": "88681f1821",
+  "year": 1987,
+  "lat": 33.2478,
+  "lon": 35.5483,
+  "ratio": 1.5,
+  "place": "Misgav Am",
+  "caption": "A man by a bunker in the kibbutz.",
+  "credit": "Maggi Ayalon, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149716845"
+ },
+ {
+  "id": "aa501c1016",
+  "year": 2021,
+  "lat": 30.6131,
+  "lon": 34.8057,
+  "ratio": 1.333,
+  "place": "Beresheet hotel, Mitzpe Ramon",
+  "caption": "Hotel in Mizpe Ramon.",
+  "credit": "Savta Dina MiKastina, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=105288607"
+ },
+ {
+  "id": "78d7e55631",
+  "year": 2012,
+  "lat": 32.9683,
+  "lon": 35.4911,
+  "ratio": 1.333,
+  "place": "Abuhav synagogue, Safed",
+  "caption": "The synagogue in 2012.",
+  "credit": "leah tzur, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36053815"
+ },
+ {
+  "id": "f29719ad89",
+  "year": 1946,
+  "lat": 32.6065,
+  "lon": 35.2867,
+  "ratio": 1.527,
+  "place": "Great synagogue \"Beth Shalom\", Afula",
+  "caption": "A synagogue in Afula.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150608586"
+ }
+]

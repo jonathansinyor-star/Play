@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4cf9731cf8",
+  "year": 2015,
+  "lat": 31.9641,
+  "lon": 34.805,
+  "ratio": 1.5,
+  "place": "בית פריימן, ראשון לציון",
+  "caption": "בית אהרון מרדכי ומרים פריימן, ממייסדי ראשון לציון.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44152817"
+ },
+ {
+  "id": "c7642eecbb",
+  "year": 1946,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.494,
+  "place": "כפר גלעדי",
+  "caption": "השדות והמטעים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59296769"
+ },
+ {
+  "id": "ea81a21ec2",
+  "year": 1970,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 0.895,
+  "place": "בית זרע",
+  "caption": "הקיבוץ ב-1970.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152944549"
+ },
+ {
+  "id": "9af695b70c",
+  "year": 1956,
+  "lat": 33.0325,
+  "lon": 35.3722,
+  "ratio": 0.989,
+  "place": "הר אדיר",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114031720"
+ },
+ {
+  "id": "c46bb9768d",
+  "year": 2020,
+  "lat": 32.7627,
+  "lon": 35.0181,
+  "ratio": 1.778,
+  "place": "מגדל אשכול, חיפה",
+  "caption": "מבנה באוניברסיטת חיפה.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=116991397"
+ }
+]

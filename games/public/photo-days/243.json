@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2f80bf8215",
+  "year": 2007,
+  "lat": 32.0849,
+  "lon": 34.7724,
+  "ratio": 1.333,
+  "place": "רחוב בן יהודה, תל אביב",
+  "caption": "הרחוב מכיוון שדרות בן-גוריון.",
+  "credit": "David Shay, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=3169016"
+ },
+ {
+  "id": "deaec758b8",
+  "year": 1936,
+  "lat": 31.8323,
+  "lon": 34.8834,
+  "ratio": 1.197,
+  "place": "חולדה",
+  "caption": "בתחילת הדרך.",
+  "credit": "ארכיון זאב וילנאי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=180851254"
+ },
+ {
+  "id": "2a3948ba6e",
+  "year": 2019,
+  "lat": 32.808,
+  "lon": 35.4529,
+  "ratio": 1.302,
+  "place": "חיטין",
+  "caption": "היישוב ב-2019.",
+  "credit": "وفاء خطيب, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=84651928"
+ },
+ {
+  "id": "f24a879afb",
+  "year": 1960,
+  "lat": 30.6128,
+  "lon": 34.8017,
+  "ratio": 0.994,
+  "place": "מצפה רמון",
+  "caption": "כביש, נטיעות ומבנים ביישוב.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66533935"
+ },
+ {
+  "id": "c91dd5368d",
+  "year": 2016,
+  "lat": 32.5782,
+  "lon": 34.9456,
+  "ratio": 1.5,
+  "place": "זכרון יעקב",
+  "caption": "היישוב ב-2016.",
+  "credit": "Elgaard, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=49685544"
+ }
+]

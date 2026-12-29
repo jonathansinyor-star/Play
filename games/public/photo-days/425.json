@@ -1,0 +1,67 @@
+[
+ {
+  "id": "36e47aff60",
+  "year": 2022,
+  "lat": 32.8117,
+  "lon": 35.02,
+  "ratio": 1.778,
+  "place": "תחנת הכוח חיפה",
+  "caption": "תחנת כוח קיטורית בעיר חיפה.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=118405127"
+ },
+ {
+  "id": "37ec7fa61d",
+  "year": 1936,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.489,
+  "place": "עין חרוד",
+  "caption": "נוער מגרמניה רוקד הורה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59274840"
+ },
+ {
+  "id": "4de3a267e8",
+  "year": 1966,
+  "lat": 32.6834,
+  "lon": 35.5985,
+  "ratio": 0.606,
+  "place": "מסדה",
+  "caption": "בית ארלוזורוב בבנייה.",
+  "credit": "יוסף שן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=158408882"
+ },
+ {
+  "id": "7049fc7d2e",
+  "year": 1950,
+  "lat": 32.0698,
+  "lon": 34.7705,
+  "ratio": 0.958,
+  "place": "כיכר מגן-דוד, תל אביב",
+  "caption": "הכיכר ב-1950.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809588"
+ },
+ {
+  "id": "698c010264",
+  "year": 2013,
+  "lat": 31.7925,
+  "lon": 35.1641,
+  "ratio": 1.333,
+  "place": "הבית האדום, ירושלים",
+  "caption": "מבנה ששימש במקור כמפעל לייצור רעפים ולבנים במושבה מוצא.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28432701"
+ }
+]

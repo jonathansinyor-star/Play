@@ -1,0 +1,67 @@
+[
+ {
+  "id": "60f600e3d1",
+  "year": 1956,
+  "lat": 31.3833,
+  "lon": 34.8656,
+  "ratio": 0.982,
+  "place": "Tel el Khuweilfe",
+  "caption": "Archaeological excavation.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113652493"
+ },
+ {
+  "id": "6e132f5868",
+  "year": 1968,
+  "lat": 31.525,
+  "lon": 34.5969,
+  "ratio": 1.0,
+  "place": "Sderot",
+  "caption": "General view.",
+  "credit": "Dafnai Ish Shalom, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000857"
+ },
+ {
+  "id": "c22c49a58d",
+  "year": 1947,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.712,
+  "place": "Beit Keshet",
+  "caption": "The chicken coop.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149841114"
+ },
+ {
+  "id": "fd265961db",
+  "year": 2015,
+  "lat": 31.5955,
+  "lon": 34.8994,
+  "ratio": 1.333,
+  "place": "Maresha",
+  "caption": "Ancient remains.",
+  "credit": "Omer Markovsky, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63325230"
+ },
+ {
+  "id": "a925d9288c",
+  "year": 2017,
+  "lat": 32.0433,
+  "lon": 34.7472,
+  "ratio": 1.778,
+  "place": "Jaffa Slope",
+  "caption": "The Jaffa promenade.",
+  "credit": "Shaula Haitner, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=64486152"
+ }
+]

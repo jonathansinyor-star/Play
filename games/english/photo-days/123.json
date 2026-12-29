@@ -1,0 +1,67 @@
+[
+ {
+  "id": "422916afd6",
+  "year": 1935,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.592,
+  "place": "Kfar Giladi",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143812150"
+ },
+ {
+  "id": "7a8248b856",
+  "year": 2022,
+  "lat": 32.1085,
+  "lon": 34.8664,
+  "ratio": 1.5,
+  "place": "Kiriyat Arieh Depot, Petah Tikva",
+  "caption": "Depot of Tel Aviv Light Rail.",
+  "credit": "Chezki Mozes, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=127813050"
+ },
+ {
+  "id": "bac719f5a0",
+  "year": 2016,
+  "lat": 31.0261,
+  "lon": 35.0639,
+  "ratio": 1.5,
+  "place": "Mamshit",
+  "caption": "Ancient remains.",
+  "credit": "Zohar Ro, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63347836"
+ },
+ {
+  "id": "e14092a954",
+  "year": 1959,
+  "lat": 32.6863,
+  "lon": 35.3929,
+  "ratio": 1.008,
+  "place": "Mount Tabor",
+  "caption": "Mountain in northern Israel traditionally believed to be the scene of the Transfiguration of Jesus.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114032821"
+ },
+ {
+  "id": "65a6d0fb26",
+  "year": 1964,
+  "lat": 31.8124,
+  "lon": 34.6465,
+  "ratio": 1.057,
+  "place": "Rova Alef, Ashdod",
+  "caption": "The neighborhood in 1964.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714370"
+ }
+]

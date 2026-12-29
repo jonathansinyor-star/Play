@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6a0b817e6d",
+  "year": 1948,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.444,
+  "place": "Beit Keshet",
+  "caption": "The Omer harvest.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150312173"
+ },
+ {
+  "id": "130c149a3b",
+  "year": 1964,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.529,
+  "place": "Dan",
+  "caption": "Cows in the barn.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149879344"
+ },
+ {
+  "id": "ada7eff810",
+  "year": 1952,
+  "lat": 32.0681,
+  "lon": 34.7701,
+  "ratio": 1.026,
+  "place": "Nachlat Binyamin Street, Tel Aviv-Yafo",
+  "caption": "Tel Aviv street & neighbourhood.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113816521"
+ },
+ {
+  "id": "0e41e4b9c8",
+  "year": 2026,
+  "lat": 32.8885,
+  "lon": 35.2445,
+  "ratio": 1.333,
+  "place": "Near Majd al-Krum",
+  "caption": "The Greek Orthodox church in Sha'ab.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=196535705"
+ },
+ {
+  "id": "e3921281de",
+  "year": 2012,
+  "lat": 31.3172,
+  "lon": 35.3547,
+  "ratio": 1.5,
+  "place": "Masada cableway",
+  "caption": "The site in 2012.",
+  "credit": "Jarosław Baranowski, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54760823"
+ }
+]

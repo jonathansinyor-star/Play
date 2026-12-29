@@ -1,0 +1,67 @@
+[
+ {
+  "id": "79f780dd55",
+  "year": 1940,
+  "lat": 32.7314,
+  "lon": 35.0055,
+  "ratio": 1.5,
+  "place": "Beit Oren",
+  "caption": "Members putting up new buildings.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276046"
+ },
+ {
+  "id": "10f79f5b3b",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.442,
+  "place": "HaGoshrim",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143659085"
+ },
+ {
+  "id": "5c13117462",
+  "year": 2026,
+  "lat": 32.965,
+  "lon": 35.3805,
+  "ratio": 1.333,
+  "place": "Beit Jann",
+  "caption": "The town in 2026.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185918987"
+ },
+ {
+  "id": "8179981ccf",
+  "year": 2008,
+  "lat": 31.3172,
+  "lon": 35.3545,
+  "ratio": 0.669,
+  "place": "Masada",
+  "caption": "Ancient remains.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5789605"
+ },
+ {
+  "id": "62a2bedd5c",
+  "year": 1957,
+  "lat": 32.6869,
+  "lon": 35.2753,
+  "ratio": 1.052,
+  "place": "Yafa an-Naseriyye",
+  "caption": "The town in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114121538"
+ }
+]

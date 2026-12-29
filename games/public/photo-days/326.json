@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f4485ebc23",
+  "year": 2007,
+  "lat": 33.0396,
+  "lon": 35.2874,
+  "ratio": 1.5,
+  "place": "אבירים",
+  "caption": "מבט מהאוויר.",
+  "credit": "Mariod, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=98849215"
+ },
+ {
+  "id": "b39cbcdc6b",
+  "year": 2017,
+  "lat": 31.0161,
+  "lon": 34.7611,
+  "ratio": 1.333,
+  "place": "ליד טללים",
+  "caption": "הקיבוץ ב-2017.",
+  "credit": "Shayshal2, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=57590945"
+ },
+ {
+  "id": "5e2d82c8c3",
+  "year": 2008,
+  "lat": 32.8807,
+  "lon": 35.5561,
+  "ratio": 0.669,
+  "place": "הר נחום",
+  "caption": "ההר והכינרת.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5220601"
+ },
+ {
+  "id": "dc307ac41c",
+  "year": 1933,
+  "lat": 31.9928,
+  "lon": 34.8163,
+  "ratio": 1.5,
+  "place": "מרכז וולקני",
+  "caption": "כימאי במעבדה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59177384"
+ },
+ {
+  "id": "b1930c6253",
+  "year": 1958,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.685,
+  "place": "חולתה",
+  "caption": "קציר העומר.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151317108"
+ }
+]

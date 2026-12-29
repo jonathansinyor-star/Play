@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fcdb6b7874",
+  "year": 1951,
+  "lat": 32.8121,
+  "lon": 35.0306,
+  "ratio": 0.981,
+  "place": "נמל הקישון, חיפה",
+  "caption": "נחל הקישון.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113972699"
+ },
+ {
+  "id": "c56f5b1928",
+  "year": 2013,
+  "lat": 32.4812,
+  "lon": 35.0964,
+  "ratio": 1.506,
+  "place": "קציר",
+  "caption": "היישוב ב-2013.",
+  "credit": "אסף שגיא, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29220305"
+ },
+ {
+  "id": "83e2363f05",
+  "year": 1946,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.5,
+  "place": "עין חרוד",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288350"
+ },
+ {
+  "id": "430b484d4b",
+  "year": 2007,
+  "lat": 32.1569,
+  "lon": 34.8347,
+  "ratio": 1.333,
+  "place": "הרצליה",
+  "caption": "יום גשום בעיר.",
+  "credit": "RonAlmog, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35254522"
+ },
+ {
+  "id": "29a632f2ae",
+  "year": 2022,
+  "lat": 32.3925,
+  "lon": 34.9101,
+  "ratio": 1.329,
+  "place": "כפר הרא״ה",
+  "caption": "מבט כללי.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=122783494"
+ }
+]

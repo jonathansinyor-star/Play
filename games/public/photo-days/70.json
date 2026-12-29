@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c3f9cb37cd",
+  "year": 2023,
+  "lat": 30.5801,
+  "lon": 34.8806,
+  "ratio": 1.5,
+  "place": "ליד מצפה רמון",
+  "caption": "מבט כללי.",
+  "credit": "Evgeny Ko, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=129297617"
+ },
+ {
+  "id": "5e6c572be1",
+  "year": 2009,
+  "lat": 30.8494,
+  "lon": 34.7886,
+  "ratio": 1.333,
+  "place": "מדרשת בן-גוריון",
+  "caption": "נוף.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7432479"
+ },
+ {
+  "id": "13b1740a4c",
+  "year": 2007,
+  "lat": 32.0968,
+  "lon": 34.7815,
+  "ratio": 1.333,
+  "place": "תל אביב-יפו",
+  "caption": "פארק הירקון.",
+  "credit": "RonAlmog, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35535022"
+ },
+ {
+  "id": "036dcdebd0",
+  "year": 1959,
+  "lat": 32.6078,
+  "lon": 35.2897,
+  "ratio": 1.483,
+  "place": "עפולה",
+  "caption": "תחנת האוטובוסים המרכזית החדשה.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=28133001"
+ },
+ {
+  "id": "c9ad0e7919",
+  "year": 1935,
+  "lat": 32.3818,
+  "lon": 34.8769,
+  "ratio": 1.5,
+  "place": "כפר ויתקין",
+  "caption": "חקלאי ליד הכוורות.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59274219"
+ }
+]

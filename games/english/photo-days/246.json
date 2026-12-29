@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ed65e3449f",
+  "year": 1934,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.279,
+  "place": "Jaffa Port",
+  "caption": "Building the port's quay.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67193993"
+ },
+ {
+  "id": "277781fa2c",
+  "year": 1960,
+  "lat": 31.2407,
+  "lon": 34.7878,
+  "ratio": 0.987,
+  "place": "Old City of Beersheba",
+  "caption": "A Bedouin woman at the market.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66532516"
+ },
+ {
+  "id": "39c6edbbbc",
+  "year": 1964,
+  "lat": 32.6796,
+  "lon": 35.5778,
+  "ratio": 1.011,
+  "place": "Afikim",
+  "caption": "The kibbutz in 1964.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113707244"
+ },
+ {
+  "id": "725ecf66e2",
+  "year": 2021,
+  "lat": 32.6762,
+  "lon": 35.2126,
+  "ratio": 1.775,
+  "place": "Gvat",
+  "caption": "The kibbutz in 2021.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=114546517"
+ },
+ {
+  "id": "066ea01305",
+  "year": 2013,
+  "lat": 31.7678,
+  "lon": 35.1618,
+  "ratio": 1.5,
+  "place": "Church of St. John the Baptist",
+  "caption": "A stone house in Ein Kerem.",
+  "credit": "Ron Havilio, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36370246"
+ }
+]

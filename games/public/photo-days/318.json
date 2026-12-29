@@ -1,0 +1,67 @@
+[
+ {
+  "id": "32fdf43989",
+  "year": 1954,
+  "lat": 30.925,
+  "lon": 34.9811,
+  "ratio": 0.958,
+  "place": "המכתש הגדול",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114009915"
+ },
+ {
+  "id": "c98cc78127",
+  "year": 2023,
+  "lat": 32.9278,
+  "lon": 35.0865,
+  "ratio": 1.333,
+  "place": "עכו",
+  "caption": "בית הכנסת אבני החושן.",
+  "credit": "יעקב, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144345142"
+ },
+ {
+  "id": "cce109c07d",
+  "year": 1979,
+  "lat": 31.0436,
+  "lon": 34.7212,
+  "ratio": 1.496,
+  "place": "רביבים",
+  "caption": "סכר בנחל רביבים.",
+  "credit": "שלמה רודד, נחתך, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000001227"
+ },
+ {
+  "id": "34924bda9b",
+  "year": 1925,
+  "lat": 32.1625,
+  "lon": 34.8304,
+  "ratio": 1.509,
+  "place": "הבאר הראשונה של הרצליה",
+  "caption": "חפירת הבאר הראשונה.",
+  "credit": "דליה נבון וינטר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=199623705"
+ },
+ {
+  "id": "b4dce69dac",
+  "year": 2009,
+  "lat": 31.7786,
+  "lon": 35.1972,
+  "ratio": 1.5,
+  "place": "נווה שאנן, ירושלים",
+  "caption": "הכניסה לקמפוס גבעת רם.",
+  "credit": "Adiel lo, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7372192"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "37bd47baeb",
+  "year": 1975,
+  "lat": 31.963,
+  "lon": 34.8035,
+  "ratio": 0.627,
+  "place": "גן המושבה, ראשון לציון",
+  "caption": "פארק עירוני מרכזי בראשון לציון.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142509086"
+ },
+ {
+  "id": "326f035189",
+  "year": 1943,
+  "lat": 32.5903,
+  "lon": 35.0775,
+  "ratio": 1.029,
+  "place": "דליה",
+  "caption": "הקיבוץ ב-1943.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70487815"
+ },
+ {
+  "id": "829d0af6fc",
+  "year": 2009,
+  "lat": 31.7879,
+  "lon": 35.2207,
+  "ratio": 1.5,
+  "place": "רחוב מאה שערים, ירושלים",
+  "caption": "הרחוב ב-2009.",
+  "credit": "Kyle Taylor, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=38442200"
+ },
+ {
+  "id": "a8f41b495d",
+  "year": 1952,
+  "lat": 29.7111,
+  "lon": 34.9791,
+  "ratio": 0.988,
+  "place": "באר אורה",
+  "caption": "מחנה הגדנ\"ע במדבר.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113931222"
+ },
+ {
+  "id": "0a87b4b4d4",
+  "year": 2021,
+  "lat": 32.8089,
+  "lon": 35.0086,
+  "ratio": 1.333,
+  "place": "הטחנות הגדולות, חיפה",
+  "caption": "טחנות הקמח במבט מהגשר.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113895904"
+ }
+]

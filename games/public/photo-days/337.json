@@ -1,0 +1,67 @@
+[
+ {
+  "id": "12aaf5a16a",
+  "year": 2022,
+  "lat": 32.9678,
+  "lon": 35.4926,
+  "ratio": 1.775,
+  "place": "המרכז המסחרי הישן בצפת, בית אשת\"ם",
+  "caption": "המקום ב-2022.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=121093064"
+ },
+ {
+  "id": "a3bd2412bb",
+  "year": 2009,
+  "lat": 32.9949,
+  "lon": 35.2212,
+  "ratio": 0.75,
+  "place": "מבצר יחיעם",
+  "caption": "גן לאומי בגליל המערבי.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36189718"
+ },
+ {
+  "id": "384829e531",
+  "year": 1943,
+  "lat": 31.9345,
+  "lon": 34.7728,
+  "ratio": 0.669,
+  "place": "בית-חנן",
+  "caption": "תושב המושב רוכב על חמור.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149485028"
+ },
+ {
+  "id": "281ea07bad",
+  "year": 1954,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.006,
+  "place": "תל קציר",
+  "caption": "הקיבוץ ב-1954.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113818660"
+ },
+ {
+  "id": "3e860d5fa2",
+  "year": 1966,
+  "lat": 31.8107,
+  "lon": 35.1199,
+  "ratio": 1.036,
+  "place": "קריית ענבים",
+  "caption": "הקיבוץ ב-1966.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113763241"
+ }
+]

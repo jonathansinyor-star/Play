@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f3f1277880",
+  "year": 1951,
+  "lat": 31.5922,
+  "lon": 34.6127,
+  "ratio": 1.241,
+  "place": "גברעם",
+  "caption": "מבט כללי.",
+  "credit": "ורנר בראון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153112898"
+ },
+ {
+  "id": "53e0974ff2",
+  "year": 1933,
+  "lat": 32.6863,
+  "lon": 35.3929,
+  "ratio": 1.486,
+  "place": "הר תבור",
+  "caption": "הר תבור, שקופית שנצבעה ביד.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68589788"
+ },
+ {
+  "id": "f4de0da939",
+  "year": 2012,
+  "lat": 32.8107,
+  "lon": 34.9958,
+  "ratio": 1.333,
+  "place": "בית אתין, חיפה",
+  "caption": "הבניין ב-2012.",
+  "credit": "Eneemann@gmail.com, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21953400"
+ },
+ {
+  "id": "278646839f",
+  "year": 2021,
+  "lat": 32.1049,
+  "lon": 34.8631,
+  "ratio": 1.778,
+  "place": "אצטדיון המושבה, פתח תקווה",
+  "caption": "אצטדיון כדורגל בפתח תקווה.",
+  "credit": "Ptcom, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=99245443"
+ },
+ {
+  "id": "df6b53dcb2",
+  "year": 1967,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.509,
+  "place": "דפנה",
+  "caption": "עבודה בשדה.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149881195"
+ }
+]

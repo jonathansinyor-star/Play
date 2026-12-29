@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f0ab6e9302",
+  "year": 1937,
+  "lat": 33.0228,
+  "lon": 35.5776,
+  "ratio": 1.417,
+  "place": "איילת השחר",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275376"
+ },
+ {
+  "id": "c9faff260d",
+  "year": 1956,
+  "lat": 32.824,
+  "lon": 35.507,
+  "ratio": 0.979,
+  "place": "הר ארבל",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114031726"
+ },
+ {
+  "id": "a398576420",
+  "year": 1963,
+  "lat": 32.098,
+  "lon": 34.7938,
+  "ratio": 0.975,
+  "place": "גשר הירקון, תל אביב",
+  "caption": "שרידים ארכאולוגיים בתל קסילה.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66478408"
+ },
+ {
+  "id": "2e4f0559fb",
+  "year": 2024,
+  "lat": 29.7918,
+  "lon": 34.9302,
+  "ratio": 1.333,
+  "place": "ליד סמר",
+  "caption": "פיר כרייה עתיק בתמנע.",
+  "credit": "EshcharG, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=153271440"
+ },
+ {
+  "id": "d6ce5c0f57",
+  "year": 2015,
+  "lat": 31.7784,
+  "lon": 35.2257,
+  "ratio": 0.839,
+  "place": "בניין עיריית ירושלים ההיסטורי",
+  "caption": "בנין בירושלים ששימש כבניין העירייה משנות ה- 30 של המאה ה- 20.",
+  "credit": "Ludvig14, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52537601"
+ }
+]

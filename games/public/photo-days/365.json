@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0abff67071",
+  "year": 1942,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.693,
+  "place": "בית השיטה",
+  "caption": "קריאה במגפון בחג הקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163227270"
+ },
+ {
+  "id": "57d9d37a8e",
+  "year": 2009,
+  "lat": 32.9569,
+  "lon": 35.4932,
+  "ratio": 1.333,
+  "place": "צפת",
+  "caption": "מבט כללי.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52822794"
+ },
+ {
+  "id": "725c25ff5c",
+  "year": 1950,
+  "lat": 31.7721,
+  "lon": 35.2263,
+  "ratio": 0.982,
+  "place": "בריכת הסולטן, ירושלים",
+  "caption": "הבריכה, גיא בן הינום והר ציון.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113989416"
+ },
+ {
+  "id": "359812b78d",
+  "year": 1970,
+  "lat": 32.6765,
+  "lon": 35.2244,
+  "ratio": 1.615,
+  "place": "יפעת",
+  "caption": "בניית גן ילדים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146934536"
+ },
+ {
+  "id": "7e02ea52b2",
+  "year": 2022,
+  "lat": 32.0924,
+  "lon": 34.8245,
+  "ratio": 0.533,
+  "place": "מגדל שבעת הכוכבים, בני ברק",
+  "caption": "גורד שחקים בבני ברק.",
+  "credit": "Ynhockey, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117124330"
+ }
+]

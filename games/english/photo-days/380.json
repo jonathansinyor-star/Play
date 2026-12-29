@@ -1,0 +1,67 @@
+[
+ {
+  "id": "87285f63de",
+  "year": 1965,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.705,
+  "place": "Tel Yosef",
+  "caption": "Tu BiShvat.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146200669"
+ },
+ {
+  "id": "4c79509fde",
+  "year": 1937,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 0.667,
+  "place": "Ein HaShofet",
+  "caption": "Ploughing.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59246156"
+ },
+ {
+  "id": "7a5e63ffb1",
+  "year": 2020,
+  "lat": 31.7816,
+  "lon": 35.1909,
+  "ratio": 0.562,
+  "place": "David Yellin Academic College of Education, Jerusalem",
+  "caption": "The site in 2020.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=87298678"
+ },
+ {
+  "id": "35d15658ff",
+  "year": 1951,
+  "lat": 32.0603,
+  "lon": 34.7786,
+  "ratio": 0.952,
+  "place": "Old Tel Aviv central bus station",
+  "caption": "The central bus station.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113813064"
+ },
+ {
+  "id": "39fc2a2de0",
+  "year": 2012,
+  "lat": 31.6291,
+  "lon": 34.8315,
+  "ratio": 1.333,
+  "place": "Tel Zayit",
+  "caption": "Ancient remains.",
+  "credit": "Hanay, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=19355285"
+ }
+]

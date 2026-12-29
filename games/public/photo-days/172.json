@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1dde4a1bdf",
+  "year": 2011,
+  "lat": 31.7947,
+  "lon": 34.6326,
+  "ratio": 0.664,
+  "place": "רחוב אקסודוס, אשדוד",
+  "caption": "הרחוב ב-2011.",
+  "credit": "Anatoli Axelrod, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53246020"
+ },
+ {
+  "id": "5fd7a11e7a",
+  "year": 2026,
+  "lat": 31.0438,
+  "lon": 34.7176,
+  "ratio": 1.333,
+  "place": "רביבים",
+  "caption": "חאן מטיילים במדבר.",
+  "credit": "אחאב, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=192804918"
+ },
+ {
+  "id": "8ac59ce582",
+  "year": 1969,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.487,
+  "place": "עין גב",
+  "caption": "ההצפה באזור המסעדה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144229040"
+ },
+ {
+  "id": "060337486d",
+  "year": 1957,
+  "lat": 30.9378,
+  "lon": 35.0411,
+  "ratio": 0.986,
+  "place": "עין ירקעם",
+  "caption": "מעיין עין ירקעם.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113692729"
+ },
+ {
+  "id": "e11f0c32c8",
+  "year": 1944,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 1.5,
+  "place": "עתלית",
+  "caption": "פליטים מאירופה מועברים ברכבת למחנה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279826"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "83239ac0c7",
+  "year": 1972,
+  "lat": 32.9766,
+  "lon": 35.099,
+  "ratio": 1.313,
+  "place": "רגבה",
+  "caption": "מפעל המטבחים של המושב.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150449741"
+ },
+ {
+  "id": "522a0e0cdf",
+  "year": 2008,
+  "lat": 32.8288,
+  "lon": 34.9805,
+  "ratio": 0.671,
+  "place": "חיפה",
+  "caption": "קבר הבאב.",
+  "credit": "Chadica, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35295727"
+ },
+ {
+  "id": "5d81e1140c",
+  "year": 1935,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.611,
+  "place": "בית השיטה",
+  "caption": "המעבר מהמעיין לשאטה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163227275"
+ },
+ {
+  "id": "c626412e67",
+  "year": 2026,
+  "lat": 30.8782,
+  "lon": 34.8368,
+  "ratio": 1.778,
+  "place": "ליד שדה בוקר",
+  "caption": "מערות במדבר.",
+  "credit": "Onzd, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=181201251"
+ },
+ {
+  "id": "a0893d3c5c",
+  "year": 1957,
+  "lat": 32.8719,
+  "lon": 35.5503,
+  "ratio": 0.985,
+  "place": "כנסיית הבכורה של פטרוס",
+  "caption": "הכנסייה בטבחה.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113964316"
+ }
+]

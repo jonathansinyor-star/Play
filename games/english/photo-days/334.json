@@ -1,0 +1,67 @@
+[
+ {
+  "id": "971e7c3fb8",
+  "year": 1957,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 1.5,
+  "place": "Nahal Oz",
+  "caption": "A guard tower.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150716310"
+ },
+ {
+  "id": "0dba0cfb13",
+  "year": 2009,
+  "lat": 31.8085,
+  "lon": 34.6447,
+  "ratio": 1.333,
+  "place": "Shavei Tzion Street, Ashdod",
+  "caption": "The street in 2009.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52687463"
+ },
+ {
+  "id": "1d87cc7701",
+  "year": 1973,
+  "lat": 32.0829,
+  "lon": 34.8033,
+  "ratio": 1.5,
+  "place": "Elite junction, Ramat Gan",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151220359"
+ },
+ {
+  "id": "a8da1d8d26",
+  "year": 2019,
+  "lat": 32.7024,
+  "lon": 35.2966,
+  "ratio": 0.563,
+  "place": "Christ Church, Nazareth",
+  "caption": "The church in 2019.",
+  "credit": "Bahnfrend, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=83774700"
+ },
+ {
+  "id": "f7415be003",
+  "year": 1937,
+  "lat": 32.6677,
+  "lon": 35.554,
+  "ratio": 1.35,
+  "place": "Menahemia",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149192753"
+ }
+]

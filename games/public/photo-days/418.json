@@ -1,0 +1,67 @@
+[
+ {
+  "id": "913d9b655d",
+  "year": 1955,
+  "lat": 32.6728,
+  "lon": 35.0886,
+  "ratio": 0.982,
+  "place": "קרן הכרמל",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113693248"
+ },
+ {
+  "id": "c5498297c6",
+  "year": 2012,
+  "lat": 32.822,
+  "lon": 34.9965,
+  "ratio": 1.5,
+  "place": "כיכר פלומר, חיפה",
+  "caption": "הכיכר ב-2012.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28833606"
+ },
+ {
+  "id": "8d225cdcb3",
+  "year": 1948,
+  "lat": 31.885,
+  "lon": 34.8586,
+  "ratio": 1.611,
+  "place": "נען",
+  "caption": "הפלמ\"ח בקיבוץ.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113075015"
+ },
+ {
+  "id": "a9a7c30d6c",
+  "year": 1965,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 0.998,
+  "place": "תל קציר",
+  "caption": "הקיבוץ ב-1965.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113818630"
+ },
+ {
+  "id": "b60dbd535f",
+  "year": 2024,
+  "lat": 32.6512,
+  "lon": 35.2935,
+  "ratio": 1.333,
+  "place": "המכללה האקדמית עמק יזרעאל",
+  "caption": "מכללה אקדמית הממוקמת בעמק יזרעאל.",
+  "credit": "יעקב, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144182371"
+ }
+]

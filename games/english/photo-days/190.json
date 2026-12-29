@@ -1,0 +1,67 @@
+[
+ {
+  "id": "924d4e8352",
+  "year": 1971,
+  "lat": 33.2411,
+  "lon": 35.6557,
+  "ratio": 1.0,
+  "place": "Beit Ussishkin Nature Museum",
+  "caption": "The Ussishkin museum.",
+  "credit": "Israel Sinai, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001004"
+ },
+ {
+  "id": "70f23696eb",
+  "year": 1951,
+  "lat": 32.5598,
+  "lon": 35.395,
+  "ratio": 0.976,
+  "place": "Beit Shturman museum",
+  "caption": "The museum in 1951.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729180"
+ },
+ {
+  "id": "2dff77d2b0",
+  "year": 2008,
+  "lat": 32.0842,
+  "lon": 34.7983,
+  "ratio": 0.665,
+  "place": "Tel Aviv – Savidor Central railway station",
+  "caption": "The Savidor central station.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35314190"
+ },
+ {
+  "id": "0598b76e54",
+  "year": 2020,
+  "lat": 32.7989,
+  "lon": 34.9978,
+  "ratio": 2.058,
+  "place": "Hugim High School, Haifa",
+  "caption": "High School in Haifa.",
+  "credit": "Yacov Rosenblum, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=92815859"
+ },
+ {
+  "id": "4b202cf39a",
+  "year": 1939,
+  "lat": 32.3882,
+  "lon": 34.9405,
+  "ratio": 1.5,
+  "place": "Ein HaHoresh",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59184510"
+ }
+]

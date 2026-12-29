@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5015e94cfe",
+  "year": 2012,
+  "lat": 31.148,
+  "lon": 35.346,
+  "ratio": 1.333,
+  "place": "מעלה זרון",
+  "caption": "דרך עתיקה העולה משפכו של נחל זוהר ליד חופי ים המלח.",
+  "credit": "vivali, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54608952"
+ },
+ {
+  "id": "5a64330ebe",
+  "year": 1997,
+  "lat": 32.9219,
+  "lon": 35.0761,
+  "ratio": 1.439,
+  "place": "בית הספר לקציני ים עכו",
+  "caption": "בבית הספר לקציני ים.",
+  "credit": "עפרה שטיין, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004332"
+ },
+ {
+  "id": "af6421c8ae",
+  "year": 2021,
+  "lat": 32.7731,
+  "lon": 35.0176,
+  "ratio": 1.778,
+  "place": "תחנת הטכניון עליון, חיפה",
+  "caption": "המקום ב-2021.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=116967572"
+ },
+ {
+  "id": "02e6ea257f",
+  "year": 1947,
+  "lat": 31.7792,
+  "lon": 35.2036,
+  "ratio": 1.342,
+  "place": "גן וואהל לוורדים, ירושלים",
+  "caption": "משרדי מע\"צ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9860553"
+ },
+ {
+  "id": "e9a1a5c9f5",
+  "year": 1956,
+  "lat": 32.0838,
+  "lon": 34.7983,
+  "ratio": 1.462,
+  "place": "תחנת הרכבת תל אביב – סבידור מרכז",
+  "caption": "תחנת הרכבת.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151219440"
+ }
+]

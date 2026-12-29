@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b06119f408",
+  "year": 2009,
+  "lat": 31.7772,
+  "lon": 35.2273,
+  "ratio": 1.333,
+  "place": "ממילא, ירושלים",
+  "caption": "חצר מסעדה.",
+  "credit": "Djampa, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=18482052"
+ },
+ {
+  "id": "cbc8f4cdf8",
+  "year": 1964,
+  "lat": 33.2411,
+  "lon": 35.6088,
+  "ratio": 0.981,
+  "place": "מעיין ברוך",
+  "caption": "הקיבוץ ב-1964.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113766676"
+ },
+ {
+  "id": "61e7c40e6e",
+  "year": 2017,
+  "lat": 31.0394,
+  "lon": 34.98,
+  "ratio": 0.562,
+  "place": "ליד דימונה",
+  "caption": "שמורת חלמונית.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73367213"
+ },
+ {
+  "id": "eac6732b85",
+  "year": 1960,
+  "lat": 32.8194,
+  "lon": 35.1223,
+  "ratio": 1.329,
+  "place": "המרכז ללימודי משטרה",
+  "caption": "הצדעה לדגל המשטרה החדש.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=12524548"
+ },
+ {
+  "id": "f1ff9c448e",
+  "year": 1948,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.019,
+  "place": "יפו",
+  "caption": "חורבות מהקרבות על העיר.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65427883"
+ }
+]

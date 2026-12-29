@@ -1,0 +1,67 @@
+[
+ {
+  "id": "aa3aa8fb59",
+  "year": 2016,
+  "lat": 31.2344,
+  "lon": 34.8032,
+  "ratio": 1.596,
+  "place": "גשר הרכבת הטורקי על נחל באר שבע",
+  "caption": "שיקום הגשר.",
+  "credit": "נתי בוכניק, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52370875"
+ },
+ {
+  "id": "180bc50f8f",
+  "year": 1940,
+  "lat": 31.885,
+  "lon": 34.8586,
+  "ratio": 1.494,
+  "place": "נען",
+  "caption": "תליית כביסה במחנה העולים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59277166"
+ },
+ {
+  "id": "77cc545bb6",
+  "year": 1951,
+  "lat": 32.05,
+  "lon": 34.7833,
+  "ratio": 1.026,
+  "place": "שכונת התקווה, תל אביב",
+  "caption": "השכונה ב-1951.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113736255"
+ },
+ {
+  "id": "fcd0bb1318",
+  "year": 1964,
+  "lat": 32.9199,
+  "lon": 35.069,
+  "ratio": 0.992,
+  "place": "חאן אל-עומדאן, עכו",
+  "caption": "שער הח'אן.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65110311"
+ },
+ {
+  "id": "e3535b298a",
+  "year": 2025,
+  "lat": 32.9701,
+  "lon": 35.5344,
+  "ratio": 1.333,
+  "place": "ראש פינה",
+  "caption": "ספסל מצויר.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=160009323"
+ }
+]

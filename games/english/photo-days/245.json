@@ -1,0 +1,67 @@
+[
+ {
+  "id": "58548ffcbc",
+  "year": 1967,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.311,
+  "place": "Ashdot Ya'akov Meuhad",
+  "caption": "The Omer harvest at Passover.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152268571"
+ },
+ {
+  "id": "ff2c7be0d5",
+  "year": 1953,
+  "lat": 32.5,
+  "lon": 34.9,
+  "ratio": 1.026,
+  "place": "Caesarea",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113946088"
+ },
+ {
+  "id": "e06d234dba",
+  "year": 2009,
+  "lat": 31.2456,
+  "lon": 34.7858,
+  "ratio": 1.333,
+  "place": "Beersheba Turkish railway station",
+  "caption": "The station manager's house.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7418198"
+ },
+ {
+  "id": "6f3f58e729",
+  "year": 1940,
+  "lat": 32.5161,
+  "lon": 35.4303,
+  "ratio": 1.467,
+  "place": "Beit Alfa",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59277234"
+ },
+ {
+  "id": "bd3eb0342e",
+  "year": 2025,
+  "lat": 31.7426,
+  "lon": 35.1761,
+  "ratio": 1.333,
+  "place": "Ein Yael",
+  "caption": "The site in 2025.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=168315165"
+ }
+]

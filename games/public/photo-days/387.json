@@ -1,0 +1,67 @@
+[
+ {
+  "id": "789ab37f29",
+  "year": 2005,
+  "lat": 32.8114,
+  "lon": 34.9958,
+  "ratio": 1.333,
+  "place": "הגנים התלויים בחיפה",
+  "caption": "גינות הבנויות בטרסות בחיפה.",
+  "credit": "Greg Schechter, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=38452644"
+ },
+ {
+  "id": "4c42fb01dc",
+  "year": 1957,
+  "lat": 32.7997,
+  "lon": 35.4597,
+  "ratio": 0.985,
+  "place": "קרני חיטין",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113685555"
+ },
+ {
+  "id": "e3227f6d8e",
+  "year": 2024,
+  "lat": 31.775,
+  "lon": 35.2024,
+  "ratio": 1.333,
+  "place": "מוזיאון ארצות המקרא ירושלים",
+  "caption": "דגם ירושלים העתיקה.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=151224292"
+ },
+ {
+  "id": "4df1fb241e",
+  "year": 1938,
+  "lat": 31.9459,
+  "lon": 34.8756,
+  "ratio": 1.371,
+  "place": "תחנת הרכבת לוד",
+  "caption": "משלחת נשים ערביות יוצאת לקהיר.",
+  "credit": "המושבה האמריקאית, ירושלים, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=51493461"
+ },
+ {
+  "id": "6f295d62d0",
+  "year": 2016,
+  "lat": 31.2626,
+  "lon": 34.8095,
+  "ratio": 0.75,
+  "place": "באר שבע",
+  "caption": "גשר בעיר.",
+  "credit": "יוסף חטף סגול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=75764997"
+ }
+]

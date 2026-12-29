@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2ab6a2ed8d",
+  "year": 1951,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 0.67,
+  "place": "כיכר ב' בנובמבר, תל אביב",
+  "caption": "צעדת תנועות הנוער באחד במאי.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807742"
+ },
+ {
+  "id": "ff1e62a791",
+  "year": 1971,
+  "lat": 31.959,
+  "lon": 34.9278,
+  "ratio": 1.105,
+  "place": "כפר הנוער בן שמן",
+  "caption": "הג'מבורי בכפר הנוער.",
+  "credit": "דב דפנאי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001010"
+ },
+ {
+  "id": "39017f6485",
+  "year": 2024,
+  "lat": 31.7786,
+  "lon": 35.2265,
+  "ratio": 1.333,
+  "place": "הפטריארכיה הארמנית של ירושלים",
+  "caption": "הנהגת הכנסייה הארמנית בארץ הקודש.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=203412314"
+ },
+ {
+  "id": "befd84663c",
+  "year": 1941,
+  "lat": 32.4794,
+  "lon": 35.5058,
+  "ratio": 1.476,
+  "place": "בקעת בית שאן",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59277627"
+ },
+ {
+  "id": "6ce86fb492",
+  "year": 2016,
+  "lat": 32.8086,
+  "lon": 35.525,
+  "ratio": 1.5,
+  "place": "ליד טבריה",
+  "caption": "כביש 90 ליד טבריה.",
+  "credit": "Eduard Marmet, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=59281999"
+ }
+]

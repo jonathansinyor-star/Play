@@ -1,0 +1,67 @@
+[
+ {
+  "id": "16ee85c50f",
+  "year": 2024,
+  "lat": 32.2674,
+  "lon": 35.0099,
+  "ratio": 1.778,
+  "place": "Taibe",
+  "caption": "The square in the old town.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=158115562"
+ },
+ {
+  "id": "95a2e9dc6b",
+  "year": 1936,
+  "lat": 32.0978,
+  "lon": 34.7732,
+  "ratio": 1.508,
+  "place": "Tel Aviv Port",
+  "caption": "Crates for export from the Assis factory.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=180735346"
+ },
+ {
+  "id": "93ec428808",
+  "year": 1950,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.494,
+  "place": "Hamadia",
+  "caption": "A horse and cart by the barn.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=172168867"
+ },
+ {
+  "id": "f3bd133fb5",
+  "year": 2007,
+  "lat": 30.9527,
+  "lon": 35.0253,
+  "ratio": 1.333,
+  "place": "Coloured Sands",
+  "caption": "Plants and rocks in the Large Crater.",
+  "credit": "brewbooks, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35078920"
+ },
+ {
+  "id": "00ef994145",
+  "year": 2016,
+  "lat": 29.6807,
+  "lon": 34.8829,
+  "ratio": 1.502,
+  "place": "Red Canyon",
+  "caption": "Canyon in the Negev desert north of Eilat.",
+  "credit": "Tiia Monto, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=47077625"
+ }
+]

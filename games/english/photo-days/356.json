@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2009ffb6b9",
+  "year": 2014,
+  "lat": 32.1596,
+  "lon": 34.8114,
+  "ratio": 1.5,
+  "place": "Herzl statue at HaSira Interchange, Herzliya",
+  "caption": "Outdoor sculpture of Theodor Herzl by Uri Lifschitz at HaSira Interchange, Herzliya.",
+  "credit": "Dorontalmi, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52131526"
+ },
+ {
+  "id": "04143207c7",
+  "year": 2022,
+  "lat": 31.0319,
+  "lon": 34.5646,
+  "ratio": 1.333,
+  "place": "Rehovot-in-the-Negev",
+  "caption": "Ancient remains.",
+  "credit": "zstadler, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116236939"
+ },
+ {
+  "id": "f2ec55a5d5",
+  "year": 1978,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.513,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1978.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142552139"
+ },
+ {
+  "id": "318fe69951",
+  "year": 1945,
+  "lat": 32.8111,
+  "lon": 35.0053,
+  "ratio": 1.487,
+  "place": "Haifa East railway station",
+  "caption": "The railway in Haifa.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59287718"
+ },
+ {
+  "id": "c78e92fdc8",
+  "year": 1955,
+  "lat": 31.9075,
+  "lon": 34.8092,
+  "ratio": 1.489,
+  "place": "Weizmann Institute of Science, Rehovot",
+  "caption": "Dr. Mathilde Danon at work on genetics research.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=78190869"
+ }
+]

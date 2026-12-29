@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f317aa1ec3",
+  "year": 1964,
+  "lat": 31.525,
+  "lon": 34.5969,
+  "ratio": 1.5,
+  "place": "Sderot",
+  "caption": "General view.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40699307"
+ },
+ {
+  "id": "e14636d996",
+  "year": 2019,
+  "lat": 30.3333,
+  "lon": 34.9686,
+  "ratio": 0.75,
+  "place": "Nahal Paran",
+  "caption": "Aerial view.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=76597016"
+ },
+ {
+  "id": "fa40a34267",
+  "year": 1953,
+  "lat": 31.9333,
+  "lon": 34.8,
+  "ratio": 1.241,
+  "place": "Ness Ziona",
+  "caption": "Housing on Jewish National Fund land.",
+  "credit": "Abraham Malevsky, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=160046327"
+ },
+ {
+  "id": "dbfbe6e660",
+  "year": 2009,
+  "lat": 31.24,
+  "lon": 34.7892,
+  "ratio": 1.333,
+  "place": "KKL Street, Beersheba",
+  "caption": "The street in 2009.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7423042"
+ },
+ {
+  "id": "71ba7f3d99",
+  "year": 1946,
+  "lat": 32.5161,
+  "lon": 35.4303,
+  "ratio": 1.494,
+  "place": "Beit Alfa",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59296536"
+ }
+]

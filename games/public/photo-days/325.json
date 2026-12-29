@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2d8d28bf8c",
+  "year": 1934,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.31,
+  "place": "נמל יפו",
+  "caption": "בניית רציף הנמל.",
+  "credit": "אוסף מטסון, נחתך, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67194098"
+ },
+ {
+  "id": "ecc50503fc",
+  "year": 2023,
+  "lat": 33.044,
+  "lon": 35.4144,
+  "ratio": 1.333,
+  "place": "כפר ברעם",
+  "caption": "היישוב ב-2023.",
+  "credit": "דוד פלד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=131685166"
+ },
+ {
+  "id": "eabf8e58e7",
+  "year": 2013,
+  "lat": 30.7551,
+  "lon": 35.1601,
+  "ratio": 1.506,
+  "place": "ליד עין חצבה",
+  "caption": "שטח אש לצד הכביש.",
+  "credit": "Sarah Murray, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35027823"
+ },
+ {
+  "id": "91731fb785",
+  "year": 1964,
+  "lat": 32.718,
+  "lon": 35.5719,
+  "ratio": 0.985,
+  "place": "תל בית ירח",
+  "caption": "מבט על הכינרת.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66520561"
+ },
+ {
+  "id": "78a7993cbc",
+  "year": 1955,
+  "lat": 33.0728,
+  "lon": 35.2144,
+  "ratio": 0.984,
+  "place": "נחל בצת",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113692818"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a09091e98c",
+  "year": 2013,
+  "lat": 32.847,
+  "lon": 35.1144,
+  "ratio": 1.775,
+  "place": "Ein Afek Nature Reserve",
+  "caption": "Tel Afek.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36109846"
+ },
+ {
+  "id": "9609a939bc",
+  "year": 1946,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.0,
+  "place": "Kfar Giladi",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533468"
+ },
+ {
+  "id": "49bd687ae4",
+  "year": 1953,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.48,
+  "place": "Beit HaShita",
+  "caption": "Pouring concrete at night for the new barn.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163225895"
+ },
+ {
+  "id": "26c68883f1",
+  "year": 2006,
+  "lat": 31.7721,
+  "lon": 35.208,
+  "ratio": 1.506,
+  "place": "Monastery of the Holy Cross, Jerusalem",
+  "caption": "The monastery in 2006.",
+  "credit": "Sandra Cohen-Rose and Colin Rose, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003932"
+ },
+ {
+  "id": "e246ce21eb",
+  "year": 2020,
+  "lat": 32.0619,
+  "lon": 34.7673,
+  "ratio": 1.309,
+  "place": "Lilienblum Street, Tel Aviv-Yafo",
+  "caption": "Street in Tel Aviv.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=88257995"
+ }
+]

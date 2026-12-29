@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f4e35ac06a",
+  "year": 1977,
+  "lat": 32.981,
+  "lon": 35.5719,
+  "ratio": 1.5,
+  "place": "Rosh Pina Airport",
+  "caption": "The airfield next to Kibbutz Mahanayim.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150653746"
+ },
+ {
+  "id": "03081a1b5e",
+  "year": 1951,
+  "lat": 32.0655,
+  "lon": 34.777,
+  "ratio": 0.981,
+  "place": "Rothschild Boulevard, Tel Aviv",
+  "caption": "The memorial on the boulevard.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659091"
+ },
+ {
+  "id": "ee16707eff",
+  "year": 1946,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.453,
+  "place": "Beit Keshet",
+  "caption": "The field guards.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150288014"
+ },
+ {
+  "id": "10b66f7fee",
+  "year": 2009,
+  "lat": 31.7815,
+  "lon": 35.1991,
+  "ratio": 0.75,
+  "place": "Jerusalem Chords Bridge",
+  "caption": "The Chords Bridge.",
+  "credit": "zeevveez, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=36201077"
+ },
+ {
+  "id": "18137faaa1",
+  "year": 2024,
+  "lat": 31.6315,
+  "lon": 34.8665,
+  "ratio": 2.222,
+  "place": "Tel Burna",
+  "caption": "Ancient remains.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=145975111"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8e8db726e8",
+  "year": 2013,
+  "lat": 32.8166,
+  "lon": 35.0019,
+  "ratio": 0.667,
+  "place": "Al Jarina mosque, Haifa",
+  "caption": "Mosque located in Haifa.",
+  "credit": "Yoss Stybel, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28850813"
+ },
+ {
+  "id": "4b1272a205",
+  "year": 2025,
+  "lat": 32.7886,
+  "lon": 35.3354,
+  "ratio": 1.333,
+  "place": "Near Bu'eine Nujeidat",
+  "caption": "Landscape.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=164303083"
+ },
+ {
+  "id": "ecce284648",
+  "year": 1960,
+  "lat": 32.8811,
+  "lon": 35.575,
+  "ratio": 1.329,
+  "place": "Capernaum",
+  "caption": "The deputy premier of Chad visiting the ruins.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=81598729"
+ },
+ {
+  "id": "f26918a713",
+  "year": 1935,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 0.957,
+  "place": "Nir David",
+  "caption": "Nir David's members at Beit Alfa before their kibbutz was founded.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=147096677"
+ },
+ {
+  "id": "d803910bee",
+  "year": 1999,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.441,
+  "place": "Jaffa",
+  "caption": "The port of Jaffa.",
+  "credit": "Reuven Abramovich, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004753"
+ }
+]

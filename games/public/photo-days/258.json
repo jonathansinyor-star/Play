@@ -1,0 +1,67 @@
+[
+ {
+  "id": "faabfc1cb8",
+  "year": 2025,
+  "lat": 31.7742,
+  "lon": 34.6651,
+  "ratio": 0.753,
+  "place": "פארק ההיי-טק של אשדוד",
+  "caption": "בניית פארק ההיי-טק.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=162617903"
+ },
+ {
+  "id": "95de622cd8",
+  "year": 2016,
+  "lat": 31.7493,
+  "lon": 35.1895,
+  "ratio": 1.778,
+  "place": "אצטדיון טדי, ירושלים",
+  "caption": "אצטדיון כדורגל בירושלים.",
+  "credit": "Kyongwon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=53692377"
+ },
+ {
+  "id": "7d780dac99",
+  "year": 1944,
+  "lat": 32.7125,
+  "lon": 34.9491,
+  "ratio": 1.313,
+  "place": "מחנה המעצר בעתלית",
+  "caption": "עולים חדשים מגיעים למחנה.",
+  "credit": "זולטן קלוגר, נחתך, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279716"
+ },
+ {
+  "id": "d86aceb7ae",
+  "year": 1953,
+  "lat": 32.975,
+  "lon": 35.6039,
+  "ratio": 1.517,
+  "place": "כפר הנשיא",
+  "caption": "מבט כללי.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150186544"
+ },
+ {
+  "id": "ad4a6d88cb",
+  "year": 1969,
+  "lat": 32.6786,
+  "lon": 35.2444,
+  "ratio": 1.604,
+  "place": "מגדל העמק",
+  "caption": "היישוב ב-1969.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=91046038"
+ }
+]

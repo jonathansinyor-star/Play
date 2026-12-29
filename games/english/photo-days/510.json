@@ -1,0 +1,67 @@
+[
+ {
+  "id": "bf6b9fef52",
+  "year": 2013,
+  "lat": 31.6855,
+  "lon": 34.9872,
+  "ratio": 1.339,
+  "place": "Valley of Elah",
+  "caption": "Anemones in the Valley of Elah.",
+  "credit": "Morany84, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52643913"
+ },
+ {
+  "id": "2d973324d3",
+  "year": 1985,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 0.692,
+  "place": "Old City of Acre",
+  "caption": "In the old city.",
+  "credit": "Rosewoman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004315"
+ },
+ {
+  "id": "7e3f1e75f1",
+  "year": 2020,
+  "lat": 31.895,
+  "lon": 34.9897,
+  "ratio": 1.333,
+  "place": "Nofim-Ziporim bridge",
+  "caption": "Bridge for vehicles, bicycles and pedestrians in Modi'in-Maccabim-Re'ut.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=95267708"
+ },
+ {
+  "id": "eecfd4b12b",
+  "year": 1948,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.946,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1948.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727067"
+ },
+ {
+  "id": "83c1004d3f",
+  "year": 1953,
+  "lat": 32.0803,
+  "lon": 34.7737,
+  "ratio": 1.485,
+  "place": "Café Rowell, Tel Aviv",
+  "caption": "Café Rowal.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6677820"
+ }
+]

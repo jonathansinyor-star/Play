@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9e658fabf1",
+  "year": 2017,
+  "lat": 32.7849,
+  "lon": 35.1806,
+  "ratio": 1.333,
+  "place": "Adi",
+  "caption": "The village in 2017.",
+  "credit": "Gal Ben David, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117010757"
+ },
+ {
+  "id": "8fbd171e5f",
+  "year": 2007,
+  "lat": 31.2922,
+  "lon": 35.24,
+  "ratio": 1.448,
+  "place": "Near Arad",
+  "caption": "On the way to Masada.",
+  "credit": "brewbooks, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35078943"
+ },
+ {
+  "id": "0157528d40",
+  "year": 1949,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.515,
+  "place": "Lavi",
+  "caption": "Snow in the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144628694"
+ },
+ {
+  "id": "87bf2710c1",
+  "year": 1950,
+  "lat": 32.8097,
+  "lon": 34.9992,
+  "ratio": 1.469,
+  "place": "Ora cinema, Haifa",
+  "caption": "Movie theater in Haifa.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113058031"
+ },
+ {
+  "id": "4eb6d0f4bb",
+  "year": 2009,
+  "lat": 30.5676,
+  "lon": 34.8747,
+  "ratio": 1.333,
+  "place": "Near Mitzpe Ramon",
+  "caption": "Landscape.",
+  "credit": "Chadica, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35295201"
+ }
+]

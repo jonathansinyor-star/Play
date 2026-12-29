@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8a492090b0",
+  "year": 1933,
+  "lat": 32.8811,
+  "lon": 35.575,
+  "ratio": 1.311,
+  "place": "כפר נחום",
+  "caption": "נשים ליד אבני ריחיים.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546473"
+ },
+ {
+  "id": "baf92bd471",
+  "year": 2016,
+  "lat": 32.1006,
+  "lon": 34.7937,
+  "ratio": 1.504,
+  "place": "מוזיאון ארץ ישראל, תל אביב",
+  "caption": "מוזיאון בתל אביב.",
+  "credit": "אהוד הלפרין, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52679283"
+ },
+ {
+  "id": "bc03658a5e",
+  "year": 1966,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.893,
+  "place": "הגושרים",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143611040"
+ },
+ {
+  "id": "c50bf978e3",
+  "year": 2025,
+  "lat": 31.2815,
+  "lon": 34.6498,
+  "ratio": 1.778,
+  "place": "ליד אופקים",
+  "caption": "גשר רכבת בריטי.",
+  "credit": "Ori Mey Raz, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=158454400"
+ },
+ {
+  "id": "4da388549b",
+  "year": 1953,
+  "lat": 32.5025,
+  "lon": 34.8918,
+  "ratio": 0.706,
+  "place": "קיסריה",
+  "caption": "שרידים עתיקים.",
+  "credit": "Laliv g, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94741993"
+ }
+]

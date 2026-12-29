@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e778743e06",
+  "year": 1946,
+  "lat": 32.6097,
+  "lon": 35.1417,
+  "ratio": 1.5,
+  "place": "Mishmar HaEmek",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288733"
+ },
+ {
+  "id": "c6dd034359",
+  "year": 2018,
+  "lat": 32.3311,
+  "lon": 34.8514,
+  "ratio": 2.058,
+  "place": "HaAtzmaut square, Netanya",
+  "caption": "The square at night.",
+  "credit": "Юкатан, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=71175536"
+ },
+ {
+  "id": "8df3fd40c4",
+  "year": 2009,
+  "lat": 31.4186,
+  "lon": 35.3808,
+  "ratio": 1.333,
+  "place": "Ein Gedi Spa",
+  "caption": "The Dead Sea spa.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7431362"
+ },
+ {
+  "id": "92e55bda7c",
+  "year": 1950,
+  "lat": 32.0687,
+  "lon": 34.769,
+  "ratio": 1.329,
+  "place": "Carmel Market, Tel Aviv",
+  "caption": "First Lady Rachel Ben-Zvi talking with a woman at the market.",
+  "credit": "Hans Pinn, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=12679970"
+ },
+ {
+  "id": "a861089db7",
+  "year": 1979,
+  "lat": 31.7317,
+  "lon": 34.836,
+  "ratio": 0.769,
+  "place": "Kfar Menahem",
+  "caption": "Building a guard tower.",
+  "credit": "Benny Tel Or, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001228"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "43ec584ab1",
+  "year": 2022,
+  "lat": 32.6484,
+  "lon": 35.4699,
+  "ratio": 1.333,
+  "place": "Near Gazit",
+  "caption": "The kibbutz in 2022.",
+  "credit": "Zarmi, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114524822"
+ },
+ {
+  "id": "864ae0116c",
+  "year": 1963,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.408,
+  "place": "Hamadia",
+  "caption": "A drip irrigation system.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=172430204"
+ },
+ {
+  "id": "8fcbff1520",
+  "year": 1946,
+  "lat": 32.9893,
+  "lon": 35.5703,
+  "ratio": 1.472,
+  "place": "Mahanayim",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150653735"
+ },
+ {
+  "id": "bb9aeba760",
+  "year": 1958,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.515,
+  "place": "Ben Gurion Airport",
+  "caption": "The passenger hall of Lod Airport.",
+  "credit": "David Eldan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14546112"
+ },
+ {
+  "id": "7c538c4a2d",
+  "year": 2013,
+  "lat": 33.0447,
+  "lon": 35.2262,
+  "ratio": 1.333,
+  "place": "Montfort Castle",
+  "caption": "Ancient remains.",
+  "credit": "V sosnitsky, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43293910"
+ }
+]

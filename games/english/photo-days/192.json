@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6ecc83c889",
+  "year": 2009,
+  "lat": 32.795,
+  "lon": 35.0025,
+  "ratio": 1.504,
+  "place": "Nahal Giborim",
+  "caption": "The valley running down to the port.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276826"
+ },
+ {
+  "id": "ca7b7db127",
+  "year": 1937,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.5,
+  "place": "HaZore'a",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270010"
+ },
+ {
+  "id": "2fb4a95232",
+  "year": 1972,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.604,
+  "place": "Kfar Blum",
+  "caption": "A family in the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=123319959"
+ },
+ {
+  "id": "babfad7bdc",
+  "year": 1960,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 1.508,
+  "place": "Gan Samuel",
+  "caption": "Beekeepers at the hives.",
+  "credit": "Yitzhak Eisenstark, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=181244235"
+ },
+ {
+  "id": "80d55d4e54",
+  "year": 2024,
+  "lat": 32.1062,
+  "lon": 34.806,
+  "ratio": 1.335,
+  "place": "Tel Aviv – University railway station",
+  "caption": "The station in July.",
+  "credit": "Chezki Mozes, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=164894275"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "70603d4e97",
+  "year": 1951,
+  "lat": 31.7767,
+  "lon": 35.2053,
+  "ratio": 1.0,
+  "place": "הכנסת",
+  "caption": "הרשות המחוקקת ובית הנבחרים של מדינת.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113354637"
+ },
+ {
+  "id": "ff9e7481ef",
+  "year": 1978,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.515,
+  "place": "גינוסר",
+  "caption": "הקיבוץ ב-1978.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142552184"
+ },
+ {
+  "id": "b381b0c98d",
+  "year": 1943,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.341,
+  "place": "מעברות",
+  "caption": "אמריקאים בביקור בקיבוץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70484600"
+ },
+ {
+  "id": "ec30a10fdd",
+  "year": 2009,
+  "lat": 32.5043,
+  "lon": 35.5233,
+  "ratio": 1.333,
+  "place": "ליד נווה איתן",
+  "caption": "הקיבוץ ב-2009.",
+  "credit": "sobolevnrm, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34804400"
+ },
+ {
+  "id": "e6df3c6d8e",
+  "year": 2025,
+  "lat": 32.0464,
+  "lon": 34.7807,
+  "ratio": 1.778,
+  "place": "קריית שלום, תל אביב",
+  "caption": "השכונה ב-2025.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=178720192"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b7a8d48267",
+  "year": 2016,
+  "lat": 31.2695,
+  "lon": 34.7578,
+  "ratio": 1.592,
+  "place": "Nahal Ashan, Beersheba",
+  "caption": "Aerial view.",
+  "credit": "Alexey Goral, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=47087755"
+ },
+ {
+  "id": "c26a4bc376",
+  "year": 2026,
+  "lat": 33.011,
+  "lon": 35.2689,
+  "ratio": 1.333,
+  "place": "Near Kfar Vradim",
+  "caption": "The new mosque in Ma'alot-Tarshiha.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=205450444"
+ },
+ {
+  "id": "7e8bc5b415",
+  "year": 1964,
+  "lat": 32.0768,
+  "lon": 34.766,
+  "ratio": 0.992,
+  "place": "Tel Aviv Promenade",
+  "caption": "The seafront.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=73878354"
+ },
+ {
+  "id": "b989e46438",
+  "year": 1957,
+  "lat": 31.6131,
+  "lon": 34.8983,
+  "ratio": 0.98,
+  "place": "Beit Guvrin-Maresha National Park",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113942353"
+ },
+ {
+  "id": "d8ad52b4d7",
+  "year": 1928,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.413,
+  "place": "Tel Yosef",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146174088"
+ }
+]

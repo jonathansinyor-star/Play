@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c3c19f5b0a",
+  "year": 2004,
+  "lat": 31.4202,
+  "lon": 35.3879,
+  "ratio": 1.333,
+  "place": "ליד עין גדי",
+  "caption": "מתרחצים בים המלח.",
+  "credit": "buzzard525, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=39159156"
+ },
+ {
+  "id": "4464267230",
+  "year": 1939,
+  "lat": 33.0636,
+  "lon": 35.2205,
+  "ratio": 1.478,
+  "place": "אילון",
+  "caption": "חצר הקיבוץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275887"
+ },
+ {
+  "id": "93d6333e40",
+  "year": 2020,
+  "lat": 32.7632,
+  "lon": 35.0164,
+  "ratio": 1.778,
+  "place": "תחנת אוניברסיטת חיפה",
+  "caption": "המקום ב-2020.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=116967571"
+ },
+ {
+  "id": "40579e5621",
+  "year": 1952,
+  "lat": 32.0978,
+  "lon": 34.7732,
+  "ratio": 1.338,
+  "place": "נמל תל אביב",
+  "caption": "לורד מאונטבטן סוקר את משמר הכבוד.",
+  "credit": "David Eldan, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70848925"
+ },
+ {
+  "id": "1983e9fc70",
+  "year": 2015,
+  "lat": 30.7942,
+  "lon": 34.7733,
+  "ratio": 1.5,
+  "place": "ליד שדה בוקר",
+  "caption": "נוף.",
+  "credit": "עומר מרקובסקי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63325305"
+ }
+]

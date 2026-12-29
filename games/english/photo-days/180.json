@@ -1,0 +1,67 @@
+[
+ {
+  "id": "632076a984",
+  "year": 2010,
+  "lat": 32.9386,
+  "lon": 35.4609,
+  "ratio": 1.333,
+  "place": "Amirim",
+  "caption": "General view.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54186614"
+ },
+ {
+  "id": "d440ced537",
+  "year": 2025,
+  "lat": 31.1932,
+  "lon": 34.3368,
+  "ratio": 1.333,
+  "place": "Dekel",
+  "caption": "The shopping center in Avshalom.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=160633978"
+ },
+ {
+  "id": "cd770f9a90",
+  "year": 1956,
+  "lat": 31.7669,
+  "lon": 35.2247,
+  "ratio": 1.494,
+  "place": "Jerusalem—Khan railway station",
+  "caption": "A diesel train at the station.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6612596"
+ },
+ {
+  "id": "f10f4d0743",
+  "year": 1973,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.23,
+  "place": "Hulata",
+  "caption": "The cotton field.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151139494"
+ },
+ {
+  "id": "9f444905b7",
+  "year": 1949,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.481,
+  "place": "Lavi",
+  "caption": "Work in the field.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144338561"
+ }
+]

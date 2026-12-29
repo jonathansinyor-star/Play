@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1370bceb55",
+  "year": 1964,
+  "lat": 32.1878,
+  "lon": 34.8057,
+  "ratio": 0.976,
+  "place": "סידנא עלי, הרצליה",
+  "caption": "המסגד במבט מהכפר הישן.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65185241"
+ },
+ {
+  "id": "85218dfa0d",
+  "year": 1940,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.415,
+  "place": "נצרת",
+  "caption": "מסיבת צדקה למען הצלב האדום.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67342242"
+ },
+ {
+  "id": "2c3988004c",
+  "year": 2009,
+  "lat": 31.8132,
+  "lon": 34.6411,
+  "ratio": 1.333,
+  "place": "אשדוד",
+  "caption": "היישוב ב-2009.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52685528"
+ },
+ {
+  "id": "d4acfdbc3d",
+  "year": 1955,
+  "lat": 31.3102,
+  "lon": 34.4021,
+  "ratio": 1.541,
+  "place": "ניר עוז",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142717610"
+ },
+ {
+  "id": "693a9b5568",
+  "year": 2022,
+  "lat": 31.8213,
+  "lon": 35.0765,
+  "ratio": 1.498,
+  "place": "בית ת'ול",
+  "caption": "נוף.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=126744305"
+ }
+]

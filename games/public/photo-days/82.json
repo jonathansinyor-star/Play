@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d33ceaf6f6",
+  "year": 2019,
+  "lat": 32.7754,
+  "lon": 35.546,
+  "ratio": 1.333,
+  "place": "ליד טבריה",
+  "caption": "היישוב ב-2019.",
+  "credit": "Alexander Yampolsky, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=124582607"
+ },
+ {
+  "id": "157eb9f010",
+  "year": 1950,
+  "lat": 31.7717,
+  "lon": 35.2286,
+  "ratio": 1.477,
+  "place": "הר ציון, ירושלים",
+  "caption": "המקום ב-1950.",
+  "credit": "צלם לא ידוע, נחתך, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=91537936"
+ },
+ {
+  "id": "bec8869875",
+  "year": 2012,
+  "lat": 31.7992,
+  "lon": 34.6327,
+  "ratio": 1.333,
+  "place": "חוף הקשתות, אשדוד",
+  "caption": "החוף ב-2012.",
+  "credit": "vic15, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=38476339"
+ },
+ {
+  "id": "a48bdd0cfc",
+  "year": 1990,
+  "lat": 31.9686,
+  "lon": 34.9006,
+  "ratio": 1.494,
+  "place": "גשר לוד",
+  "caption": "הגשר הממלוכי בלוד.",
+  "credit": "Daniel Ventura, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004767"
+ },
+ {
+  "id": "e5115ae6fc",
+  "year": 1944,
+  "lat": 32.8063,
+  "lon": 35.0549,
+  "ratio": 0.98,
+  "place": "וולקן, חיפה",
+  "caption": "מפעל וולקן במפרץ חיפה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70512196"
+ }
+]

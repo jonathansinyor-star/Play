@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f7235b580f",
+  "year": 1952,
+  "lat": 32.6213,
+  "lon": 35.5521,
+  "ratio": 1.007,
+  "place": "גשר",
+  "caption": "מבט כללי.",
+  "credit": "ורנר בראון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153938497"
+ },
+ {
+  "id": "49257ccd6d",
+  "year": 2009,
+  "lat": 32.9569,
+  "lon": 35.4931,
+  "ratio": 1.333,
+  "place": "המרכז הרפואי זיו, צפת",
+  "caption": "בית החולים זיו.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52822805"
+ },
+ {
+  "id": "fc40412e88",
+  "year": 1969,
+  "lat": 32.8291,
+  "lon": 34.9939,
+  "ratio": 2.367,
+  "place": "בסיס חיפה",
+  "caption": "רשת נגד צוללים סביב הבסיס.",
+  "credit": "אוסף מוזיאון ההעפלה וחיל הים, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=65222579"
+ },
+ {
+  "id": "cd3cb28d84",
+  "year": 1937,
+  "lat": 32.1856,
+  "lon": 34.8219,
+  "ratio": 1.332,
+  "place": "כפר שמריהו",
+  "caption": "שורת בתים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275382"
+ },
+ {
+  "id": "f27f3fedf6",
+  "year": 2017,
+  "lat": 32.0463,
+  "lon": 34.7807,
+  "ratio": 0.75,
+  "place": "קריית שלום, תל אביב",
+  "caption": "השכונה ב-2017.",
+  "credit": "Ariel12345, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=57843348"
+ }
+]

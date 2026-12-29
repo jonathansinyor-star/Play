@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4abac72663",
+  "year": 2016,
+  "lat": 32.1045,
+  "lon": 34.7784,
+  "ratio": 1.5,
+  "place": "Reading Light, Tel Aviv",
+  "caption": "The tower in 2016.",
+  "credit": "Relly.hendel, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52707706"
+ },
+ {
+  "id": "45e8920f76",
+  "year": 1962,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.615,
+  "place": "Beit Keshet",
+  "caption": "Building the new dining room.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149807962"
+ },
+ {
+  "id": "ef38e3f0f7",
+  "year": 2025,
+  "lat": 31.7765,
+  "lon": 35.2269,
+  "ratio": 1.5,
+  "place": "Mamilla Mall, Jerusalem",
+  "caption": "The avenue, 21 December.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185219920"
+ },
+ {
+  "id": "8a9aaa2ffd",
+  "year": 1973,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.525,
+  "place": "Tel Katzir",
+  "caption": "During the Yom Kippur War.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148189014"
+ },
+ {
+  "id": "7ac163fda0",
+  "year": 1937,
+  "lat": 32.7432,
+  "lon": 35.0935,
+  "ratio": 1.494,
+  "place": "Kfar Hasidim",
+  "caption": "A farmstead in the moshav.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59274079"
+ }
+]

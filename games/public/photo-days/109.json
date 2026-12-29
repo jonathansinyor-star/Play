@@ -1,0 +1,67 @@
+[
+ {
+  "id": "81e7323305",
+  "year": 1947,
+  "lat": 31.8107,
+  "lon": 35.1199,
+  "ratio": 1.338,
+  "place": "קריית ענבים",
+  "caption": "לוחמי חטיבת הראל באזור.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=72359814"
+ },
+ {
+  "id": "8ecc0d1808",
+  "year": 1975,
+  "lat": 32.5663,
+  "lon": 34.94,
+  "ratio": 1.581,
+  "place": "מעיין צבי",
+  "caption": "הריסות חדר האוכל הישן.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=170716796"
+ },
+ {
+  "id": "04a061bba4",
+  "year": 2009,
+  "lat": 31.4186,
+  "lon": 35.3808,
+  "ratio": 1.333,
+  "place": "ספא עין גדי",
+  "caption": "המקום ב-2009.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7431326"
+ },
+ {
+  "id": "c5309c12e7",
+  "year": 2026,
+  "lat": 32.8064,
+  "lon": 35.1479,
+  "ratio": 1.335,
+  "place": "מחלף סומך",
+  "caption": "עבודות במחלף, באוקטובר.",
+  "credit": "Chezki Mozes, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=203375567"
+ },
+ {
+  "id": "b97b546cbe",
+  "year": 1958,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.729,
+  "place": "בית קשת",
+  "caption": "מבנה שהושלם זה עתה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150492971"
+ }
+]

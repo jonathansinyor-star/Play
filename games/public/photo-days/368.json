@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3a6c4e346d",
+  "year": 2022,
+  "lat": 31.6694,
+  "lon": 34.5872,
+  "ratio": 1.778,
+  "place": "בית אמידים, אשקלון",
+  "caption": "הבניין ב-2022.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114302769"
+ },
+ {
+  "id": "5bbbbf3b53",
+  "year": 1945,
+  "lat": 31.7886,
+  "lon": 34.8,
+  "ratio": 1.5,
+  "place": "חפץ חיים",
+  "caption": "לימוד גמרא אחרי העבודה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59284388"
+ },
+ {
+  "id": "027556a7a4",
+  "year": 2011,
+  "lat": 31.7776,
+  "lon": 35.2247,
+  "ratio": 1.333,
+  "place": "שדרת אלרוב ממילא, ירושלים",
+  "caption": "מתחם קניות מול שער יפו ומגדל דוד בירושלים.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35451446"
+ },
+ {
+  "id": "e9aaffed35",
+  "year": 1951,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 1.5,
+  "place": "כיכר ב' בנובמבר, תל אביב",
+  "caption": "מצעד יום העצמאות עם מרכבה בצורת אונייה.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=84657378"
+ },
+ {
+  "id": "cc25d3766a",
+  "year": 1963,
+  "lat": 33.1224,
+  "lon": 35.6464,
+  "ratio": 1.462,
+  "place": "גונן",
+  "caption": "משקיפים בקיבוץ.",
+  "credit": "צלמי לשכת העיתונות, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153304185"
+ }
+]

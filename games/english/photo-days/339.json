@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2d6b5c1fe6",
+  "year": 1993,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.3,
+  "place": "Masada",
+  "caption": "Aerial view.",
+  "credit": "Doron Horovitz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807509"
+ },
+ {
+  "id": "5edc7d70a2",
+  "year": 2009,
+  "lat": 31.2411,
+  "lon": 34.7886,
+  "ratio": 1.333,
+  "place": "The Negev Museum of Art, Beersheba",
+  "caption": "The museum in the old city.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7423024"
+ },
+ {
+  "id": "b0a7e0973c",
+  "year": 1952,
+  "lat": 30.795,
+  "lon": 34.775,
+  "ratio": 1.007,
+  "place": "Abdah",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113308789"
+ },
+ {
+  "id": "e0a9083ca7",
+  "year": 2026,
+  "lat": 31.6568,
+  "lon": 34.7091,
+  "ratio": 1.333,
+  "place": "Near Iraq Suwaydan",
+  "caption": "The village in 2026.",
+  "credit": "Amiad Winkler, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=189042321"
+ },
+ {
+  "id": "4ed0a39a5d",
+  "year": 1937,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.148,
+  "place": "Ein Gev",
+  "caption": "A boat arriving with equipment and supplies.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143895139"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "98706e3860",
+  "year": 2011,
+  "lat": 32.0592,
+  "lon": 34.8051,
+  "ratio": 1.509,
+  "place": "כיכר לבנה, תל אביב",
+  "caption": "פסל סביבתי מאת דני קרוון.",
+  "credit": "ניצן זהבי, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28937801"
+ },
+ {
+  "id": "853f425e57",
+  "year": 1964,
+  "lat": 31.8078,
+  "lon": 34.6455,
+  "ratio": 1.009,
+  "place": "מרכז מסחרי רובע א', אשדוד",
+  "caption": "המרכז המסחרי באשדוד.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113674411"
+ },
+ {
+  "id": "69aa83f415",
+  "year": 1936,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.533,
+  "place": "עין גב",
+  "caption": "בניית קיר לפני העלייה לקרקע.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143712804"
+ },
+ {
+  "id": "91297a9334",
+  "year": 2021,
+  "lat": 30.8144,
+  "lon": 34.8134,
+  "ratio": 1.502,
+  "place": "ליד שדה בוקר",
+  "caption": "מעיין מטפטף במדבר.",
+  "credit": "mosherf, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=108145033"
+ },
+ {
+  "id": "8f2d36e49d",
+  "year": 1961,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 1.005,
+  "place": "עכו העתיקה",
+  "caption": "היישוב ב-1961.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113708547"
+ }
+]

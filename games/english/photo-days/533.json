@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d99eb66c50",
+  "year": 1971,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.637,
+  "place": "Nir David",
+  "caption": "A social day at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148489919"
+ },
+ {
+  "id": "f1f5be70e8",
+  "year": 1955,
+  "lat": 31.3102,
+  "lon": 34.4021,
+  "ratio": 1.444,
+  "place": "Nir Oz",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142717609"
+ },
+ {
+  "id": "4d53ebae12",
+  "year": 2024,
+  "lat": 32.0522,
+  "lon": 34.7519,
+  "ratio": 1.333,
+  "place": "Andromeda Hill",
+  "caption": "The neighborhood in 2024.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=151858258"
+ },
+ {
+  "id": "ab208506a0",
+  "year": 2009,
+  "lat": 31.8082,
+  "lon": 34.6369,
+  "ratio": 1.333,
+  "place": "Ashdod Shoreline",
+  "caption": "The beach in 2009.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52684652"
+ },
+ {
+  "id": "13a7dd298f",
+  "year": 1935,
+  "lat": 31.9158,
+  "lon": 34.7681,
+  "ratio": 1.485,
+  "place": "Ayanot",
+  "caption": "Students of the girls' agricultural school.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59274894"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a569f17656",
+  "year": 2015,
+  "lat": 33.059,
+  "lon": 35.6167,
+  "ratio": 1.775,
+  "place": "מזח הדייגים ביסוד המעלה",
+  "caption": "המזח ביסוד המעלה.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44134816"
+ },
+ {
+  "id": "62e809a1fe",
+  "year": 2022,
+  "lat": 32.1073,
+  "lon": 34.8267,
+  "ratio": 2.166,
+  "place": "עשר טחנות",
+  "caption": "אתר ארכאולוגי בתל אביב.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=123013146"
+ },
+ {
+  "id": "17d89b89c0",
+  "year": 2006,
+  "lat": 31.7977,
+  "lon": 35.2141,
+  "ratio": 1.333,
+  "place": "עזרת תורה, ירושלים",
+  "caption": "השכונה ב-2006.",
+  "credit": "Daniel575 at Dutch Wikipedia, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=3261128"
+ },
+ {
+  "id": "e6d5503942",
+  "year": 1960,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.619,
+  "place": "בית השיטה",
+  "caption": "במכבסה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163123591"
+ },
+ {
+  "id": "af37ad97c8",
+  "year": 1939,
+  "lat": 32.5663,
+  "lon": 34.94,
+  "ratio": 1.496,
+  "place": "מעיין צבי",
+  "caption": "עבודה בשדה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=170714954"
+ }
+]

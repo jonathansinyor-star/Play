@@ -1,0 +1,67 @@
+[
+ {
+  "id": "afcdcee549",
+  "year": 2007,
+  "lat": 31.2341,
+  "lon": 35.1961,
+  "ratio": 1.521,
+  "place": "Near Arad",
+  "caption": "A Bedouin goat herd in the desert.",
+  "credit": "brewbooks, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35078935"
+ },
+ {
+  "id": "efcfbe301a",
+  "year": 1954,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 1.0,
+  "place": "Hartuv",
+  "caption": "The moshav in 1954.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113736034"
+ },
+ {
+  "id": "187534b506",
+  "year": 2023,
+  "lat": 31.808,
+  "lon": 34.6452,
+  "ratio": 1.5,
+  "place": "Moshe Sharett Square, Ashdod",
+  "caption": "The shopping center, in December.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=141729384"
+ },
+ {
+  "id": "fdbee35e45",
+  "year": 2016,
+  "lat": 32.1099,
+  "lon": 34.8037,
+  "ratio": 1.778,
+  "place": "Tel Aviv University",
+  "caption": "University in Tel Aviv.",
+  "credit": "David Shay, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=53839704"
+ },
+ {
+  "id": "24754a0f6d",
+  "year": 1939,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.467,
+  "place": "Dafna",
+  "caption": "The day the settlement was founded.",
+  "credit": "Kaltzel, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154005441"
+ }
+]

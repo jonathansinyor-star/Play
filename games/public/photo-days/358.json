@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a4288fca45",
+  "year": 1940,
+  "lat": 33.2789,
+  "lon": 35.5767,
+  "ratio": 1.326,
+  "place": "מטולה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149487221"
+ },
+ {
+  "id": "bc4c3f6a7d",
+  "year": 2017,
+  "lat": 31.6634,
+  "lon": 34.6849,
+  "ratio": 0.564,
+  "place": "נגבה",
+  "caption": "הקיבוץ ב-2017.",
+  "credit": "israel zeller, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=92784719"
+ },
+ {
+  "id": "021a92562b",
+  "year": 2009,
+  "lat": 29.5848,
+  "lon": 34.9235,
+  "ratio": 1.333,
+  "place": "ליד אילות",
+  "caption": "נוף.",
+  "credit": "Chadica, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35295189"
+ },
+ {
+  "id": "3e464d066c",
+  "year": 1958,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 0.937,
+  "place": "הזורע",
+  "caption": "בכורים בחג השבועות.",
+  "credit": "אשר בנארי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145436372"
+ },
+ {
+  "id": "7470fa65fa",
+  "year": 1965,
+  "lat": 32.0727,
+  "lon": 34.779,
+  "ratio": 0.667,
+  "place": "הבימה, תל אביב",
+  "caption": "הבלט של ניו יורק בהופעת הדגמה.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808201"
+ }
+]

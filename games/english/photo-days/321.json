@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0feea70864",
+  "year": 2024,
+  "lat": 32.3502,
+  "lon": 35.0177,
+  "ratio": 1.775,
+  "place": "Bahan",
+  "caption": "The pump house.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=151435639"
+ },
+ {
+  "id": "9b55fd8b83",
+  "year": 1957,
+  "lat": 32.6174,
+  "lon": 34.9164,
+  "ratio": 0.978,
+  "place": "Dora",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113955149"
+ },
+ {
+  "id": "7918091b27",
+  "year": 1939,
+  "lat": 32.6834,
+  "lon": 35.5985,
+  "ratio": 1.469,
+  "place": "Masada",
+  "caption": "The kibbutz in 1939.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275208"
+ },
+ {
+  "id": "7e46317c2a",
+  "year": 2010,
+  "lat": 32.0548,
+  "lon": 34.7832,
+  "ratio": 1.993,
+  "place": "Tel Aviv central bus station",
+  "caption": "Main bus station of Tel Aviv.",
+  "credit": "Roi Boshi, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=11527542"
+ },
+ {
+  "id": "c265ff9e85",
+  "year": 1988,
+  "lat": 31.7731,
+  "lon": 35.2075,
+  "ratio": 1.648,
+  "place": "Valley of the Cross",
+  "caption": "A Mimouna celebration.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142436563"
+ }
+]

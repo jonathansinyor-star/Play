@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5f93b80c5d",
+  "year": 1946,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 1.354,
+  "place": "מנרה",
+  "caption": "נטיעת עצי פרי במדרון.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59296805"
+ },
+ {
+  "id": "0554d3c950",
+  "year": 2009,
+  "lat": 31.8079,
+  "lon": 34.6449,
+  "ratio": 1.333,
+  "place": "כיכר משה שרת, אשדוד",
+  "caption": "מבט כללי.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52686736"
+ },
+ {
+  "id": "72a0db5d74",
+  "year": 1955,
+  "lat": 32.1335,
+  "lon": 34.8292,
+  "ratio": 0.982,
+  "place": "הכפר הירוק",
+  "caption": "בית הספר החקלאי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114021583"
+ },
+ {
+  "id": "fb501277e9",
+  "year": 1971,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.565,
+  "place": "ניר דוד",
+  "caption": "יום חברה בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148489920"
+ },
+ {
+  "id": "29a95ed6d6",
+  "year": 2025,
+  "lat": 31.7872,
+  "lon": 35.199,
+  "ratio": 1.5,
+  "place": "תחנת קריית משה, ירושלים",
+  "caption": "השכונה ב-22 בדצמבר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185207075"
+ }
+]

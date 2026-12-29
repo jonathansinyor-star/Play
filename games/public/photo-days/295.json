@@ -1,0 +1,67 @@
+[
+ {
+  "id": "aa4bbe50d6",
+  "year": 1974,
+  "lat": 31.4516,
+  "lon": 34.5136,
+  "ratio": 1.293,
+  "place": "עלומים",
+  "caption": "הפרות הראשונות של הקיבוץ.",
+  "credit": "סיריל יונג, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=159452427"
+ },
+ {
+  "id": "4f68e8f6c1",
+  "year": 2012,
+  "lat": 31.9641,
+  "lon": 34.8049,
+  "ratio": 1.504,
+  "place": "באר \"מצאנו מים\", ראשון לציון",
+  "caption": "באר \"מצאנו מים\"', הבאר הראשונה שנחפרה בראשון לציון ובה נמצאו מים שאפשרו את קיום המושבה.",
+  "credit": "NataliaSil, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21496009"
+ },
+ {
+  "id": "f8b48edbb4",
+  "year": 2023,
+  "lat": 31.7592,
+  "lon": 35.2155,
+  "ratio": 1.498,
+  "place": "המושבה היוונית, ירושלים",
+  "caption": "השכונה ב-2023.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128657896"
+ },
+ {
+  "id": "78887dc07e",
+  "year": 1938,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 0.667,
+  "place": "עין חרוד",
+  "caption": "תהלוכת ילדים לחג הביכורים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59269791"
+ },
+ {
+  "id": "315807da06",
+  "year": 1960,
+  "lat": 32.6765,
+  "lon": 35.2244,
+  "ratio": 1.5,
+  "place": "יפעת",
+  "caption": "הקיבוץ ב-1960.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=22088479"
+ }
+]

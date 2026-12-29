@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fad550f8df",
+  "year": 2007,
+  "lat": 32.5856,
+  "lon": 35.1847,
+  "ratio": 1.333,
+  "place": "תל מגידו",
+  "caption": "היישוב ב-2007.",
+  "credit": "James Emery, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35132180"
+ },
+ {
+  "id": "7adeb3589b",
+  "year": 2024,
+  "lat": 31.7981,
+  "lon": 34.6352,
+  "ratio": 1.317,
+  "place": "אמפי אשדוד",
+  "caption": "המקום ב-2024.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=153556933"
+ },
+ {
+  "id": "fd6c14cd57",
+  "year": 1948,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 1.028,
+  "place": "דאלית אל-כרמל",
+  "caption": "אישה דרוזית על חמור עמוס זרדים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593197"
+ },
+ {
+  "id": "753d585d30",
+  "year": 2011,
+  "lat": 32.7112,
+  "lon": 35.5713,
+  "ratio": 1.367,
+  "place": "ירדנית",
+  "caption": "טבילה בירדן.",
+  "credit": "Dan Lundberg, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35424148"
+ },
+ {
+  "id": "30865fd05c",
+  "year": 1954,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.575,
+  "place": "דפנה",
+  "caption": "חקלאים בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149881198"
+ }
+]

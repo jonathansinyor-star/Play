@@ -1,0 +1,67 @@
+[
+ {
+  "id": "30199822c5",
+  "year": 1970,
+  "lat": 33.0522,
+  "lon": 35.4076,
+  "ratio": 1.604,
+  "place": "דוב״ב",
+  "caption": "מבט כללי.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149690273"
+ },
+ {
+  "id": "03f79b897a",
+  "year": 1960,
+  "lat": 32.09,
+  "lon": 34.8675,
+  "ratio": 0.996,
+  "place": "בית חולים בילינסון, פתח תקווה",
+  "caption": "מסדרון עם חולים ומבקרים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66506933"
+ },
+ {
+  "id": "16eafedfdb",
+  "year": 2008,
+  "lat": 32.8029,
+  "lon": 34.9848,
+  "ratio": 1.504,
+  "place": "האודיטוריום, חיפה",
+  "caption": "היום האחרון של פסטיבל הסרטים.",
+  "credit": "David King, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276607"
+ },
+ {
+  "id": "9d1dde71c9",
+  "year": 2019,
+  "lat": 31.767,
+  "lon": 35.1997,
+  "ratio": 1.296,
+  "place": "הגן הבוטני האוניברסיטאי בגבעת רם, ירושלים",
+  "caption": "המקום ב-2019.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=140866110"
+ },
+ {
+  "id": "607b39df69",
+  "year": 1933,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.277,
+  "place": "נצרת",
+  "caption": "ילדים מריעים.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546398"
+ }
+]

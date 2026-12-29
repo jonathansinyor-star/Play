@@ -1,0 +1,67 @@
+[
+ {
+  "id": "098a4fab66",
+  "year": 1948,
+  "lat": 31.7765,
+  "lon": 35.2277,
+  "ratio": 1.002,
+  "place": "Jaffa Gate, Jerusalem",
+  "caption": "Barriers on the streets near the Old City.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65113938"
+ },
+ {
+  "id": "8914b48586",
+  "year": 2013,
+  "lat": 31.9081,
+  "lon": 34.8056,
+  "ratio": 1.333,
+  "place": "Weizmann Institute of Science, Rehovot",
+  "caption": "The Meyer Building of Biological Sciences.",
+  "credit": "Yuval Madar, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=27371781"
+ },
+ {
+  "id": "65aace2615",
+  "year": 1970,
+  "lat": 32.0603,
+  "lon": 34.7786,
+  "ratio": 1.589,
+  "place": "Old Tel Aviv central bus station",
+  "caption": "A row of public telephones at the station.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151041562"
+ },
+ {
+  "id": "ad07436457",
+  "year": 1952,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 0.963,
+  "place": "Port of Haifa",
+  "caption": "Seaport in Haifa, Israel, on the Mediterranean Sea.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113654924"
+ },
+ {
+  "id": "8548447d6f",
+  "year": 2024,
+  "lat": 31.8132,
+  "lon": 34.6415,
+  "ratio": 1.5,
+  "place": "HaTayelet street, Ashdod",
+  "caption": "Nightlife on the promenade, in January.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144335707"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e7fa223cb7",
+  "year": 2022,
+  "lat": 31.695,
+  "lon": 34.7051,
+  "ratio": 1.778,
+  "place": "ליד משואות יצחק",
+  "caption": "מבט מהאוויר.",
+  "credit": "Yonatan Dodin, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=162843932"
+ },
+ {
+  "id": "4c3f79a80c",
+  "year": 1963,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.508,
+  "place": "לביא",
+  "caption": "חנוכת בית הכנסת.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144410413"
+ },
+ {
+  "id": "bfdbc1f273",
+  "year": 2013,
+  "lat": 32.3869,
+  "lon": 34.9249,
+  "ratio": 1.594,
+  "place": "ליד כפר הרא״ה",
+  "caption": "מבט מהאוויר.",
+  "credit": "Amos Meron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30648500"
+ },
+ {
+  "id": "f6a718d979",
+  "year": 1940,
+  "lat": 32.5663,
+  "lon": 34.94,
+  "ratio": 1.423,
+  "place": "מעיין צבי",
+  "caption": "בסנדלרייה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=170176821"
+ },
+ {
+  "id": "dbe42c64bc",
+  "year": 1950,
+  "lat": 32.8811,
+  "lon": 35.575,
+  "ratio": 0.955,
+  "place": "כפר נחום",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113356823"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5c8fcc0531",
+  "year": 2024,
+  "lat": 31.7784,
+  "lon": 34.6413,
+  "ratio": 1.5,
+  "place": "גן אבנר גרעין, אשדוד",
+  "caption": "פארק עירוני באשדוד.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=152986348"
+ },
+ {
+  "id": "3fea0b569a",
+  "year": 1936,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 0.778,
+  "place": "גבעת ברנר",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149326480"
+ },
+ {
+  "id": "843a6a433d",
+  "year": 1957,
+  "lat": 31.7994,
+  "lon": 35.2189,
+  "ratio": 0.989,
+  "place": "קברי הסנהדרין, ירושלים",
+  "caption": "המקום ב-1957.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995314"
+ },
+ {
+  "id": "d1ba64d0d7",
+  "year": 2007,
+  "lat": 32.5886,
+  "lon": 34.948,
+  "ratio": 1.5,
+  "place": "פוריידיס",
+  "caption": "היישוב ב-2007.",
+  "credit": "Mujaddara, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53265954"
+ },
+ {
+  "id": "b3fcb91b34",
+  "year": 2008,
+  "lat": 31.3164,
+  "lon": 35.3565,
+  "ratio": 1.494,
+  "place": "רכבל מצדה",
+  "caption": "התחנה העליונה של הרכבל.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5787621"
+ }
+]

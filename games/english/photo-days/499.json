@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2e497f0fd1",
+  "year": 1972,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.519,
+  "place": "Dan",
+  "caption": "A social day at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143392477"
+ },
+ {
+  "id": "69fbe772ef",
+  "year": 1946,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.5,
+  "place": "Port of Haifa",
+  "caption": "A crowd watching the immigrant ships Fede, Fenice and Dov Hoz.",
+  "credit": "Hans Pinn, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59295970"
+ },
+ {
+  "id": "3dd356866c",
+  "year": 2009,
+  "lat": 31.8032,
+  "lon": 35.2124,
+  "ratio": 1.333,
+  "place": "Har Hotzvim, Jerusalem",
+  "caption": "Industrial park and mountain in Jerusalem.",
+  "credit": "Vladi mir, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53751443"
+ },
+ {
+  "id": "e92e1c7e6c",
+  "year": 2026,
+  "lat": 32.4381,
+  "lon": 34.8891,
+  "ratio": 1.5,
+  "place": "Technoda - Hadera",
+  "caption": "Science museum in Hadera.",
+  "credit": "Oren Rozen, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=199347366"
+ },
+ {
+  "id": "bd76cdfb05",
+  "year": 1952,
+  "lat": 32.0687,
+  "lon": 34.769,
+  "ratio": 1.0,
+  "place": "Carmel Market, Tel Aviv",
+  "caption": "Shopping at the market.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113180852"
+ }
+]

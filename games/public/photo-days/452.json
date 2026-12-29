@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f4e35ac06a",
+  "year": 1977,
+  "lat": 32.981,
+  "lon": 35.5719,
+  "ratio": 1.5,
+  "place": "שדה התעופה ראש פינה",
+  "caption": "שדה התעופה ליד קיבוץ מחניים.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150653746"
+ },
+ {
+  "id": "03081a1b5e",
+  "year": 1951,
+  "lat": 32.0655,
+  "lon": 34.777,
+  "ratio": 0.981,
+  "place": "שדרות רוטשילד, תל אביב",
+  "caption": "האנדרטה בשדרה.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659091"
+ },
+ {
+  "id": "ee16707eff",
+  "year": 1946,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.453,
+  "place": "בית קשת",
+  "caption": "שומרי השדות.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150288014"
+ },
+ {
+  "id": "10b66f7fee",
+  "year": 2009,
+  "lat": 31.7815,
+  "lon": 35.1991,
+  "ratio": 0.75,
+  "place": "גשר המיתרים, ירושלים",
+  "caption": "גשר המיתרים.",
+  "credit": "zeevveez, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=36201077"
+ },
+ {
+  "id": "18137faaa1",
+  "year": 2024,
+  "lat": 31.6315,
+  "lon": 34.8665,
+  "ratio": 2.222,
+  "place": "תל בורנה",
+  "caption": "שרידים עתיקים.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=145975111"
+ }
+]

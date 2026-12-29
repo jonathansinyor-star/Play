@@ -1,0 +1,67 @@
+[
+ {
+  "id": "67d06b159d",
+  "year": 2025,
+  "lat": 32.5045,
+  "lon": 35.1242,
+  "ratio": 1.5,
+  "place": "Near Katzir",
+  "caption": "A neighborhood of Umm al-Fahm.",
+  "credit": "Moataz1997, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=172414421"
+ },
+ {
+  "id": "304fc89f90",
+  "year": 1966,
+  "lat": 32.6058,
+  "lon": 35.3073,
+  "ratio": 1.517,
+  "place": "Merhavia",
+  "caption": "Children playing.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151345193"
+ },
+ {
+  "id": "1e5f6d3eb5",
+  "year": 1950,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 0.957,
+  "place": "November 2 Square, Tel Aviv",
+  "caption": "Square in Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809563"
+ },
+ {
+  "id": "0503562e3f",
+  "year": 1934,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.361,
+  "place": "Kfar Giladi",
+  "caption": "A goat and a ram from the herd.",
+  "credit": "Joseph Schweig, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155032755"
+ },
+ {
+  "id": "6160fad3ff",
+  "year": 2013,
+  "lat": 31.2487,
+  "lon": 34.7964,
+  "ratio": 1.339,
+  "place": "Eliyahu Khalastchi Central Synagogue, Beersheba",
+  "caption": "The synagogue in 2013.",
+  "credit": "Ord12, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28434361"
+ }
+]

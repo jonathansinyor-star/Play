@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1777efd93e",
+  "year": 2023,
+  "lat": 32.0548,
+  "lon": 34.7785,
+  "ratio": 1.5,
+  "place": "Tel Aviv central bus station",
+  "caption": "The station in July.",
+  "credit": "Chezki Mozes, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=134681885"
+ },
+ {
+  "id": "0534226300",
+  "year": 1950,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 0.96,
+  "place": "Old City of Acre",
+  "caption": "The town in 1950.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113708450"
+ },
+ {
+  "id": "c9ca0da3b5",
+  "year": 1999,
+  "lat": 31.6131,
+  "lon": 34.8983,
+  "ratio": 0.792,
+  "place": "Beit Guvrin",
+  "caption": "The entrance to a cave.",
+  "credit": "Daniel Ventura, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001268"
+ },
+ {
+  "id": "1ec5746ee6",
+  "year": 1946,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.0,
+  "place": "Hulata",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70536015"
+ },
+ {
+  "id": "92d5515eac",
+  "year": 2015,
+  "lat": 32.6806,
+  "lon": 35.298,
+  "ratio": 1.333,
+  "place": "Mount Precipice, Nazareth",
+  "caption": "Landscape.",
+  "credit": "Aleksei m, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=64977310"
+ }
+]

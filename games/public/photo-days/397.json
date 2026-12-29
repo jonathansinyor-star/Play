@@ -1,0 +1,67 @@
+[
+ {
+  "id": "472104649e",
+  "year": 2024,
+  "lat": 32.9113,
+  "lon": 35.5631,
+  "ratio": 1.333,
+  "place": "כורזים",
+  "caption": "שרידים עתיקים.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=146639234"
+ },
+ {
+  "id": "f96e6ecfaf",
+  "year": 1962,
+  "lat": 32.0517,
+  "lon": 34.7615,
+  "ratio": 1.5,
+  "place": "אצטדיון בלומפילד, תל אביב",
+  "caption": "הפועל תל אביב מול קבוצה הולנדית, המשחק הראשון באצטדיון.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807735"
+ },
+ {
+  "id": "69d97bd0c4",
+  "year": 2013,
+  "lat": 32.528,
+  "lon": 35.1358,
+  "ratio": 1.504,
+  "place": "ליד אום אל-פחם",
+  "caption": "מבט מהאוויר.",
+  "credit": "Amos Meron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30194924"
+ },
+ {
+  "id": "1a6b3a813a",
+  "year": 1920,
+  "lat": 31.7614,
+  "lon": 35.05,
+  "ratio": 1.744,
+  "place": "מסילת הרכבת יפו-ירושלים",
+  "caption": "הנציב העליון הרברט סמואל חונך את קו הרכבת.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=60742550"
+ },
+ {
+  "id": "4a258405db",
+  "year": 1965,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.478,
+  "place": "עין גב",
+  "caption": "המסעדה המוארת בערב.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144480576"
+ }
+]

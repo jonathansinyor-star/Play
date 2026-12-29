@@ -1,0 +1,67 @@
+[
+ {
+  "id": "411de44e5c",
+  "year": 2009,
+  "lat": 29.9698,
+  "lon": 35.0299,
+  "ratio": 1.333,
+  "place": "ליד גרופית",
+  "caption": "נוף.",
+  "credit": "Chadica, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35295202"
+ },
+ {
+  "id": "53f176aca9",
+  "year": 1957,
+  "lat": 32.8122,
+  "lon": 35.4825,
+  "ratio": 0.984,
+  "place": "ארבל",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659341"
+ },
+ {
+  "id": "820388263c",
+  "year": 1982,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.585,
+  "place": "עין גב",
+  "caption": "קרוואנים חדשים בכפר הנופש.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144047930"
+ },
+ {
+  "id": "983aeecae4",
+  "year": 2023,
+  "lat": 31.7253,
+  "lon": 35.1174,
+  "ratio": 1.498,
+  "place": "עין קובי",
+  "caption": "מעין בפארק בגין.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128031787"
+ },
+ {
+  "id": "a49e0364d2",
+  "year": 1940,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.373,
+  "place": "חולתה",
+  "caption": "נשיאת קני סוף מאגם החולה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276836"
+ }
+]

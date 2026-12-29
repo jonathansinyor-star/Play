@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7ddff4e677",
+  "year": 2019,
+  "lat": 33.0986,
+  "lon": 35.5506,
+  "ratio": 1.778,
+  "place": "Ramot Naftali Fortress",
+  "caption": "The site in 2019.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=81162485"
+ },
+ {
+  "id": "7327da5875",
+  "year": 2009,
+  "lat": 31.5262,
+  "lon": 34.6047,
+  "ratio": 1.333,
+  "place": "Sderot",
+  "caption": "Building private bomb shelters.",
+  "credit": "Natan Flayer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7676578"
+ },
+ {
+  "id": "4094c5003f",
+  "year": 1959,
+  "lat": 32.8811,
+  "lon": 35.575,
+  "ratio": 1.329,
+  "place": "Capernaum",
+  "caption": "American actor Jeff Chandler on a visit.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=8962280"
+ },
+ {
+  "id": "87c2926464",
+  "year": 1946,
+  "lat": 32.5486,
+  "lon": 35.3558,
+  "ratio": 0.667,
+  "place": "Well of Harod",
+  "caption": "The stream near Ein Harod.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59289140"
+ },
+ {
+  "id": "4dfe550d72",
+  "year": 1964,
+  "lat": 32.6796,
+  "lon": 35.5778,
+  "ratio": 0.955,
+  "place": "Afikim",
+  "caption": "The kibbutz in 1964.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113707112"
+ }
+]

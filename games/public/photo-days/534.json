@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7c16e978f7",
+  "year": 2023,
+  "lat": 31.7994,
+  "lon": 34.6524,
+  "ratio": 1.333,
+  "place": "תחנת המשטרה הישנה של אשדוד",
+  "caption": "תחנת משטרה ישנה באשדוד.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=139839039"
+ },
+ {
+  "id": "b38939a000",
+  "year": 1949,
+  "lat": 31.5019,
+  "lon": 34.5644,
+  "ratio": 0.977,
+  "place": "מפלסים",
+  "caption": "הקיבוץ ב-1949.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113768418"
+ },
+ {
+  "id": "dd46a79469",
+  "year": 2008,
+  "lat": 32.981,
+  "lon": 35.5719,
+  "ratio": 1.333,
+  "place": "שדה התעופה ראש פינה",
+  "caption": "מבט מהאוויר.",
+  "credit": "YM, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=15531946"
+ },
+ {
+  "id": "9e341c7b03",
+  "year": 1951,
+  "lat": 32.05,
+  "lon": 34.7833,
+  "ratio": 1.0,
+  "place": "שכונת התקווה, תל אביב",
+  "caption": "השכונה ב-1951.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113736192"
+ },
+ {
+  "id": "11f66c9303",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.304,
+  "place": "הגושרים",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143660091"
+ }
+]

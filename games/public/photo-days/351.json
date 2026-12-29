@@ -1,0 +1,67 @@
+[
+ {
+  "id": "284e594d06",
+  "year": 2023,
+  "lat": 30.9872,
+  "lon": 35.324,
+  "ratio": 1.333,
+  "place": "ליד עין תמר",
+  "caption": "עץ שיטה בנחל תמר.",
+  "credit": "Krzysztof Ziarnek, Kenraiz, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=133188131"
+ },
+ {
+  "id": "59625d0848",
+  "year": 2014,
+  "lat": 32.1033,
+  "lon": 34.8044,
+  "ratio": 1.778,
+  "place": "תחנת הרכבת תל אביב – אוניברסיטה – אקספו",
+  "caption": "תחנת הרכבת ב-2014.",
+  "credit": "Юкатан, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31515297"
+ },
+ {
+  "id": "a4e4f1f360",
+  "year": 1957,
+  "lat": 31.7869,
+  "lon": 35.2222,
+  "ratio": 1.254,
+  "place": "מאה שערים, ירושלים",
+  "caption": "סמטה בשכונה.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113654791"
+ },
+ {
+  "id": "25ce8d7343",
+  "year": 1933,
+  "lat": 32.7067,
+  "lon": 35.3016,
+  "ratio": 1.45,
+  "place": "מעיין מרים, נצרת",
+  "caption": "הבאר בנצרת.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68589638"
+ },
+ {
+  "id": "70e5956901",
+  "year": 1970,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 1.415,
+  "place": "נמל אשדוד",
+  "caption": "גשר בנמל אשדוד.",
+  "credit": "רוני קניגסברג, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003664"
+ }
+]

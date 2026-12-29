@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a31a5262b0",
+  "year": 1971,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.493,
+  "place": "עין גב",
+  "caption": "מבט מהאוויר.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144480604"
+ },
+ {
+  "id": "a509311db9",
+  "year": 1936,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.29,
+  "place": "מעברות",
+  "caption": "הקיבוץ בלילה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275287"
+ },
+ {
+  "id": "875e4b6344",
+  "year": 2012,
+  "lat": 32.5061,
+  "lon": 35.4491,
+  "ratio": 1.333,
+  "place": "גן השלושה",
+  "caption": "בריכות הסחנה.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35450554"
+ },
+ {
+  "id": "24239a5b98",
+  "year": 1957,
+  "lat": 33.1958,
+  "lon": 35.5444,
+  "ratio": 1.016,
+  "place": "מנרה",
+  "caption": "הקיבוץ ב-1957.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114010578"
+ },
+ {
+  "id": "f388f15ee6",
+  "year": 2020,
+  "lat": 31.8126,
+  "lon": 34.6462,
+  "ratio": 0.732,
+  "place": "מגדלור אשדוד",
+  "caption": "המגדל ב-2020.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=97512151"
+ }
+]

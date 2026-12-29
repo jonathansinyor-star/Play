@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cfc64a1428",
+  "year": 1964,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 1.002,
+  "place": "Daliyat al-Karmel",
+  "caption": "A Druze man feeding a donkey.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65183200"
+ },
+ {
+  "id": "132518c361",
+  "year": 1962,
+  "lat": 31.782,
+  "lon": 35.2194,
+  "ratio": 0.667,
+  "place": "Sansur Building, Jerusalem",
+  "caption": "A bus stop on Jaffa Road.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52451287"
+ },
+ {
+  "id": "7af879dbeb",
+  "year": 2022,
+  "lat": 30.7737,
+  "lon": 35.2403,
+  "ratio": 1.333,
+  "place": "Near Ein Hatzeva",
+  "caption": "The water tower in the quarry.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=115858834"
+ },
+ {
+  "id": "2557415371",
+  "year": 1947,
+  "lat": 32.8341,
+  "lon": 34.9769,
+  "ratio": 1.41,
+  "place": "Bat Galim Casino, Haifa",
+  "caption": "The Bat Galim Casino and its pool.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=11380283"
+ },
+ {
+  "id": "ba3334e576",
+  "year": 2016,
+  "lat": 32.0508,
+  "lon": 34.7694,
+  "ratio": 1.778,
+  "place": "Barby Club, Tel Aviv",
+  "caption": "Concert venue in Tel Aviv.",
+  "credit": "Little Savage, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=50166292"
+ }
+]

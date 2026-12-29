@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a413450f67",
+  "year": 2020,
+  "lat": 31.7775,
+  "lon": 34.667,
+  "ratio": 1.778,
+  "place": "Ad Halom Interchange",
+  "caption": "Interchange in south Ashdod.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=98742344"
+ },
+ {
+  "id": "718fea9244",
+  "year": 1951,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 1.012,
+  "place": "Allenby Street, Tel Aviv",
+  "caption": "Thoroughfare in Tel Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113354553"
+ },
+ {
+  "id": "d71f1b1a35",
+  "year": 2009,
+  "lat": 31.7657,
+  "lon": 35.1935,
+  "ratio": 1.778,
+  "place": "Givat Mordechai, Jerusalem",
+  "caption": "The neighborhood in 2009.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35297468"
+ },
+ {
+  "id": "8e90e3340e",
+  "year": 1933,
+  "lat": 32.881,
+  "lon": 35.5754,
+  "ratio": 1.286,
+  "place": "Capernaum synagogue",
+  "caption": "Ancient remains.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546427"
+ },
+ {
+  "id": "5a681cf271",
+  "year": 1964,
+  "lat": 33.0436,
+  "lon": 35.4141,
+  "ratio": 0.99,
+  "place": "Kfar Bar'am",
+  "caption": "Ancient remains.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65185111"
+ }
+]

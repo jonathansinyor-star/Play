@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ff12df3108",
+  "year": 1950,
+  "lat": 32.0549,
+  "lon": 34.7555,
+  "ratio": 1.002,
+  "place": "Mahmoudiya Mosque, Jaffa",
+  "caption": "Mosque in Jaffa, Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745696"
+ },
+ {
+  "id": "87573efc4a",
+  "year": 1964,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 0.989,
+  "place": "Port of Ashdod",
+  "caption": "A crane loading a railway wagon.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65418997"
+ },
+ {
+  "id": "3f0297770e",
+  "year": 1948,
+  "lat": 32.1878,
+  "lon": 34.8057,
+  "ratio": 1.021,
+  "place": "Sidna Ali Mosque, Herzliya",
+  "caption": "The village and its mosque.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593262"
+ },
+ {
+  "id": "5825910092",
+  "year": 2024,
+  "lat": 32.828,
+  "lon": 35.491,
+  "ratio": 1.778,
+  "place": "Khirbet Wadi Hamam",
+  "caption": "The site in 2024.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=144260392"
+ },
+ {
+  "id": "70bd235d46",
+  "year": 2015,
+  "lat": 31.7354,
+  "lon": 35.0759,
+  "ratio": 1.5,
+  "place": "Near Dayr al-Shaykh",
+  "caption": "The Judean Hills.",
+  "credit": "Yuri Raysper, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=60075545"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "829c0d0ffb",
+  "year": 2021,
+  "lat": 32.7894,
+  "lon": 35.5369,
+  "ratio": 0.562,
+  "place": "Alumot house Tiberias",
+  "caption": "The building in 2021.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=111062283"
+ },
+ {
+  "id": "a09416ed9c",
+  "year": 1950,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 0.991,
+  "place": "November 2 Square, Tel Aviv",
+  "caption": "Square in Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809599"
+ },
+ {
+  "id": "46b6ec92ee",
+  "year": 2008,
+  "lat": 30.7989,
+  "lon": 35.2436,
+  "ratio": 2.381,
+  "place": "Ein Hatzeva",
+  "caption": "The Ein Hatzeva junction on Road 90.",
+  "credit": "Raffaele Esposito, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34976409"
+ },
+ {
+  "id": "d810735804",
+  "year": 1938,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.408,
+  "place": "Givat Brenner",
+  "caption": "A tent blown down by a winter storm.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275235"
+ },
+ {
+  "id": "2359a03677",
+  "year": 2012,
+  "lat": 31.7817,
+  "lon": 35.1907,
+  "ratio": 1.333,
+  "place": "David Yellin Academic College of Education, Jerusalem",
+  "caption": "The site in 2012.",
+  "credit": "leah tzur, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36102729"
+ }
+]

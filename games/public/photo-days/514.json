@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c50d422a42",
+  "year": 1968,
+  "lat": 32.905,
+  "lon": 35.5506,
+  "ratio": 1.0,
+  "place": "ורד הגליל",
+  "caption": "חוות ורד הגליל.",
+  "credit": "זאב רדובן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000855"
+ },
+ {
+  "id": "ac8db5852d",
+  "year": 1952,
+  "lat": 32.0655,
+  "lon": 34.777,
+  "ratio": 0.995,
+  "place": "שדרות רוטשילד, תל אביב",
+  "caption": "שדרה בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113816496"
+ },
+ {
+  "id": "13a7b3f0f5",
+  "year": 1939,
+  "lat": 33.0636,
+  "lon": 35.2205,
+  "ratio": 1.5,
+  "place": "אילון",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59179609"
+ },
+ {
+  "id": "61843763e5",
+  "year": 2015,
+  "lat": 32.251,
+  "lon": 34.9188,
+  "ratio": 1.494,
+  "place": "בית הלורד",
+  "caption": "מוזיאון ומרכז תיעוד בתל מונד.",
+  "credit": "Limor Noah, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44094162"
+ },
+ {
+  "id": "d24edcfdfb",
+  "year": 2022,
+  "lat": 31.1549,
+  "lon": 34.8101,
+  "ratio": 1.333,
+  "place": "תחנת הכוח רמת חובב",
+  "caption": "המקום ב-2022.",
+  "credit": "אמא של, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=118881965"
+ }
+]

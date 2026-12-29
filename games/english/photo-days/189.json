@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a2807756e8",
+  "year": 1944,
+  "lat": 31.0294,
+  "lon": 35.3636,
+  "ratio": 0.739,
+  "place": "Dead Sea Works",
+  "caption": "A jetty at the potash factory.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59281493"
+ },
+ {
+  "id": "ebc7e01eb1",
+  "year": 1964,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.009,
+  "place": "Jaffa",
+  "caption": "A street with a minaret.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66391176"
+ },
+ {
+  "id": "83b34e4be0",
+  "year": 1956,
+  "lat": 31.7625,
+  "lon": 34.7272,
+  "ratio": 1.439,
+  "place": "Hatzor",
+  "caption": "Fighter pilot Amos Lapidot beside an Ouragan jet.",
+  "credit": "Bamahane photographer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=88999589"
+ },
+ {
+  "id": "a0b72ae7c7",
+  "year": 2021,
+  "lat": 32.83,
+  "lon": 34.9718,
+  "ratio": 1.333,
+  "place": "INS Gal",
+  "caption": "The site in 2021.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=148755122"
+ },
+ {
+  "id": "3edeea4e91",
+  "year": 2014,
+  "lat": 31.7686,
+  "lon": 35.2256,
+  "ratio": 1.509,
+  "place": "Gehenna, Jerusalem",
+  "caption": "Small valley located in Jerusalem.",
+  "credit": "Michal Levinsky, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36362381"
+ }
+]

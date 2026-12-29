@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2966a6a764",
+  "year": 1953,
+  "lat": 31.2333,
+  "lon": 34.6625,
+  "ratio": 0.988,
+  "place": "Israeli Air Force flight course",
+  "caption": "A two-seat Meteor training jet.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113742390"
+ },
+ {
+  "id": "39cbba4dec",
+  "year": 1926,
+  "lat": 32.5665,
+  "lon": 35.3716,
+  "ratio": 1.742,
+  "place": "Geva",
+  "caption": "In the chicken coop.",
+  "credit": "Israel Lustig, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=160773394"
+ },
+ {
+  "id": "6bc41613c4",
+  "year": 1965,
+  "lat": 32.1115,
+  "lon": 34.8065,
+  "ratio": 0.679,
+  "place": "Raymond and Beverly Sackler Faculty of Exact Sciences, Tel Aviv",
+  "caption": "A university laboratory.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807536"
+ },
+ {
+  "id": "1bc53ce585",
+  "year": 2022,
+  "lat": 32.5208,
+  "lon": 34.9339,
+  "ratio": 1.778,
+  "place": "Al-Zughraniya",
+  "caption": "Khan Zar'uniya.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=128584958"
+ },
+ {
+  "id": "9e8904c713",
+  "year": 2016,
+  "lat": 32.7026,
+  "lon": 35.2981,
+  "ratio": 1.29,
+  "place": "Basilica of the Annunciation, Nazareth",
+  "caption": "The front of the basilica.",
+  "credit": "Konrad Summers, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47920908"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "daf17ec5db",
+  "year": 1938,
+  "lat": 33.0876,
+  "lon": 35.1735,
+  "ratio": 1.5,
+  "place": "Hanita",
+  "caption": "Putting up the first hut.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59179962"
+ },
+ {
+  "id": "d32a7c7c8e",
+  "year": 1957,
+  "lat": 32.7239,
+  "lon": 35.1272,
+  "ratio": 1.013,
+  "place": "Kiryat Tiv'on",
+  "caption": "The town in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114005766"
+ },
+ {
+  "id": "82ba871297",
+  "year": 2023,
+  "lat": 31.776,
+  "lon": 34.631,
+  "ratio": 1.5,
+  "place": "Communal Forest Garden, Rova Teit Vav, Ashdod",
+  "caption": "Communal forest garden in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=141687089"
+ },
+ {
+  "id": "677c2ec3c3",
+  "year": 2009,
+  "lat": 30.8494,
+  "lon": 34.7886,
+  "ratio": 1.333,
+  "place": "Midreshet Ben-Gurion",
+  "caption": "Nahal Zin.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7432447"
+ },
+ {
+  "id": "5ddc211b69",
+  "year": 1971,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.5,
+  "place": "Kfar Giladi",
+  "caption": "General view.",
+  "credit": "Dafnai Ish Shalom, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155033974"
+ }
+]

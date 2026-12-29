@@ -1,0 +1,67 @@
+[
+ {
+  "id": "da620b709d",
+  "year": 2012,
+  "lat": 31.753,
+  "lon": 34.976,
+  "ratio": 1.333,
+  "place": "ישעי",
+  "caption": "תל קייפה.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=30192479"
+ },
+ {
+  "id": "39847d8d77",
+  "year": 1943,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.008,
+  "place": "ניר דוד",
+  "caption": "הקיבוץ ב-1943.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70489252"
+ },
+ {
+  "id": "6ac268b3e5",
+  "year": 1956,
+  "lat": 31.4724,
+  "lon": 35.3815,
+  "ratio": 0.988,
+  "place": "נחל דוד",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113652616"
+ },
+ {
+  "id": "c9e5bc974d",
+  "year": 2024,
+  "lat": 31.9638,
+  "lon": 34.8076,
+  "ratio": 1.446,
+  "place": "בית הספר חביב, ראשון לציון",
+  "caption": "בית הספר העברי הראשון.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=166663487"
+ },
+ {
+  "id": "b7aa8ea929",
+  "year": 1969,
+  "lat": 31.4239,
+  "lon": 34.4897,
+  "ratio": 1.248,
+  "place": "בארי",
+  "caption": "הרפת.",
+  "credit": "אלכס סטרז'מיסטר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154262130"
+ }
+]

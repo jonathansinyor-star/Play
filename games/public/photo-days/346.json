@@ -1,0 +1,67 @@
+[
+ {
+  "id": "80167dcdb1",
+  "year": 2011,
+  "lat": 32.4989,
+  "lon": 34.8912,
+  "ratio": 1.506,
+  "place": "קיסריה",
+  "caption": "שרידים עתיקים.",
+  "credit": "DerHexer , Wikimedia Commons, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=21635766"
+ },
+ {
+  "id": "093aa95f47",
+  "year": 2020,
+  "lat": 31.7739,
+  "lon": 34.6658,
+  "ratio": 1.778,
+  "place": "תחנת הרכבת אשדוד – עד הלום – מטרופול",
+  "caption": "תחנת הרכבת ב-2020.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=98742333"
+ },
+ {
+  "id": "d7b3dc7fd8",
+  "year": 1975,
+  "lat": 31.7858,
+  "lon": 35.2131,
+  "ratio": 0.667,
+  "place": "זהרי חמה, ירושלים",
+  "caption": "שעון השמש ברחוב יפו.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003509"
+ },
+ {
+  "id": "ecb4b9186c",
+  "year": 1943,
+  "lat": 32.4911,
+  "lon": 35.5311,
+  "ratio": 1.013,
+  "place": "נווה איתן",
+  "caption": "הקיבוץ ב-1943.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70489075"
+ },
+ {
+  "id": "5d41533ad7",
+  "year": 1959,
+  "lat": 32.0797,
+  "lon": 34.7678,
+  "ratio": 1.5,
+  "place": "מלון דן תל אביב",
+  "caption": "המלון מול הים.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150544104"
+ }
+]

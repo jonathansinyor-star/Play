@@ -1,0 +1,67 @@
+[
+ {
+  "id": "30f3708178",
+  "year": 1957,
+  "lat": 32.8818,
+  "lon": 35.5773,
+  "ratio": 1.049,
+  "place": "Monastery of the Holy Apostles",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113947804"
+ },
+ {
+  "id": "106744c1ae",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.31,
+  "place": "HaGoshrim",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143660099"
+ },
+ {
+  "id": "748bf8151c",
+  "year": 2015,
+  "lat": 31.9647,
+  "lon": 34.8073,
+  "ratio": 1.5,
+  "place": "Heismann House, Rishon LeZion",
+  "caption": "The building in 2015.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44152108"
+ },
+ {
+  "id": "4c6ba26b99",
+  "year": 2018,
+  "lat": 31.7796,
+  "lon": 35.2258,
+  "ratio": 1.78,
+  "place": "New Gate, Jerusalem",
+  "caption": "The town in 2018.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=164026352"
+ },
+ {
+  "id": "294cbbb196",
+  "year": 1947,
+  "lat": 31.7886,
+  "lon": 34.7053,
+  "ratio": 1.494,
+  "place": "Gan-Yavne",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149486360"
+ }
+]

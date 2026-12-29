@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e7816f4ef9",
+  "year": 2019,
+  "lat": 31.7953,
+  "lon": 35.2019,
+  "ratio": 0.562,
+  "place": "Jerusalem – Yitzhak Navon railway station",
+  "caption": "Railway station in Jerusalem.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=97149087"
+ },
+ {
+  "id": "9e1b6af98a",
+  "year": 1920,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.43,
+  "place": "Port of Haifa",
+  "caption": "The port dock.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=91002836"
+ },
+ {
+  "id": "dabe94a7b0",
+  "year": 2000,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.333,
+  "place": "Masada",
+  "caption": "Ancient remains.",
+  "credit": "Daniel Ventura, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004242"
+ },
+ {
+  "id": "003c3f6df3",
+  "year": 2013,
+  "lat": 32.5137,
+  "lon": 35.111,
+  "ratio": 1.504,
+  "place": "Near Ar'ara",
+  "caption": "Aerial view.",
+  "credit": "Amos Meron, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30190087"
+ },
+ {
+  "id": "ce2bafb469",
+  "year": 1959,
+  "lat": 29.5328,
+  "lon": 34.8903,
+  "ratio": 1.017,
+  "place": "Nahal Gishron",
+  "caption": "The site in 1959.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114034736"
+ }
+]

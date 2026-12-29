@@ -1,0 +1,67 @@
+[
+ {
+  "id": "422ba41e93",
+  "year": 1950,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 0.982,
+  "place": "יפו",
+  "caption": "השכונה ב-1950.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745571"
+ },
+ {
+  "id": "7b3df97962",
+  "year": 2017,
+  "lat": 31.9035,
+  "lon": 34.9832,
+  "ratio": 1.78,
+  "place": "מודיעין־מכבים־רעות",
+  "caption": "חורבת אשון.",
+  "credit": "Bukvoed, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=60036822"
+ },
+ {
+  "id": "51f4920247",
+  "year": 1966,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.517,
+  "place": "גינוסר",
+  "caption": "הקיבוץ ב-1966.",
+  "credit": "שלום נקר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127087148"
+ },
+ {
+  "id": "9d6c497bbb",
+  "year": 1958,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 0.994,
+  "place": "נמל חיפה",
+  "caption": "קרקס מדרנו מגיע לנמל.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733730"
+ },
+ {
+  "id": "81fe8760da",
+  "year": 2008,
+  "lat": 32.9431,
+  "lon": 35.0797,
+  "ratio": 1.333,
+  "place": "בוסתן הגליל",
+  "caption": "המושב ב-2008.",
+  "credit": "Pazit Polak, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47880506"
+ }
+]

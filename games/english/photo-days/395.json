@@ -1,0 +1,67 @@
+[
+ {
+  "id": "61b8495c95",
+  "year": 2020,
+  "lat": 32.9075,
+  "lon": 35.4808,
+  "ratio": 1.778,
+  "place": "Near Huqoq",
+  "caption": "Landscape.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=87318039"
+ },
+ {
+  "id": "abf8036689",
+  "year": 1962,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 0.956,
+  "place": "Ein Harod",
+  "caption": "The kibbutz in 1962.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729077"
+ },
+ {
+  "id": "ca2bb5ea2e",
+  "year": 2012,
+  "lat": 31.9886,
+  "lon": 34.9125,
+  "ratio": 1.498,
+  "place": "Airport City",
+  "caption": "Aerial view.",
+  "credit": "Sharshar, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=25106395"
+ },
+ {
+  "id": "66b7510441",
+  "year": 1972,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.648,
+  "place": "Kfar Blum",
+  "caption": "The Omer festival.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=123319944"
+ },
+ {
+  "id": "2fc764e9a3",
+  "year": 1940,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.532,
+  "place": "Beit Zera",
+  "caption": "The old kitchen.",
+  "credit": "Unknown author, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153008173"
+ }
+]

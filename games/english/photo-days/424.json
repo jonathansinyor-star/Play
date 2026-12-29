@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a374dfd083",
+  "year": 1979,
+  "lat": 31.2277,
+  "lon": 34.2846,
+  "ratio": 1.519,
+  "place": "Kerem Shalom",
+  "caption": "Everyday life in the kibbutz.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150221121"
+ },
+ {
+  "id": "e1eb15ee8b",
+  "year": 2018,
+  "lat": 31.7908,
+  "lon": 35.2196,
+  "ratio": 1.333,
+  "place": "Kaminetz Yeshiva, Jerusalem",
+  "caption": "Was founded 1945 in Jerusalem by a son and son-in-law of Boruch Ber Leibowitz.",
+  "credit": "Kapdaniko, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73706523"
+ },
+ {
+  "id": "ddca8ab2d8",
+  "year": 1949,
+  "lat": 31.335,
+  "lon": 34.3958,
+  "ratio": 1.449,
+  "place": "Nirim",
+  "caption": "The kibbutz in 1949.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114046492"
+ },
+ {
+  "id": "cfa0f6d0b2",
+  "year": 1950,
+  "lat": 32.05,
+  "lon": 34.7833,
+  "ratio": 0.969,
+  "place": "Hatikva Quarter, Tel Aviv",
+  "caption": "The neighborhood in 1950.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112999650"
+ },
+ {
+  "id": "d074d9c94b",
+  "year": 2013,
+  "lat": 32.7897,
+  "lon": 35.0053,
+  "ratio": 1.333,
+  "place": "Ruppin Interchange, Haifa",
+  "caption": "The interchange in 2013.",
+  "credit": "Tomer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30740802"
+ }
+]

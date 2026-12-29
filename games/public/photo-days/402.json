@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3e8fe4b14f",
+  "year": 2016,
+  "lat": 32.1792,
+  "lon": 34.8523,
+  "ratio": 1.778,
+  "place": "תחנת הרכבת רעננה מערב",
+  "caption": "תחנת הרכבת ב-2016.",
+  "credit": "דוד שי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=53343060"
+ },
+ {
+  "id": "56acaf550c",
+  "year": 1933,
+  "lat": 32.8339,
+  "lon": 34.9817,
+  "ratio": 1.323,
+  "place": "בת גלים, חיפה",
+  "caption": "השכונה והים, במבט מהכרמל.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546491"
+ },
+ {
+  "id": "3049dcea8e",
+  "year": 1973,
+  "lat": 31.7722,
+  "lon": 35.2288,
+  "ratio": 1.5,
+  "place": "בזיליקת הדורמיציון, ירושלים",
+  "caption": "הכנסייה במבט מחומת העיר.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003406"
+ },
+ {
+  "id": "982b84ccdd",
+  "year": 1950,
+  "lat": 32.6324,
+  "lon": 35.0665,
+  "ratio": 1.5,
+  "place": "אליקים",
+  "caption": "הצבת שלט המושב החדש אליקים.",
+  "credit": "Théodore Brauner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=3403387"
+ },
+ {
+  "id": "2bd1d99361",
+  "year": 2017,
+  "lat": 30.9876,
+  "lon": 34.9016,
+  "ratio": 1.78,
+  "place": "אגם ירוחם",
+  "caption": "מאגר מים בנגב.",
+  "credit": "זאב שטיין, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=152272779"
+ }
+]

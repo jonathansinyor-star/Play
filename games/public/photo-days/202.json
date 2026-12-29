@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d081fcabef",
+  "year": 2024,
+  "lat": 31.7842,
+  "lon": 34.6608,
+  "ratio": 1.5,
+  "place": "מרכז מסחרי רובע ט'",
+  "caption": "המרכז המסחרי, בדצמבר.",
+  "credit": "HiyoriX, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=157067083"
+ },
+ {
+  "id": "07e520f74d",
+  "year": 1973,
+  "lat": 31.9828,
+  "lon": 34.8069,
+  "ratio": 1.585,
+  "place": "נחלת יהודה",
+  "caption": "ניקוי הרפת בבית הספר החקלאי.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149908204"
+ },
+ {
+  "id": "4aedf3c11d",
+  "year": 1960,
+  "lat": 32.8799,
+  "lon": 35.4958,
+  "ratio": 1.724,
+  "place": "חוקוק",
+  "caption": "בריכת הילדים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=177652241"
+ },
+ {
+  "id": "b5b177dee0",
+  "year": 1937,
+  "lat": 33.0561,
+  "lon": 35.6042,
+  "ratio": 1.5,
+  "place": "יסוד המעלה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150185711"
+ },
+ {
+  "id": "ad32964855",
+  "year": 2012,
+  "lat": 32.9175,
+  "lon": 35.2002,
+  "ratio": 1.339,
+  "place": "ליד ג׳וליס",
+  "caption": "אזור כרמיאל.",
+  "credit": "AndreyHohutkin, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54753542"
+ }
+]

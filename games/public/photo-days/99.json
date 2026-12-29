@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fee090dd08",
+  "year": 2021,
+  "lat": 31.2566,
+  "lon": 34.7951,
+  "ratio": 0.75,
+  "place": "בניין המגירות, באר שבע",
+  "caption": "מגדל מגורים בבאר שבע.",
+  "credit": "סבתא דינה מקסטינה, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=105286530"
+ },
+ {
+  "id": "374d4d1c2c",
+  "year": 1957,
+  "lat": 29.5322,
+  "lon": 34.9404,
+  "ratio": 1.5,
+  "place": "נמל אילת",
+  "caption": "אונייה דנית וספינת חיל הים.",
+  "credit": "GPO photographer, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=12258302"
+ },
+ {
+  "id": "6b814113b8",
+  "year": 2009,
+  "lat": 31.7671,
+  "lon": 35.1624,
+  "ratio": 1.333,
+  "place": "ליד אורה",
+  "caption": "בית ישן עם מגן דוד.",
+  "credit": "zeevveez, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=36200666"
+ },
+ {
+  "id": "026c1ec10e",
+  "year": 1967,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 0.976,
+  "place": "דפנה",
+  "caption": "שבועות בקיבוץ.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113726687"
+ },
+ {
+  "id": "781f1459f8",
+  "year": 1936,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.542,
+  "place": "הזורע",
+  "caption": "מבנה הבטון הראשון, המטבח.",
+  "credit": "אשר בנארי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145434218"
+ }
+]

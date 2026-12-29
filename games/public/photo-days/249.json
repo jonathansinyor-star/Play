@@ -1,0 +1,67 @@
+[
+ {
+  "id": "918ba5f772",
+  "year": 1925,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.589,
+  "place": "עין חרוד",
+  "caption": "חדר האוכל של הוותיקים.",
+  "credit": "יוסף שוויק, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=90112940"
+ },
+ {
+  "id": "f372e825f3",
+  "year": 1987,
+  "lat": 31.8084,
+  "lon": 34.6444,
+  "ratio": 0.964,
+  "place": "הספרייה העירונית של אשדוד",
+  "caption": "מדור המבוגרים בספרייה.",
+  "credit": "Municipality of Ashdod, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=132429401"
+ },
+ {
+  "id": "409b676016",
+  "year": 1950,
+  "lat": 32.7608,
+  "lon": 35.0454,
+  "ratio": 1.446,
+  "place": "גבעת נשר",
+  "caption": "עצרת יום הזיכרון.",
+  "credit": "Shalom Strassberg, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=110172295"
+ },
+ {
+  "id": "ca58a25c3e",
+  "year": 2025,
+  "lat": 32.928,
+  "lon": 35.1569,
+  "ratio": 1.333,
+  "place": "ליד ג'דיידה-מכר",
+  "caption": "מסגד א-נור בג'דיידה.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=174477617"
+ },
+ {
+  "id": "d58af4693b",
+  "year": 2013,
+  "lat": 32.3006,
+  "lon": 34.8996,
+  "ratio": 2.027,
+  "place": "פרדסיה",
+  "caption": "מבט מהאוויר.",
+  "credit": "Amos Meron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31155159"
+ }
+]

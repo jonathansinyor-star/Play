@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0dc0946c40",
+  "year": 2012,
+  "lat": 33.0514,
+  "lon": 35.4143,
+  "ratio": 1.333,
+  "place": "Kfar Bar'am",
+  "caption": "The village in 2012.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=30192280"
+ },
+ {
+  "id": "38eb6532b8",
+  "year": 2021,
+  "lat": 32.705,
+  "lon": 35.5656,
+  "ratio": 1.778,
+  "place": "Bitaniya Tachtit",
+  "caption": "The site in 2021.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112307659"
+ },
+ {
+  "id": "ffa03db7bb",
+  "year": 1957,
+  "lat": 31.3003,
+  "lon": 34.424,
+  "ratio": 1.07,
+  "place": "Sheikh Nuran Grave",
+  "caption": "The building in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114009797"
+ },
+ {
+  "id": "0d72fb3816",
+  "year": 1970,
+  "lat": 32.0603,
+  "lon": 34.7786,
+  "ratio": 1.511,
+  "place": "Old Tel Aviv central bus station",
+  "caption": "Newspaper sellers at the central bus station.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151041558"
+ },
+ {
+  "id": "2f41c7eaf2",
+  "year": 1940,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 0.988,
+  "place": "Dafna",
+  "caption": "Ruins near the kibbutz.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70418829"
+ }
+]

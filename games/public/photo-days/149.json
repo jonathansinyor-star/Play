@@ -1,0 +1,67 @@
+[
+ {
+  "id": "140e207f1e",
+  "year": 2010,
+  "lat": 32.0612,
+  "lon": 34.7914,
+  "ratio": 1.333,
+  "place": "היכל מנורה מבטחים, תל אביב",
+  "caption": "ההיכל ביד אליהו.",
+  "credit": "MathKnight, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=10341685"
+ },
+ {
+  "id": "47115eb0e1",
+  "year": 1953,
+  "lat": 32.975,
+  "lon": 35.6039,
+  "ratio": 1.5,
+  "place": "כפר הנשיא",
+  "caption": "מבט כללי.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150186541"
+ },
+ {
+  "id": "7d569076ef",
+  "year": 1949,
+  "lat": 31.2416,
+  "lon": 34.791,
+  "ratio": 0.669,
+  "place": "בית החולים הדסה בבאר שבע",
+  "caption": "מרפאה של ויצ\"ו.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=22522796"
+ },
+ {
+  "id": "5d7469266d",
+  "year": 2020,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.778,
+  "place": "ניר דוד",
+  "caption": "נחל העמל בקיבוץ, באוגוסט.",
+  "credit": "צילום רחפן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=115339399"
+ },
+ {
+  "id": "cc0fb906a9",
+  "year": 1964,
+  "lat": 31.8124,
+  "lon": 34.6465,
+  "ratio": 0.995,
+  "place": "רובע א', אשדוד",
+  "caption": "השכונה ב-1964.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714165"
+ }
+]

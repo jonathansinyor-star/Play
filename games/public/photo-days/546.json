@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b1e8eecb4d",
+  "year": 2006,
+  "lat": 29.5554,
+  "lon": 34.9591,
+  "ratio": 1.333,
+  "place": "אילת",
+  "caption": "מלון מג'יק פאלאס.",
+  "credit": "Henrik Sendelbach, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=572316"
+ },
+ {
+  "id": "7a4f97c5b3",
+  "year": 2022,
+  "lat": 31.7761,
+  "lon": 35.1993,
+  "ratio": 1.327,
+  "place": "אצטדיון גבעת רם, ירושלים",
+  "caption": "תחרויות המכבייה.",
+  "credit": "מנחם אביבי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=121121090"
+ },
+ {
+  "id": "504ac3d732",
+  "year": 1947,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.442,
+  "place": "קריית חיים, חיפה",
+  "caption": "סניף קופת חולים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70549465"
+ },
+ {
+  "id": "dcc9acbd1e",
+  "year": 2013,
+  "lat": 32.0855,
+  "lon": 34.7727,
+  "ratio": 1.5,
+  "place": "רחוב דיזנגוף, תל אביב",
+  "caption": "שורת בתי באוהאוס.",
+  "credit": "Martin Furtschegger, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=56461169"
+ },
+ {
+  "id": "6e4d2e85bc",
+  "year": 1953,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 0.969,
+  "place": "תל יוסף",
+  "caption": "הקיבוץ ב-1953.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113670408"
+ }
+]

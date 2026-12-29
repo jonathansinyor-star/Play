@@ -1,0 +1,67 @@
+[
+ {
+  "id": "19a4b3c59c",
+  "year": 1951,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.602,
+  "place": "תל יוסף",
+  "caption": "שיכון משפחות חדש.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146402424"
+ },
+ {
+  "id": "3dd5dfc382",
+  "year": 2017,
+  "lat": 32.825,
+  "lon": 34.9692,
+  "ratio": 1.333,
+  "place": "האקדמית גורדון, חיפה",
+  "caption": "מכללה אקדמית ישראלית לחינוך.",
+  "credit": "Liron Dorfman, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=55347350"
+ },
+ {
+  "id": "709620978b",
+  "year": 1945,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 0.833,
+  "place": "הזורע",
+  "caption": "עבודה בשדה.",
+  "credit": "פריץ שלזינגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154031119"
+ },
+ {
+  "id": "1d56c24b71",
+  "year": 1967,
+  "lat": 31.7697,
+  "lon": 35.2142,
+  "ratio": 1.494,
+  "place": "משכן הנשיא, ירושלים",
+  "caption": "שגריר בוליביה מגיש כתב אמנה לנשיא שזר.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=81758044"
+ },
+ {
+  "id": "c635a86c98",
+  "year": 2013,
+  "lat": 32.1046,
+  "lon": 34.7762,
+  "ratio": 1.5,
+  "place": "תחנת הכוח רדינג, תל אביב",
+  "caption": "תחנת הכוח החופית הראשונה.",
+  "credit": "עופר צור, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28877346"
+ }
+]

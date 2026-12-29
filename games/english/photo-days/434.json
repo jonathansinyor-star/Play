@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8932629874",
+  "year": 1946,
+  "lat": 33.0961,
+  "lon": 35.5505,
+  "ratio": 1.354,
+  "place": "Ramot Naftali Fortress",
+  "caption": "The village in its early days.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149485540"
+ },
+ {
+  "id": "12e771eaad",
+  "year": 1988,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.462,
+  "place": "Jaffa Port",
+  "caption": "The site in 1988.",
+  "credit": "Reuven Abramovich, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004722"
+ },
+ {
+  "id": "29c0c87de2",
+  "year": 2017,
+  "lat": 32.6717,
+  "lon": 35.153,
+  "ratio": 1.333,
+  "place": "Kfar Yehoshua railway station",
+  "caption": "The railway station in 2017.",
+  "credit": "Avisara8, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63346620"
+ },
+ {
+  "id": "7db1ec85cd",
+  "year": 1959,
+  "lat": 32.9228,
+  "lon": 35.0703,
+  "ratio": 1.489,
+  "place": "Jezzar Pasha Mosque, Acre",
+  "caption": "The mosque against Haifa Bay.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=49698557"
+ },
+ {
+  "id": "9594e89ec4",
+  "year": 2014,
+  "lat": 31.239,
+  "lon": 34.7892,
+  "ratio": 1.587,
+  "place": "Old City of Beersheba",
+  "caption": "The town in 2014.",
+  "credit": "Eddau, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31831196"
+ }
+]

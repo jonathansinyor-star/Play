@@ -1,0 +1,67 @@
+[
+ {
+  "id": "633caf3231",
+  "year": 1976,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.598,
+  "place": "מעברות",
+  "caption": "חג העומר בפסח.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142537283"
+ },
+ {
+  "id": "b3bb7a6254",
+  "year": 1950,
+  "lat": 32.8243,
+  "lon": 35.5166,
+  "ratio": 1.0,
+  "place": "מג'דל",
+  "caption": "תושבים ערבים במג'דל בימי הממשל הצבאי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112997700"
+ },
+ {
+  "id": "e67dd2accd",
+  "year": 2019,
+  "lat": 31.9564,
+  "lon": 34.8979,
+  "ratio": 1.348,
+  "place": "כנסיית גאורגיוס הקדוש קוטל הדרקון, לוד",
+  "caption": "כנסייה נוצרית אורתודוקסית בלוד.",
+  "credit": "Konstantin UA, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=95024150"
+ },
+ {
+  "id": "7ce57d2f97",
+  "year": 2011,
+  "lat": 31.7913,
+  "lon": 35.2203,
+  "ratio": 1.6,
+  "place": "בית יהודיוף, ירושלים",
+  "caption": "מבנה מגורים מפואר בירושלים.",
+  "credit": "ekeidar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54327434"
+ },
+ {
+  "id": "e9c027f6d1",
+  "year": 1935,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.022,
+  "place": "ניר דוד",
+  "caption": "חברי ניר דוד בבית אלפא, לפני הקמת הקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148460488"
+ }
+]

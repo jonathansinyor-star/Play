@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9d91bb135c",
+  "year": 1935,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 0.678,
+  "place": "ניר דוד",
+  "caption": "הכפר השכן.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=147327928"
+ },
+ {
+  "id": "090ebc4be0",
+  "year": 2020,
+  "lat": 31.9114,
+  "lon": 34.8136,
+  "ratio": 1.778,
+  "place": "אתר הפרדסנות ע\"ש מינקוב, רחובות",
+  "caption": "שחזור של פרדס ברחובות שמדגים את אופי והווי הפרדסנות העברית של סוף המאה ה-19 ותחילת המאה ה-20.",
+  "credit": "Ariel Manor, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=86935310"
+ },
+ {
+  "id": "c86ad7df35",
+  "year": 1970,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.027,
+  "place": "דגניה א",
+  "caption": "הקיבוץ ב-1970.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727120"
+ },
+ {
+  "id": "feaea994db",
+  "year": 2008,
+  "lat": 32.7022,
+  "lon": 35.2974,
+  "ratio": 0.669,
+  "place": "כנסיית הבשורה, נצרת",
+  "caption": "בזילקה קתולית-פרנציסקנית בעיר נצרת.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5510776"
+ },
+ {
+  "id": "9b5dbae6c7",
+  "year": 1961,
+  "lat": 31.4239,
+  "lon": 34.4897,
+  "ratio": 1.523,
+  "place": "בארי",
+  "caption": "חגיגת יום הולדת ראשון.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=158861509"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fc9b9acc98",
+  "year": 2025,
+  "lat": 31.7866,
+  "lon": 35.2242,
+  "ratio": 1.333,
+  "place": "Mea Shearim, Jerusalem",
+  "caption": "The neighborhood in 2025.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=159303138"
+ },
+ {
+  "id": "af96e4975a",
+  "year": 1948,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.775,
+  "place": "Beit Keshet",
+  "caption": "The Omer harvest.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150312172"
+ },
+ {
+  "id": "3c692671a3",
+  "year": 1975,
+  "lat": 32.1607,
+  "lon": 34.8393,
+  "ratio": 1.415,
+  "place": "HaRishonim High School, Herzliya",
+  "caption": "Municipal high school in Herzliya.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=198838993"
+ },
+ {
+  "id": "4f7033b22c",
+  "year": 2012,
+  "lat": 32.8217,
+  "lon": 34.9918,
+  "ratio": 1.5,
+  "place": "Beit Cris, Haifa",
+  "caption": "The building in 2012.",
+  "credit": "Yakovleva, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22019261"
+ },
+ {
+  "id": "bbdba595a6",
+  "year": 1954,
+  "lat": 31.6314,
+  "lon": 34.7111,
+  "ratio": 0.994,
+  "place": "Hevel Lakhish",
+  "caption": "Landscape.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113657509"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "05367de207",
+  "year": 1959,
+  "lat": 31.783,
+  "lon": 35.2237,
+  "ratio": 1.515,
+  "place": "קול ישראל",
+  "caption": "הזמר שמעון ישראלי באולפן.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14582703"
+ },
+ {
+  "id": "6706d91809",
+  "year": 2020,
+  "lat": 32.1067,
+  "lon": 34.7767,
+  "ratio": 1.333,
+  "place": "תחנת הכוח רדינג, תל אביב",
+  "caption": "שקיעה על תחנת הכוח.",
+  "credit": "M.Antarctica, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=95200715"
+ },
+ {
+  "id": "e238e74a32",
+  "year": 2013,
+  "lat": 32.3345,
+  "lon": 34.9412,
+  "ratio": 1.506,
+  "place": "ליד בורגתא",
+  "caption": "המושב ב-2013.",
+  "credit": "אסף שגיא, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29220306"
+ },
+ {
+  "id": "1f73aef6cc",
+  "year": 2007,
+  "lat": 31.027,
+  "lon": 34.8727,
+  "ratio": 1.517,
+  "place": "ליד ירוחם",
+  "caption": "חווה בנגב.",
+  "credit": "brewbooks, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35078860"
+ },
+ {
+  "id": "4e6b7a45aa",
+  "year": 1934,
+  "lat": 33.2386,
+  "lon": 35.5767,
+  "ratio": 0.709,
+  "place": "האריה השואג",
+  "caption": "פסל האריה השואג.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=128942876"
+ }
+]

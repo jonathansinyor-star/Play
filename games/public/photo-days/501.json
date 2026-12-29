@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e65c0dbdab",
+  "year": 1948,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.002,
+  "place": "נהריה",
+  "caption": "שרידים עתיקים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66564847"
+ },
+ {
+  "id": "519fa204a3",
+  "year": 2021,
+  "lat": 31.2617,
+  "lon": 34.7619,
+  "ratio": 1.333,
+  "place": "פארק הילדים, באר שבע",
+  "caption": "פארק הילדים באר שבע למרגלות מוזיאון לונדע.",
+  "credit": "סבתא דינה מקסטינה, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=105285737"
+ },
+ {
+  "id": "fc9555e614",
+  "year": 1980,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.552,
+  "place": "עין גב",
+  "caption": "עין גב וקרן נפתלי במבט ממערב.",
+  "credit": "Daniel Ventura, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004407"
+ },
+ {
+  "id": "2dcdced7d3",
+  "year": 1956,
+  "lat": 32.2778,
+  "lon": 34.9153,
+  "ratio": 0.982,
+  "place": "קדימה-צורן",
+  "caption": "היישוב ב-1956.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114002298"
+ },
+ {
+  "id": "559f518695",
+  "year": 2008,
+  "lat": 32.0866,
+  "lon": 34.8003,
+  "ratio": 1.333,
+  "place": "פארק צמרת, תל אביב",
+  "caption": "השכונה ב-2008.",
+  "credit": "Vladi mir, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53741606"
+ }
+]

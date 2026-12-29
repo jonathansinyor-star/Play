@@ -1,0 +1,67 @@
+[
+ {
+  "id": "27f6a5bf6b",
+  "year": 2024,
+  "lat": 31.7669,
+  "lon": 35.2233,
+  "ratio": 1.778,
+  "place": "בית העם הטמפלרי, ירושלים",
+  "caption": "החשוב בבתי המושבה הגרמנית בירושלים.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=145599640"
+ },
+ {
+  "id": "e6d6fc2910",
+  "year": 1962,
+  "lat": 32.05,
+  "lon": 34.7833,
+  "ratio": 1.504,
+  "place": "שכונת התקווה, תל אביב",
+  "caption": "הגשר אל השכונה.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151854838"
+ },
+ {
+  "id": "8293dda080",
+  "year": 1999,
+  "lat": 32.9564,
+  "lon": 35.3282,
+  "ratio": 1.264,
+  "place": "חרשים",
+  "caption": "מבט מהאוויר.",
+  "credit": "Tishrey Ronen, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=46503470"
+ },
+ {
+  "id": "016f349250",
+  "year": 1947,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.038,
+  "place": "קריית חיים, חיפה",
+  "caption": "סניף קופת חולים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70549481"
+ },
+ {
+  "id": "b8660f60a0",
+  "year": 2011,
+  "lat": 32.9149,
+  "lon": 35.6227,
+  "ratio": 1.5,
+  "place": "פארק הירדן",
+  "caption": "פארק הירדן בקיץ.",
+  "credit": "Chmee2, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=16238933"
+ }
+]

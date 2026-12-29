@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f58acf4f93",
+  "year": 2013,
+  "lat": 32.8126,
+  "lon": 35.004,
+  "ratio": 1.432,
+  "place": "Al Pasha Complex, Haifa",
+  "caption": "The site in 2013.",
+  "credit": "Iris2014, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36058605"
+ },
+ {
+  "id": "11b7472540",
+  "year": 1953,
+  "lat": 32.975,
+  "lon": 35.6039,
+  "ratio": 1.587,
+  "place": "Kfar HaNassi",
+  "caption": "General view.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150186540"
+ },
+ {
+  "id": "40315199b4",
+  "year": 2020,
+  "lat": 33.1151,
+  "lon": 35.5568,
+  "ratio": 0.75,
+  "place": "HaReut Museum",
+  "caption": "The museum in 2020.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=96907589"
+ },
+ {
+  "id": "2a36a8350b",
+  "year": 1965,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.425,
+  "place": "Hamadia",
+  "caption": "Purim at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173413492"
+ },
+ {
+  "id": "217a9f7eb9",
+  "year": 1937,
+  "lat": 31.7317,
+  "lon": 34.836,
+  "ratio": 0.683,
+  "place": "Kfar Menahem",
+  "caption": "Work on a water drilling tower.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149546347"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6e587138ee",
+  "year": 2020,
+  "lat": 31.8508,
+  "lon": 34.7105,
+  "ratio": 1.778,
+  "place": "Ashdod North Interchange Westwards",
+  "caption": "The interchange in 2020.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=98854031"
+ },
+ {
+  "id": "136586287a",
+  "year": 1964,
+  "lat": 31.8675,
+  "lon": 34.9594,
+  "ratio": 0.99,
+  "place": "Ayalon Valley",
+  "caption": "Landscape.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66512078"
+ },
+ {
+  "id": "4e19d2c51a",
+  "year": 2008,
+  "lat": 32.8274,
+  "lon": 34.9896,
+  "ratio": 1.327,
+  "place": "Haifa",
+  "caption": "The Baha'i gardens.",
+  "credit": "Pazit Polak, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47880876"
+ },
+ {
+  "id": "886b02839a",
+  "year": 1949,
+  "lat": 32.0519,
+  "lon": 34.7594,
+  "ratio": 1.435,
+  "place": "Alhambra Cinema, Jaffa",
+  "caption": "A large choir in the Alhambra cinema, in March.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6425022"
+ },
+ {
+  "id": "bc44852f62",
+  "year": 1957,
+  "lat": 31.7994,
+  "lon": 35.2189,
+  "ratio": 1.019,
+  "place": "Tombs of the Sanhedrin, Jerusalem",
+  "caption": "Underground complex of 63 rock-cut tombs in Jerusalem.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995308"
+ }
+]

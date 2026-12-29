@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8a272f687c",
+  "year": 1954,
+  "lat": 32.7042,
+  "lon": 35.1281,
+  "ratio": 0.981,
+  "place": "בית שערים",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113320463"
+ },
+ {
+  "id": "d797648806",
+  "year": 2017,
+  "lat": 32.0962,
+  "lon": 34.8859,
+  "ratio": 1.778,
+  "place": "פתח תקווה",
+  "caption": "מכונית מרקורי קומט ישנה.",
+  "credit": "Юкатан, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=54922080"
+ },
+ {
+  "id": "38bbd3e361",
+  "year": 2009,
+  "lat": 31.4111,
+  "lon": 35.3794,
+  "ratio": 1.506,
+  "place": "ליד עין גדי",
+  "caption": "ים המלח.",
+  "credit": "Ted Chi, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=45793175"
+ },
+ {
+  "id": "19615c75b8",
+  "year": 1949,
+  "lat": 31.7864,
+  "lon": 35.2101,
+  "ratio": 1.489,
+  "place": "רחוב יפו, ירושלים",
+  "caption": "זירת פיצוץ במרכז העיר.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52335855"
+ },
+ {
+  "id": "1d5527f190",
+  "year": 2002,
+  "lat": 31.0379,
+  "lon": 34.7177,
+  "ratio": 1.333,
+  "place": "מצפה רביבים",
+  "caption": "מטוס ליד המצודה.",
+  "credit": "NadavBloch, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43216457"
+ }
+]

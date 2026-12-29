@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5d902f1627",
+  "year": 1973,
+  "lat": 31.7722,
+  "lon": 35.2288,
+  "ratio": 1.5,
+  "place": "Dormition Church, Jerusalem",
+  "caption": "The abbey beside the Old City.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003404"
+ },
+ {
+  "id": "170b8f73ec",
+  "year": 2016,
+  "lat": 32.0836,
+  "lon": 34.7982,
+  "ratio": 1.509,
+  "place": "Tel Aviv – Savidor Central railway station",
+  "caption": "The station in May.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146372442"
+ },
+ {
+  "id": "d51e96c7c0",
+  "year": 2024,
+  "lat": 31.7938,
+  "lon": 34.629,
+  "ratio": 1.333,
+  "place": "Ashdod Marina Lake",
+  "caption": "Artificial lake in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144357513"
+ },
+ {
+  "id": "93fe9bf839",
+  "year": 1955,
+  "lat": 32.4339,
+  "lon": 35.4144,
+  "ratio": 0.981,
+  "place": "Mount Gilboa",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113689579"
+ },
+ {
+  "id": "36a6ee58f7",
+  "year": 1949,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.538,
+  "place": "Lavi",
+  "caption": "The day the settlement was founded.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144112278"
+ }
+]

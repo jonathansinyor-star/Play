@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1cf842627e",
+  "year": 1945,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 0.992,
+  "place": "דגניה ב׳",
+  "caption": "בין עצי התמר.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70525147"
+ },
+ {
+  "id": "a187fd94e8",
+  "year": 1964,
+  "lat": 31.7741,
+  "lon": 35.1806,
+  "ratio": 1.494,
+  "place": "הר הרצל, ירושלים",
+  "caption": "קבר הרצל.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151657756"
+ },
+ {
+  "id": "d49a78df9c",
+  "year": 2026,
+  "lat": 32.0896,
+  "lon": 34.7702,
+  "ratio": 1.5,
+  "place": "גן העצמאות, תל אביב",
+  "caption": "הגן ב-20 בינואר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185196169"
+ },
+ {
+  "id": "a6d4e7b864",
+  "year": 1958,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 0.667,
+  "place": "גינוסר",
+  "caption": "הקיבוץ ב-1958.",
+  "credit": "שלום נקר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127286722"
+ },
+ {
+  "id": "66c0daa3a1",
+  "year": 2008,
+  "lat": 29.5267,
+  "lon": 34.9359,
+  "ratio": 1.333,
+  "place": "ריף הדולפינים, אילת",
+  "caption": "אתר תיירות בחוף הדרומי של אילת.",
+  "credit": "Limor Noah, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63495358"
+ }
+]

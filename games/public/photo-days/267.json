@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c39ef5cbb6",
+  "year": 2023,
+  "lat": 31.808,
+  "lon": 34.6452,
+  "ratio": 1.5,
+  "place": "מרכז מסחרי רובע א', אשדוד",
+  "caption": "ציור קיר במרכז הקניות.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=141729351"
+ },
+ {
+  "id": "03b4d58950",
+  "year": 1934,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.491,
+  "place": "קריית חיים, חיפה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301201"
+ },
+ {
+  "id": "50afb5b323",
+  "year": 1970,
+  "lat": 32.1,
+  "lon": 34.81,
+  "ratio": 1.5,
+  "place": "פארק הירקון, תל אביב",
+  "caption": "תלמידים בחגיגת ביכורים בשבועות.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807661"
+ },
+ {
+  "id": "0f8202a0b1",
+  "year": 2013,
+  "lat": 32.5997,
+  "lon": 35.1083,
+  "ratio": 1.5,
+  "place": "ג'וערה",
+  "caption": "גבעה ששימשה את ארגון ה\"הגנה\" כבסיס הדרכה.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28307957"
+ },
+ {
+  "id": "2c67e878f8",
+  "year": 1957,
+  "lat": 32.75,
+  "lon": 35.35,
+  "ratio": 1.043,
+  "place": "כפר כנא",
+  "caption": "היישוב ב-1957.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114003338"
+ }
+]

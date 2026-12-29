@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a3911b1d6d",
+  "year": 2025,
+  "lat": 33.0818,
+  "lon": 35.2299,
+  "ratio": 1.333,
+  "place": "Arab al-Aramshe",
+  "caption": "Landscape.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=158248551"
+ },
+ {
+  "id": "ff21372ce3",
+  "year": 1948,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.0,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1948.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113726933"
+ },
+ {
+  "id": "6c2b8eeaaa",
+  "year": 1953,
+  "lat": 32.8719,
+  "lon": 35.5503,
+  "ratio": 0.994,
+  "place": "Church of the Primacy of St. Peter",
+  "caption": "The church on the shore of the Sea of Galilee.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114004384"
+ },
+ {
+  "id": "57dc21379d",
+  "year": 1970,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.474,
+  "place": "Tel Yosef",
+  "caption": "Farm tools from the metal factory.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146265304"
+ },
+ {
+  "id": "d2170ef905",
+  "year": 2010,
+  "lat": 32.0731,
+  "lon": 34.7686,
+  "ratio": 1.588,
+  "place": "November 2 Square, Tel Aviv",
+  "caption": "A postcard from the poet Bialik.",
+  "credit": "yosssico, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=10179802"
+ }
+]

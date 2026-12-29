@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d9e673942a",
+  "year": 2006,
+  "lat": 32.8075,
+  "lon": 35.0237,
+  "ratio": 1.333,
+  "place": "Haifa",
+  "caption": "The town in 2006.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35535652"
+ },
+ {
+  "id": "b043ae3dd2",
+  "year": 1957,
+  "lat": 32.881,
+  "lon": 35.5754,
+  "ratio": 1.022,
+  "place": "Capernaum synagogue",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113947766"
+ },
+ {
+  "id": "665e5dd4f2",
+  "year": 2012,
+  "lat": 30.9737,
+  "lon": 34.9753,
+  "ratio": 1.333,
+  "place": "Oil exploration camp in Mount Avnon, Yeruham",
+  "caption": "The oil exploration camp.",
+  "credit": "Amirber, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21435257"
+ },
+ {
+  "id": "223e978412",
+  "year": 2019,
+  "lat": 32.0525,
+  "lon": 34.7503,
+  "ratio": 1.893,
+  "place": "Jaffa Port",
+  "caption": "A hangar at the port.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=80480922"
+ },
+ {
+  "id": "84d3bf84b0",
+  "year": 1946,
+  "lat": 32.6783,
+  "lon": 34.9312,
+  "ratio": 0.992,
+  "place": "Neve Yam",
+  "caption": "The Gordonia Maapilim group at the kibbutz.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70542839"
+ }
+]

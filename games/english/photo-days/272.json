@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3ba15262e9",
+  "year": 2016,
+  "lat": 29.5533,
+  "lon": 34.9646,
+  "ratio": 1.538,
+  "place": "Ice Park and Mall, Eilat",
+  "caption": "The ice rink mall in Eilat.",
+  "credit": "Tiia Monto, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=46988346"
+ },
+ {
+  "id": "9a68e15ba1",
+  "year": 1951,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.388,
+  "place": "Nazareth",
+  "caption": "The fruit and vegetable market.",
+  "credit": "Doron Horovitz, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22806828"
+ },
+ {
+  "id": "ee6673956c",
+  "year": 2017,
+  "lat": 32.1068,
+  "lon": 34.9269,
+  "ratio": 1.5,
+  "place": "Antipatris",
+  "caption": "Ancient remains.",
+  "credit": "Mila Aviv, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63449108"
+ },
+ {
+  "id": "2da35591c8",
+  "year": 1964,
+  "lat": 33.0436,
+  "lon": 35.4141,
+  "ratio": 0.988,
+  "place": "Kfar Bar'am",
+  "caption": "Ancient remains.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65185100"
+ },
+ {
+  "id": "937390f838",
+  "year": 1946,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.247,
+  "place": "Dafna",
+  "caption": "Work in the field.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59295531"
+ }
+]

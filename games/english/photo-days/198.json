@@ -1,0 +1,67 @@
+[
+ {
+  "id": "167e3668b9",
+  "year": 2011,
+  "lat": 32.0775,
+  "lon": 34.7687,
+  "ratio": 0.664,
+  "place": "Bugrashov street, Tel Aviv",
+  "caption": "A mural by a street artist.",
+  "credit": "Yaffa Phillips, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=157803963"
+ },
+ {
+  "id": "021d4aeec2",
+  "year": 2007,
+  "lat": 32.7043,
+  "lon": 35.3022,
+  "ratio": 0.75,
+  "place": "Nazareth",
+  "caption": "The market across from the Church of the Annunciation.",
+  "credit": "James Emery, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=5108297"
+ },
+ {
+  "id": "017cff4b0f",
+  "year": 1938,
+  "lat": 32.5708,
+  "lon": 34.9517,
+  "ratio": 1.5,
+  "place": "Zichron Yaakov",
+  "caption": "Aerial view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59271104"
+ },
+ {
+  "id": "972b4ce985",
+  "year": 2020,
+  "lat": 31.4043,
+  "lon": 34.7375,
+  "ratio": 1.379,
+  "place": "Shoval",
+  "caption": "The old police station.",
+  "credit": "Crocodile2020, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=93702398"
+ },
+ {
+  "id": "68afb1eff6",
+  "year": 1951,
+  "lat": 31.7741,
+  "lon": 35.1806,
+  "ratio": 1.384,
+  "place": "Mount Herzl, Jerusalem",
+  "caption": "The Zionist Congress.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114032290"
+ }
+]

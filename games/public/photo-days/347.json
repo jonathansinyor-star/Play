@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4ea861d71c",
+  "year": 2020,
+  "lat": 32.4414,
+  "lon": 34.9525,
+  "ratio": 1.333,
+  "place": "תחנת הרכבת חדרה – מזרח",
+  "caption": "תחנת רכבת בעיר חדרה.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=92344926"
+ },
+ {
+  "id": "e2f5098855",
+  "year": 2016,
+  "lat": 32.9512,
+  "lon": 35.0956,
+  "ratio": 1.778,
+  "place": "שמרת",
+  "caption": "הקיבוץ ב-2016.",
+  "credit": "Rosewoman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=9000001245"
+ },
+ {
+  "id": "7227f1bae5",
+  "year": 1953,
+  "lat": 32.8719,
+  "lon": 35.5503,
+  "ratio": 1.0,
+  "place": "כנסיית הבכורה של פטרוס",
+  "caption": "הכנסייה על שפת הכינרת.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114004375"
+ },
+ {
+  "id": "621c2b0fc1",
+  "year": 1964,
+  "lat": 32.7116,
+  "lon": 35.5732,
+  "ratio": 0.983,
+  "place": "סכר דגניה",
+  "caption": "גדות הירדן ליד הסכר.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66520106"
+ },
+ {
+  "id": "4064bc8d87",
+  "year": 1933,
+  "lat": 32.0586,
+  "lon": 34.7707,
+  "ratio": 1.374,
+  "place": "רחוב הרצל, תל אביב",
+  "caption": "הרחוב הראשי של תל אביב.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546137"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3a9e51606b",
+  "year": 1950,
+  "lat": 32.8139,
+  "lon": 34.9871,
+  "ratio": 1.502,
+  "place": "הגנים הבהאיים, חיפה",
+  "caption": "חיפה במבט מהכרמל.",
+  "credit": "צלם לא ידוע, נחתך, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=90904074"
+ },
+ {
+  "id": "9d5f2ea02d",
+  "year": 1937,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.5,
+  "place": "הזורע",
+  "caption": "משפחה מעבירה רהיטים לאוהל.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270015"
+ },
+ {
+  "id": "b202ccb28d",
+  "year": 2023,
+  "lat": 31.752,
+  "lon": 35.1926,
+  "ratio": 1.498,
+  "place": "פיס ארנה ירושלים",
+  "caption": "היכל ספורט בירושלים.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130915010"
+ },
+ {
+  "id": "66455e023d",
+  "year": 2003,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.5,
+  "place": "יפו",
+  "caption": "השכונה ב-2003.",
+  "credit": "ראובן אברמוביץ ציפס, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000005423"
+ },
+ {
+  "id": "92f1360f69",
+  "year": 2008,
+  "lat": 32.8712,
+  "lon": 35.5488,
+  "ratio": 1.494,
+  "place": "ליד גינוסר",
+  "caption": "חוף הכינרת.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5226680"
+ }
+]

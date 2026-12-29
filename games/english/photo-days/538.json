@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a859bf2a14",
+  "year": 1964,
+  "lat": 31.7815,
+  "lon": 35.2176,
+  "ratio": 0.667,
+  "place": "Ben Yehuda Street, Jerusalem",
+  "caption": "US Marines entering the city on the four-day march.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=89173819"
+ },
+ {
+  "id": "a6444948cd",
+  "year": 2008,
+  "lat": 32.1686,
+  "lon": 34.8277,
+  "ratio": 1.279,
+  "place": "Herzliya Park",
+  "caption": "The park in 2008.",
+  "credit": "RonAlmog, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35253935"
+ },
+ {
+  "id": "b207072bfb",
+  "year": 2021,
+  "lat": 30.6103,
+  "lon": 34.7766,
+  "ratio": 1.333,
+  "place": "Mitzpe Ramon alpaca farm",
+  "caption": "A machine for processing alpaca wool.",
+  "credit": "Oronbb, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=179395143"
+ },
+ {
+  "id": "73fd3fa6b7",
+  "year": 1952,
+  "lat": 33.0036,
+  "lon": 35.0925,
+  "ratio": 1.5,
+  "place": "Nahariya",
+  "caption": "A family greeting the father on his return home.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6686233"
+ },
+ {
+  "id": "4c454febba",
+  "year": 1946,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.0,
+  "place": "Kfar Giladi",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533469"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2e8cecf292",
+  "year": 2026,
+  "lat": 32.8056,
+  "lon": 35.0073,
+  "ratio": 1.0,
+  "place": "Haifa",
+  "caption": "Faisal Square.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=198395148"
+ },
+ {
+  "id": "11a19c1b75",
+  "year": 1960,
+  "lat": 32.5056,
+  "lon": 35.4478,
+  "ratio": 0.982,
+  "place": "Gan HaShlosha National Park",
+  "caption": "Visitors relaxing by the water.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65414371"
+ },
+ {
+  "id": "cd8d908597",
+  "year": 2008,
+  "lat": 32.1662,
+  "lon": 34.8428,
+  "ratio": 1.344,
+  "place": "Beit HaEzrach, Herzliya",
+  "caption": "The theater in Herzliya.",
+  "credit": "David Shay, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=4872079"
+ },
+ {
+  "id": "8bf9a8fdf5",
+  "year": 1998,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.494,
+  "place": "Jaffa Port",
+  "caption": "The site in 1998.",
+  "credit": "Reuven Abramovich, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004748"
+ },
+ {
+  "id": "2a9b3308a8",
+  "year": 1946,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.0,
+  "place": "Givat Brenner",
+  "caption": "The veteran members' quarter.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59296667"
+ }
+]

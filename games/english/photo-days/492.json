@@ -1,0 +1,67 @@
+[
+ {
+  "id": "08406b048a",
+  "year": 1957,
+  "lat": 32.881,
+  "lon": 35.5754,
+  "ratio": 1.006,
+  "place": "Capernaum synagogue",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113947814"
+ },
+ {
+  "id": "2ff573df1b",
+  "year": 2024,
+  "lat": 31.8124,
+  "lon": 34.639,
+  "ratio": 2.222,
+  "place": "Mei Ami Beach, Ashdod",
+  "caption": "The beach in 2024.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=147350997"
+ },
+ {
+  "id": "10020f596e",
+  "year": 2011,
+  "lat": 31.2455,
+  "lon": 34.7975,
+  "ratio": 2.0,
+  "place": "Kiryat Ha-Memshala Mall, Beersheba",
+  "caption": "The building in 2011.",
+  "credit": "Eddau, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14495462"
+ },
+ {
+  "id": "089981bef7",
+  "year": 1945,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.747,
+  "place": "Ein Harod",
+  "caption": "The clothing store and seamstress.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146782609"
+ },
+ {
+  "id": "07ee5123de",
+  "year": 1984,
+  "lat": 32.0689,
+  "lon": 34.7748,
+  "ratio": 1.615,
+  "place": "Sheinkin Street, Tel Aviv",
+  "caption": "A Purim street party.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142864872"
+ }
+]

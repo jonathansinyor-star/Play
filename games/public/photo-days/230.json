@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9e982fc86c",
+  "year": 2025,
+  "lat": 31.7977,
+  "lon": 34.6376,
+  "ratio": 1.5,
+  "place": "דמרי הרמוני, אשדוד",
+  "caption": "בניית מגדלים באשדוד.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=170749293"
+ },
+ {
+  "id": "382521a445",
+  "year": 1951,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 1.435,
+  "place": "גן שמואל",
+  "caption": "פורים בקיבוץ.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113969297"
+ },
+ {
+  "id": "305b746eb4",
+  "year": 2009,
+  "lat": 31.7509,
+  "lon": 35.1902,
+  "ratio": 1.356,
+  "place": "אצטדיון טדי, ירושלים",
+  "caption": "אצטדיון כדורגל בירושלים.",
+  "credit": "Little Savage, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=7171640"
+ },
+ {
+  "id": "4cd10f156f",
+  "year": 2004,
+  "lat": 31.42,
+  "lon": 35.387,
+  "ratio": 1.333,
+  "place": "ספא עין גדי",
+  "caption": "המקום ב-2004.",
+  "credit": "buzzard525, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=37662796"
+ },
+ {
+  "id": "0aac7e5410",
+  "year": 1937,
+  "lat": 32.518,
+  "lon": 35.4254,
+  "ratio": 1.386,
+  "place": "חפצי-בה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275479"
+ }
+]

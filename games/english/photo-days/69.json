@@ -1,0 +1,67 @@
+[
+ {
+  "id": "aee43696a9",
+  "year": 1970,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.471,
+  "place": "Hamadia",
+  "caption": "The dining room.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=173401788"
+ },
+ {
+  "id": "386762f49d",
+  "year": 1949,
+  "lat": 31.6609,
+  "lon": 34.6831,
+  "ratio": 0.945,
+  "place": "Negba",
+  "caption": "Hanukkah at the kibbutz.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113291175"
+ },
+ {
+  "id": "0e4e2e34d0",
+  "year": 1954,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 0.984,
+  "place": "Hartuv",
+  "caption": "The moshav in 1954.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113736030"
+ },
+ {
+  "id": "5c956f882f",
+  "year": 2020,
+  "lat": 31.2719,
+  "lon": 34.7815,
+  "ratio": 1.437,
+  "place": "Kaye Academic College of Education, Beersheba",
+  "caption": "The site in 2020.",
+  "credit": "BAswim, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=89155958"
+ },
+ {
+  "id": "82cdaf127f",
+  "year": 2016,
+  "lat": 30.6037,
+  "lon": 34.9383,
+  "ratio": 1.667,
+  "place": "Ein Saharonim",
+  "caption": "Ancient remains.",
+  "credit": "Godot13, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52213142"
+ }
+]

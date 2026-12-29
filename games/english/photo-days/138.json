@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6ec715d40c",
+  "year": 2013,
+  "lat": 32.9625,
+  "lon": 35.5832,
+  "ratio": 1.506,
+  "place": "Tuba-Zangariyye",
+  "caption": "Aerial view.",
+  "credit": "Asaf Sagi, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29220459"
+ },
+ {
+  "id": "89d35ef4d5",
+  "year": 1946,
+  "lat": 33.2478,
+  "lon": 35.5483,
+  "ratio": 1.444,
+  "place": "Misgav Am",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144098309"
+ },
+ {
+  "id": "124498fc8f",
+  "year": 1950,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 0.988,
+  "place": "Nahal Oz",
+  "caption": "Work in the field.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113787126"
+ },
+ {
+  "id": "7867bd37e0",
+  "year": 1964,
+  "lat": 32.7758,
+  "lon": 35.0225,
+  "ratio": 1.489,
+  "place": "Elyachar Central Library",
+  "caption": "The Churchill Auditorium and library under construction.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40184604"
+ },
+ {
+  "id": "3ddf15fdca",
+  "year": 2026,
+  "lat": 32.4741,
+  "lon": 34.9953,
+  "ratio": 1.453,
+  "place": "Near Ein Iron",
+  "caption": "Karkur's square water tower.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=203934802"
+ }
+]

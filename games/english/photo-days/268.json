@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e49bec9c34",
+  "year": 1933,
+  "lat": 31.7761,
+  "lon": 35.2278,
+  "ratio": 1.483,
+  "place": "Tower of David, Jerusalem",
+  "caption": "The citadel, with a bus park beside it.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546229"
+ },
+ {
+  "id": "8d2131f809",
+  "year": 2024,
+  "lat": 31.8085,
+  "lon": 34.657,
+  "ratio": 1.5,
+  "place": "Jabotisnky Boulevard bus lane, Ashdod",
+  "caption": "Bus lane in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144330220"
+ },
+ {
+  "id": "59bd4118be",
+  "year": 2011,
+  "lat": 31.5634,
+  "lon": 34.8477,
+  "ratio": 1.333,
+  "place": "Lakhish",
+  "caption": "Ancient remains.",
+  "credit": "DYKT Mohigan, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=53966471"
+ },
+ {
+  "id": "84b47a427b",
+  "year": 1951,
+  "lat": 32.8121,
+  "lon": 35.0306,
+  "ratio": 0.995,
+  "place": "Kishon Port, Haifa",
+  "caption": "The Kishon stream.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113656308"
+ },
+ {
+  "id": "56af24d2af",
+  "year": 1970,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 1.5,
+  "place": "Safed",
+  "caption": "Aerial view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150982580"
+ }
+]

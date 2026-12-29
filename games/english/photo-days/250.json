@@ -1,0 +1,67 @@
+[
+ {
+  "id": "55bf88b229",
+  "year": 1958,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 0.994,
+  "place": "Port of Haifa",
+  "caption": "The Medrano Circus arriving at the port.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733715"
+ },
+ {
+  "id": "2305981a92",
+  "year": 1964,
+  "lat": 31.7721,
+  "lon": 35.208,
+  "ratio": 0.975,
+  "place": "Monastery of the Holy Cross, Jerusalem",
+  "caption": "The monastery on the edge of the city.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65113077"
+ },
+ {
+  "id": "78f35f7d5a",
+  "year": 2014,
+  "lat": 32.1148,
+  "lon": 34.8433,
+  "ratio": 0.662,
+  "place": "Kiryat Atidim, Tel Aviv",
+  "caption": "High tech district of Tel Aviv.",
+  "credit": "Dvirraz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31094805"
+ },
+ {
+  "id": "49dd58eea8",
+  "year": 2025,
+  "lat": 32.4829,
+  "lon": 35.0261,
+  "ratio": 1.333,
+  "place": "En Esur",
+  "caption": "The town in 2025.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=172764346"
+ },
+ {
+  "id": "393907025d",
+  "year": 1942,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.338,
+  "place": "Tel Yosef",
+  "caption": "The pool.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59277940"
+ }
+]

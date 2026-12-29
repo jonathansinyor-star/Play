@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2cb879c7a2",
+  "year": 1970,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.589,
+  "place": "Beit Keshet",
+  "caption": "The members' club.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150492962"
+ },
+ {
+  "id": "239b6c9586",
+  "year": 1950,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.628,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1950.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=130672114"
+ },
+ {
+  "id": "6f03f3c805",
+  "year": 2019,
+  "lat": 32.8191,
+  "lon": 35.0007,
+  "ratio": 1.562,
+  "place": "Campus HaNamal, Haifa",
+  "caption": "The site in 2019.",
+  "credit": "Shlomi Mizrahi, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116496148"
+ },
+ {
+  "id": "ca77c318b1",
+  "year": 1936,
+  "lat": 32.0698,
+  "lon": 34.7705,
+  "ratio": 0.704,
+  "place": "Magen David Square, Tel Aviv",
+  "caption": "Allenby Street.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=16724698"
+ },
+ {
+  "id": "6311260699",
+  "year": 2012,
+  "lat": 32.5667,
+  "lon": 35.3621,
+  "ratio": 1.333,
+  "place": "Kfar Yehezkel",
+  "caption": "The moshav in 2012.",
+  "credit": "Oyoyoy, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=19057213"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "16733d0688",
+  "year": 2022,
+  "lat": 31.3724,
+  "lon": 34.7937,
+  "ratio": 1.778,
+  "place": "מחלף עידן הנגב",
+  "caption": "המחלף ב-2022.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=120090196"
+ },
+ {
+  "id": "609d45361e",
+  "year": 1949,
+  "lat": 31.2373,
+  "lon": 34.3571,
+  "ratio": 1.542,
+  "place": "ניר יצחק",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142543030"
+ },
+ {
+  "id": "a0327d7b50",
+  "year": 1958,
+  "lat": 32.9795,
+  "lon": 35.5435,
+  "ratio": 1.451,
+  "place": "חצור הגלילית",
+  "caption": "מבט כללי.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150085112"
+ },
+ {
+  "id": "07f4da334d",
+  "year": 2012,
+  "lat": 31.7731,
+  "lon": 35.2001,
+  "ratio": 1.5,
+  "place": "נווה שאנן, ירושלים",
+  "caption": "רצים במרתון ירושלים.",
+  "credit": "israeltourism, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=44703152"
+ },
+ {
+  "id": "40a68c7f00",
+  "year": 1968,
+  "lat": 30.8523,
+  "lon": 34.7834,
+  "ratio": 1.573,
+  "place": "מדרשת בן-גוריון",
+  "caption": "המדרשה במדבר.",
+  "credit": "Moshe Marlin Levin, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113616957"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7750858e22",
+  "year": 1937,
+  "lat": 32.493,
+  "lon": 35.5506,
+  "ratio": 1.43,
+  "place": "מעוז חיים",
+  "caption": "יום העלייה לקרקע.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154194370"
+ },
+ {
+  "id": "09e38ae38a",
+  "year": 1967,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.604,
+  "place": "לביא",
+  "caption": "מטפלות וילדים בפעוטון.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143813839"
+ },
+ {
+  "id": "bd1a998742",
+  "year": 1958,
+  "lat": 31.9075,
+  "lon": 34.8092,
+  "ratio": 1.353,
+  "place": "מכון ויצמן למדע, רחובות",
+  "caption": "רוברט אופנהיימר בחנוכת המכון לפיזיקה גרעינית.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=135369314"
+ },
+ {
+  "id": "d62ec4ec20",
+  "year": 2009,
+  "lat": 31.8079,
+  "lon": 34.6367,
+  "ratio": 1.333,
+  "place": "רצועת חוף אשדוד",
+  "caption": "חופי העיר אשדוד.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52684752"
+ },
+ {
+  "id": "62ea587aee",
+  "year": 2018,
+  "lat": 31.8064,
+  "lon": 35.1042,
+  "ratio": 1.333,
+  "place": "משטרת אבו גוש",
+  "caption": "המקום ב-2018.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=69535874"
+ }
+]

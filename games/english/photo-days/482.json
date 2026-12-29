@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b705e20bc2",
+  "year": 2023,
+  "lat": 31.1844,
+  "lon": 34.5003,
+  "ratio": 1.778,
+  "place": "Near Tze'elim",
+  "caption": "The old security house of Kibbutz Urim.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142495904"
+ },
+ {
+  "id": "50a2e3a655",
+  "year": 1952,
+  "lat": 31.4667,
+  "lon": 35.3944,
+  "ratio": 1.019,
+  "place": "Ein Gedi",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113356103"
+ },
+ {
+  "id": "b31ff1f9d1",
+  "year": 2013,
+  "lat": 32.4019,
+  "lon": 34.9036,
+  "ratio": 1.504,
+  "place": "Geulei Teiman",
+  "caption": "Aerial view.",
+  "credit": "Amos Meron, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30190039"
+ },
+ {
+  "id": "6b99b7090f",
+  "year": 1967,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 1.529,
+  "place": "Kfar Szold",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150653749"
+ },
+ {
+  "id": "1b8a0656e2",
+  "year": 1933,
+  "lat": 31.7765,
+  "lon": 35.2277,
+  "ratio": 0.837,
+  "place": "Jaffa Gate, Jerusalem",
+  "caption": "A porter by the gate.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546232"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c8afece1fe",
+  "year": 2022,
+  "lat": 32.3971,
+  "lon": 34.9329,
+  "ratio": 0.698,
+  "place": "Givat Haim",
+  "caption": "The kibbutz in 2022.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=123013109"
+ },
+ {
+  "id": "50344bd7d8",
+  "year": 1900,
+  "lat": 31.7669,
+  "lon": 35.2247,
+  "ratio": 1.717,
+  "place": "Jerusalem—Khan railway station",
+  "caption": "The railway station platform.",
+  "credit": "Calas, Théophile, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=35114318"
+ },
+ {
+  "id": "11bbb70944",
+  "year": 2011,
+  "lat": 32.92,
+  "lon": 35.0698,
+  "ratio": 1.333,
+  "place": "Tower of Flies, Acre",
+  "caption": "Fort at the medieval city-port of Acre.",
+  "credit": "Mattes, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=16170440"
+ },
+ {
+  "id": "f03287ceda",
+  "year": 1951,
+  "lat": 32.0768,
+  "lon": 34.766,
+  "ratio": 1.016,
+  "place": "Tel Aviv Promenade",
+  "caption": "The city beach.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112982442"
+ },
+ {
+  "id": "6a00d6ad49",
+  "year": 1968,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.5,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1968.",
+  "credit": "Shalom Nakar, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127286759"
+ }
+]

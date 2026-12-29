@@ -1,0 +1,67 @@
+[
+ {
+  "id": "59a53146a9",
+  "year": 1958,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 0.988,
+  "place": "נמל חיפה",
+  "caption": "קרקס מדרנו מגיע לנמל.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733707"
+ },
+ {
+  "id": "e75da3740f",
+  "year": 2019,
+  "lat": 29.5419,
+  "lon": 34.9388,
+  "ratio": 1.333,
+  "place": "כיכר האהבה, אילת",
+  "caption": "פסל האהבה בעיר.",
+  "credit": "Franzium, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=85866387"
+ },
+ {
+  "id": "a7b0548bf1",
+  "year": 2009,
+  "lat": 31.245,
+  "lon": 34.8406,
+  "ratio": 0.75,
+  "place": "תל באר שבע",
+  "caption": "מפעל המים בתל באר שבע.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7424805"
+ },
+ {
+  "id": "cc58446017",
+  "year": 1964,
+  "lat": 31.7714,
+  "lon": 35.2243,
+  "ratio": 0.991,
+  "place": "משכנות שאננים, ירושלים",
+  "caption": "נוף.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66511074"
+ },
+ {
+  "id": "54902c35d2",
+  "year": 1934,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 1.0,
+  "place": "צפת",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151013573"
+ }
+]

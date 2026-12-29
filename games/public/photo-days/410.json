@@ -1,0 +1,67 @@
+[
+ {
+  "id": "445630313f",
+  "year": 1950,
+  "lat": 31.4725,
+  "lon": 34.4978,
+  "ratio": 1.006,
+  "place": "נחל עוז",
+  "caption": "הקיבוץ ב-1950.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113691430"
+ },
+ {
+  "id": "7b05151210",
+  "year": 2017,
+  "lat": 32.1749,
+  "lon": 34.8174,
+  "ratio": 1.502,
+  "place": "הרצליה",
+  "caption": "משכן האומנים.",
+  "credit": "LLHZ2805, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62963036"
+ },
+ {
+  "id": "3c7450e446",
+  "year": 1983,
+  "lat": 32.9795,
+  "lon": 35.5435,
+  "ratio": 1.5,
+  "place": "חצור הגלילית",
+  "caption": "מבט כללי.",
+  "credit": "חנניה הרמן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001307"
+ },
+ {
+  "id": "45d5478b26",
+  "year": 2008,
+  "lat": 32.7538,
+  "lon": 35.2818,
+  "ratio": 1.504,
+  "place": "ליד ריינה",
+  "caption": "הקרדו בציפורי.",
+  "credit": "עמוס גל, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52136055"
+ },
+ {
+  "id": "469f6f7d3d",
+  "year": 1912,
+  "lat": 31.7721,
+  "lon": 35.2263,
+  "ratio": 1.5,
+  "place": "בריכת הסולטן, ירושלים",
+  "caption": "עדרי כבשים וגמלים בבריכה.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59129182"
+ }
+]

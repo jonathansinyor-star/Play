@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8373c42f06",
+  "year": 2002,
+  "lat": 31.0379,
+  "lon": 34.7177,
+  "ratio": 1.333,
+  "place": "מצפה רביבים",
+  "caption": "מטוס דקוטה במוזיאון.",
+  "credit": "NadavBloch, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43216554"
+ },
+ {
+  "id": "81c5e61939",
+  "year": 2025,
+  "lat": 31.7997,
+  "lon": 34.6369,
+  "ratio": 1.327,
+  "place": "כיכר האמנות, אשדוד",
+  "caption": "אופניים להשכרה ליד הכיכר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=166471027"
+ },
+ {
+  "id": "db5b0036a2",
+  "year": 1948,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.019,
+  "place": "נמל התעופה בן-גוריון",
+  "caption": "שדה התעופה לוד במלחמת העצמאות.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113825454"
+ },
+ {
+  "id": "a783e15a32",
+  "year": 2011,
+  "lat": 31.7695,
+  "lon": 35.1664,
+  "ratio": 1.502,
+  "place": "מנזר האחיות ציון",
+  "caption": "מנזר רטיסבון.",
+  "credit": "Flavio~, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35103624"
+ },
+ {
+  "id": "18f1ada484",
+  "year": 1954,
+  "lat": 33.0183,
+  "lon": 35.5692,
+  "ratio": 1.513,
+  "place": "תל חצור",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114098694"
+ }
+]

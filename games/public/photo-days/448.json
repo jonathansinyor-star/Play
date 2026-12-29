@@ -1,0 +1,67 @@
+[
+ {
+  "id": "31d5286828",
+  "year": 1945,
+  "lat": 31.7886,
+  "lon": 34.8,
+  "ratio": 0.98,
+  "place": "חפץ חיים",
+  "caption": "הקיבוץ ב-1945.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70519710"
+ },
+ {
+  "id": "e3f4f7b8b3",
+  "year": 1956,
+  "lat": 31.7808,
+  "lon": 35.2156,
+  "ratio": 0.669,
+  "place": "גן המנורה, ירושלים",
+  "caption": "מנורת הכנסת במקומה הראשון.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=16168324"
+ },
+ {
+  "id": "cd2c00bcde",
+  "year": 2017,
+  "lat": 31.2333,
+  "lon": 34.8129,
+  "ratio": 1.333,
+  "place": "בית אשל, באר שבע",
+  "caption": "ישוב יהודי שנטש במלחמת העצמאות.",
+  "credit": "Limor Noah, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63200616"
+ },
+ {
+  "id": "f16b6f42d8",
+  "year": 1964,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.386,
+  "place": "מצדה",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65183051"
+ },
+ {
+  "id": "a49568ef20",
+  "year": 2024,
+  "lat": 32.7162,
+  "lon": 35.0346,
+  "ratio": 1.5,
+  "place": "ליד עספיא",
+  "caption": "פרות בכרמל.",
+  "credit": "כובש המלפפונים, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=148416906"
+ }
+]

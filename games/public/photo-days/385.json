@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4f329ad444",
+  "year": 1964,
+  "lat": 32.7193,
+  "lon": 34.9692,
+  "ratio": 1.521,
+  "place": "כפר צבי סיטרין",
+  "caption": "תלמידים בשיעור מוזיקה.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40126722"
+ },
+ {
+  "id": "407bf723ca",
+  "year": 2024,
+  "lat": 32.0735,
+  "lon": 34.7932,
+  "ratio": 1.327,
+  "place": "תחנת הרכבת תל אביב – השלום",
+  "caption": "תחנת הרכבת ב-2024.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000000116"
+ },
+ {
+  "id": "3581fd635f",
+  "year": 1957,
+  "lat": 31.7742,
+  "lon": 35.2213,
+  "ratio": 1.016,
+  "place": "ימק\"א ירושלים",
+  "caption": "מרכז תרבות וספורט ירושלמי המסונף לארגון ימק\"א בארצות הברית.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113655181"
+ },
+ {
+  "id": "8e1f71125c",
+  "year": 2014,
+  "lat": 30.9783,
+  "lon": 35.297,
+  "ratio": 1.333,
+  "place": "ליד עין תמר",
+  "caption": "גב מים בנחל צפית.",
+  "credit": "ekeidar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=58018131"
+ },
+ {
+  "id": "d9d58ff885",
+  "year": 1949,
+  "lat": 31.7656,
+  "lon": 34.748,
+  "ratio": 0.677,
+  "place": "יאצור",
+  "caption": "חברי הקיבוץ מקימים יישוב חדש.",
+  "credit": "פרד צ'סניק, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154896072"
+ }
+]

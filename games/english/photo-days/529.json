@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2a7ad6cd8b",
+  "year": 1954,
+  "lat": 32.6158,
+  "lon": 35.3636,
+  "ratio": 0.976,
+  "place": "Givat HaMoreh",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113358564"
+ },
+ {
+  "id": "75123815dd",
+  "year": 2021,
+  "lat": 30.8641,
+  "lon": 34.4278,
+  "ratio": 1.333,
+  "place": "Near Nitzana",
+  "caption": "Ancient remains.",
+  "credit": "zstadler, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=110530997"
+ },
+ {
+  "id": "bec7a1a9aa",
+  "year": 1964,
+  "lat": 31.7789,
+  "lon": 35.19,
+  "ratio": 0.989,
+  "place": "Beit HaKerem, Jerusalem",
+  "caption": "Apartment blocks on the hills.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66510965"
+ },
+ {
+  "id": "eca6f3bf5e",
+  "year": 1940,
+  "lat": 31.8746,
+  "lon": 34.8139,
+  "ratio": 1.5,
+  "place": "Havatzelet, Rehovot",
+  "caption": "Feeding chickens in the yard.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276397"
+ },
+ {
+  "id": "5e4fdc44d1",
+  "year": 2011,
+  "lat": 31.7512,
+  "lon": 34.9753,
+  "ratio": 0.75,
+  "place": "Tel Bet Shemesh",
+  "caption": "Ancient remains.",
+  "credit": "Mujaddara, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53212802"
+ }
+]

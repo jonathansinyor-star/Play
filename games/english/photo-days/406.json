@@ -1,0 +1,67 @@
+[
+ {
+  "id": "089a159276",
+  "year": 2008,
+  "lat": 32.8274,
+  "lon": 34.9896,
+  "ratio": 0.753,
+  "place": "Dagon House, Haifa",
+  "caption": "Israeli governmental concession regarding seeds trade, located in Haifa.",
+  "credit": "Pazit Polak, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47880880"
+ },
+ {
+  "id": "a202fd366d",
+  "year": 1969,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.653,
+  "place": "Beit HaShita",
+  "caption": "The kibbutz in 1969.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=90688273"
+ },
+ {
+  "id": "f015be52c1",
+  "year": 2020,
+  "lat": 33.0415,
+  "lon": 35.2503,
+  "ratio": 1.333,
+  "place": "Nahal Kziv",
+  "caption": "Perennial stream in the Upper Galilee.",
+  "credit": "Hilik Agmon, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94361952"
+ },
+ {
+  "id": "ee9226b424",
+  "year": 1943,
+  "lat": 31.5064,
+  "lon": 34.6454,
+  "ratio": 1.5,
+  "place": "Dorot",
+  "caption": "The dining hall.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59278671"
+ },
+ {
+  "id": "264609ff36",
+  "year": 1958,
+  "lat": 29.7878,
+  "lon": 34.9889,
+  "ratio": 1.021,
+  "place": "Timna valley",
+  "caption": "The site in 1958.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114103410"
+ }
+]

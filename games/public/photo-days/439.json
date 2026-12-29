@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2b0010042f",
+  "year": 1946,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.5,
+  "place": "נמל חיפה",
+  "caption": "ספינות מעפילים בנמל.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59289494"
+ },
+ {
+  "id": "62eb5121f3",
+  "year": 2014,
+  "lat": 32.0886,
+  "lon": 34.8137,
+  "ratio": 1.333,
+  "place": "בית החולים רמת מרפא, רמת גן",
+  "caption": "בית חולים הסטורי ברמת גן.",
+  "credit": "איגור, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36231953"
+ },
+ {
+  "id": "b669839601",
+  "year": 1967,
+  "lat": 33.2263,
+  "lon": 35.6466,
+  "ratio": 1.5,
+  "place": "שאר ישוב",
+  "caption": "מבט כללי.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150781552"
+ },
+ {
+  "id": "759f2e582a",
+  "year": 2022,
+  "lat": 30.8317,
+  "lon": 35.0576,
+  "ratio": 1.502,
+  "place": "הר צין",
+  "caption": "נוף.",
+  "credit": "mosherf, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114145561"
+ },
+ {
+  "id": "498362825a",
+  "year": 1951,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 0.682,
+  "place": "גן שמואל",
+  "caption": "פורים בקיבוץ.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113969334"
+ }
+]

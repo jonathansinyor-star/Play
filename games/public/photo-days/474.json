@@ -1,0 +1,67 @@
+[
+ {
+  "id": "94a3e179fc",
+  "year": 2022,
+  "lat": 32.6218,
+  "lon": 35.5607,
+  "ratio": 1.592,
+  "place": "משטרת גשר",
+  "caption": "הבניין ב-2022.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=122549397"
+ },
+ {
+  "id": "07dd9df92b",
+  "year": 1951,
+  "lat": 32.1793,
+  "lon": 34.8034,
+  "ratio": 1.481,
+  "place": "מלון השרון, הרצליה",
+  "caption": "גברים בבגדי ים משקיפים על החוף.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70846913"
+ },
+ {
+  "id": "10302e823f",
+  "year": 1934,
+  "lat": 32.8281,
+  "lon": 34.9668,
+  "ratio": 1.5,
+  "place": "מגדלור סטלה מאריס, חיפה",
+  "caption": "המנזר והמגדלור.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275446"
+ },
+ {
+  "id": "f0db1c5e5e",
+  "year": 2015,
+  "lat": 31.0386,
+  "lon": 35.3684,
+  "ratio": 1.333,
+  "place": "ליד עין תמר",
+  "caption": "מפעלי ים המלח בסדום.",
+  "credit": "Hoshvilim, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58604669"
+ },
+ {
+  "id": "df08b58f98",
+  "year": 2005,
+  "lat": 32.671,
+  "lon": 35.04,
+  "ratio": 1.504,
+  "place": "חורבת סומקה",
+  "caption": "מערת קבורה.",
+  "credit": "AVRAMGR, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44137589"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "03e39dd901",
+  "year": 1963,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.529,
+  "place": "לביא",
+  "caption": "חנוכת בית הכנסת.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144410415"
+ },
+ {
+  "id": "2907fa5d04",
+  "year": 1934,
+  "lat": 32.8172,
+  "lon": 35.0017,
+  "ratio": 0.783,
+  "place": "העיר התחתית, חיפה",
+  "caption": "סמטה בעיר התחתית.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301213"
+ },
+ {
+  "id": "597bbf496f",
+  "year": 2014,
+  "lat": 33.1149,
+  "lon": 35.5556,
+  "ratio": 1.333,
+  "place": "מצודת כ\"ח",
+  "caption": "נוף.",
+  "credit": "Netanel h, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=37052669"
+ },
+ {
+  "id": "97e253d3bf",
+  "year": 1950,
+  "lat": 31.7803,
+  "lon": 35.2156,
+  "ratio": 1.508,
+  "place": "בית פרומין, ירושלים",
+  "caption": "הבית ברחוב המלך ג'ורג'.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=4629085"
+ },
+ {
+  "id": "2d950560eb",
+  "year": 2022,
+  "lat": 31.6171,
+  "lon": 34.6587,
+  "ratio": 1.333,
+  "place": "ליד שדה יואב",
+  "caption": "אנדרטת גדוד 54.",
+  "credit": "סתיו קונשטיק, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=148325476"
+ }
+]

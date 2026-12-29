@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a37696e73b",
+  "year": 1942,
+  "lat": 31.7787,
+  "lon": 35.225,
+  "ratio": 1.48,
+  "place": "Hotel Fast, Jerusalem",
+  "caption": "Anzac Day outside the hotel.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=64041597"
+ },
+ {
+  "id": "88b7d192f0",
+  "year": 1964,
+  "lat": 32.7363,
+  "lon": 35.1538,
+  "ratio": 1.5,
+  "place": "Basmat Tab'un",
+  "caption": "A new house going up in the Bedouin village.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=40379616"
+ },
+ {
+  "id": "e21e2fb5ac",
+  "year": 2025,
+  "lat": 32.9666,
+  "lon": 35.1203,
+  "ratio": 1.333,
+  "place": "Nes Ammim",
+  "caption": "The moshav in 2025.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=164994927"
+ },
+ {
+  "id": "f803f082df",
+  "year": 2009,
+  "lat": 31.4186,
+  "lon": 35.3808,
+  "ratio": 1.333,
+  "place": "Ein Gedi Spa",
+  "caption": "The site in 2009.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7431325"
+ },
+ {
+  "id": "889a04e511",
+  "year": 1950,
+  "lat": 32.1103,
+  "lon": 34.8204,
+  "ratio": 0.97,
+  "place": "Hadar Yosef, Tel Aviv",
+  "caption": "The neighborhood in 1950.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113146280"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1d409bfc5b",
+  "year": 1961,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.444,
+  "place": "Beit Keshet",
+  "caption": "Building the new dining room.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150340479"
+ },
+ {
+  "id": "48551edd2d",
+  "year": 2023,
+  "lat": 30.6129,
+  "lon": 34.8805,
+  "ratio": 1.336,
+  "place": "Ramon Colors National Park",
+  "caption": "The park in 2023.",
+  "credit": "Shayshal2, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=136406548"
+ },
+ {
+  "id": "ba4cf2e57a",
+  "year": 1946,
+  "lat": 31.5064,
+  "lon": 34.6454,
+  "ratio": 1.494,
+  "place": "Dorot",
+  "caption": "A storage shed after a search by British troops.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59296094"
+ },
+ {
+  "id": "b375456646",
+  "year": 2014,
+  "lat": 32.2637,
+  "lon": 34.9508,
+  "ratio": 1.504,
+  "place": "Near Porat",
+  "caption": "An event at Ein Vered.",
+  "credit": "Oyoyoy, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=33901907"
+ },
+ {
+  "id": "db2609237b",
+  "year": 2007,
+  "lat": 32.0625,
+  "lon": 34.7645,
+  "ratio": 1.217,
+  "place": "Neve Tzedek, Tel Aviv",
+  "caption": "A shop in the neighborhood.",
+  "credit": "Yaniv Ben-Arie, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35644185"
+ }
+]

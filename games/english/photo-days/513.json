@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cf3956770a",
+  "year": 2013,
+  "lat": 32.5124,
+  "lon": 34.8962,
+  "ratio": 1.333,
+  "place": "Ancient Roman aqueduct in Caesarea Maritima",
+  "caption": "Ancient remains.",
+  "credit": "Yucatan ( Юкатан ), Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=25633748"
+ },
+ {
+  "id": "defb542974",
+  "year": 2021,
+  "lat": 32.7881,
+  "lon": 35.5406,
+  "ratio": 0.562,
+  "place": "Near Tiberias",
+  "caption": "The watchtower on HaBanim Street.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=111061267"
+ },
+ {
+  "id": "62102b379b",
+  "year": 1971,
+  "lat": 31.7317,
+  "lon": 34.836,
+  "ratio": 1.552,
+  "place": "Kfar Menahem",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149546351"
+ },
+ {
+  "id": "630e69bf08",
+  "year": 1957,
+  "lat": 32.9769,
+  "lon": 35.3344,
+  "ratio": 0.671,
+  "place": "Peki'in",
+  "caption": "On a street in the village.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150610709"
+ },
+ {
+  "id": "866d49eac9",
+  "year": 1946,
+  "lat": 32.6783,
+  "lon": 34.9312,
+  "ratio": 0.988,
+  "place": "Neve Yam",
+  "caption": "The kibbutz in 1946.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70542901"
+ }
+]

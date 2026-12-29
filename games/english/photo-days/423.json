@@ -1,0 +1,67 @@
+[
+ {
+  "id": "dc59ad5f58",
+  "year": 1950,
+  "lat": 32.8243,
+  "lon": 35.5166,
+  "ratio": 1.006,
+  "place": "Al-Majdal",
+  "caption": "Arab residents of Majdal under the military administration.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112997658"
+ },
+ {
+  "id": "eed4651bfc",
+  "year": 1946,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.471,
+  "place": "Dafna",
+  "caption": "Work in the farmyard.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=72398215"
+ },
+ {
+  "id": "b3a2c36285",
+  "year": 2016,
+  "lat": 32.985,
+  "lon": 35.0825,
+  "ratio": 1.778,
+  "place": "Shavei Tzion",
+  "caption": "The moshav in 2016.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52483675"
+ },
+ {
+  "id": "eb52eda9d9",
+  "year": 1975,
+  "lat": 31.7575,
+  "lon": 35.1778,
+  "ratio": 1.5,
+  "place": "Kiryat HaYovel, Jerusalem",
+  "caption": "New housing blocks on Stern Street.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003498"
+ },
+ {
+  "id": "148f39c471",
+  "year": 2021,
+  "lat": 29.5533,
+  "lon": 34.9617,
+  "ratio": 1.333,
+  "place": "Eilat",
+  "caption": "A police boat in the marina.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=107050320"
+ }
+]

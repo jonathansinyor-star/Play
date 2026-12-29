@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d4b6414aa1",
+  "year": 2017,
+  "lat": 32.0497,
+  "lon": 34.7528,
+  "ratio": 0.75,
+  "place": "כנסיית אנטוניוס הקדוש, יפו",
+  "caption": "הכנסייה ב-2017.",
+  "credit": "Misterfkv, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63423556"
+ },
+ {
+  "id": "33b2a04f71",
+  "year": 2016,
+  "lat": 32.7881,
+  "lon": 34.9688,
+  "ratio": 1.132,
+  "place": "קסטרא, חיפה",
+  "caption": "קניון קסטרא.",
+  "credit": "israel zeller, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=92608373"
+ },
+ {
+  "id": "121bb452d7",
+  "year": 2006,
+  "lat": 32.9208,
+  "lon": 35.299,
+  "ratio": 1.504,
+  "place": "ליד נחף",
+  "caption": "כיכר בני ברית בכרמיאל.",
+  "credit": "Zvika Monar, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54550239"
+ },
+ {
+  "id": "6b837ab29c",
+  "year": 1950,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.412,
+  "place": "גינוסר",
+  "caption": "הקיבוץ ב-1950.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113970901"
+ },
+ {
+  "id": "6ded2d7912",
+  "year": 1946,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 1.494,
+  "place": "כפר סאלד",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59296790"
+ }
+]

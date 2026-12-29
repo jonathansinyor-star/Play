@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d238f8648d",
+  "year": 1940,
+  "lat": 31.8746,
+  "lon": 34.8139,
+  "ratio": 0.667,
+  "place": "Havatzelet, Rehovot",
+  "caption": "A farmer in the village.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59276401"
+ },
+ {
+  "id": "904c1788ae",
+  "year": 2016,
+  "lat": 32.0732,
+  "lon": 34.7639,
+  "ratio": 1.494,
+  "place": "Jerusalem Beach, Tel Aviv",
+  "caption": "Beach in Tel Aviv.",
+  "credit": "Eduard Marmet, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=59282024"
+ },
+ {
+  "id": "37aed04473",
+  "year": 1970,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.012,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1970.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727097"
+ },
+ {
+  "id": "3332adb8e7",
+  "year": 2019,
+  "lat": 32.8222,
+  "lon": 34.9928,
+  "ratio": 1.333,
+  "place": "Beit Haam, Haifa",
+  "caption": "The building in 2019.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=87298841"
+ },
+ {
+  "id": "c7d1952b15",
+  "year": 1951,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 0.99,
+  "place": "Ein Harod",
+  "caption": "The kibbutz in 1951.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729189"
+ }
+]

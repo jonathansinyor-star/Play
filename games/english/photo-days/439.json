@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2b0010042f",
+  "year": 1946,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.5,
+  "place": "Port of Haifa",
+  "caption": "Boats used for clandestine immigration.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59289494"
+ },
+ {
+  "id": "62eb5121f3",
+  "year": 2014,
+  "lat": 32.0886,
+  "lon": 34.8137,
+  "ratio": 1.333,
+  "place": "Ramat Marpe, Ramat Gan",
+  "caption": "The building in 2014.",
+  "credit": "Igor, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36231953"
+ },
+ {
+  "id": "b669839601",
+  "year": 1967,
+  "lat": 33.2263,
+  "lon": 35.6466,
+  "ratio": 1.5,
+  "place": "She'ar Yashuv",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150781552"
+ },
+ {
+  "id": "759f2e582a",
+  "year": 2022,
+  "lat": 30.8317,
+  "lon": 35.0576,
+  "ratio": 1.502,
+  "place": "Har Zin",
+  "caption": "Landscape.",
+  "credit": "mosherf, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114145561"
+ },
+ {
+  "id": "498362825a",
+  "year": 1951,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 0.682,
+  "place": "Gan Samuel",
+  "caption": "Purim at the kibbutz.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113969334"
+ }
+]

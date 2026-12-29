@@ -1,0 +1,67 @@
+[
+ {
+  "id": "897b5e3fc0",
+  "year": 2023,
+  "lat": 31.7496,
+  "lon": 35.1916,
+  "ratio": 1.333,
+  "place": "Teddy Stadium, Jerusalem",
+  "caption": "Football stadium in Jerusalem.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130842833"
+ },
+ {
+  "id": "6ceab19e83",
+  "year": 1954,
+  "lat": 31.2399,
+  "lon": 34.7962,
+  "ratio": 1.303,
+  "place": "Beersheba bedouin market",
+  "caption": "Camels for sale at the Bedouin market.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808763"
+ },
+ {
+  "id": "9c4de24afc",
+  "year": 2014,
+  "lat": 32.0778,
+  "lon": 34.804,
+  "ratio": 1.471,
+  "place": "Beit Shniderman, Givatayim",
+  "caption": "The building in 2014.",
+  "credit": "Natalie Axiuchits, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36008993"
+ },
+ {
+  "id": "8d55e40dbd",
+  "year": 1970,
+  "lat": 32.7116,
+  "lon": 35.5732,
+  "ratio": 1.027,
+  "place": "Degania Dam",
+  "caption": "Dam in Degania Alef.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727099"
+ },
+ {
+  "id": "a8bb56aede",
+  "year": 1934,
+  "lat": 32.5598,
+  "lon": 35.395,
+  "ratio": 1.5,
+  "place": "Beit Shturman museum",
+  "caption": "Building the valley's first large cultural center.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59184535"
+ }
+]

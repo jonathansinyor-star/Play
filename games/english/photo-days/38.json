@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ae83bad140",
+  "year": 1968,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.489,
+  "place": "Hulata",
+  "caption": "Snowy Mount Hermon.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151571714"
+ },
+ {
+  "id": "afebbf11d1",
+  "year": 1951,
+  "lat": 32.05,
+  "lon": 34.7833,
+  "ratio": 0.99,
+  "place": "Hatikva Quarter, Tel Aviv",
+  "caption": "The neighborhood in 1951.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113736220"
+ },
+ {
+  "id": "dd69464ec6",
+  "year": 2018,
+  "lat": 32.2714,
+  "lon": 34.8817,
+  "ratio": 0.75,
+  "place": "Even Yehuda",
+  "caption": "The guards' house.",
+  "credit": "Stav Konstik, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=144702994"
+ },
+ {
+  "id": "f108f4045a",
+  "year": 1943,
+  "lat": 31.7787,
+  "lon": 35.225,
+  "ratio": 0.888,
+  "place": "Hotel Fast, Jerusalem",
+  "caption": "The entrance to the Fast Hotel.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=41938533"
+ },
+ {
+  "id": "bc76dab88f",
+  "year": 2008,
+  "lat": 29.5419,
+  "lon": 34.9488,
+  "ratio": 1.333,
+  "place": "Eilat",
+  "caption": "The Red Sea, looking toward Jordan.",
+  "credit": "Ocean Star, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=49489980"
+ }
+]

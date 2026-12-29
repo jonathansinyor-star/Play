@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c05533d470",
+  "year": 1972,
+  "lat": 32.1641,
+  "lon": 34.8354,
+  "ratio": 1.404,
+  "place": "גלעד למייסדי הרצליה",
+  "caption": "ראש העיר מברך את הבאים לטקס.",
+  "credit": "לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=200136720"
+ },
+ {
+  "id": "5b6158031e",
+  "year": 1941,
+  "lat": 32.5011,
+  "lon": 34.8923,
+  "ratio": 1.494,
+  "place": "קיסריה",
+  "caption": "חברי שדות ים בדרך לחוף.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59277608"
+ },
+ {
+  "id": "6d722a77b3",
+  "year": 2022,
+  "lat": 31.7769,
+  "lon": 35.216,
+  "ratio": 1.333,
+  "place": "בית המוסדות הלאומיים, ירושלים",
+  "caption": "מבנה בשכונת רחביה שבירושלים, ברחוב המלך ג'ורג' פינת רחוב הקרן הקיימת לישראל.",
+  "credit": "שושנה בלום, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=156501203"
+ },
+ {
+  "id": "5457a1807a",
+  "year": 1954,
+  "lat": 30.2833,
+  "lon": 34.75,
+  "ratio": 0.986,
+  "place": "הר כרכום",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113975665"
+ },
+ {
+  "id": "7b424fb0d5",
+  "year": 2010,
+  "lat": 32.8668,
+  "lon": 35.5391,
+  "ratio": 1.333,
+  "place": "ליד גינוסר",
+  "caption": "הקיבוץ ב-2010.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35453419"
+ }
+]

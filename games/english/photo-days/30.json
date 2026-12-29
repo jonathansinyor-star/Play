@@ -1,0 +1,67 @@
+[
+ {
+  "id": "687c6bf8f0",
+  "year": 2024,
+  "lat": 31.7767,
+  "lon": 35.2275,
+  "ratio": 0.75,
+  "place": "Jaffa Gate, Jerusalem",
+  "caption": "The town in 2024.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=157136670"
+ },
+ {
+  "id": "8aa969f47e",
+  "year": 1937,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.23,
+  "place": "Ein Gev",
+  "caption": "Filling the wall with sand.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143847353"
+ },
+ {
+  "id": "41b7b7b8c2",
+  "year": 1969,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.589,
+  "place": "Tel Yosef",
+  "caption": "The clothing store.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146403988"
+ },
+ {
+  "id": "b55a227ff1",
+  "year": 2009,
+  "lat": 30.799,
+  "lon": 35.2438,
+  "ratio": 1.333,
+  "place": "Ein Hatzeva",
+  "caption": "The moshav in 2009.",
+  "credit": "Joe Goldberg, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=37275371"
+ },
+ {
+  "id": "8376703dfe",
+  "year": 1959,
+  "lat": 32.0797,
+  "lon": 34.7678,
+  "ratio": 1.5,
+  "place": "Dan Hotel, Tel Aviv",
+  "caption": "The Dan Hotel by the beach.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149879328"
+ }
+]

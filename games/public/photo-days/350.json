@@ -1,0 +1,67 @@
+[
+ {
+  "id": "275fa314d8",
+  "year": 1946,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.012,
+  "place": "חולתה",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70536047"
+ },
+ {
+  "id": "d0381c7c67",
+  "year": 1950,
+  "lat": 31.7805,
+  "lon": 35.2171,
+  "ratio": 0.667,
+  "place": "מלון עדן, ירושלים",
+  "caption": "מלון עדן.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6818059"
+ },
+ {
+  "id": "99faa284ed",
+  "year": 2010,
+  "lat": 29.5043,
+  "lon": 34.9182,
+  "ratio": 1.333,
+  "place": "פארק המצפה התת-ימי באילת",
+  "caption": "המסעדה במצפה התת-ימי.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35196440"
+ },
+ {
+  "id": "2002891f9b",
+  "year": 1964,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 0.977,
+  "place": "דאלית אל-כרמל",
+  "caption": "נשים וילדים דרוזים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65183215"
+ },
+ {
+  "id": "9f78ce7db5",
+  "year": 2019,
+  "lat": 31.713,
+  "lon": 35.0467,
+  "ratio": 1.333,
+  "place": "חורבת חנות",
+  "caption": "שרידים עתיקים.",
+  "credit": "חגית ב, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94457636"
+ }
+]

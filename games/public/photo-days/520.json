@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ba73eafdee",
+  "year": 1945,
+  "lat": 32.9799,
+  "lon": 35.4989,
+  "ratio": 1.494,
+  "place": "ביריה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59287558"
+ },
+ {
+  "id": "dca100d580",
+  "year": 1963,
+  "lat": 31.6767,
+  "lon": 34.5668,
+  "ratio": 0.793,
+  "place": "שכונת אפרידר, אשקלון",
+  "caption": "מגדל השעון.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151856210"
+ },
+ {
+  "id": "bf20688aec",
+  "year": 2017,
+  "lat": 32.0734,
+  "lon": 34.7689,
+  "ratio": 1.333,
+  "place": "העיר הלבנה, תל אביב",
+  "caption": "השכונה ב-2017.",
+  "credit": "Marsupium, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=62684271"
+ },
+ {
+  "id": "1b66b7031d",
+  "year": 1954,
+  "lat": 32.5579,
+  "lon": 35.328,
+  "ratio": 1.006,
+  "place": "תל יזרעאל",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114000974"
+ },
+ {
+  "id": "a62dead640",
+  "year": 2014,
+  "lat": 32.7649,
+  "lon": 35.1569,
+  "ratio": 1.5,
+  "place": "ליד כעביה-טבאש-חג'אג'רה",
+  "caption": "היישוב ב-2014.",
+  "credit": "LeehuZysberg, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36056617"
+ }
+]

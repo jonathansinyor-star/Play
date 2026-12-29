@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4d30aea839",
+  "year": 2023,
+  "lat": 31.8053,
+  "lon": 34.9028,
+  "ratio": 1.778,
+  "place": "ליד חולדה",
+  "caption": "בית הספר השחר.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=133265990"
+ },
+ {
+  "id": "2f07955ce7",
+  "year": 1933,
+  "lat": 31.8047,
+  "lon": 35.1125,
+  "ratio": 1.611,
+  "place": "אבו גוש",
+  "caption": "הכפר, שקופית שנצבעה ביד.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546220"
+ },
+ {
+  "id": "e779d37a71",
+  "year": 2014,
+  "lat": 32.0736,
+  "lon": 34.7928,
+  "ratio": 0.667,
+  "place": "מגדל אלקטרה, תל אביב",
+  "caption": "מגדל משרדים בתל אביב.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=42561099"
+ },
+ {
+  "id": "c2178b10d9",
+  "year": 1978,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.502,
+  "place": "גינוסר",
+  "caption": "הקיבוץ ב-1978.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142552230"
+ },
+ {
+  "id": "be64592c7a",
+  "year": 1958,
+  "lat": 29.6528,
+  "lon": 34.9322,
+  "ratio": 1.024,
+  "place": "עמודי עמרם",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113929924"
+ }
+]

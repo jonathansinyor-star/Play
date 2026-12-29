@@ -1,0 +1,67 @@
+[
+ {
+  "id": "afcdcee549",
+  "year": 2007,
+  "lat": 31.2341,
+  "lon": 35.1961,
+  "ratio": 1.521,
+  "place": "ליד ערד",
+  "caption": "עדר עזים בדואי במדבר.",
+  "credit": "brewbooks, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35078935"
+ },
+ {
+  "id": "efcfbe301a",
+  "year": 1954,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 1.0,
+  "place": "הר-טוב",
+  "caption": "המושב ב-1954.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113736034"
+ },
+ {
+  "id": "187534b506",
+  "year": 2023,
+  "lat": 31.808,
+  "lon": 34.6452,
+  "ratio": 1.5,
+  "place": "כיכר משה שרת, אשדוד",
+  "caption": "המרכז המסחרי, בדצמבר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=141729384"
+ },
+ {
+  "id": "fdbee35e45",
+  "year": 2016,
+  "lat": 32.1099,
+  "lon": 34.8037,
+  "ratio": 1.778,
+  "place": "אוניברסיטת תל אביב",
+  "caption": "אוניברסיטה בתל אביב.",
+  "credit": "דוד שי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=53839704"
+ },
+ {
+  "id": "24754a0f6d",
+  "year": 1939,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.467,
+  "place": "דפנה",
+  "caption": "יום העלייה לקרקע.",
+  "credit": "קלצל, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154005441"
+ }
+]

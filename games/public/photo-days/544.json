@@ -1,0 +1,67 @@
+[
+ {
+  "id": "65b02e1ca3",
+  "year": 2021,
+  "lat": 32.0964,
+  "lon": 34.8083,
+  "ratio": 0.75,
+  "place": "שבע טחנות, תל אביב",
+  "caption": "אתר ארכאולוגי בתל אביב.",
+  "credit": "Lg.eg.ag, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=100473042"
+ },
+ {
+  "id": "75baebce15",
+  "year": 2014,
+  "lat": 31.7674,
+  "lon": 35.2234,
+  "ratio": 1.333,
+  "place": "בית העם הטמפלרי, ירושלים",
+  "caption": "החשוב בבתי המושבה הגרמנית בירושלים.",
+  "credit": "Hadaxy, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36234252"
+ },
+ {
+  "id": "d38e368ddd",
+  "year": 1955,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.523,
+  "place": "עין גב",
+  "caption": "אוטובוסים של תיירים בחנייה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143988647"
+ },
+ {
+  "id": "6e986c2832",
+  "year": 1970,
+  "lat": 31.4704,
+  "lon": 34.5349,
+  "ratio": 1.174,
+  "place": "סעד",
+  "caption": "בגן המשחקים.",
+  "credit": "דוד ישראל, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155282935"
+ },
+ {
+  "id": "fdd24fc7a1",
+  "year": 1938,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.5,
+  "place": "מעברות",
+  "caption": "הקיבוץ ב-1938.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59270262"
+ }
+]

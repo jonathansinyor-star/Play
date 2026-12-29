@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a7ffd558c0",
+  "year": 1970,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 0.994,
+  "place": "Port of Ashdod",
+  "caption": "The site in 1970.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714939"
+ },
+ {
+  "id": "38c7c75525",
+  "year": 1948,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 1.026,
+  "place": "Daliyat al-Karmel",
+  "caption": "A Druze child with a threshing sledge.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593052"
+ },
+ {
+  "id": "2bacf70b82",
+  "year": 1957,
+  "lat": 31.7801,
+  "lon": 35.2233,
+  "ratio": 1.044,
+  "place": "Bank Leumi Building, Jerusalem",
+  "caption": "Bank located in 21 Jaffa street, Jerusalem.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995224"
+ },
+ {
+  "id": "b98156186e",
+  "year": 2020,
+  "lat": 32.9636,
+  "lon": 35.4892,
+  "ratio": 1.778,
+  "place": "Safed",
+  "caption": "The town in February.",
+  "credit": "Rakoon, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=87317767"
+ },
+ {
+  "id": "276717f2f4",
+  "year": 2013,
+  "lat": 32.3492,
+  "lon": 34.9177,
+  "ratio": 1.504,
+  "place": "Kfar Monash",
+  "caption": "Aerial view.",
+  "credit": "Amos Meron, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30190854"
+ }
+]

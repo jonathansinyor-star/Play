@@ -1,0 +1,67 @@
+[
+ {
+  "id": "09dfa0b041",
+  "year": 1969,
+  "lat": 31.4239,
+  "lon": 34.4897,
+  "ratio": 1.201,
+  "place": "Be'eri",
+  "caption": "General view.",
+  "credit": "Alex Strazhmister, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154262145"
+ },
+ {
+  "id": "e2813a2c38",
+  "year": 1950,
+  "lat": 31.782,
+  "lon": 35.2198,
+  "ratio": 1.5,
+  "place": "Batei Ungarin, Jerusalem",
+  "caption": "Jaffa Road from Zion Square.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52452132"
+ },
+ {
+  "id": "70cde5759c",
+  "year": 2008,
+  "lat": 32.797,
+  "lon": 34.9716,
+  "ratio": 1.504,
+  "place": "Haifa",
+  "caption": "The Carmel beach.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276645"
+ },
+ {
+  "id": "95720353b6",
+  "year": 2022,
+  "lat": 31.2582,
+  "lon": 34.8182,
+  "ratio": 0.562,
+  "place": "Israel Railways' workshops in Be'er Sheva, Beersheba",
+  "caption": "Maintenance workshop for the national railway.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=120262060"
+ },
+ {
+  "id": "770ba95f45",
+  "year": 1950,
+  "lat": 32.0561,
+  "lon": 34.7577,
+  "ratio": 0.97,
+  "place": "Razi'el street, Jaffa",
+  "caption": "Street in Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745721"
+ }
+]

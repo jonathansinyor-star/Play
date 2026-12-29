@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6454107bc3",
+  "year": 1964,
+  "lat": 31.8124,
+  "lon": 34.6465,
+  "ratio": 1.005,
+  "place": "Rova Alef, Ashdod",
+  "caption": "A school in the new town.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113686264"
+ },
+ {
+  "id": "c09c482416",
+  "year": 1956,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.114,
+  "place": "HaZore'a",
+  "caption": "Unloading melons from the field.",
+  "credit": "Asher Benari, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145436367"
+ },
+ {
+  "id": "27c4fcd40a",
+  "year": 2025,
+  "lat": 33.2749,
+  "lon": 35.5741,
+  "ratio": 1.333,
+  "place": "Metula",
+  "caption": "General view.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=165288543"
+ },
+ {
+  "id": "57de2be238",
+  "year": 1922,
+  "lat": 32.6058,
+  "lon": 35.3073,
+  "ratio": 1.612,
+  "place": "Merhavia",
+  "caption": "The first days of the settlement.",
+  "credit": "Ya'ackov Ben-Dov, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=60575108"
+ },
+ {
+  "id": "5991171e9a",
+  "year": 2014,
+  "lat": 32.2079,
+  "lon": 34.8961,
+  "ratio": 1.333,
+  "place": "Kfar Saba",
+  "caption": "The town in 2014.",
+  "credit": "Oded Fargai, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=83375426"
+ }
+]

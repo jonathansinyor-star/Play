@@ -1,0 +1,67 @@
+[
+ {
+  "id": "92d5a99bac",
+  "year": 1958,
+  "lat": 30.88,
+  "lon": 34.63,
+  "ratio": 1.245,
+  "place": "Shivta",
+  "caption": "A meeting of the Exploration Society.",
+  "credit": "Myself, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=4320259"
+ },
+ {
+  "id": "6559471580",
+  "year": 1949,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.006,
+  "place": "Ein Gev",
+  "caption": "The kibbutz in 1949.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729009"
+ },
+ {
+  "id": "3eb2329519",
+  "year": 2012,
+  "lat": 32.0841,
+  "lon": 34.8721,
+  "ratio": 1.333,
+  "place": "Giv'at HaShlosha dining room, Petah Tikva",
+  "caption": "The building in 2012.",
+  "credit": "Meir Feder, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29007886"
+ },
+ {
+  "id": "11e14658a1",
+  "year": 2020,
+  "lat": 32.7663,
+  "lon": 35.0647,
+  "ratio": 1.5,
+  "place": "Nesher Lakes Park",
+  "caption": "A lake in an old quarry.",
+  "credit": "Dekel Tenzer, municipality spokesperson, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=107251439"
+ },
+ {
+  "id": "49856bbe4a",
+  "year": 2006,
+  "lat": 31.7856,
+  "lon": 35.2122,
+  "ratio": 1.535,
+  "place": "Mahane Yehuda Market",
+  "caption": "A spice shop in the market.",
+  "credit": "Doron Horovitz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807457"
+ }
+]

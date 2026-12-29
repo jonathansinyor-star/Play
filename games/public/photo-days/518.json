@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4dfc04f9bc",
+  "year": 2023,
+  "lat": 32.6812,
+  "lon": 35.2982,
+  "ratio": 2.139,
+  "place": "הר הקפיצה, נצרת",
+  "caption": "המקום ב-2023.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=138999702"
+ },
+ {
+  "id": "0486cba1c8",
+  "year": 2016,
+  "lat": 32.574,
+  "lon": 34.9523,
+  "ratio": 1.504,
+  "place": "בריכת בנימין, זכרון יעקב",
+  "caption": "המקום ב-2016.",
+  "credit": "אהוד הלפרין, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52592491"
+ },
+ {
+  "id": "f34db8dff3",
+  "year": 1959,
+  "lat": 30.5133,
+  "lon": 34.6089,
+  "ratio": 1.021,
+  "place": "בורות לוץ",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114008934"
+ },
+ {
+  "id": "aad14d7249",
+  "year": 1964,
+  "lat": 31.7761,
+  "lon": 35.2278,
+  "ratio": 0.989,
+  "place": "מגדל דוד, ירושלים",
+  "caption": "חומות העיר ומגדל דוד.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65419232"
+ },
+ {
+  "id": "a29cb8e6f5",
+  "year": 1948,
+  "lat": 32.9227,
+  "lon": 35.0703,
+  "ratio": 1.017,
+  "place": "מסגד אל אנס, עכו",
+  "caption": "אכסדרה ליד המסגד.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593293"
+ }
+]

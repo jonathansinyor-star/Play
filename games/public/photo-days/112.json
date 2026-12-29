@@ -1,0 +1,67 @@
+[
+ {
+  "id": "39b0bfa896",
+  "year": 1960,
+  "lat": 30.6128,
+  "lon": 34.8017,
+  "ratio": 0.985,
+  "place": "מצפה רמון",
+  "caption": "עובדים, נטיעות ומבנים ביישוב.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65417631"
+ },
+ {
+  "id": "6fa2772508",
+  "year": 2025,
+  "lat": 31.7544,
+  "lon": 35.2199,
+  "ratio": 1.333,
+  "place": "מכללת אמונה, ירושלים",
+  "caption": "מכללת חינוך ואומנות.",
+  "credit": "אורי מ., ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=175624729"
+ },
+ {
+  "id": "45d5b21b72",
+  "year": 1946,
+  "lat": 31.8323,
+  "lon": 34.8834,
+  "ratio": 1.402,
+  "place": "חולדה",
+  "caption": "חולדה הישנה.",
+  "credit": "אברהם מלבסקי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=180856134"
+ },
+ {
+  "id": "42c59a102d",
+  "year": 1966,
+  "lat": 32.6058,
+  "lon": 35.3073,
+  "ratio": 1.5,
+  "place": "מרחביה",
+  "caption": "חדר האוכל.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151345196"
+ },
+ {
+  "id": "0dcf3d4627",
+  "year": 2012,
+  "lat": 32.0609,
+  "lon": 34.7666,
+  "ratio": 1.494,
+  "place": "מוזיאון נחום גוטמן לאמנות, תל אביב",
+  "caption": "חדר העבודה של נחום גוטמן.",
+  "credit": "Lamor100, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21991173"
+ }
+]

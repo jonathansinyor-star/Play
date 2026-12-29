@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9c3493d60a",
+  "year": 2009,
+  "lat": 31.2667,
+  "lon": 34.8206,
+  "ratio": 1.333,
+  "place": "אנדרטת חטיבת הנגב, באר שבע",
+  "caption": "פסל של דני קרוון.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7424405"
+ },
+ {
+  "id": "245e48be89",
+  "year": 1957,
+  "lat": 31.7801,
+  "lon": 35.2233,
+  "ratio": 0.97,
+  "place": "בניין בנק לאומי",
+  "caption": "מבנה ברחוב יפו שבירושלים, מול כיכר ספרא ובניין עיריית ירושלים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995231"
+ },
+ {
+  "id": "cd6a2bc3f8",
+  "year": 2023,
+  "lat": 32.0871,
+  "lon": 34.8121,
+  "ratio": 1.778,
+  "place": "תחנת ביאליק, רמת גן",
+  "caption": "פברואר ברמת גן.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=129615599"
+ },
+ {
+  "id": "f9a793e533",
+  "year": 2007,
+  "lat": 32.7884,
+  "lon": 34.9621,
+  "ratio": 1.504,
+  "place": "קניון חיפה",
+  "caption": "מרכז הקניות.",
+  "credit": "David King, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35277015"
+ },
+ {
+  "id": "d393e3b937",
+  "year": 1939,
+  "lat": 32.6834,
+  "lon": 35.5985,
+  "ratio": 1.5,
+  "place": "מסדה",
+  "caption": "שאיבת מים על גדת הירמוך.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149397332"
+ }
+]

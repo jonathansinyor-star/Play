@@ -1,0 +1,67 @@
+[
+ {
+  "id": "33a9a02c9d",
+  "year": 1957,
+  "lat": 31.7735,
+  "lon": 35.217,
+  "ratio": 1.032,
+  "place": "Schocken Library",
+  "caption": "The site in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995394"
+ },
+ {
+  "id": "f37a928d2f",
+  "year": 1933,
+  "lat": 32.0768,
+  "lon": 34.766,
+  "ratio": 2.574,
+  "place": "Tel Aviv Promenade",
+  "caption": "The bathing beach.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546183"
+ },
+ {
+  "id": "075d17f250",
+  "year": 2017,
+  "lat": 32.5047,
+  "lon": 35.0056,
+  "ratio": 1.333,
+  "place": "Kfar Glikson",
+  "caption": "A building in the kibbutz.",
+  "credit": "Stav Konstik, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=148669278"
+ },
+ {
+  "id": "458c132c0c",
+  "year": 1976,
+  "lat": 32.3639,
+  "lon": 34.9042,
+  "ratio": 1.594,
+  "place": "Ma'abarot",
+  "caption": "The Omer festival at Passover.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142537277"
+ },
+ {
+  "id": "403df79a4a",
+  "year": 2022,
+  "lat": 32.8878,
+  "lon": 35.1089,
+  "ratio": 0.562,
+  "place": "Kfar Masaryk",
+  "caption": "The kibbutz in 2022.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=123368777"
+ }
+]

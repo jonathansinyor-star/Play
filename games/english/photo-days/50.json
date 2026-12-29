@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ce92a241b8",
+  "year": 2025,
+  "lat": 31.7801,
+  "lon": 35.2156,
+  "ratio": 1.333,
+  "place": "Knesset Museum, Jerusalem",
+  "caption": "The museum in 2025.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=166428448"
+ },
+ {
+  "id": "f1a122e4cf",
+  "year": 1978,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.515,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1978.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142552452"
+ },
+ {
+  "id": "2e2d5bf7bb",
+  "year": 1936,
+  "lat": 32.8291,
+  "lon": 34.9939,
+  "ratio": 1.326,
+  "place": "Haifa Naval Base",
+  "caption": "The Emperor of Ethiopia arriving in Haifa.",
+  "credit": "Matson Collection, cropped, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67334724"
+ },
+ {
+  "id": "17394b10a4",
+  "year": 1952,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.395,
+  "place": "Dan",
+  "caption": "Setting up a nursery school.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142207307"
+ },
+ {
+  "id": "132ba43c3d",
+  "year": 2016,
+  "lat": 32.2674,
+  "lon": 35.0111,
+  "ratio": 1.078,
+  "place": "Taibe",
+  "caption": "The town in 2016.",
+  "credit": "israel zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=92983296"
+ }
+]

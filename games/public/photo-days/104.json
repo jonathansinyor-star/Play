@@ -1,0 +1,67 @@
+[
+ {
+  "id": "931b195560",
+  "year": 1972,
+  "lat": 32.5708,
+  "lon": 34.9517,
+  "ratio": 1.314,
+  "place": "זכרון יעקב",
+  "caption": "וילה חדשה בזכרון יעקב.",
+  "credit": "נדב לרר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001023"
+ },
+ {
+  "id": "ba6c3f9b73",
+  "year": 1950,
+  "lat": 31.7777,
+  "lon": 35.2027,
+  "ratio": 1.006,
+  "place": "משרד האוצר",
+  "caption": "משרדי הממשלה.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113991502"
+ },
+ {
+  "id": "5f52b426df",
+  "year": 2016,
+  "lat": 31.0245,
+  "lon": 35.3584,
+  "ratio": 1.592,
+  "place": "מפעלי ים המלח",
+  "caption": "חברה ישראלית להפקת מחצבים.",
+  "credit": "Tiia Monto, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=46934720"
+ },
+ {
+  "id": "3e62d03e7a",
+  "year": 1948,
+  "lat": 32.0522,
+  "lon": 34.7531,
+  "ratio": 1.005,
+  "place": "יפו",
+  "caption": "מוכר גלידה וקונים.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=73845272"
+ },
+ {
+  "id": "0262e2afd5",
+  "year": 2024,
+  "lat": 32.2694,
+  "lon": 34.964,
+  "ratio": 1.775,
+  "place": "ליד פורת",
+  "caption": "בית שכטרמן הנטוש בכפר יעבץ.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=148217777"
+ }
+]

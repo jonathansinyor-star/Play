@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a18dfc2124",
+  "year": 1940,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.441,
+  "place": "Beit Zera",
+  "caption": "The kibbutz in 1940.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152893917"
+ },
+ {
+  "id": "4dd4eac00b",
+  "year": 2011,
+  "lat": 31.1635,
+  "lon": 34.3347,
+  "ratio": 1.506,
+  "place": "Near Dekel",
+  "caption": "The moshav in 2011.",
+  "credit": "David Gottlieb, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=17936710"
+ },
+ {
+  "id": "2a663a98a2",
+  "year": 1956,
+  "lat": 31.6079,
+  "lon": 34.5218,
+  "ratio": 1.5,
+  "place": "Zikim",
+  "caption": "Pushing a ball on the grass.",
+  "credit": "Moshe Pridan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150869672"
+ },
+ {
+  "id": "bcf865befa",
+  "year": 2020,
+  "lat": 32.7931,
+  "lon": 35.0368,
+  "ratio": 1.778,
+  "place": "Lev HaMifratz Mall, Haifa",
+  "caption": "The mall, with the refineries behind it.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=117017199"
+ },
+ {
+  "id": "74d3f3835a",
+  "year": 2001,
+  "lat": 32.0743,
+  "lon": 34.7921,
+  "ratio": 1.494,
+  "place": "Azrieli Center, Tel Aviv",
+  "caption": "The Ayalon highway.",
+  "credit": "Itayba at Hebrew Wikipedia, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004253"
+ }
+]

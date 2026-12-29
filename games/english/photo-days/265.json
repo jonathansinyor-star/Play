@@ -1,0 +1,67 @@
+[
+ {
+  "id": "236ea979ed",
+  "year": 2025,
+  "lat": 32.8678,
+  "lon": 35.306,
+  "ratio": 1.333,
+  "place": "Sakhnin",
+  "caption": "General view.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=170663426"
+ },
+ {
+  "id": "69f6a5a2c6",
+  "year": 1947,
+  "lat": 32.8078,
+  "lon": 34.9982,
+  "ratio": 1.004,
+  "place": "Hadar HaCarmel, Haifa",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70547339"
+ },
+ {
+  "id": "44977d8197",
+  "year": 2013,
+  "lat": 32.6105,
+  "lon": 35.2901,
+  "ratio": 1.5,
+  "place": "Afula old railway station",
+  "caption": "The railway station in 2013.",
+  "credit": "Aviv romashkano, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28844474"
+ },
+ {
+  "id": "1751f1c89e",
+  "year": 2005,
+  "lat": 31.7442,
+  "lon": 35.0116,
+  "ratio": 1.441,
+  "place": "Near Beit Shemesh",
+  "caption": "The town in 2005.",
+  "credit": "Mary Madigan, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47606963"
+ },
+ {
+  "id": "3ffb460c5a",
+  "year": 1950,
+  "lat": 29.6672,
+  "lon": 34.9142,
+  "ratio": 0.994,
+  "place": "Eilat Mountains",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113331141"
+ }
+]

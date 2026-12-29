@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e4405619c7",
+  "year": 2008,
+  "lat": 32.8164,
+  "lon": 35.0025,
+  "ratio": 1.333,
+  "place": "Haifa",
+  "caption": "The Baha'i World Centre.",
+  "credit": "M ath K night, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=6285689"
+ },
+ {
+  "id": "e37a5f4e17",
+  "year": 1936,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.362,
+  "place": "HaZore'a",
+  "caption": "The first concrete building.",
+  "credit": "Asher Benari, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145434215"
+ },
+ {
+  "id": "5ca9cf44f0",
+  "year": 1972,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.577,
+  "place": "Beit Keshet",
+  "caption": "The youth orchestra.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150253462"
+ },
+ {
+  "id": "92ed282e6c",
+  "year": 1953,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.076,
+  "place": "Kfar Blum",
+  "caption": "General view.",
+  "credit": "Fritz Schlesinger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154994898"
+ },
+ {
+  "id": "cbb5063898",
+  "year": 2021,
+  "lat": 31.8068,
+  "lon": 35.179,
+  "ratio": 0.907,
+  "place": "Near Motza, Jerusalem",
+  "caption": "The Twins monument.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=106858505"
+ }
+]

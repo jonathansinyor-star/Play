@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3b5e581db3",
+  "year": 1953,
+  "lat": 31.959,
+  "lon": 34.9278,
+  "ratio": 1.476,
+  "place": "Ben Shemen Youth Village",
+  "caption": "The youth village.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113943955"
+ },
+ {
+  "id": "d91b616d50",
+  "year": 2009,
+  "lat": 31.7904,
+  "lon": 35.1984,
+  "ratio": 1.333,
+  "place": "Romema, Jerusalem",
+  "caption": "Road 50 north at the Givat Shaul interchange.",
+  "credit": "Ori~, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=5934704"
+ },
+ {
+  "id": "93aa48cd8d",
+  "year": 2024,
+  "lat": 31.7975,
+  "lon": 34.6355,
+  "ratio": 1.5,
+  "place": "Amphi Ashdod Observatory",
+  "caption": "Observatory at the Ashdod Yam Park – overviews Amphi Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144976545"
+ },
+ {
+  "id": "9e418e1678",
+  "year": 2006,
+  "lat": 32.9086,
+  "lon": 35.2819,
+  "ratio": 1.504,
+  "place": "Near Majd al-Krum",
+  "caption": "Landscape.",
+  "credit": "Zvika Monar, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=54264602"
+ },
+ {
+  "id": "14d97153ae",
+  "year": 1945,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.096,
+  "place": "HaZore'a",
+  "caption": "General view.",
+  "credit": "Dr. Jacob Rosner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154031117"
+ }
+]

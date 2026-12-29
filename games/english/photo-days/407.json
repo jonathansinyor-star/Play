@@ -1,0 +1,67 @@
+[
+ {
+  "id": "25f9fa9036",
+  "year": 1957,
+  "lat": 30.9378,
+  "lon": 35.0411,
+  "ratio": 0.978,
+  "place": "Ein Yorke'am",
+  "caption": "The spring.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113692664"
+ },
+ {
+  "id": "428acc35a1",
+  "year": 1964,
+  "lat": 31.8675,
+  "lon": 34.9594,
+  "ratio": 0.973,
+  "place": "Ayalon Valley",
+  "caption": "Landscape.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66512088"
+ },
+ {
+  "id": "552e2ae858",
+  "year": 2015,
+  "lat": 31.7582,
+  "lon": 35.1658,
+  "ratio": 0.75,
+  "place": "Kiryat Menachem, Jerusalem",
+  "caption": "The neighborhood in 2015.",
+  "credit": "Šlomo, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=38897769"
+ },
+ {
+  "id": "f2041a1fc4",
+  "year": 2017,
+  "lat": 32.4628,
+  "lon": 35.005,
+  "ratio": 1.778,
+  "place": "Ein Shemer",
+  "caption": "The kibbutz in 2017.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63484918"
+ },
+ {
+  "id": "6678a3fb39",
+  "year": 1947,
+  "lat": 33.1953,
+  "lon": 35.6575,
+  "ratio": 1.508,
+  "place": "Kfar Szold",
+  "caption": "The kibbutz in 1947.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155452665"
+ }
+]

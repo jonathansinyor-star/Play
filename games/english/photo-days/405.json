@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0dd392c14e",
+  "year": 1955,
+  "lat": 32.5956,
+  "lon": 35.5214,
+  "ratio": 1.002,
+  "place": "Belvoir Fortress",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, cropped, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113943432"
+ },
+ {
+  "id": "60d22382de",
+  "year": 2024,
+  "lat": 32.385,
+  "lon": 34.9394,
+  "ratio": 1.333,
+  "place": "Ein HaHoresh",
+  "caption": "The kibbutz in 2024.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=156538985"
+ },
+ {
+  "id": "37a1d1d8a2",
+  "year": 1948,
+  "lat": 31.7869,
+  "lon": 35.2222,
+  "ratio": 1.004,
+  "place": "Mea Shearim, Jerusalem",
+  "caption": "An Orthodox man in a fur hat on the Sabbath.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66589994"
+ },
+ {
+  "id": "a3fd18de49",
+  "year": 2006,
+  "lat": 32.1033,
+  "lon": 34.777,
+  "ratio": 1.589,
+  "place": "Tel Kudadi, Tel Aviv",
+  "caption": "Archaeological site in Tel Aviv.",
+  "credit": "limor noah, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43681236"
+ },
+ {
+  "id": "087d5bd06a",
+  "year": 2010,
+  "lat": 32.8734,
+  "lon": 35.5493,
+  "ratio": 0.667,
+  "place": "Church of the Multiplication",
+  "caption": "The church in 2010.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=11783238"
+ }
+]

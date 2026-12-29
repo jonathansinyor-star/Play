@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9f224930c9",
+  "year": 1950,
+  "lat": 32.0698,
+  "lon": 34.7705,
+  "ratio": 1.37,
+  "place": "כיכר מגן-דוד, תל אביב",
+  "caption": "הכיכר ב-1950.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114089894"
+ },
+ {
+  "id": "003a0cf9ff",
+  "year": 1944,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 1.529,
+  "place": "עתלית",
+  "caption": "פליטים מאירופה ברכבת מנמל חיפה.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279731"
+ },
+ {
+  "id": "5cd980831b",
+  "year": 2025,
+  "lat": 31.3791,
+  "lon": 34.8421,
+  "ratio": 1.333,
+  "place": "ליד להב",
+  "caption": "הקיבוץ ב-2025.",
+  "credit": "bentzy, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=177776563"
+ },
+ {
+  "id": "039ff89c5d",
+  "year": 2003,
+  "lat": 32.4973,
+  "lon": 34.8904,
+  "ratio": 1.581,
+  "place": "ההיפודרום המערבי קיסריה",
+  "caption": "מופע סוסים בפסח.",
+  "credit": "עמי בן עמרם, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000005453"
+ },
+ {
+  "id": "9f42526ba7",
+  "year": 2014,
+  "lat": 30.881,
+  "lon": 34.6311,
+  "ratio": 1.778,
+  "place": "שבטה",
+  "caption": "שרידים עתיקים.",
+  "credit": "ekeidar, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=58823183"
+ }
+]

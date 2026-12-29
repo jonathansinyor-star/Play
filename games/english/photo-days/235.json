@@ -1,0 +1,67 @@
+[
+ {
+  "id": "eaaee9a1c0",
+  "year": 2023,
+  "lat": 32.0775,
+  "lon": 34.7647,
+  "ratio": 1.498,
+  "place": "Tel Aviv Promenade",
+  "caption": "The town in 2023.",
+  "credit": "Mustang Joe, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=157634916"
+ },
+ {
+  "id": "1e228fb684",
+  "year": 1954,
+  "lat": 32.3197,
+  "lon": 34.8692,
+  "ratio": 1.282,
+  "place": "Netanya Railway Station",
+  "caption": "A delegation visiting the station.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=139382737"
+ },
+ {
+  "id": "0fa79a9dfa",
+  "year": 2015,
+  "lat": 32.7832,
+  "lon": 34.9653,
+  "ratio": 1.767,
+  "place": "Sammy Ofer Stadium, Haifa",
+  "caption": "Football stadium in Haifa.",
+  "credit": "Itai Zoref, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=42539689"
+ },
+ {
+  "id": "666c601e23",
+  "year": 1947,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.548,
+  "place": "Tel Yosef",
+  "caption": "The fish ponds.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146403982"
+ },
+ {
+  "id": "21b69eef4f",
+  "year": 1971,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.6,
+  "place": "Beit Zera",
+  "caption": "Kibbutz members.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152646979"
+ }
+]

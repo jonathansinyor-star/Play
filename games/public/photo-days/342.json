@@ -1,0 +1,67 @@
+[
+ {
+  "id": "654fc46f24",
+  "year": 2021,
+  "lat": 32.0323,
+  "lon": 34.7835,
+  "ratio": 1.855,
+  "place": "מקוה ישראל",
+  "caption": "באר ישנה.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=110612398"
+ },
+ {
+  "id": "a063a04bf1",
+  "year": 1964,
+  "lat": 32.9227,
+  "lon": 35.0703,
+  "ratio": 0.98,
+  "place": "מסגד אל אנס, עכו",
+  "caption": "הכניסה למסגד.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65185734"
+ },
+ {
+  "id": "f99ec5f7aa",
+  "year": 1954,
+  "lat": 33.0784,
+  "lon": 35.211,
+  "ratio": 0.99,
+  "place": "אדמית",
+  "caption": "עבודה בשדה.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113706870"
+ },
+ {
+  "id": "866ed75a96",
+  "year": 2009,
+  "lat": 32.9561,
+  "lon": 35.4982,
+  "ratio": 1.333,
+  "place": "צפת",
+  "caption": "רחוב לוחמי הגטאות.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52580473"
+ },
+ {
+  "id": "d31214c5d0",
+  "year": 1937,
+  "lat": 32.493,
+  "lon": 35.5506,
+  "ratio": 1.361,
+  "place": "מעוז חיים",
+  "caption": "יום העלייה לקרקע.",
+  "credit": "אברהם מלבסקי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153974748"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b41733e33b",
+  "year": 1938,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 1.336,
+  "place": "גבעת ברנר",
+  "caption": "הפרדס.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275221"
+ },
+ {
+  "id": "53faa95a00",
+  "year": 2023,
+  "lat": 31.7488,
+  "lon": 35.2183,
+  "ratio": 1.498,
+  "place": "תלפיות, ירושלים",
+  "caption": "השכונה ב-2023.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=129559272"
+ },
+ {
+  "id": "1881470c4f",
+  "year": 2014,
+  "lat": 31.4042,
+  "lon": 34.7375,
+  "ratio": 1.583,
+  "place": "שובל",
+  "caption": "תחנת משטרת הפרשים.",
+  "credit": "AVRAMGR, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44138636"
+ },
+ {
+  "id": "403f9bbc38",
+  "year": 1991,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.5,
+  "place": "נמל התעופה בן-גוריון",
+  "caption": "עולים מברית המועצות יורדים מהמטוס.",
+  "credit": "Tsvika Israeli, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000002506"
+ },
+ {
+  "id": "d700b6c70d",
+  "year": 1956,
+  "lat": 32.7601,
+  "lon": 35.0541,
+  "ratio": 0.883,
+  "place": "מחצבת נשר הישנה",
+  "caption": "המחצבה של מפעל נשר.",
+  "credit": "Hanan Sadeh, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=64691591"
+ }
+]

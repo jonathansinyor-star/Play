@@ -1,0 +1,67 @@
+[
+ {
+  "id": "69ffdc3d38",
+  "year": 2014,
+  "lat": 32.1596,
+  "lon": 34.8114,
+  "ratio": 1.796,
+  "place": "מחלף הסירה, הרצליה",
+  "caption": "צומת הסירה.",
+  "credit": "Dorontalmi, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52131528"
+ },
+ {
+  "id": "531e17abea",
+  "year": 1960,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.427,
+  "place": "עין גב",
+  "caption": "הקפיטריה החדשה, מבט מהאגם.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143988642"
+ },
+ {
+  "id": "db4f3ac7ba",
+  "year": 1993,
+  "lat": 32.9219,
+  "lon": 35.0761,
+  "ratio": 1.427,
+  "place": "בית הספר לקציני ים עכו",
+  "caption": "טקס השקת ספינת האימונים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004328"
+ },
+ {
+  "id": "a14680b53f",
+  "year": 2024,
+  "lat": 31.7923,
+  "lon": 34.6412,
+  "ratio": 1.5,
+  "place": "גן הסלעים, אשדוד",
+  "caption": "גן הסלעים, ביולי.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=150280922"
+ },
+ {
+  "id": "81e5be1539",
+  "year": 1939,
+  "lat": 31.885,
+  "lon": 34.8586,
+  "ratio": 1.268,
+  "place": "נען",
+  "caption": "הפרדסים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275472"
+ }
+]

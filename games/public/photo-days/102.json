@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4c6c39123a",
+  "year": 1954,
+  "lat": 32.5036,
+  "lon": 35.5031,
+  "ratio": 1.006,
+  "place": "תל בית שאן",
+  "caption": "חפירות ארכאולוגיות.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113358587"
+ },
+ {
+  "id": "4f33e64b86",
+  "year": 2013,
+  "lat": 32.9603,
+  "lon": 35.0951,
+  "ratio": 1.5,
+  "place": "לוחמי הגטאות",
+  "caption": "שרידים עתיקים.",
+  "credit": "Natalinasser, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44209347"
+ },
+ {
+  "id": "7bbb52385b",
+  "year": 2024,
+  "lat": 32.0535,
+  "lon": 34.8355,
+  "ratio": 1.778,
+  "place": "מחלף אלוף שדה, רמת גן",
+  "caption": "המחלף בספטמבר.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=153759624"
+ },
+ {
+  "id": "fe46694cb6",
+  "year": 1938,
+  "lat": 32.6097,
+  "lon": 35.1417,
+  "ratio": 1.519,
+  "place": "משמר העמק",
+  "caption": "המוסד החינוכי של השומר הצעיר.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275838"
+ },
+ {
+  "id": "d4086f205f",
+  "year": 1972,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.457,
+  "place": "הגושרים",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143659073"
+ }
+]

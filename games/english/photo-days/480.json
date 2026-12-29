@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9888e9b2e3",
+  "year": 2022,
+  "lat": 33.1028,
+  "lon": 35.5106,
+  "ratio": 1.778,
+  "place": "Malkia Quarry",
+  "caption": "The site in 2022.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=115382102"
+ },
+ {
+  "id": "76292e24e7",
+  "year": 1945,
+  "lat": 32.6447,
+  "lon": 35.1208,
+  "ratio": 1.367,
+  "place": "HaZore'a",
+  "caption": "The water celebration.",
+  "credit": "Fritz Schlesinger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154031121"
+ },
+ {
+  "id": "9c9c01f58c",
+  "year": 1970,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.463,
+  "place": "Tel Yosef",
+  "caption": "Building work.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146265313"
+ },
+ {
+  "id": "ea97cd7643",
+  "year": 1958,
+  "lat": 33.23,
+  "lon": 35.6386,
+  "ratio": 1.022,
+  "place": "Dafna",
+  "caption": "The kibbutz in 1958.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113726371"
+ },
+ {
+  "id": "932e20090f",
+  "year": 2016,
+  "lat": 32.7883,
+  "lon": 35.5417,
+  "ratio": 1.778,
+  "place": "St. Peter's Church, Tiberias",
+  "caption": "General view.",
+  "credit": "creisor, Wikimedia Commons",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/?curid=47213013"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a7ffd558c0",
+  "year": 1970,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 0.994,
+  "place": "נמל אשדוד",
+  "caption": "המקום ב-1970.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714939"
+ },
+ {
+  "id": "38c7c75525",
+  "year": 1948,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 1.026,
+  "place": "דאלית אל-כרמל",
+  "caption": "ילד דרוזי עם מורג.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593052"
+ },
+ {
+  "id": "2bacf70b82",
+  "year": 1957,
+  "lat": 31.7801,
+  "lon": 35.2233,
+  "ratio": 1.044,
+  "place": "בניין בנק לאומי",
+  "caption": "מבנה ברחוב יפו שבירושלים, מול כיכר ספרא ובניין עיריית ירושלים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113995224"
+ },
+ {
+  "id": "b98156186e",
+  "year": 2020,
+  "lat": 32.9636,
+  "lon": 35.4892,
+  "ratio": 1.778,
+  "place": "צפת",
+  "caption": "העיר בפברואר.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=87317767"
+ },
+ {
+  "id": "276717f2f4",
+  "year": 2013,
+  "lat": 32.3492,
+  "lon": 34.9177,
+  "ratio": 1.504,
+  "place": "כפר מונש",
+  "caption": "מבט מהאוויר.",
+  "credit": "Amos Meron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=30190854"
+ }
+]

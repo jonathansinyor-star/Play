@@ -1,0 +1,67 @@
+[
+ {
+  "id": "897b5e3fc0",
+  "year": 2023,
+  "lat": 31.7496,
+  "lon": 35.1916,
+  "ratio": 1.333,
+  "place": "אצטדיון טדי, ירושלים",
+  "caption": "אצטדיון כדורגל בירושלים.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130842833"
+ },
+ {
+  "id": "6ceab19e83",
+  "year": 1954,
+  "lat": 31.2399,
+  "lon": 34.7962,
+  "ratio": 1.303,
+  "place": "השוק הבדואי",
+  "caption": "גמלים למכירה בשוק הבדואי.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22808763"
+ },
+ {
+  "id": "9c4de24afc",
+  "year": 2014,
+  "lat": 32.0778,
+  "lon": 34.804,
+  "ratio": 1.471,
+  "place": "בית שניידרמן, גבעתיים",
+  "caption": "ביתו של דוד שניידרמן, אחד מ-22 הבתים הראשונים שנבנו בשכונה בשנת 1922 ומהבודדים שהשתמרו בה.",
+  "credit": "Natalie Axiuchits, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36008993"
+ },
+ {
+  "id": "8d55e40dbd",
+  "year": 1970,
+  "lat": 32.7116,
+  "lon": 35.5732,
+  "ratio": 1.027,
+  "place": "סכר דגניה",
+  "caption": "סכר בישראל הנמצא בין הכנרת לנהר הירדן.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113727099"
+ },
+ {
+  "id": "a8bb56aede",
+  "year": 1934,
+  "lat": 32.5598,
+  "lon": 35.395,
+  "ratio": 1.5,
+  "place": "מוזיאון בית שטורמן",
+  "caption": "בניית מרכז התרבות הגדול בעמק.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59184535"
+ }
+]

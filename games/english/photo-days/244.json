@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b887ee9cc6",
+  "year": 1958,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.635,
+  "place": "Beit HaShita",
+  "caption": "Building the dining room wing.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163380497"
+ },
+ {
+  "id": "0d42d436b7",
+  "year": 1949,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 1.347,
+  "place": "Safed",
+  "caption": "On a street in the town.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151013568"
+ },
+ {
+  "id": "dead5c8f92",
+  "year": 1989,
+  "lat": 32.0645,
+  "lon": 34.7703,
+  "ratio": 1.5,
+  "place": "Tel Aviv Stock Exchange",
+  "caption": "Stockbrokers at work.",
+  "credit": "Tsvika Israeli, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003734"
+ },
+ {
+  "id": "246a591dee",
+  "year": 2011,
+  "lat": 31.7781,
+  "lon": 35.2258,
+  "ratio": 1.333,
+  "place": "Tzahal Square, Jerusalem",
+  "caption": "The square in 2011.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35451449"
+ },
+ {
+  "id": "5412095bbc",
+  "year": 2026,
+  "lat": 31.8551,
+  "lon": 34.8399,
+  "ratio": 1.178,
+  "place": "Mazkeret Batya Synagogue",
+  "caption": "The synagogue in 2026.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=192111890"
+ }
+]

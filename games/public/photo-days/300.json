@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b5d5c1c0ed",
+  "year": 1977,
+  "lat": 31.7667,
+  "lon": 35.2167,
+  "ratio": 1.48,
+  "place": "טלביה, ירושלים",
+  "caption": "מבט על שכונה חדשה בירושלים.",
+  "credit": "Urbain J. Kinet, ויקישיתוף",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://www.flickr.com/commons/usage/",
+  "source": "https://commons.wikimedia.org/?curid=9000003517"
+ },
+ {
+  "id": "c775c283ba",
+  "year": 1937,
+  "lat": 33.2789,
+  "lon": 35.5767,
+  "ratio": 1.5,
+  "place": "מטולה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59274373"
+ },
+ {
+  "id": "9772b8e787",
+  "year": 2009,
+  "lat": 31.2625,
+  "lon": 34.7983,
+  "ratio": 1.333,
+  "place": "אוניברסיטת בן-גוריון בנגב, באר שבע",
+  "caption": "אוניברסיטה בבאר שבע.",
+  "credit": "Daniel Baránek, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7424249"
+ },
+ {
+  "id": "3f242e5829",
+  "year": 1958,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.005,
+  "place": "נמל חיפה",
+  "caption": "קרקס מדרנו מגיע לנמל.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113733748"
+ },
+ {
+  "id": "9f4812275f",
+  "year": 2018,
+  "lat": 32.0649,
+  "lon": 34.7923,
+  "ratio": 1.031,
+  "place": "מגדל טויוטה, תל אביב",
+  "caption": "גורד שחקים בתל אביב.",
+  "credit": "דוד שי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=66741070"
+ }
+]

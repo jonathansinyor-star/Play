@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f28243c675",
+  "year": 1935,
+  "lat": 32.6644,
+  "lon": 35.2569,
+  "ratio": 1.357,
+  "place": "Camel tower",
+  "caption": "The scouts' tower in Balfour Forest.",
+  "credit": "Zvi Feigin, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152355707"
+ },
+ {
+  "id": "de72a2fb96",
+  "year": 1959,
+  "lat": 32.8144,
+  "lon": 34.9872,
+  "ratio": 1.017,
+  "place": "Shrine of the Báb, Haifa",
+  "caption": "The Baha'i gardens.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113718618"
+ },
+ {
+  "id": "cc0fa261b6",
+  "year": 2014,
+  "lat": 32.0624,
+  "lon": 34.7783,
+  "ratio": 1.5,
+  "place": "Citrus House, Tel Aviv",
+  "caption": "The building in 2014.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36188070"
+ },
+ {
+  "id": "8555562ebe",
+  "year": 2025,
+  "lat": 32.9797,
+  "lon": 35.3057,
+  "ratio": 1.052,
+  "place": "Near Kisra-Sumei",
+  "caption": "The town in 2025.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=161032560"
+ },
+ {
+  "id": "3a4daeddc1",
+  "year": 2007,
+  "lat": 30.5786,
+  "lon": 34.8178,
+  "ratio": 1.333,
+  "place": "Makhtesh Ramon National Park",
+  "caption": "Landscape.",
+  "credit": "SuperJew, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=20705224"
+ }
+]

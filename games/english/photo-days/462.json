@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0ca2fd029a",
+  "year": 1952,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 1.5,
+  "place": "Hartuv",
+  "caption": "Building the synagogue.",
+  "credit": "David Eldan, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150609080"
+ },
+ {
+  "id": "90d1d369bf",
+  "year": 1948,
+  "lat": 32.5853,
+  "lon": 35.1844,
+  "ratio": 1.474,
+  "place": "Tel Megiddo",
+  "caption": "Tel Megiddo during the War of Independence.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112983002"
+ },
+ {
+  "id": "ae12afbbc2",
+  "year": 2010,
+  "lat": 32.971,
+  "lon": 35.5109,
+  "ratio": 0.75,
+  "place": "Near Safed",
+  "caption": "A lane in the town.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35452313"
+ },
+ {
+  "id": "b248246fc1",
+  "year": 2020,
+  "lat": 32.0618,
+  "lon": 34.7671,
+  "ratio": 1.493,
+  "place": "Eden Cinema, Tel Aviv",
+  "caption": "Former cinema in Tel Aviv.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=88144612"
+ },
+ {
+  "id": "c9337a98f5",
+  "year": 1972,
+  "lat": 31.7731,
+  "lon": 35.2075,
+  "ratio": 1.5,
+  "place": "Valley of the Cross",
+  "caption": "The scouts' house in the Valley of the Cross.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003395"
+ }
+]

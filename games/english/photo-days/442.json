@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f0928fc521",
+  "year": 1974,
+  "lat": 31.7796,
+  "lon": 35.2112,
+  "ratio": 0.667,
+  "place": "Sha'arei Hesed, Jerusalem",
+  "caption": "Water cisterns in the neighborhood.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003454"
+ },
+ {
+  "id": "f6e64a1810",
+  "year": 1954,
+  "lat": 32.6158,
+  "lon": 35.3636,
+  "ratio": 0.976,
+  "place": "Givat HaMoreh",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113971097"
+ },
+ {
+  "id": "cc154f2ad1",
+  "year": 2014,
+  "lat": 32.7781,
+  "lon": 35.5188,
+  "ratio": 1.333,
+  "place": "ITC-Tiberias",
+  "caption": "The site in 2014.",
+  "credit": "Israel Tennis Centers, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31792263"
+ },
+ {
+  "id": "2b443f8ad0",
+  "year": 1946,
+  "lat": 32.8,
+  "lon": 35.1,
+  "ratio": 1.5,
+  "place": "Kiryat Ata",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59289163"
+ },
+ {
+  "id": "24b7683d5d",
+  "year": 2026,
+  "lat": 32.5066,
+  "lon": 35.5048,
+  "ratio": 1.653,
+  "place": "Scythopolis",
+  "caption": "Ancient remains.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=195454822"
+ }
+]

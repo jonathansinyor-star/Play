@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b557635475",
+  "year": 1954,
+  "lat": 32.5597,
+  "lon": 35.3378,
+  "ratio": 1.013,
+  "place": "Ein Izr'ael",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113963114"
+ },
+ {
+  "id": "03f7ac6587",
+  "year": 1934,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.286,
+  "place": "Jaffa Port",
+  "caption": "Building the port's quay.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67193933"
+ },
+ {
+  "id": "af8793e272",
+  "year": 2009,
+  "lat": 31.2497,
+  "lon": 34.7983,
+  "ratio": 1.333,
+  "place": "Yad la-Banim, Beersheba",
+  "caption": "The memorial to the fallen.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7423661"
+ },
+ {
+  "id": "73e98577d5",
+  "year": 1970,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 1.494,
+  "place": "Kfar Giladi",
+  "caption": "The Hashomer museum.",
+  "credit": "Dafnai Ish Shalom, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155033971"
+ },
+ {
+  "id": "676cb455e0",
+  "year": 2023,
+  "lat": 31.6051,
+  "lon": 34.6411,
+  "ratio": 1.778,
+  "place": "Near Talmei Yaffe",
+  "caption": "An old hill position.",
+  "credit": "gavze, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=130907393"
+ }
+]

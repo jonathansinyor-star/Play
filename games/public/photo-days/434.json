@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8932629874",
+  "year": 1946,
+  "lat": 33.0961,
+  "lon": 35.5505,
+  "ratio": 1.354,
+  "place": "מצודת רמות נפתלי",
+  "caption": "היישוב בראשיתו.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149485540"
+ },
+ {
+  "id": "12e771eaad",
+  "year": 1988,
+  "lat": 32.0536,
+  "lon": 34.7494,
+  "ratio": 1.462,
+  "place": "נמל יפו",
+  "caption": "נמל בחופה של יפו.",
+  "credit": "ראובן אברמוביץ ציפס, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004722"
+ },
+ {
+  "id": "29c0c87de2",
+  "year": 2017,
+  "lat": 32.6717,
+  "lon": 35.153,
+  "ratio": 1.333,
+  "place": "תחנת הרכבת כפר יהושע",
+  "caption": "תחנת הרכבת ב-2017.",
+  "credit": "Avisara8, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63346620"
+ },
+ {
+  "id": "7db1ec85cd",
+  "year": 1959,
+  "lat": 32.9228,
+  "lon": 35.0703,
+  "ratio": 1.489,
+  "place": "מסגד אל אנס, עכו",
+  "caption": "המסגד על רקע מפרץ חיפה.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=49698557"
+ },
+ {
+  "id": "9594e89ec4",
+  "year": 2014,
+  "lat": 31.239,
+  "lon": 34.7892,
+  "ratio": 1.587,
+  "place": "העיר העתיקה של באר שבע",
+  "caption": "היישוב ב-2014.",
+  "credit": "Eddau, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31831196"
+ }
+]

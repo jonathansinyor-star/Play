@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e464bd183c",
+  "year": 1956,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 0.918,
+  "place": "Masada",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112696717"
+ },
+ {
+  "id": "75b91928f5",
+  "year": 2008,
+  "lat": 32.3474,
+  "lon": 34.8565,
+  "ratio": 1.5,
+  "place": "Netanya",
+  "caption": "The town in 2008.",
+  "credit": "Emmanuel DYAN, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=34813473"
+ },
+ {
+  "id": "fedab46dd0",
+  "year": 1929,
+  "lat": 32.1464,
+  "lon": 34.8336,
+  "ratio": 1.554,
+  "place": "Herzliya",
+  "caption": "A Gordonia group preparing to settle.",
+  "credit": "Naomi Zoran, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=86159801"
+ },
+ {
+  "id": "562b1c03e2",
+  "year": 1970,
+  "lat": 32.4219,
+  "lon": 35.5283,
+  "ratio": 1.558,
+  "place": "Tirat Zvi",
+  "caption": "The dining room under construction.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150539686"
+ },
+ {
+  "id": "986bfeda5a",
+  "year": 2025,
+  "lat": 31.9641,
+  "lon": 34.8044,
+  "ratio": 1.3,
+  "place": "Meirovich House, Rishon LeZion",
+  "caption": "Meirovich House.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=170598814"
+ }
+]

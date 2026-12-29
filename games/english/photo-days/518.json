@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4dfc04f9bc",
+  "year": 2023,
+  "lat": 32.6812,
+  "lon": 35.2982,
+  "ratio": 2.139,
+  "place": "Mount Precipice, Nazareth",
+  "caption": "Mountain south of Nazareth.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=138999702"
+ },
+ {
+  "id": "0486cba1c8",
+  "year": 2016,
+  "lat": 32.574,
+  "lon": 34.9523,
+  "ratio": 1.504,
+  "place": "Binyamin's Pool, Zichron Yaakov",
+  "caption": "The site in 2016.",
+  "credit": "Ehud Halperin, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52592491"
+ },
+ {
+  "id": "f34db8dff3",
+  "year": 1959,
+  "lat": 30.5133,
+  "lon": 34.6089,
+  "ratio": 1.021,
+  "place": "Lotz Cisterns",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114008934"
+ },
+ {
+  "id": "aad14d7249",
+  "year": 1964,
+  "lat": 31.7761,
+  "lon": 35.2278,
+  "ratio": 0.989,
+  "place": "Tower of David, Jerusalem",
+  "caption": "The city walls and the Tower of David.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65419232"
+ },
+ {
+  "id": "a29cb8e6f5",
+  "year": 1948,
+  "lat": 32.9227,
+  "lon": 35.0703,
+  "ratio": 1.017,
+  "place": "Jezzar Pasha Mosque, Acre",
+  "caption": "A colonnade by the mosque.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593293"
+ }
+]

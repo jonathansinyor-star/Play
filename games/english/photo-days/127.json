@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1e83a7b3c",
+  "year": 1956,
+  "lat": 32.9219,
+  "lon": 35.0761,
+  "ratio": 1.434,
+  "place": "Naval Officers School of Acre",
+  "caption": "Sick call with the school's medic.",
+  "credit": "Dr. Ofra Stein, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=72840434"
+ },
+ {
+  "id": "3dec1882cc",
+  "year": 2015,
+  "lat": 31.0868,
+  "lon": 35.395,
+  "ratio": 1.333,
+  "place": "Near Neve Zohar",
+  "caption": "Landscape.",
+  "credit": "Hoshvilim, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58604314"
+ },
+ {
+  "id": "e1269f2e1d",
+  "year": 1949,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 1.494,
+  "place": "Hartuv",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=12059041"
+ },
+ {
+  "id": "cd812951b8",
+  "year": 2019,
+  "lat": 31.7786,
+  "lon": 35.2267,
+  "ratio": 1.778,
+  "place": "Tower of David, Jerusalem",
+  "caption": "Ancient citadel in Walls of Jerusalem, and the Jerusalem Museum.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=96264504"
+ },
+ {
+  "id": "b54ab7b09f",
+  "year": 1974,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.211,
+  "place": "Nir David",
+  "caption": "Building the sports center.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=147302587"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e55d61da13",
+  "year": 2018,
+  "lat": 29.5542,
+  "lon": 34.9561,
+  "ratio": 1.333,
+  "place": "נמל התעופה אילת",
+  "caption": "נמל תעופה שנסגר.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=95739683"
+ },
+ {
+  "id": "92e6e03126",
+  "year": 2013,
+  "lat": 32.664,
+  "lon": 35.3844,
+  "ratio": 1.506,
+  "place": "ליד עין דור",
+  "caption": "מבט מהאוויר.",
+  "credit": "אסף שגיא, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29220812"
+ },
+ {
+  "id": "76b860b030",
+  "year": 1933,
+  "lat": 32.6097,
+  "lon": 35.1417,
+  "ratio": 1.5,
+  "place": "משמר העמק",
+  "caption": "הקיבוץ ב-1933.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807178"
+ },
+ {
+  "id": "85074da272",
+  "year": 1950,
+  "lat": 32.0673,
+  "lon": 34.7713,
+  "ratio": 0.945,
+  "place": "רחוב אלנבי, תל אביב",
+  "caption": "רחוב מרכזי בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113809552"
+ },
+ {
+  "id": "1402af4271",
+  "year": 1983,
+  "lat": 32.905,
+  "lon": 35.5506,
+  "ratio": 1.489,
+  "place": "ורד הגליל",
+  "caption": "רכיבה על סוסים בחווה.",
+  "credit": "יעקב סער, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150187287"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f4622fb2d3",
+  "year": 1959,
+  "lat": 31.2588,
+  "lon": 34.8015,
+  "ratio": 1.494,
+  "place": "המרכז הרפואי האוניברסיטאי סורוקה, באר שבע",
+  "caption": "בית החולים המרכזי לנגב.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=14583751"
+ },
+ {
+  "id": "829dceb8e0",
+  "year": 2021,
+  "lat": 31.0621,
+  "lon": 35.0202,
+  "ratio": 0.75,
+  "place": "עידן המדע",
+  "caption": "פסל מאת יגאל תומרקין.",
+  "credit": "Talmoryair, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=106304908"
+ },
+ {
+  "id": "17f27fe962",
+  "year": 2013,
+  "lat": 32.8094,
+  "lon": 35.0431,
+  "ratio": 1.5,
+  "place": "נמל התעופה חיפה",
+  "caption": "המקום ב-2013.",
+  "credit": "Oyoyoy, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=26723334"
+ },
+ {
+  "id": "1162c6a3b7",
+  "year": 1972,
+  "lat": 31.7729,
+  "lon": 35.2295,
+  "ratio": 0.667,
+  "place": "שער ציון, ירושלים",
+  "caption": "שער ציון בחומת העיר.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003382"
+ },
+ {
+  "id": "ab25eb530c",
+  "year": 1946,
+  "lat": 32.4702,
+  "lon": 35.5024,
+  "ratio": 1.535,
+  "place": "עין הנצי\"ב",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146669328"
+ }
+]

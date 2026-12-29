@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4493192f5c",
+  "year": 2013,
+  "lat": 31.6477,
+  "lon": 34.6821,
+  "ratio": 1.333,
+  "place": "מצודת יואב",
+  "caption": "מצודת טגארט עליה נערכו קרבות קשים במלחמת העצמאות.",
+  "credit": "AVRAMGR, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44138476"
+ },
+ {
+  "id": "5a7f6be2c3",
+  "year": 2023,
+  "lat": 32.6148,
+  "lon": 35.357,
+  "ratio": 0.75,
+  "place": "ליד נין",
+  "caption": "נוף.",
+  "credit": "חיליק אגמון, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=129307710"
+ },
+ {
+  "id": "2edd480157",
+  "year": 1974,
+  "lat": 31.7796,
+  "lon": 35.2112,
+  "ratio": 0.667,
+  "place": "שערי חסד, ירושלים",
+  "caption": "סמטה בשכונה.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003451"
+ },
+ {
+  "id": "648f5efebe",
+  "year": 1953,
+  "lat": 31.2333,
+  "lon": 34.6625,
+  "ratio": 1.012,
+  "place": "קורס טיס",
+  "caption": "מטוס אימון מטאור דו-מושבי.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113742402"
+ },
+ {
+  "id": "83e7557aee",
+  "year": 1948,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 1.023,
+  "place": "דאלית אל-כרמל",
+  "caption": "סתת בעבודה.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66593219"
+ }
+]

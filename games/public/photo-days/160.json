@@ -1,0 +1,67 @@
+[
+ {
+  "id": "aea7c9af85",
+  "year": 1985,
+  "lat": 31.3156,
+  "lon": 35.3539,
+  "ratio": 1.511,
+  "place": "מצדה",
+  "caption": "המבנה העגול בראש מצדה.",
+  "credit": "Gerd Eichmann, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004145"
+ },
+ {
+  "id": "57368d8d0c",
+  "year": 2008,
+  "lat": 32.8078,
+  "lon": 34.9982,
+  "ratio": 1.333,
+  "place": "הדר הכרמל, חיפה",
+  "caption": "הנמל במבט מהדר הכרמל.",
+  "credit": "יעקב, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=11168041"
+ },
+ {
+  "id": "d744fcd94a",
+  "year": 2017,
+  "lat": 31.3311,
+  "lon": 34.6522,
+  "ratio": 1.778,
+  "place": "גילת",
+  "caption": "בית ראשון מימי הקמת המושב.",
+  "credit": "The devious diesel, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58513773"
+ },
+ {
+  "id": "139f9ed78b",
+  "year": 1954,
+  "lat": 33.0784,
+  "lon": 35.211,
+  "ratio": 1.005,
+  "place": "אדמית",
+  "caption": "עבודה בשדה.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113706984"
+ },
+ {
+  "id": "81d59be48c",
+  "year": 1946,
+  "lat": 33.2425,
+  "lon": 35.575,
+  "ratio": 0.995,
+  "place": "כפר גלעדי",
+  "caption": "הקיבוץ ב-1946.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70533563"
+ }
+]

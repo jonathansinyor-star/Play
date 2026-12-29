@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2bc4f49178",
+  "year": 2009,
+  "lat": 32.0437,
+  "lon": 34.7518,
+  "ratio": 0.75,
+  "place": "עג'מי, יפו",
+  "caption": "בית מעוטר.",
+  "credit": "שאולה הייטנר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=8775526"
+ },
+ {
+  "id": "5bf3c51852",
+  "year": 2025,
+  "lat": 31.7993,
+  "lon": 34.6332,
+  "ratio": 1.327,
+  "place": "חוף הקשתות, אשדוד",
+  "caption": "מבט כללי.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=164142757"
+ },
+ {
+  "id": "e95eb07620",
+  "year": 1963,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.293,
+  "place": "ניר דוד",
+  "caption": "שבועות בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148975826"
+ },
+ {
+  "id": "3c895304ce",
+  "year": 1939,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 1.66,
+  "place": "עין השופט",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275247"
+ },
+ {
+  "id": "f4921aa285",
+  "year": 1955,
+  "lat": 31.7767,
+  "lon": 35.2053,
+  "ratio": 0.995,
+  "place": "הכנסת",
+  "caption": "דוד בן-גוריון.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112898389"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b361f95798",
+  "year": 1951,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.519,
+  "place": "דן",
+  "caption": "מבט כללי.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149880367"
+ },
+ {
+  "id": "6896f11960",
+  "year": 2013,
+  "lat": 31.2818,
+  "lon": 34.6495,
+  "ratio": 1.5,
+  "place": "גשר הרכבת הבריטי על נחל אופקים",
+  "caption": "גשר מסילת רכבת, החוצה את ערוץ נחל אופקים, שבפארק סיירת שקד ליד אופקים.",
+  "credit": "Dovlev, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28629648"
+ },
+ {
+  "id": "df00d49334",
+  "year": 1970,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.387,
+  "place": "עין גב",
+  "caption": "יוצאים לשוט מהחוף.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144438754"
+ },
+ {
+  "id": "e6d43afe4b",
+  "year": 1938,
+  "lat": 32.5542,
+  "lon": 35.4375,
+  "ratio": 1.571,
+  "place": "בית השיטה",
+  "caption": "נטיעת החורשה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163121330"
+ },
+ {
+  "id": "9855d6bb1d",
+  "year": 2021,
+  "lat": 32.0822,
+  "lon": 34.8001,
+  "ratio": 0.75,
+  "place": "מגדל Hi Tower, גבעתיים",
+  "caption": "המגדל ב-2021.",
+  "credit": "CitizenX73, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117458284"
+ }
+]

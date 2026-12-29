@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2d39869e62",
+  "year": 1948,
+  "lat": 32.45,
+  "lon": 34.95,
+  "ratio": 1.018,
+  "place": "Gan Samuel",
+  "caption": "Beekeepers at the hives.",
+  "credit": "A member of Kfar Monash, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=181244228"
+ },
+ {
+  "id": "516aa4b970",
+  "year": 2009,
+  "lat": 32.795,
+  "lon": 35.0025,
+  "ratio": 1.504,
+  "place": "Nahal Giborim",
+  "caption": "Work on the Carmel tunnels.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35276827"
+ },
+ {
+  "id": "0e30f7c18b",
+  "year": 1970,
+  "lat": 32.0964,
+  "lon": 34.7837,
+  "ratio": 1.498,
+  "place": "Bar-Yehuda bridge, Tel Aviv",
+  "caption": "The bridge in north Tel Aviv.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151854831"
+ },
+ {
+  "id": "5a09eeca46",
+  "year": 1955,
+  "lat": 32.5956,
+  "lon": 35.5214,
+  "ratio": 0.988,
+  "place": "Belvoir Fortress",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113943320"
+ },
+ {
+  "id": "4cc95b558b",
+  "year": 2024,
+  "lat": 31.7829,
+  "lon": 34.6479,
+  "ratio": 1.333,
+  "place": "Hanevi'im Pedestrian, Ashdod",
+  "caption": "Pedestrian Zone in Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=145252314"
+ }
+]

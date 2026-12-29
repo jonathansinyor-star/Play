@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b9146a63af",
+  "year": 1971,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 1.491,
+  "place": "נמל אשדוד",
+  "caption": "העמסת תפוזי ג'אפה על אונייה.",
+  "credit": "משה מילנר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151221330"
+ },
+ {
+  "id": "0096d937e5",
+  "year": 2025,
+  "lat": 32.9558,
+  "lon": 35.173,
+  "ratio": 1.333,
+  "place": "כפר יאסיף",
+  "caption": "היישוב ב-2025.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=173789139"
+ },
+ {
+  "id": "9e12e1e881",
+  "year": 1960,
+  "lat": 32.0632,
+  "lon": 34.775,
+  "ratio": 1.5,
+  "place": "בית הכנסת אוהל מועד, תל אביב",
+  "caption": "תקיעה בשופר לפני יום הכיפורים.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22806722"
+ },
+ {
+  "id": "c36f3bfa6f",
+  "year": 2016,
+  "lat": 31.7858,
+  "lon": 35.2132,
+  "ratio": 1.333,
+  "place": "זהרי חמה, ירושלים",
+  "caption": "בית הכנסת ב-2016.",
+  "credit": "איש בן ימיני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52645784"
+ },
+ {
+  "id": "6711390860",
+  "year": 1934,
+  "lat": 32.5603,
+  "lon": 35.3908,
+  "ratio": 1.278,
+  "place": "עין חרוד",
+  "caption": "בני נוער מגרמניה בדרך לקיבוץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301328"
+ }
+]

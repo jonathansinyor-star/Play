@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0feea70864",
+  "year": 2024,
+  "lat": 32.3502,
+  "lon": 35.0177,
+  "ratio": 1.775,
+  "place": "בחן",
+  "caption": "בית המשאבות.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=151435639"
+ },
+ {
+  "id": "9b55fd8b83",
+  "year": 1957,
+  "lat": 32.6174,
+  "lon": 34.9164,
+  "ratio": 0.978,
+  "place": "תל דור",
+  "caption": "שרידים עתיקים.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113955149"
+ },
+ {
+  "id": "7918091b27",
+  "year": 1939,
+  "lat": 32.6834,
+  "lon": 35.5985,
+  "ratio": 1.469,
+  "place": "מסדה",
+  "caption": "הקיבוץ ב-1939.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59275208"
+ },
+ {
+  "id": "7e46317c2a",
+  "year": 2010,
+  "lat": 32.0548,
+  "lon": 34.7832,
+  "ratio": 1.993,
+  "place": "התחנה המרכזית החדשה של תל אביב",
+  "caption": "מסוף אוטובוסים ומרכז מסחרי בתל אביב.",
+  "credit": "Roi Boshi, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=11527542"
+ },
+ {
+  "id": "c265ff9e85",
+  "year": 1988,
+  "lat": 31.7731,
+  "lon": 35.2075,
+  "ratio": 1.648,
+  "place": "עמק המצלבה",
+  "caption": "חגיגת המימונה.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142436563"
+ }
+]

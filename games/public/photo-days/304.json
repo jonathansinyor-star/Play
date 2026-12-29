@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4027a25172",
+  "year": 1937,
+  "lat": 32.0519,
+  "lon": 34.7594,
+  "ratio": 1.379,
+  "place": "קולנוע אלהמברה, יפו",
+  "caption": "קולנוע אלהמברה.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66506070"
+ },
+ {
+  "id": "8065053b0c",
+  "year": 2013,
+  "lat": 31.9075,
+  "lon": 34.8092,
+  "ratio": 1.439,
+  "place": "גן המדע על שם קלור, רחובות",
+  "caption": "דגם של דינוזאור בגודל כמעט מלא.",
+  "credit": "MathKnight and Zachi Evenor, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=27353880"
+ },
+ {
+  "id": "655bb1fc52",
+  "year": 1964,
+  "lat": 32.9214,
+  "lon": 35.0689,
+  "ratio": 0.996,
+  "place": "עכו העתיקה",
+  "caption": "הרחבה מול ח'אן אל-עומדאן.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65110552"
+ },
+ {
+  "id": "1b1fe09367",
+  "year": 1959,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.026,
+  "place": "תל קציר",
+  "caption": "הקיבוץ ב-1959.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113671489"
+ },
+ {
+  "id": "c2e775867c",
+  "year": 2024,
+  "lat": 32.3472,
+  "lon": 34.8985,
+  "ratio": 1.778,
+  "place": "כפר ידידיה",
+  "caption": "המושב ב-2024.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=151213687"
+ }
+]

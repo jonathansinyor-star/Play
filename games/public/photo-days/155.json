@@ -1,0 +1,67 @@
+[
+ {
+  "id": "de829144ef",
+  "year": 2008,
+  "lat": 32.9201,
+  "lon": 35.0698,
+  "ratio": 0.667,
+  "place": "ליד עכו",
+  "caption": "בעיר העתיקה.",
+  "credit": "Berthold Werner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5536840"
+ },
+ {
+  "id": "f59a268b63",
+  "year": 2005,
+  "lat": 30.5674,
+  "lon": 34.8855,
+  "ratio": 1.333,
+  "place": "ליד מצפה רמון",
+  "caption": "חובבי אסטרונומיה צופים בכוכבים.",
+  "credit": "Ilan Shimony, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/?curid=4899664"
+ },
+ {
+  "id": "99838c7e6d",
+  "year": 1956,
+  "lat": 31.6079,
+  "lon": 34.5218,
+  "ratio": 1.494,
+  "place": "זיקים",
+  "caption": "ילדי הקיבוץ.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150869635"
+ },
+ {
+  "id": "ad7746a980",
+  "year": 2018,
+  "lat": 32.0547,
+  "lon": 34.8047,
+  "ratio": 1.778,
+  "place": "כפר שלם, תל אביב",
+  "caption": "השכונה ב-2018.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65430063"
+ },
+ {
+  "id": "2677de5145",
+  "year": 1931,
+  "lat": 31.7743,
+  "lon": 35.2221,
+  "ratio": 1.757,
+  "place": "רחוב דוד המלך, ירושלים",
+  "caption": "מבט מהאוויר.",
+  "credit": "המושבה האמריקאית, ירושלים, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=60014115"
+ }
+]

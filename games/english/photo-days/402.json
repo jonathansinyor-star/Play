@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3e8fe4b14f",
+  "year": 2016,
+  "lat": 32.1792,
+  "lon": 34.8523,
+  "ratio": 1.778,
+  "place": "Ra'anana West railway station",
+  "caption": "Israel Railways passenger station.",
+  "credit": "David Shay, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=53343060"
+ },
+ {
+  "id": "56acaf550c",
+  "year": 1933,
+  "lat": 32.8339,
+  "lon": 34.9817,
+  "ratio": 1.323,
+  "place": "Bat Galim, Haifa",
+  "caption": "The neighborhood and the sea from Mount Carmel.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546491"
+ },
+ {
+  "id": "3049dcea8e",
+  "year": 1973,
+  "lat": 31.7722,
+  "lon": 35.2288,
+  "ratio": 1.5,
+  "place": "Dormition Church, Jerusalem",
+  "caption": "The abbey seen from the city wall.",
+  "credit": "Dror Feitelson, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003406"
+ },
+ {
+  "id": "982b84ccdd",
+  "year": 1950,
+  "lat": 32.6324,
+  "lon": 35.0665,
+  "ratio": 1.5,
+  "place": "Eliakim",
+  "caption": "Putting up the sign of the new village.",
+  "credit": "Théodore Brauner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=3403387"
+ },
+ {
+  "id": "2bd1d99361",
+  "year": 2017,
+  "lat": 30.9876,
+  "lon": 34.9016,
+  "ratio": 1.78,
+  "place": "Yeruham lake",
+  "caption": "The site in 2017.",
+  "credit": "Zeev Stein, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=152272779"
+ }
+]

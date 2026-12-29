@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c975b1c255",
+  "year": 1968,
+  "lat": 32.9211,
+  "lon": 35.0883,
+  "ratio": 1.485,
+  "place": "תל עכו",
+  "caption": "גבעת נפוליאון באופק.",
+  "credit": "רוני קניגסברג, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000000860"
+ },
+ {
+  "id": "5639cb9b36",
+  "year": 2017,
+  "lat": 32.109,
+  "lon": 34.8107,
+  "ratio": 1.333,
+  "place": "היכל קבוצת שלמה, תל אביב",
+  "caption": "אוהדי הפועל תל אביב בכדורסל.",
+  "credit": "Sebastian27, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=72937694"
+ },
+ {
+  "id": "cf84e65f4e",
+  "year": 2012,
+  "lat": 31.7795,
+  "lon": 35.2089,
+  "ratio": 1.5,
+  "place": "קריית וולפסון, ירושלים",
+  "caption": "מרתון ירושלים.",
+  "credit": "israeltourism, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=44703147"
+ },
+ {
+  "id": "88d7683054",
+  "year": 1955,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.467,
+  "place": "דן",
+  "caption": "מבט כללי.",
+  "credit": "אברהם מלבסקי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154004762"
+ },
+ {
+  "id": "fc6a2e0413",
+  "year": 1933,
+  "lat": 32.881,
+  "lon": 35.5754,
+  "ratio": 1.291,
+  "place": "בית הכנסת בכפר נחום",
+  "caption": "פיתוחי אבן בבית הכנסת.",
+  "credit": "ליאו ורלי, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546408"
+ }
+]

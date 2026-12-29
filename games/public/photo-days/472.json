@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ab7ff8b6dd",
+  "year": 2019,
+  "lat": 31.76,
+  "lon": 35.215,
+  "ratio": 0.75,
+  "place": "פארק המסילה בירושלים",
+  "caption": "הפארק ב-2019.",
+  "credit": "McKaby, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=94846697"
+ },
+ {
+  "id": "90b6af9159",
+  "year": 2010,
+  "lat": 32.9235,
+  "lon": 35.0792,
+  "ratio": 0.75,
+  "place": "מסגד אל אנס, עכו",
+  "caption": "מסגד השוכן ברחוב אל-ג'זאר בצפונה של העיר העתיקה בעכו.",
+  "credit": "Ricardo Tulio Gandelman, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=30196145"
+ },
+ {
+  "id": "67f8410201",
+  "year": 1956,
+  "lat": 33.0228,
+  "lon": 35.5776,
+  "ratio": 1.577,
+  "place": "איילת השחר",
+  "caption": "העיר העתיקה בתל חצור.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114098571"
+ },
+ {
+  "id": "a4c98de2cf",
+  "year": 1965,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 0.988,
+  "place": "תל קציר",
+  "caption": "הקיבוץ ב-1965.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113818638"
+ },
+ {
+  "id": "4fd347c5e0",
+  "year": 1947,
+  "lat": 33.1722,
+  "lon": 35.6097,
+  "ratio": 1.441,
+  "place": "כפר בלום",
+  "caption": "גשר שנבנה במסגרייה של הקיבוץ.",
+  "credit": "גד לבני, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6900610"
+ }
+]

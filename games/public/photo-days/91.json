@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3c43a09f0f",
+  "year": 1935,
+  "lat": 32.69,
+  "lon": 35.1967,
+  "ratio": 1.5,
+  "place": "נהלל",
+  "caption": "חקלאי ובנו.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59274390"
+ },
+ {
+  "id": "7569362a73",
+  "year": 1961,
+  "lat": 31.7775,
+  "lon": 35.2032,
+  "ratio": 1.491,
+  "place": "הספרייה הלאומית, ירושלים",
+  "caption": "חדר הקטלוגים.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=17871910"
+ },
+ {
+  "id": "e87e3f2877",
+  "year": 1970,
+  "lat": 32.7058,
+  "lon": 35.618,
+  "ratio": 1.571,
+  "place": "תל קציר",
+  "caption": "גן הילדים רקפת.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=147523777"
+ },
+ {
+  "id": "e266d67f28",
+  "year": 2020,
+  "lat": 31.9261,
+  "lon": 34.8295,
+  "ratio": 1.778,
+  "place": "נצר סרני",
+  "caption": "הקיבוץ ב-2020.",
+  "credit": "Shabatashtiot, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=99026686"
+ },
+ {
+  "id": "65adfbfe1a",
+  "year": 2014,
+  "lat": 32.0655,
+  "lon": 34.777,
+  "ratio": 1.5,
+  "place": "שדרות רוטשילד, תל אביב",
+  "caption": "שדרה בתל אביב.",
+  "credit": "Mayaoren, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36333814"
+ }
+]

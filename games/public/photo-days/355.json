@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f6388b7fea",
+  "year": 2026,
+  "lat": 32.5135,
+  "lon": 35.4927,
+  "ratio": 1.333,
+  "place": "תחנת הרכבת בית שאן הישנה",
+  "caption": "אחת משמונה תחנות הרכבת המקוריות של רכבת העמק ההיסטורית.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=185301874"
+ },
+ {
+  "id": "393ab2375d",
+  "year": 2007,
+  "lat": 32.1045,
+  "lon": 34.7784,
+  "ratio": 1.5,
+  "place": "תחנת הכוח רדינג, תל אביב",
+  "caption": "תחנת הכוח החופית הראשונה.",
+  "credit": "Silvio.ilia, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36369963"
+ },
+ {
+  "id": "059198c617",
+  "year": 1953,
+  "lat": 32.8201,
+  "lon": 35.0045,
+  "ratio": 1.5,
+  "place": "נמל חיפה",
+  "caption": "אוניית הנוסעים קונסטיטיושן עם תיירים.",
+  "credit": "Théodore Brauner, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=6736677"
+ },
+ {
+  "id": "06e81d4759",
+  "year": 1940,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.5,
+  "place": "עין גב",
+  "caption": "ייבוש רשתות דיג.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144444903"
+ },
+ {
+  "id": "40a9897043",
+  "year": 2017,
+  "lat": 32.9949,
+  "lon": 35.2212,
+  "ratio": 1.5,
+  "place": "מבצר יחיעם",
+  "caption": "פרחים בנחל יחיעם.",
+  "credit": "Liorca, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62922322"
+ }
+]

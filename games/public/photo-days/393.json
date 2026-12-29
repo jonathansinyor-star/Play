@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2a1ec19e69",
+  "year": 2012,
+  "lat": 31.764,
+  "lon": 35.2231,
+  "ratio": 1.5,
+  "place": "מנזר האחיות הבורומאיות, ירושלים",
+  "caption": "המנזר ב-2012.",
+  "credit": "RostStephanov, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22026150"
+ },
+ {
+  "id": "974c4f7589",
+  "year": 1922,
+  "lat": 32.6058,
+  "lon": 35.3073,
+  "ratio": 1.528,
+  "place": "מרחביה",
+  "caption": "ימיו הראשונים של היישוב.",
+  "credit": "Ya'ackov Ben-Dov, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=60575080"
+ },
+ {
+  "id": "192d3e6b8e",
+  "year": 1953,
+  "lat": 32.8272,
+  "lon": 35.4892,
+  "ratio": 1.031,
+  "place": "ח'רבת ואדי חמאם",
+  "caption": "בדואים בוואדי חמאם.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114004168"
+ },
+ {
+  "id": "df7b02e7ad",
+  "year": 2025,
+  "lat": 33.0058,
+  "lon": 35.0993,
+  "ratio": 1.333,
+  "place": "ליד מזרעה",
+  "caption": "הכניסה לנהריה בלילה.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=163108668"
+ },
+ {
+  "id": "520c0670e2",
+  "year": 1963,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.261,
+  "place": "ניר דוד",
+  "caption": "שבועות בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148975823"
+ }
+]

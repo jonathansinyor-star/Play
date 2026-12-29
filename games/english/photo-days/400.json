@@ -1,0 +1,67 @@
+[
+ {
+  "id": "aa3ad6f4e8",
+  "year": 1968,
+  "lat": 31.7697,
+  "lon": 35.2142,
+  "ratio": 1.344,
+  "place": "Beit HaNassi, Jerusalem",
+  "caption": "President Shazar receiving Druze leaders.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22811746"
+ },
+ {
+  "id": "bd2bbd3de7",
+  "year": 1954,
+  "lat": 33.0784,
+  "lon": 35.211,
+  "ratio": 1.047,
+  "place": "Adamit",
+  "caption": "Work in the field.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113707063"
+ },
+ {
+  "id": "b1ad2fce91",
+  "year": 2021,
+  "lat": 31.9069,
+  "lon": 35.0061,
+  "ratio": 1.333,
+  "place": "Hasmonean Heritage Museum",
+  "caption": "The museum in 2021.",
+  "credit": "McKaby, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=110504286"
+ },
+ {
+  "id": "45103b7323",
+  "year": 1949,
+  "lat": 31.5019,
+  "lon": 34.5644,
+  "ratio": 0.946,
+  "place": "Mefalsim",
+  "caption": "The kibbutz in 1949.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113768413"
+ },
+ {
+  "id": "d93946d9b1",
+  "year": 2015,
+  "lat": 32.0944,
+  "lon": 34.7963,
+  "ratio": 1.775,
+  "place": "Tel Hashash, Tel Aviv",
+  "caption": "The Abramovitch Garden.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=44136466"
+ }
+]

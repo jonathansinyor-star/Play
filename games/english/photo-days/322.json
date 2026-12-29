@@ -1,0 +1,67 @@
+[
+ {
+  "id": "9d91b3e40a",
+  "year": 1937,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.441,
+  "place": "Ein Gev",
+  "caption": "The day the settlement was founded.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143847347"
+ },
+ {
+  "id": "9e6736572c",
+  "year": 1989,
+  "lat": 32.0645,
+  "lon": 34.7703,
+  "ratio": 1.5,
+  "place": "Tel Aviv Stock Exchange",
+  "caption": "The main hall of the exchange.",
+  "credit": "Tsvika Israeli, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000003735"
+ },
+ {
+  "id": "139aea6ef6",
+  "year": 2017,
+  "lat": 31.792,
+  "lon": 34.6361,
+  "ratio": 1.778,
+  "place": "Sails square, Ashdod",
+  "caption": "The Sails Square.",
+  "credit": "Ilan Guy, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=145789029"
+ },
+ {
+  "id": "b040110dbf",
+  "year": 2023,
+  "lat": 31.7869,
+  "lon": 35.1814,
+  "ratio": 1.5,
+  "place": "Yefeh Nof, Jerusalem",
+  "caption": "The neighborhood in 2023.",
+  "credit": "Shai Epstein, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=134337359"
+ },
+ {
+  "id": "064da7c6c2",
+  "year": 1955,
+  "lat": 32.5956,
+  "lon": 35.5214,
+  "ratio": 0.988,
+  "place": "Belvoir Fortress",
+  "caption": "Ancient remains.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113943394"
+ }
+]

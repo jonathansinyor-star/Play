@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6b6b7ea126",
+  "year": 1953,
+  "lat": 31.9587,
+  "lon": 34.8395,
+  "ratio": 0.982,
+  "place": "צריפין",
+  "caption": "בסיס צה\"ל.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113783096"
+ },
+ {
+  "id": "513c3a7dc8",
+  "year": 1967,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.506,
+  "place": "אשדות יעקב מאוחד",
+  "caption": "בימי מלחמת ששת הימים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152268565"
+ },
+ {
+  "id": "fc04872c7b",
+  "year": 2015,
+  "lat": 31.3153,
+  "lon": 35.3536,
+  "ratio": 1.333,
+  "place": "מצדה",
+  "caption": "נוף.",
+  "credit": "O1a1o1, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52450015"
+ },
+ {
+  "id": "adc06ebe09",
+  "year": 2024,
+  "lat": 31.7767,
+  "lon": 35.2142,
+  "ratio": 1.778,
+  "place": "הגימנסיה העברית רחביה, ירושלים",
+  "caption": "בית ספר תיכון בירושלים.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=147854426"
+ },
+ {
+  "id": "e92dfa293a",
+  "year": 1944,
+  "lat": 32.5665,
+  "lon": 35.3716,
+  "ratio": 1.494,
+  "place": "גבע",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59281431"
+ }
+]

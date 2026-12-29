@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7ddff4e677",
+  "year": 2019,
+  "lat": 33.0986,
+  "lon": 35.5506,
+  "ratio": 1.778,
+  "place": "מצודת רמות נפתלי",
+  "caption": "המקום ב-2019.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=81162485"
+ },
+ {
+  "id": "7327da5875",
+  "year": 2009,
+  "lat": 31.5262,
+  "lon": 34.6047,
+  "ratio": 1.333,
+  "place": "שדרות",
+  "caption": "בניית ממ\"דים בשדרות.",
+  "credit": "Natan Flayer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7676578"
+ },
+ {
+  "id": "4094c5003f",
+  "year": 1959,
+  "lat": 32.8811,
+  "lon": 35.575,
+  "ratio": 1.329,
+  "place": "כפר נחום",
+  "caption": "השחקן האמריקאי ג'ף צ'נדלר בביקור.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=8962280"
+ },
+ {
+  "id": "87c2926464",
+  "year": 1946,
+  "lat": 32.5486,
+  "lon": 35.3558,
+  "ratio": 0.667,
+  "place": "מעיין חרוד",
+  "caption": "הנחל ליד עין חרוד.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59289140"
+ },
+ {
+  "id": "4dfe550d72",
+  "year": 1964,
+  "lat": 32.6796,
+  "lon": 35.5778,
+  "ratio": 0.955,
+  "place": "אפיקים",
+  "caption": "הקיבוץ ב-1964.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113707112"
+ }
+]

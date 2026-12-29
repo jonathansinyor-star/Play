@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e989bd61de",
+  "year": 1948,
+  "lat": 32.0094,
+  "lon": 34.8828,
+  "ratio": 1.0,
+  "place": "Ben Gurion Airport",
+  "caption": "Passport control at the airport.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66563730"
+ },
+ {
+  "id": "ac4b128cf9",
+  "year": 1964,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 0.983,
+  "place": "Port of Ashdod",
+  "caption": "A railway under construction beside breakwater blocks.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65418938"
+ },
+ {
+  "id": "b982f9f455",
+  "year": 2013,
+  "lat": 31.2814,
+  "lon": 34.4433,
+  "ratio": 1.333,
+  "place": "Ein HaBesor",
+  "caption": "The moshav in 2013.",
+  "credit": "Hidro, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=25687448"
+ },
+ {
+  "id": "2f9df9f22b",
+  "year": 1957,
+  "lat": 32.75,
+  "lon": 35.35,
+  "ratio": 1.017,
+  "place": "Kafr Kanna",
+  "caption": "The village in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114003335"
+ },
+ {
+  "id": "c99e452969",
+  "year": 2021,
+  "lat": 32.4644,
+  "lon": 34.8944,
+  "ratio": 1.778,
+  "place": "Hadera River park",
+  "caption": "Park in Hadera Stream.",
+  "credit": "Shabatashtiot, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=112508020"
+ }
+]

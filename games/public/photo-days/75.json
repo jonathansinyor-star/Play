@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1e813edacd",
+  "year": 2013,
+  "lat": 30.9333,
+  "lon": 34.9833,
+  "ratio": 1.778,
+  "place": "המכתש הגדול",
+  "caption": "נוף.",
+  "credit": "Shmayar, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=72735223"
+ },
+ {
+  "id": "f39ea6c41a",
+  "year": 1937,
+  "lat": 32.5959,
+  "lon": 35.1011,
+  "ratio": 0.93,
+  "place": "עין השופט",
+  "caption": "חריש.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149325544"
+ },
+ {
+  "id": "71bebbebbd",
+  "year": 2018,
+  "lat": 31.7519,
+  "lon": 34.6797,
+  "ratio": 1.333,
+  "place": "שדה עוזיהו",
+  "caption": "המושב ב-2018.",
+  "credit": "Yaakov22, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73240838"
+ },
+ {
+  "id": "4975cdbc5a",
+  "year": 1951,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.517,
+  "place": "בית קשת",
+  "caption": "חג המשק, שבע שנים לקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150341879"
+ },
+ {
+  "id": "8587e1438d",
+  "year": 1972,
+  "lat": 31.7767,
+  "lon": 35.2056,
+  "ratio": 1.5,
+  "place": "משכן הכנסת, ירושלים",
+  "caption": "בניין הכנסת.",
+  "credit": "דרור פייטלסון, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003387"
+ }
+]

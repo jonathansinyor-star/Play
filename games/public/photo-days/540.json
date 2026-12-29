@@ -1,0 +1,67 @@
+[
+ {
+  "id": "62c13b69f2",
+  "year": 2008,
+  "lat": 31.6478,
+  "lon": 34.8739,
+  "ratio": 1.405,
+  "place": "בית ניר",
+  "caption": "הקיבוץ ב-2008.",
+  "credit": "אסף.צ, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=6943194"
+ },
+ {
+  "id": "0b945e62a4",
+  "year": 2019,
+  "lat": 31.2615,
+  "lon": 34.7605,
+  "ratio": 0.75,
+  "place": "פארק הילדים, באר שבע",
+  "caption": "פארק הילדים באר שבע למרגלות מוזיאון לונדע.",
+  "credit": "Bella Kapish, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=75659092"
+ },
+ {
+  "id": "a0aaa5d84a",
+  "year": 1948,
+  "lat": 32.6728,
+  "lon": 35.0886,
+  "ratio": 1.004,
+  "place": "קרן הכרמל",
+  "caption": "איש עם פרד שואב מים מבור.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66566704"
+ },
+ {
+  "id": "5632032f0e",
+  "year": 2006,
+  "lat": 33.0319,
+  "lon": 35.5306,
+  "ratio": 1.619,
+  "place": "מרות",
+  "caption": "בית הכנסת העתיק.",
+  "credit": "AVRAM GRAICER , edit: Tomer T, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=37257100"
+ },
+ {
+  "id": "1d600f633c",
+  "year": 1957,
+  "lat": 32.6655,
+  "lon": 35.5822,
+  "ratio": 1.425,
+  "place": "אשדות יעקב מאוחד",
+  "caption": "שבועות בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=152015017"
+ }
+]

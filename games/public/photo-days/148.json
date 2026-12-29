@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f26b63382d",
+  "year": 1950,
+  "lat": 32.6889,
+  "lon": 35.5734,
+  "ratio": 1.457,
+  "place": "בית זרע",
+  "caption": "שיכון חדש לוותיקים.",
+  "credit": "פוטו שורץ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154993021"
+ },
+ {
+  "id": "2e3055aac1",
+  "year": 1948,
+  "lat": 31.2416,
+  "lon": 34.7883,
+  "ratio": 1.5,
+  "place": "המסגד הגדול בבאר שבע",
+  "caption": "המסגד בבאר שבע, מלחמת העצמאות.",
+  "credit": "David Eldan, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=22479310"
+ },
+ {
+  "id": "27b5d046df",
+  "year": 2009,
+  "lat": 32.9107,
+  "lon": 35.092,
+  "ratio": 1.354,
+  "place": "עין המפרץ",
+  "caption": "קפיצה מהחומה בעכו.",
+  "credit": "momo, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=39375735"
+ },
+ {
+  "id": "f7fa7be7f7",
+  "year": 2019,
+  "lat": 32.68,
+  "lon": 35.1525,
+  "ratio": 1.402,
+  "place": "כפר יהושע",
+  "caption": "מתבן במושב.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=139549620"
+ },
+ {
+  "id": "633d5cab37",
+  "year": 1964,
+  "lat": 32.1878,
+  "lon": 34.8057,
+  "ratio": 0.982,
+  "place": "סידנא עלי, הרצליה",
+  "caption": "המסגד והכפר הישן.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65185201"
+ }
+]

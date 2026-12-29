@@ -1,0 +1,67 @@
+[
+ {
+  "id": "75cdbcdb61",
+  "year": 2011,
+  "lat": 31.8095,
+  "lon": 34.6383,
+  "ratio": 1.506,
+  "place": "לה מימוניה, אשדוד",
+  "caption": "טירה באשדוד המשמשת כאולם אירועים.",
+  "credit": "Anatoli Axelrod, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53316248"
+ },
+ {
+  "id": "84072ae4e2",
+  "year": 1942,
+  "lat": 32.0644,
+  "lon": 34.7722,
+  "ratio": 1.004,
+  "place": "בית הכנסת הגדול, תל אביב",
+  "caption": "מתנדבות חיל הנשים הבריטי, 15 במרץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70458404"
+ },
+ {
+  "id": "5ddd7002d9",
+  "year": 2022,
+  "lat": 30.8559,
+  "lon": 34.7877,
+  "ratio": 1.333,
+  "place": "מדרשת בן-גוריון",
+  "caption": "מבט כללי.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116597516"
+ },
+ {
+  "id": "68f7fff912",
+  "year": 1955,
+  "lat": 31.5697,
+  "lon": 34.6159,
+  "ratio": 0.744,
+  "place": "שדה הנפט חלץ",
+  "caption": "הנפת הדגל על מכל נפט.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151975399"
+ },
+ {
+  "id": "4f2846fb8f",
+  "year": 2007,
+  "lat": 32.8218,
+  "lon": 35.1805,
+  "ratio": 0.75,
+  "place": "ליד אעבלין",
+  "caption": "היישוב ב-2007.",
+  "credit": "James Emery, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35132466"
+ }
+]

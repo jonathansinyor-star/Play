@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0444f06d4b",
+  "year": 2012,
+  "lat": 32.066,
+  "lon": 34.7776,
+  "ratio": 0.667,
+  "place": "בית אנגל, תל אביב",
+  "caption": "הבניין ב-2012.",
+  "credit": "Yakovleva, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=21978162"
+ },
+ {
+  "id": "7485ac317e",
+  "year": 1959,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 1.472,
+  "place": "נצרת",
+  "caption": "עולים מגיעים מנמל חיפה.",
+  "credit": "משה פרידן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151987305"
+ },
+ {
+  "id": "f9dd2e36e6",
+  "year": 2017,
+  "lat": 32.6095,
+  "lon": 34.9143,
+  "ratio": 1.5,
+  "place": "נחשולים",
+  "caption": "סירה על החוף.",
+  "credit": "Liorca, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=62922199"
+ },
+ {
+  "id": "b3097e3a27",
+  "year": 1949,
+  "lat": 32.9658,
+  "lon": 35.4983,
+  "ratio": 1.5,
+  "place": "צפת",
+  "caption": "היישוב ב-1949.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151013574"
+ },
+ {
+  "id": "00302b2969",
+  "year": 1964,
+  "lat": 31.4266,
+  "lon": 34.4917,
+  "ratio": 1.66,
+  "place": "דפוס בארי",
+  "caption": "בית הדפוס בראשית דרכו.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=142055109"
+ }
+]

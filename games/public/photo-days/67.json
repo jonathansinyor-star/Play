@@ -1,0 +1,67 @@
+[
+ {
+  "id": "06c051b9ee",
+  "year": 2009,
+  "lat": 30.7942,
+  "lon": 34.7733,
+  "ratio": 0.667,
+  "place": "ליד שדה בוקר",
+  "caption": "שרידים עתיקים.",
+  "credit": "Lytoke123456, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36314843"
+ },
+ {
+  "id": "28ffbf7191",
+  "year": 1931,
+  "lat": 32.7049,
+  "lon": 35.5876,
+  "ratio": 1.354,
+  "place": "צמח",
+  "caption": "מבט מהאוויר.",
+  "credit": "המושבה האמריקאית, ירושלים, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=49317888"
+ },
+ {
+  "id": "56c2cb0e19",
+  "year": 2022,
+  "lat": 31.7806,
+  "lon": 35.2131,
+  "ratio": 1.333,
+  "place": "מגדל העיר, ירושלים",
+  "caption": "מגדל משרדים בלב העיר ירושלים.",
+  "credit": "חגי אגמון-שניר, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=125421664"
+ },
+ {
+  "id": "f01aca94c4",
+  "year": 1950,
+  "lat": 32.0501,
+  "lon": 34.7589,
+  "ratio": 0.946,
+  "place": "שדרות ירושלים, יפו",
+  "caption": "שדרה בתל אביב.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745735"
+ },
+ {
+  "id": "efaacfdce6",
+  "year": 1966,
+  "lat": 32.8291,
+  "lon": 34.9939,
+  "ratio": 1.255,
+  "place": "בסיס חיפה",
+  "caption": "ספינות חיל הים ליד שובר הגלים.",
+  "credit": "אוסף מוזיאון ההעפלה וחיל הים, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=65222578"
+ }
+]

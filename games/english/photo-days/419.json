@@ -1,0 +1,67 @@
+[
+ {
+  "id": "22f4b804d3",
+  "year": 1950,
+  "lat": 29.6672,
+  "lon": 34.9142,
+  "ratio": 0.988,
+  "place": "Eilat Mountains",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113331199"
+ },
+ {
+  "id": "a90c0c71b0",
+  "year": 2016,
+  "lat": 31.7767,
+  "lon": 35.2273,
+  "ratio": 1.744,
+  "place": "Jaffa Gate, Jerusalem",
+  "caption": "The town in 2016.",
+  "credit": "Ricardo Tulio Gandelman, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=54941744"
+ },
+ {
+  "id": "c34f545143",
+  "year": 1936,
+  "lat": 32.0669,
+  "lon": 34.7849,
+  "ratio": 1.5,
+  "place": "Begin Road, Tel Aviv",
+  "caption": "A street in Petah Tikva.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146233698"
+ },
+ {
+  "id": "c1b78f544c",
+  "year": 1990,
+  "lat": 32.8294,
+  "lon": 34.9833,
+  "ratio": 1.494,
+  "place": "Haifa Bat Galim central bus station",
+  "caption": "The upper level and the train station.",
+  "credit": "Danny Goldschmidt, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000004777"
+ },
+ {
+  "id": "dca42e796a",
+  "year": 2024,
+  "lat": 29.5264,
+  "lon": 34.9359,
+  "ratio": 1.778,
+  "place": "Port of Eilat",
+  "caption": "The port seen from the Gulf of Eilat.",
+  "credit": "Israel Zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=146931415"
+ }
+]

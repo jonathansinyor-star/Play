@@ -1,0 +1,67 @@
+[
+ {
+  "id": "e132ed5873",
+  "year": 1946,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.5,
+  "place": "Nir David",
+  "caption": "Aerial view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59288229"
+ },
+ {
+  "id": "1d8ca643d3",
+  "year": 1954,
+  "lat": 32.1025,
+  "lon": 34.7922,
+  "ratio": 1.5,
+  "place": "Ramat Aviv Hotel, Tel Aviv",
+  "caption": "Riding horses at the hotel.",
+  "credit": "Doron Horovitz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807027"
+ },
+ {
+  "id": "971b19c543",
+  "year": 1966,
+  "lat": 33.2789,
+  "lon": 35.5767,
+  "ratio": 1.489,
+  "place": "Metula",
+  "caption": "General view.",
+  "credit": "David Hirschfeld, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000000704"
+ },
+ {
+  "id": "6baa3458db",
+  "year": 2026,
+  "lat": 31.7916,
+  "lon": 34.6377,
+  "ratio": 1.5,
+  "place": "Ashdod Museum of Art",
+  "caption": "Art museum, Contemporary art museum in Derech Erets , Ashdod.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=201313632"
+ },
+ {
+  "id": "a7aad612ad",
+  "year": 2013,
+  "lat": 31.7634,
+  "lon": 35.1911,
+  "ratio": 1.333,
+  "place": "Bayit VeGan, Jerusalem",
+  "caption": "The neighborhood in 2013.",
+  "credit": "Yaakov, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=26853174"
+ }
+]

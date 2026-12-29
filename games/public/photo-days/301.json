@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b70897d94c",
+  "year": 2013,
+  "lat": 32.7127,
+  "lon": 35.1071,
+  "ratio": 1.5,
+  "place": "ליד גבעות זייד",
+  "caption": "פארק הכרמל.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52059867"
+ },
+ {
+  "id": "440ff7eb9e",
+  "year": 2019,
+  "lat": 31.8139,
+  "lon": 34.6457,
+  "ratio": 0.75,
+  "place": "מגדלור אשדוד",
+  "caption": "המגדל ב-2019.",
+  "credit": "Yoram Shoval, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=84276795"
+ },
+ {
+  "id": "922ee0a71c",
+  "year": 1952,
+  "lat": 29.7111,
+  "lon": 34.9791,
+  "ratio": 1.066,
+  "place": "באר אורה",
+  "caption": "מחנה הגדנ\"ע במדבר.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113931215"
+ },
+ {
+  "id": "14f6406198",
+  "year": 1975,
+  "lat": 31.963,
+  "lon": 34.8035,
+  "ratio": 1.581,
+  "place": "גן המושבה, ראשון לציון",
+  "caption": "פארק עירוני מרכזי בראשון לציון.",
+  "credit": "צלם IPPA, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142509079"
+ },
+ {
+  "id": "d302efbdf6",
+  "year": 1937,
+  "lat": 32.0978,
+  "lon": 34.7732,
+  "ratio": 1.5,
+  "place": "נמל תל אביב",
+  "caption": "הנמל בבנייה.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150658609"
+ }
+]

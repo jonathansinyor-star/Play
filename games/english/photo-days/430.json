@@ -1,0 +1,67 @@
+[
+ {
+  "id": "16b311e7aa",
+  "year": 1950,
+  "lat": 32.7881,
+  "lon": 35.4419,
+  "ratio": 1.451,
+  "place": "Lavi",
+  "caption": "The farm animals.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144223091"
+ },
+ {
+  "id": "ce358fd600",
+  "year": 1969,
+  "lat": 33.1224,
+  "lon": 35.6464,
+  "ratio": 1.519,
+  "place": "Gonen",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149635173"
+ },
+ {
+  "id": "5ecc41e0fd",
+  "year": 2014,
+  "lat": 32.0736,
+  "lon": 34.7928,
+  "ratio": 1.5,
+  "place": "Tel Aviv – HaShalom railway station",
+  "caption": "Railway station in Tel Aviv.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000000090"
+ },
+ {
+  "id": "066dbc9000",
+  "year": 1937,
+  "lat": 32.493,
+  "lon": 35.5506,
+  "ratio": 1.463,
+  "place": "Maoz Haim",
+  "caption": "The day the settlement was founded.",
+  "credit": "Abraham Malevsky, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=90501253"
+ },
+ {
+  "id": "04a3fd687e",
+  "year": 2018,
+  "lat": 33.0876,
+  "lon": 35.3169,
+  "ratio": 1.333,
+  "place": "Shtula",
+  "caption": "The view in May.",
+  "credit": "Eliyahu HaNavi Ahi, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=69660308"
+ }
+]

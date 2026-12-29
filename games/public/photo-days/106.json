@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f046acc4f7",
+  "year": 2013,
+  "lat": 32.707,
+  "lon": 35.3016,
+  "ratio": 1.333,
+  "place": "כנסיית גבריאל הקדוש, נצרת",
+  "caption": "כנסייה יוונית-אורתודוקסית בנצרת.",
+  "credit": "Staselnik, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29611113"
+ },
+ {
+  "id": "1e24b695d7",
+  "year": 1970,
+  "lat": 31.4704,
+  "lon": 34.5349,
+  "ratio": 1.086,
+  "place": "סעד",
+  "caption": "הכניסה לקיבוץ.",
+  "credit": "דוד ישראל, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=155284345"
+ },
+ {
+  "id": "cfef9f1445",
+  "year": 1956,
+  "lat": 32.7015,
+  "lon": 34.98,
+  "ratio": 1.489,
+  "place": "עין הוד",
+  "caption": "הפסל דב פייגין.",
+  "credit": "פריץ כהן, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=3339997"
+ },
+ {
+  "id": "40753b470d",
+  "year": 2020,
+  "lat": 32.1137,
+  "lon": 34.8085,
+  "ratio": 1.236,
+  "place": "הגנים הבוטניים של אוניברסיטת תל אביב",
+  "caption": "טווס בגן הבוטני.",
+  "credit": "Zachi Evenor, נחתך, ויקישיתוף",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=85696883"
+ },
+ {
+  "id": "88d8a6d4e8",
+  "year": 1948,
+  "lat": 32.7897,
+  "lon": 35.5247,
+  "ratio": 1.022,
+  "place": "טבריה",
+  "caption": "מרפסת על שפת הכינרת.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65427130"
+ }
+]

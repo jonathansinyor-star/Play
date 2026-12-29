@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b5593d04c0",
+  "year": 2007,
+  "lat": 31.3083,
+  "lon": 34.6378,
+  "ratio": 1.494,
+  "place": "Patish Fortress, Ofakim",
+  "caption": "The fort in Ofakim.",
+  "credit": "AVRAM GRAICER, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=36311123"
+ },
+ {
+  "id": "1425cf75a2",
+  "year": 1941,
+  "lat": 32.7053,
+  "lon": 34.9339,
+  "ratio": 1.277,
+  "place": "Château Pèlerin",
+  "caption": "Jewish soldiers of the British Army at the Atlit castle.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70452039"
+ },
+ {
+  "id": "440ebdee29",
+  "year": 2025,
+  "lat": 30.5847,
+  "lon": 34.9917,
+  "ratio": 1.332,
+  "place": "Naẖal Neqarot",
+  "caption": "Aerial view.",
+  "credit": "Nizzan Cohen, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=169568376"
+ },
+ {
+  "id": "9fb7713d04",
+  "year": 2014,
+  "lat": 32.5579,
+  "lon": 35.328,
+  "ratio": 1.333,
+  "place": "Tel Jezreel",
+  "caption": "A tour of the excavation.",
+  "credit": "Daniel Ventura, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=32369850"
+ },
+ {
+  "id": "5b8606d96f",
+  "year": 1957,
+  "lat": 31.7731,
+  "lon": 35.2075,
+  "ratio": 0.982,
+  "place": "Valley of the Cross",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113655445"
+ }
+]

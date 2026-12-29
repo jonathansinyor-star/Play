@@ -1,0 +1,67 @@
+[
+ {
+  "id": "cfdccb0b11",
+  "year": 1955,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.453,
+  "place": "Ein Gev",
+  "caption": "Children sailing tin boats at the anchorage.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143988650"
+ },
+ {
+  "id": "003449e5f4",
+  "year": 2013,
+  "lat": 32.805,
+  "lon": 34.9696,
+  "ratio": 0.667,
+  "place": "Mahmood Mosque, Haifa",
+  "caption": "The Mahmood Mosque.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28832326"
+ },
+ {
+  "id": "deb0f8d77d",
+  "year": 2020,
+  "lat": 32.548,
+  "lon": 34.915,
+  "ratio": 1.333,
+  "place": "Jisr az-Zarqa",
+  "caption": "The town in 2020.",
+  "credit": "Ariel Manor, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=104984715"
+ },
+ {
+  "id": "1fc0816192",
+  "year": 1933,
+  "lat": 32.6863,
+  "lon": 35.3929,
+  "ratio": 1.366,
+  "place": "Mount Tabor",
+  "caption": "Mount Tabor and the village of Daburiyya.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68546375"
+ },
+ {
+  "id": "afd2e025bd",
+  "year": 1999,
+  "lat": 31.7869,
+  "lon": 35.2222,
+  "ratio": 1.5,
+  "place": "Mea Shearim, Jerusalem",
+  "caption": "Orthodox men in costume on Purim.",
+  "credit": "Mark Neyman, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004056"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1bde382b3a",
+  "year": 1964,
+  "lat": 32.6931,
+  "lon": 35.0494,
+  "ratio": 0.976,
+  "place": "דאלית אל-כרמל",
+  "caption": "איש דרוזי מאכיל חמור.",
+  "credit": "וילם ואן דה פול, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=65183210"
+ },
+ {
+  "id": "46c855f271",
+  "year": 2017,
+  "lat": 32.4731,
+  "lon": 34.9886,
+  "ratio": 1.778,
+  "place": "ליד פרדס חנה-כרכור",
+  "caption": "נוף.",
+  "credit": "Ovedc, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=63485337"
+ },
+ {
+  "id": "3a0e6e366b",
+  "year": 1952,
+  "lat": 32.0979,
+  "lon": 34.782,
+  "ratio": 1.485,
+  "place": "גן הבנים, תל אביב",
+  "caption": "הגן הציבורי.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112964828"
+ },
+ {
+  "id": "c96bb20b5d",
+  "year": 2015,
+  "lat": 31.315,
+  "lon": 34.595,
+  "ratio": 1.333,
+  "place": "עדי נגב נחלת ערן",
+  "caption": "היישוב ב-2015.",
+  "credit": "Office 2020, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=92840749"
+ },
+ {
+  "id": "c83980bef6",
+  "year": 1946,
+  "lat": 32.5486,
+  "lon": 35.3558,
+  "ratio": 0.67,
+  "place": "מעיין חרוד",
+  "caption": "ילדה שותה מהנחל.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59289148"
+ }
+]

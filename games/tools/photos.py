@@ -10,6 +10,7 @@ import hashlib
 import json
 import shutil
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from PIL import Image, ImageOps
@@ -21,17 +22,27 @@ FIELDS = ('year', 'lat', 'lon', 'ratio', 'place', 'caption', 'credit', 'license'
 photos = json.loads((ROOT / 'tools' / 'photos.json').read_text())
 OUT.mkdir(parents=True, exist_ok=True)
 
-days, english_days, daily, rooms, english_rooms = {}, {}, [], [], {}
-for photo in photos:
+
+def save(photo):
+    """Makes the photo's file, unless it is there already, and returns its name and shape."""
     # The file name must not give the answer away.
     code = hashlib.sha256(photo['source'].encode()).hexdigest()[:10]
     file = OUT / f'{code}.webp'
     if not file.exists():
         image = ImageOps.exif_transpose(Image.open(Path(sys.argv[1]) / f"{photo['key']}.jpg")).convert('RGB')
-        image.thumbnail((1800, 1500))
-        image.save(file, quality=80, method=6)
+        image.thumbnail((1200, 1000))
+        part = file.with_suffix('.part')
+        image.save(part, 'WEBP', quality=68, method=5)
+        part.replace(file)
     image = Image.open(file)
-    photo['ratio'] = round(image.width / image.height, 3)
+    return code, round(image.width / image.height, 3)
+
+
+with ProcessPoolExecutor() as pool:
+    saved = list(pool.map(save, photos, chunksize=8))
+
+days, english_days, daily, rooms, english_rooms = {}, {}, [], [], {}
+for photo, (code, photo['ratio']) in zip(photos, saved):
     entry = {'id': code, **{field: photo[field] for field in FIELDS}}
     if 'day' in photo:
         days.setdefault(photo['day'], []).append(entry)

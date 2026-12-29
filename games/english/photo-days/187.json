@@ -1,0 +1,67 @@
+[
+ {
+  "id": "4d104c58fe",
+  "year": 2011,
+  "lat": 32.8059,
+  "lon": 34.9858,
+  "ratio": 1.333,
+  "place": "Gan HaEm, Haifa",
+  "caption": "Public gardens in Haifa.",
+  "credit": "Mattes, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=16167515"
+ },
+ {
+  "id": "c4df4e3c08",
+  "year": 1945,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.5,
+  "place": "Degania Bet",
+  "caption": "A house in the kibbutz.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59284344"
+ },
+ {
+  "id": "752319b294",
+  "year": 2023,
+  "lat": 31.7774,
+  "lon": 35.2155,
+  "ratio": 1.333,
+  "place": "Rehavia, Jerusalem",
+  "caption": "The neighborhood in 2023.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=133082619"
+ },
+ {
+  "id": "64eee6c8b9",
+  "year": 1975,
+  "lat": 33.2467,
+  "lon": 35.5982,
+  "ratio": 1.5,
+  "place": "Yuval",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149690282"
+ },
+ {
+  "id": "50cf4ea13f",
+  "year": 1955,
+  "lat": 32.8239,
+  "lon": 35.2667,
+  "ratio": 0.986,
+  "place": "Mount Atzmon",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113659750"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ed539e81b1",
+  "year": 1979,
+  "lat": 31.2373,
+  "lon": 34.3571,
+  "ratio": 1.531,
+  "place": "Nir Yitzhak",
+  "caption": "General view.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=150294255"
+ },
+ {
+  "id": "e0e7cf7131",
+  "year": 2015,
+  "lat": 32.0894,
+  "lon": 34.8854,
+  "ratio": 1.5,
+  "place": "Guttmann-Bachar House, Petah Tikva",
+  "caption": "The building in 2015.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=43271389"
+ },
+ {
+  "id": "51bbdda23a",
+  "year": 2018,
+  "lat": 32.8691,
+  "lon": 35.4225,
+  "ratio": 1.333,
+  "place": "Tefahot",
+  "caption": "Aerial view.",
+  "credit": "Yuv.h, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73560958"
+ },
+ {
+  "id": "39e7ce9e43",
+  "year": 1949,
+  "lat": 31.5019,
+  "lon": 34.5644,
+  "ratio": 0.926,
+  "place": "Mefalsim",
+  "caption": "The kibbutz in 1949.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113768462"
+ },
+ {
+  "id": "78a0d125ec",
+  "year": 1952,
+  "lat": 31.8644,
+  "lon": 34.8003,
+  "ratio": 0.975,
+  "place": "Givat Brenner",
+  "caption": "A Palmach memorial service.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112741169"
+ }
+]

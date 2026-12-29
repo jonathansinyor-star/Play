@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2d56ce6b95",
+  "year": 1952,
+  "lat": 33.2478,
+  "lon": 35.5483,
+  "ratio": 0.926,
+  "place": "משגב עם",
+  "caption": "בתחילת הדרך.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144099930"
+ },
+ {
+  "id": "1eb32dd1a9",
+  "year": 1941,
+  "lat": 32.5011,
+  "lon": 34.8923,
+  "ratio": 0.667,
+  "place": "קיסריה",
+  "caption": "חברי שדות ים מבקרים בחורבות.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59277362"
+ },
+ {
+  "id": "7171fbe3ff",
+  "year": 1992,
+  "lat": 32.2169,
+  "lon": 34.8246,
+  "ratio": 0.667,
+  "place": "שפיים",
+  "caption": "מצנח רחיפה מעל הים.",
+  "credit": "Doron Horovitz, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=9000004284"
+ },
+ {
+  "id": "3998a44996",
+  "year": 2009,
+  "lat": 32.0897,
+  "lon": 34.8856,
+  "ratio": 1.333,
+  "place": "כיכר המייסדים, פתח תקווה",
+  "caption": "בית בכר בכיכר המייסדים.",
+  "credit": "Nony yaron, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28994780"
+ },
+ {
+  "id": "8b5803c3b6",
+  "year": 2022,
+  "lat": 32.968,
+  "lon": 35.4951,
+  "ratio": 1.775,
+  "place": "מצודת צפת",
+  "caption": "המקום ב-2022.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=118631680"
+ }
+]

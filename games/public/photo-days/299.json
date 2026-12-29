@@ -1,0 +1,67 @@
+[
+ {
+  "id": "397451f051",
+  "year": 2008,
+  "lat": 31.5672,
+  "lon": 34.7889,
+  "ratio": 1.394,
+  "place": "נועם",
+  "caption": "המושב ב-2008.",
+  "credit": "אסף.צ, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=6943130"
+ },
+ {
+  "id": "cbca04077d",
+  "year": 2024,
+  "lat": 33.2207,
+  "lon": 35.545,
+  "ratio": 1.333,
+  "place": "מַרְגָּלִיּוֹת",
+  "caption": "המושב ב-2024.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=157145743"
+ },
+ {
+  "id": "66ba6b2af8",
+  "year": 1975,
+  "lat": 32.0501,
+  "lon": 34.7589,
+  "ratio": 0.605,
+  "place": "שדרות ירושלים, יפו",
+  "caption": "עבודות ביוב ותיעול בשדרות.",
+  "credit": "יוסף ליאור, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=9000003288"
+ },
+ {
+  "id": "111b9645bc",
+  "year": 1950,
+  "lat": 32.8799,
+  "lon": 35.4958,
+  "ratio": 0.811,
+  "place": "חוקוק",
+  "caption": "בניית הצריפים השוודיים.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=178362906"
+ },
+ {
+  "id": "ac791579ea",
+  "year": 1944,
+  "lat": 32.7183,
+  "lon": 35.3944,
+  "ratio": 1.655,
+  "place": "בית קשת",
+  "caption": "יום העלייה לקרקע.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=72426322"
+ }
+]

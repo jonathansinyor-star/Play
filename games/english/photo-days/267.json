@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c39ef5cbb6",
+  "year": 2023,
+  "lat": 31.808,
+  "lon": 34.6452,
+  "ratio": 1.5,
+  "place": "Rova Alef commercial center, Ashdod",
+  "caption": "Graffiti at the shopping center.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=141729351"
+ },
+ {
+  "id": "03b4d58950",
+  "year": 1934,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.491,
+  "place": "Kiryat Chaim, Haifa",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301201"
+ },
+ {
+  "id": "50afb5b323",
+  "year": 1970,
+  "lat": 32.1,
+  "lon": 34.81,
+  "ratio": 1.5,
+  "place": "Yarkon Park, Tel Aviv",
+  "caption": "Students in a first fruits pageant on Shavuot.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22807661"
+ },
+ {
+  "id": "0f8202a0b1",
+  "year": 2013,
+  "lat": 32.5997,
+  "lon": 35.1083,
+  "ratio": 1.5,
+  "place": "Jo'ara",
+  "caption": "Hill in the Menashe Heights of Northern.",
+  "credit": "Chenspec, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28307957"
+ },
+ {
+  "id": "2c67e878f8",
+  "year": 1957,
+  "lat": 32.75,
+  "lon": 35.35,
+  "ratio": 1.043,
+  "place": "Kafr Kanna",
+  "caption": "The village in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114003338"
+ }
+]

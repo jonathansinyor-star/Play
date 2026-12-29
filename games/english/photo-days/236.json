@@ -1,0 +1,67 @@
+[
+ {
+  "id": "731436860d",
+  "year": 2022,
+  "lat": 31.8036,
+  "lon": 35.1666,
+  "ratio": 1.418,
+  "place": "Halilim Wadi",
+  "caption": "Landscape.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=117476734"
+ },
+ {
+  "id": "e3ab4ca8ae",
+  "year": 1970,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.394,
+  "place": "Ein Gev",
+  "caption": "A souvenir group photo.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=144229033"
+ },
+ {
+  "id": "073fa18460",
+  "year": 1948,
+  "lat": 32.7021,
+  "lon": 35.2978,
+  "ratio": 0.995,
+  "place": "Nazareth",
+  "caption": "A nun with young women on the street.",
+  "credit": "Willem van de Poll, Wikimedia Commons",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=66578468"
+ },
+ {
+  "id": "dbb3eacde8",
+  "year": 2009,
+  "lat": 31.8084,
+  "lon": 34.6453,
+  "ratio": 1.333,
+  "place": "Rova Alef commercial center, Ashdod",
+  "caption": "General view.",
+  "credit": "yfrimer, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52688079"
+ },
+ {
+  "id": "c74b87a165",
+  "year": 1951,
+  "lat": 32.0622,
+  "lon": 34.77,
+  "ratio": 1.0,
+  "place": "Lilienblum Street, Tel Aviv-Yafo",
+  "caption": "Street in Tel Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114091014"
+ }
+]

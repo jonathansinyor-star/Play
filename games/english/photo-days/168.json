@@ -1,0 +1,67 @@
+[
+ {
+  "id": "35123ad297",
+  "year": 2014,
+  "lat": 32.0933,
+  "lon": 34.8656,
+  "ratio": 1.509,
+  "place": "Hakenyon Hagadol, Petah Tikva",
+  "caption": "The site in 2014.",
+  "credit": "Dvirraz, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=31094810"
+ },
+ {
+  "id": "442c9f3a8f",
+  "year": 1965,
+  "lat": 31.4239,
+  "lon": 34.4897,
+  "ratio": 1.02,
+  "place": "Be'eri",
+  "caption": "Pooled flood water.",
+  "credit": "David Hirschfeld, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154262138"
+ },
+ {
+  "id": "35cb173e76",
+  "year": 1950,
+  "lat": 31.7856,
+  "lon": 35.2122,
+  "ratio": 1.489,
+  "place": "Mahane Yehuda Market",
+  "caption": "The Mahane Yehuda market.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=52451160"
+ },
+ {
+  "id": "288997aceb",
+  "year": 1946,
+  "lat": 32.4702,
+  "lon": 35.5024,
+  "ratio": 1.332,
+  "place": "Ein HaNatziv",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146669332"
+ },
+ {
+  "id": "94f64b85f4",
+  "year": 2022,
+  "lat": 32.8248,
+  "lon": 35.4999,
+  "ratio": 1.729,
+  "place": "Mount Arbel",
+  "caption": "General view.",
+  "credit": "mosherf, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114147232"
+ }
+]

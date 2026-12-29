@@ -1,0 +1,67 @@
+[
+ {
+  "id": "93b8a4ec93",
+  "year": 2013,
+  "lat": 31.7925,
+  "lon": 35.1641,
+  "ratio": 1.333,
+  "place": "Beit Yelin, Motza, Jerusalem",
+  "caption": "The first farmhouse built by Jews in the Motza valley, outside of Jerusalem.",
+  "credit": "Ovedc, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28433279"
+ },
+ {
+  "id": "f21d052451",
+  "year": 1949,
+  "lat": 32.5202,
+  "lon": 35.5198,
+  "ratio": 1.474,
+  "place": "Hamadia",
+  "caption": "Children doing gymnastics.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=172515993"
+ },
+ {
+  "id": "2a4182a8b1",
+  "year": 1972,
+  "lat": 31.8545,
+  "lon": 34.8419,
+  "ratio": 1.344,
+  "place": "Mazkeret Batya Synagogue",
+  "caption": "The synagogue in 1972.",
+  "credit": "Dan Shpaner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=9000001024"
+ },
+ {
+  "id": "8036b7d04f",
+  "year": 1962,
+  "lat": 32.7828,
+  "lon": 35.6396,
+  "ratio": 1.005,
+  "place": "Ein Gev",
+  "caption": "The kibbutz in 1962.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113728956"
+ },
+ {
+  "id": "2957c87858",
+  "year": 2017,
+  "lat": 32.664,
+  "lon": 35.5563,
+  "ratio": 1.775,
+  "place": "Menahemia",
+  "caption": "General view.",
+  "credit": "israel zeller, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=90400862"
+ }
+]

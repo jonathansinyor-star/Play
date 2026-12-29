@@ -1,0 +1,67 @@
+[
+ {
+  "id": "1706d1c4fe",
+  "year": 2021,
+  "lat": 31.9646,
+  "lon": 34.8264,
+  "ratio": 1.615,
+  "place": "Hebrew Garden, Rishon LeZion",
+  "caption": "The park in 2021.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=104516580"
+ },
+ {
+  "id": "9f5e59a942",
+  "year": 1957,
+  "lat": 31.7731,
+  "lon": 35.2075,
+  "ratio": 1.015,
+  "place": "Valley of the Cross",
+  "caption": "Landscape.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113655593"
+ },
+ {
+  "id": "8b40d269a6",
+  "year": 1934,
+  "lat": 32.832,
+  "lon": 34.9853,
+  "ratio": 1.31,
+  "place": "Carmelite monastery in Bat Galim, Haifa",
+  "caption": "Aerial view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301221"
+ },
+ {
+  "id": "cb9a775310",
+  "year": 2009,
+  "lat": 32.1041,
+  "lon": 34.8039,
+  "ratio": 1.333,
+  "place": "Tel Aviv – University railway station",
+  "caption": "The University station.",
+  "credit": "Ori~, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5803733"
+ },
+ {
+  "id": "1417ba5f40",
+  "year": 1969,
+  "lat": 33.2208,
+  "lon": 35.6236,
+  "ratio": 1.668,
+  "place": "HaGoshrim",
+  "caption": "In the early days.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143611044"
+ }
+]

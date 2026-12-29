@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0175f85d1d",
+  "year": 2024,
+  "lat": 32.7021,
+  "lon": 35.2973,
+  "ratio": 1.5,
+  "place": "Basilica of the Annunciation, Nazareth",
+  "caption": "The church in 2024.",
+  "credit": "Kovesh HaMelafefonim, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=146452434"
+ },
+ {
+  "id": "63f94ed2f9",
+  "year": 1957,
+  "lat": 32.7081,
+  "lon": 35.5749,
+  "ratio": 1.062,
+  "place": "Degania Alef",
+  "caption": "The kibbutz in 1957.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113953958"
+ },
+ {
+  "id": "3da22239d8",
+  "year": 1934,
+  "lat": 32.0756,
+  "lon": 34.7986,
+  "ratio": 0.669,
+  "place": "Nahalat Yitzhak, Tel Aviv",
+  "caption": "A grandfather reading the Bible with a grandchild.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59301934"
+ },
+ {
+  "id": "7e42550c25",
+  "year": 2007,
+  "lat": 32.8114,
+  "lon": 34.985,
+  "ratio": 1.504,
+  "place": "Bahá'í gardens, Haifa",
+  "caption": "The Baha'i shrine shortly after dusk.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35277021"
+ },
+ {
+  "id": "495a742cb6",
+  "year": 2008,
+  "lat": 31.6769,
+  "lon": 34.5547,
+  "ratio": 1.504,
+  "place": "Ashkelon",
+  "caption": "The town in 2008.",
+  "credit": "David King, Wikimedia Commons",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/?curid=35277239"
+ }
+]

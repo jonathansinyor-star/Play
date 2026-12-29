@@ -1,0 +1,67 @@
+[
+ {
+  "id": "78f6360841",
+  "year": 2021,
+  "lat": 32.0635,
+  "lon": 34.7768,
+  "ratio": 2.158,
+  "place": "בית המכס, תל אביב",
+  "caption": "מבנה מנדטורי נטוש, השוכן בין שני מסלוליו של רחוב הרכבת בתל אביב.",
+  "credit": "ישראל פרקר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=113696368"
+ },
+ {
+  "id": "0b60d1547a",
+  "year": 1950,
+  "lat": 31.7721,
+  "lon": 35.2263,
+  "ratio": 1.006,
+  "place": "בריכת הסולטן, ירושלים",
+  "caption": "הבריכה, גיא בן הינום והר ציון.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113989413"
+ },
+ {
+  "id": "202fcd1023",
+  "year": 2009,
+  "lat": 32.9574,
+  "lon": 35.4957,
+  "ratio": 1.333,
+  "place": "צפת",
+  "caption": "מרכז הקניות בדרום העיר.",
+  "credit": "yfrimer, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=52659467"
+ },
+ {
+  "id": "68635589d5",
+  "year": 1973,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 0.982,
+  "place": "דן",
+  "caption": "לול אימונים.",
+  "credit": "ישראל סיני, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=154004203"
+ },
+ {
+  "id": "290b0ccedd",
+  "year": 1949,
+  "lat": 31.7643,
+  "lon": 34.9672,
+  "ratio": 1.5,
+  "place": "צרעה",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149397342"
+ }
+]

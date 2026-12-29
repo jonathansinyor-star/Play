@@ -1,0 +1,67 @@
+[
+ {
+  "id": "571b138e7d",
+  "year": 1971,
+  "lat": 31.7317,
+  "lon": 34.836,
+  "ratio": 1.493,
+  "place": "Kfar Menahem",
+  "caption": "The metal factory.",
+  "credit": "Zoltan Kluger, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149546830"
+ },
+ {
+  "id": "f6a952a669",
+  "year": 1949,
+  "lat": 32.0473,
+  "lon": 34.7699,
+  "ratio": 1.354,
+  "place": "Abu Kabir, Jaffa",
+  "caption": "A family in their sukkah.",
+  "credit": "Fritz Cohen, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=22806585"
+ },
+ {
+  "id": "97be4b602c",
+  "year": 2009,
+  "lat": 30.8146,
+  "lon": 34.8134,
+  "ratio": 1.333,
+  "place": "Near Sde Boker",
+  "caption": "The Ein Akev spring.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=8284199"
+ },
+ {
+  "id": "bce39bc275",
+  "year": 2024,
+  "lat": 31.7831,
+  "lon": 34.6359,
+  "ratio": 1.69,
+  "place": "Herzl–Nahal Naaman–Tamuz Roundabout, Ashdod",
+  "caption": "The site in 2024.",
+  "credit": "Makaf Ivri, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=156587309"
+ },
+ {
+  "id": "1aa04fb01c",
+  "year": 1954,
+  "lat": 31.8047,
+  "lon": 35.1125,
+  "ratio": 1.006,
+  "place": "Abu Ghosh",
+  "caption": "The town in 1954.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113924896"
+ }
+]

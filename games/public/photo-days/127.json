@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f1e83a7b3c",
+  "year": 1956,
+  "lat": 32.9219,
+  "lon": 35.0761,
+  "ratio": 1.434,
+  "place": "בית הספר לקציני ים עכו",
+  "caption": "אצל חובש בית הספר.",
+  "credit": "ד\"ר עפרה שטיין, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=72840434"
+ },
+ {
+  "id": "3dec1882cc",
+  "year": 2015,
+  "lat": 31.0868,
+  "lon": 35.395,
+  "ratio": 1.333,
+  "place": "ליד נווה זוהר",
+  "caption": "נוף.",
+  "credit": "Hoshvilim, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=58604314"
+ },
+ {
+  "id": "e1269f2e1d",
+  "year": 1949,
+  "lat": 31.7647,
+  "lon": 34.9996,
+  "ratio": 1.494,
+  "place": "הר-טוב",
+  "caption": "מבט כללי.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=12059041"
+ },
+ {
+  "id": "cd812951b8",
+  "year": 2019,
+  "lat": 31.7786,
+  "lon": 35.2267,
+  "ratio": 1.778,
+  "place": "מגדל דוד, ירושלים",
+  "caption": "מצודה עתיקה בחומות העיר העתיקה בירושלים. ומוזיאון העיר ירושלים.",
+  "credit": "אריאל מנור, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=96264504"
+ },
+ {
+  "id": "b54ab7b09f",
+  "year": 1974,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.211,
+  "place": "ניר דוד",
+  "caption": "בניית מרכז הספורט.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=147302587"
+ }
+]

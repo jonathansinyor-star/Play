@@ -1,0 +1,67 @@
+[
+ {
+  "id": "3c048de5dc",
+  "year": 1962,
+  "lat": 32.5598,
+  "lon": 35.395,
+  "ratio": 0.988,
+  "place": "Beit Shturman museum",
+  "caption": "The museum in 1962.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113729064"
+ },
+ {
+  "id": "a24d64a7c5",
+  "year": 1958,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 0.719,
+  "place": "Hulata",
+  "caption": "Irrigated land.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151103607"
+ },
+ {
+  "id": "ef18e728fc",
+  "year": 2022,
+  "lat": 30.0488,
+  "lon": 35.029,
+  "ratio": 1.333,
+  "place": "Neot Smadar Art Center",
+  "caption": "Public building at Kibbutz Neot Smadar, Israel, designed and built by the kibbutz members.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=116203668"
+ },
+ {
+  "id": "1d4d760948",
+  "year": 2011,
+  "lat": 32.054,
+  "lon": 34.7852,
+  "ratio": 1.506,
+  "place": "Tel Aviv – HaHagana railway station",
+  "caption": "Railway station in Tel Aviv.",
+  "credit": "Anatoli Axelrod, Wikimedia Commons",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53130668"
+ },
+ {
+  "id": "dcbe7bd465",
+  "year": 1938,
+  "lat": 31.7765,
+  "lon": 35.2277,
+  "ratio": 0.719,
+  "place": "Jaffa Gate, Jerusalem",
+  "caption": "The gate closed, 17 October.",
+  "credit": "Matson Collection, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=67310205"
+ }
+]

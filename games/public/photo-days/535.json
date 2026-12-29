@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d9a3af98ca",
+  "year": 1973,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.538,
+  "place": "חולתה",
+  "caption": "שדה הכותנה.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151139496"
+ },
+ {
+  "id": "caa03b2be2",
+  "year": 1957,
+  "lat": 31.1495,
+  "lon": 35.3366,
+  "ratio": 1.026,
+  "place": "מעלה זרון",
+  "caption": "נוף.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113955753"
+ },
+ {
+  "id": "55374579e8",
+  "year": 2013,
+  "lat": 31.9114,
+  "lon": 34.8143,
+  "ratio": 1.339,
+  "place": "אתר הפרדסנות ע\"ש מינקוב, רחובות",
+  "caption": "שחזור של פרדס ברחובות שמדגים את אופי והווי הפרדסנות העברית של סוף המאה ה-19 ותחילת המאה ה-20.",
+  "credit": "Eladbe, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28410066"
+ },
+ {
+  "id": "c4946cf875",
+  "year": 2023,
+  "lat": 31.8063,
+  "lon": 34.662,
+  "ratio": 1.333,
+  "place": "קמפוס אשדוד של המכללה האקדמית להנדסה סמי שמעון",
+  "caption": "קמפוס אקדמי באשדוד.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=132332522"
+ },
+ {
+  "id": "5c98da0d84",
+  "year": 1931,
+  "lat": 31.7758,
+  "lon": 35.2288,
+  "ratio": 1.422,
+  "place": "קישלה, ירושלים",
+  "caption": "מבט מהאוויר.",
+  "credit": "המושבה האמריקאית, ירושלים, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=53135917"
+ }
+]

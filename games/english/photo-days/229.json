@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f4faef3a43",
+  "year": 2008,
+  "lat": 32.7068,
+  "lon": 35.3018,
+  "ratio": 0.666,
+  "place": "Greek Orthodox Church of the Annunciation, Nazareth",
+  "caption": "Church building in Nazareth.",
+  "credit": "Berthold Werner, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=5499332"
+ },
+ {
+  "id": "ccd4ecf394",
+  "year": 2022,
+  "lat": 31.8088,
+  "lon": 35.1703,
+  "ratio": 1.498,
+  "place": "Near Motza, Jerusalem",
+  "caption": "The railway bridge over Nahal Luz.",
+  "credit": "Hagai Agmon-Snir, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=123725138"
+ },
+ {
+  "id": "621080bef3",
+  "year": 1967,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 1.469,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1967.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=127357645"
+ },
+ {
+  "id": "308c46b598",
+  "year": 1950,
+  "lat": 32.0549,
+  "lon": 34.7555,
+  "ratio": 0.994,
+  "place": "Mahmoudiya Mosque, Jaffa",
+  "caption": "Mosque in Jaffa, Tel Aviv.",
+  "credit": "Boris Carmi, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113745226"
+ },
+ {
+  "id": "71bb15b3d9",
+  "year": 1943,
+  "lat": 32.4958,
+  "lon": 35.475,
+  "ratio": 1.323,
+  "place": "Mesilot",
+  "caption": "The kibbutz in 1943.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=59279100"
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "b172f81ba8",
+  "year": 1959,
+  "lat": 32.4203,
+  "lon": 35.0422,
+  "ratio": 0.995,
+  "place": "באקה אל-גרבייה",
+  "caption": "היישוב ב-1959.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113718873"
+ },
+ {
+  "id": "7dcf2bf8a0",
+  "year": 1966,
+  "lat": 32.8291,
+  "lon": 34.9939,
+  "ratio": 0.713,
+  "place": "בסיס חיפה",
+  "caption": "צוללנים על צוללת.",
+  "credit": "תא\"ל ניר מאור מוזיאון ההעפלה וחיל הים, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=53502859"
+ },
+ {
+  "id": "221012585b",
+  "year": 2024,
+  "lat": 31.3086,
+  "lon": 34.6381,
+  "ratio": 1.778,
+  "place": "חורבת פטיש, אופקים",
+  "caption": "המערה שמתחת למצודה.",
+  "credit": "דני גרשוני, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=148591464"
+ },
+ {
+  "id": "e6b8f0afba",
+  "year": 2013,
+  "lat": 32.561,
+  "lon": 35.3929,
+  "ratio": 1.5,
+  "place": "עין חרוד",
+  "caption": "הקיבוץ ב-2013.",
+  "credit": "Chenspec, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=28546397"
+ },
+ {
+  "id": "ff9dc32ae4",
+  "year": 1943,
+  "lat": 31.7787,
+  "lon": 35.225,
+  "ratio": 1.413,
+  "place": "מלון פאסט, ירושלים",
+  "caption": "המלון הישן ליד העיר העתיקה.",
+  "credit": "אוסף מטסון, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=2408052"
+ }
+]

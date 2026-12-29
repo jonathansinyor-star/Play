@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f36d6cbd26",
+  "year": 1978,
+  "lat": 32.8475,
+  "lon": 35.5228,
+  "ratio": 0.669,
+  "place": "Ginosar",
+  "caption": "The kibbutz in 1978.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=142552164"
+ },
+ {
+  "id": "147c28a737",
+  "year": 2020,
+  "lat": 32.947,
+  "lon": 35.1815,
+  "ratio": 1.333,
+  "place": "El Mona Garden",
+  "caption": "The site in 2020.",
+  "credit": "Nir Vadel, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=92625817"
+ },
+ {
+  "id": "3922d80f4b",
+  "year": 1947,
+  "lat": 32.8083,
+  "lon": 35.0002,
+  "ratio": 1.013,
+  "place": "Herzl Street, Haifa",
+  "caption": "General view.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70547363"
+ },
+ {
+  "id": "a5ca29a7eb",
+  "year": 1950,
+  "lat": 32.0698,
+  "lon": 34.7705,
+  "ratio": 1.351,
+  "place": "Magen David Square, Tel Aviv",
+  "caption": "Square in Tel Aviv.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114089892"
+ },
+ {
+  "id": "5d24d683aa",
+  "year": 2012,
+  "lat": 31.7881,
+  "lon": 35.2199,
+  "ratio": 0.75,
+  "place": "Mea Shearim Street, Jerusalem",
+  "caption": "A colorful toy shop.",
+  "credit": "Djampa, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=38238357"
+ }
+]

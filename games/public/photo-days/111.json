@@ -1,0 +1,67 @@
+[
+ {
+  "id": "043fd792a2",
+  "year": 1964,
+  "lat": 31.8303,
+  "lon": 34.6413,
+  "ratio": 1.002,
+  "place": "נמל אשדוד",
+  "caption": "המקום ב-1964.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113714176"
+ },
+ {
+  "id": "477db4c7eb",
+  "year": 2022,
+  "lat": 32.2042,
+  "lon": 34.915,
+  "ratio": 1.307,
+  "place": "כפר סבא",
+  "caption": "היישוב ב-2022.",
+  "credit": "ישראל זלר, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/?curid=120388879"
+ },
+ {
+  "id": "be366bd6ca",
+  "year": 1951,
+  "lat": 32.0622,
+  "lon": 34.77,
+  "ratio": 1.006,
+  "place": "רחוב ליליינבלום, תל אביב",
+  "caption": "רחוב בתל אביב.",
+  "credit": "בנו רותנברג, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=114090999"
+ },
+ {
+  "id": "cf3ac83578",
+  "year": 1947,
+  "lat": 32.8283,
+  "lon": 35.0672,
+  "ratio": 1.008,
+  "place": "קריית חיים, חיפה",
+  "caption": "סניף קופת חולים.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70549458"
+ },
+ {
+  "id": "8247beb121",
+  "year": 2013,
+  "lat": 31.8861,
+  "lon": 34.9577,
+  "ratio": 1.333,
+  "place": "ליד מודיעין־מכבים־רעות",
+  "caption": "היישוב ב-2013.",
+  "credit": "dov.shmuely, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=56109677"
+ }
+]

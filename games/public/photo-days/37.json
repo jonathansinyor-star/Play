@@ -1,0 +1,67 @@
+[
+ {
+  "id": "d0ad6c2ee1",
+  "year": 1964,
+  "lat": 31.7778,
+  "lon": 35.2161,
+  "ratio": 0.991,
+  "place": "בית הכנסת ישורון, ירושלים",
+  "caption": "בית כנסת ברחוב המלך ג'ורג' בירושלים.",
+  "credit": "Van Der Poll, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=88580447"
+ },
+ {
+  "id": "03a7873715",
+  "year": 1951,
+  "lat": 32.6872,
+  "lon": 34.9383,
+  "ratio": 0.97,
+  "place": "עתלית",
+  "caption": "היישוב ב-1951.",
+  "credit": "בוריס כרמי, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113717310"
+ },
+ {
+  "id": "bae4f97bb5",
+  "year": 2015,
+  "lat": 32.0851,
+  "lon": 34.8029,
+  "ratio": 0.562,
+  "place": "מתחם הבורסה",
+  "caption": "המקום ב-2015.",
+  "credit": "Rakoon, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=45360551"
+ },
+ {
+  "id": "0abf48a065",
+  "year": 2026,
+  "lat": 31.6817,
+  "lon": 34.5818,
+  "ratio": 1.327,
+  "place": "אשקלון",
+  "caption": "היישוב ב-2026.",
+  "credit": "nadavs23, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=183774700"
+ },
+ {
+  "id": "171fc440da",
+  "year": 1943,
+  "lat": 32.3963,
+  "lon": 34.9306,
+  "ratio": 1.333,
+  "place": "גבעת חיים",
+  "caption": "אמריקאים בביקור בקיבוץ.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70484711"
+ }
+]

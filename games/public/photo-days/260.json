@@ -1,0 +1,67 @@
+[
+ {
+  "id": "eef045ae8d",
+  "year": 1941,
+  "lat": 32.3963,
+  "lon": 34.9306,
+  "ratio": 0.995,
+  "place": "גבעת חיים",
+  "caption": "הקיבוץ ב-1941.",
+  "credit": "זולטן קלוגר, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70443340"
+ },
+ {
+  "id": "9c16b73a49",
+  "year": 1972,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 0.685,
+  "place": "דן",
+  "caption": "יום חברה בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=143399168"
+ },
+ {
+  "id": "c3ec276e05",
+  "year": 1953,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.646,
+  "place": "תל יוסף",
+  "caption": "קציר בקומביין.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146172944"
+ },
+ {
+  "id": "146bfc9efc",
+  "year": 2018,
+  "lat": 32.832,
+  "lon": 34.9806,
+  "ratio": 1.54,
+  "place": "בת גלים, חיפה",
+  "caption": "השכונה ב-2018.",
+  "credit": "Arkamor, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=73396670"
+ },
+ {
+  "id": "4f86846d29",
+  "year": 2013,
+  "lat": 32.5724,
+  "lon": 34.9547,
+  "ratio": 1.333,
+  "place": "בית אהרנסון, זכרון יעקב",
+  "caption": "המוזיאון ב-2013.",
+  "credit": "Nili2013, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=29024093"
+ }
+]

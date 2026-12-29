@@ -1,0 +1,67 @@
+[
+ {
+  "id": "8ff30d11e0",
+  "year": 1954,
+  "lat": 32.5665,
+  "lon": 35.3716,
+  "ratio": 1.012,
+  "place": "Geva",
+  "caption": "The kibbutz and Mount Gilboa.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=113358574"
+ },
+ {
+  "id": "f79323b92f",
+  "year": 1933,
+  "lat": 32.8808,
+  "lon": 35.5558,
+  "ratio": 1.5,
+  "place": "Mount of Beatitudes",
+  "caption": "The hill in bloom, on a hand-colored slide.",
+  "credit": "Leo Wehrli, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=68589798"
+ },
+ {
+  "id": "b91f4abc51",
+  "year": 2006,
+  "lat": 31.7691,
+  "lon": 35.1665,
+  "ratio": 1.333,
+  "place": "Near Beit Zayit",
+  "caption": "A house in Ein Kerem.",
+  "credit": "Mozesy2k, Wikimedia Commons",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/?curid=717601"
+ },
+ {
+  "id": "d3d3a13f38",
+  "year": 2025,
+  "lat": 33.2303,
+  "lon": 35.6689,
+  "ratio": 1.333,
+  "place": "Near Dan",
+  "caption": "The kibbutz in 2025.",
+  "credit": "VELOCITY_club, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=163802730"
+ },
+ {
+  "id": "d8a774dcdd",
+  "year": 2014,
+  "lat": 32.9949,
+  "lon": 35.2212,
+  "ratio": 1.333,
+  "place": "Yehiam",
+  "caption": "Landscape.",
+  "credit": "Mirifoglevin, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=52152686"
+ }
+]

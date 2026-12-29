@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5c17b6c12c",
+  "year": 1969,
+  "lat": 32.5036,
+  "lon": 35.4572,
+  "ratio": 1.796,
+  "place": "Nir David",
+  "caption": "Shavuot at the kibbutz.",
+  "credit": "Unknown author, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=148975827"
+ },
+ {
+  "id": "c31a973d07",
+  "year": 2025,
+  "lat": 31.7906,
+  "lon": 35.2125,
+  "ratio": 0.562,
+  "place": "Kerem Avraham, Jerusalem",
+  "caption": "The main building of the Schneller compound.",
+  "credit": "Danny Gershoni, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=163289037"
+ },
+ {
+  "id": "4cdbfef8be",
+  "year": 1953,
+  "lat": 30.8742,
+  "lon": 34.7892,
+  "ratio": 0.998,
+  "place": "Ben-Gurion's Hut",
+  "caption": "Ben-Gurion's hut.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/?curid=112757096"
+ },
+ {
+  "id": "e0fc983e40",
+  "year": 1944,
+  "lat": 32.8063,
+  "lon": 35.0549,
+  "ratio": 0.996,
+  "place": "Vulcan Foundries Haifa",
+  "caption": "The building in 1944.",
+  "credit": "Zoltan Kluger, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=70512193"
+ },
+ {
+  "id": "ebb81d498d",
+  "year": 2009,
+  "lat": 31.2392,
+  "lon": 34.79,
+  "ratio": 1.333,
+  "place": "KKL Street, Beersheba",
+  "caption": "The street in 2009.",
+  "credit": "Daniel Baránek, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/?curid=7423050"
+ }
+]

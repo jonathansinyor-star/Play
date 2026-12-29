@@ -1,0 +1,67 @@
+[
+ {
+  "id": "da88d1fc2f",
+  "year": 1961,
+  "lat": 32.5565,
+  "lon": 35.401,
+  "ratio": 1.43,
+  "place": "תל יוסף",
+  "caption": "פורים בקיבוץ.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=146263860"
+ },
+ {
+  "id": "17d1607938",
+  "year": 1947,
+  "lat": 33.0517,
+  "lon": 35.6097,
+  "ratio": 1.508,
+  "place": "חולתה",
+  "caption": "אימון של פלוגת נוער.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=151314166"
+ },
+ {
+  "id": "32f2b5cf8e",
+  "year": 1964,
+  "lat": 33.2403,
+  "lon": 35.6531,
+  "ratio": 1.531,
+  "place": "דן",
+  "caption": "מגדל הממגורה.",
+  "credit": "משה מילנר, לשכת העיתונות הממשלתית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/?curid=149880373"
+ },
+ {
+  "id": "e3ef56388c",
+  "year": 2024,
+  "lat": 31.7866,
+  "lon": 34.6464,
+  "ratio": 1.5,
+  "place": "צומת בני ברית–מנחם בגין, אשדוד",
+  "caption": "המקום ב-2024.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/?curid=152994666"
+ },
+ {
+  "id": "cf55b22dca",
+  "year": 2011,
+  "lat": 32.0522,
+  "lon": 34.753,
+  "ratio": 1.498,
+  "place": "רחוב יפת, יפו",
+  "caption": "תהלוכת הצופים בפסחא.",
+  "credit": "Ilan Costica, ויקישיתוף",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/?curid=15020217"
+ }
+]
