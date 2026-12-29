@@ -1,0 +1,67 @@
+[
+ {
+  "id": "768f17eba4",
+  "year": 1991,
+  "lat": 32.783,
+  "lon": 35.544,
+  "ratio": 1.311,
+  "place": "טבריה",
+  "caption": "המלונות שעל שפת הכינרת, מהאוויר.",
+  "credit": "Moshe Milner, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Aerial_View_of_Tiberias_Hotel_Strip.jpg"
+ },
+ {
+  "id": "12b2db8816",
+  "year": 1978,
+  "lat": 32.0779,
+  "lon": 34.7741,
+  "ratio": 1.493,
+  "place": "כיכר דיזנגוף, תל אביב",
+  "caption": "הכיכר המוגבהת החדשה, ואוטובוס בכביש שמתחתיה.",
+  "credit": "Danny Gotfried, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Building_the_new_circle_on_Dizengoff_street_in_Tel_Aviv_(FL46002922).jpg"
+ },
+ {
+  "id": "c89ee91fda",
+  "year": 1953,
+  "lat": 31.3745,
+  "lon": 34.3989,
+  "ratio": 1.706,
+  "place": "קיבוץ כיסופים",
+  "caption": "אוהלים וצריפים בקיבוץ חדש בנגב.",
+  "credit": "צלם לא ידוע, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:100027_kissufim_-_kindergarden_1953_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "768dfa3a20",
+  "year": 1963,
+  "lat": 32.961,
+  "lon": 35.096,
+  "ratio": 1.561,
+  "place": "קיבוץ לוחמי הגטאות",
+  "caption": "עצרת זיכרון מול אמת המים. התצלום המקורי בשחור לבן ונצבע מאוחר יותר.",
+  "credit": "הסוכנות היהודית, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:121098_kibbutz_lohamei_hagetaot_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "93e0918a8d",
+  "year": 2011,
+  "lat": 31.782,
+  "lon": 35.219,
+  "ratio": 1.5,
+  "place": "כיכר ציון, ירושלים",
+  "caption": "מסילת הרכבת הקלה וחנות המשביר החדשה, באוקטובר.",
+  "credit": "Navot Miller, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zion_Square_Jerusalem_-_October_2011.jpg"
+ }
+]

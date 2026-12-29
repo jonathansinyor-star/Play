@@ -1,0 +1,67 @@
+[
+ {
+  "id": "5a58e3f98a",
+  "year": 1964,
+  "lat": 32.0665,
+  "lon": 34.772,
+  "ratio": 0.992,
+  "place": "Allenby Street, Tel Aviv",
+  "caption": "Cars and shops along the street.",
+  "credit": "Van Der Poll, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_51204_allenby_street.jpg"
+ },
+ {
+  "id": "ee071befa5",
+  "year": 2019,
+  "lat": 31.7883,
+  "lon": 35.203,
+  "ratio": 1.5,
+  "place": "Jaffa Road, Jerusalem",
+  "caption": "The light rail by the Central Bus Station, in February.",
+  "credit": "Ilya Varlamov, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_-_20190205-DSC_0946.jpg"
+ },
+ {
+  "id": "94e969bc16",
+  "year": 1955,
+  "lat": 31.458,
+  "lon": 35.376,
+  "ratio": 1.573,
+  "place": "Nahal Arugot",
+  "caption": "Hikers above the canyon, near Ein Gedi and the Dead Sea.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nachal_Arugot_(997009858310905171.jpg"
+ },
+ {
+  "id": "febb865b79",
+  "year": 1980,
+  "lat": 33.0235,
+  "lon": 35.259,
+  "ratio": 1.582,
+  "place": "King's Castle, Mi'ilya",
+  "caption": "A modern flat built onto a Crusader tower.",
+  "credit": "Shlomo Roded, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:116091_the_christian_arab_village_of_meylia_in_the_wester_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "3a1cc27e78",
+  "year": 2003,
+  "lat": 31.7925,
+  "lon": 34.64,
+  "ratio": 1.333,
+  "place": "Performing Arts Center, Ashdod",
+  "caption": "The centre being built.",
+  "credit": "Ilan Guy, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:102955_ashdod_performing_arts_hall_PikiWiki_Israel.jpg"
+ }
+]

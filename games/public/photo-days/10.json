@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0b4cb336d8",
+  "year": 1979,
+  "lat": 29.55,
+  "lon": 34.959,
+  "ratio": 1.494,
+  "place": "אילת",
+  "caption": "שדרת דקלים, אוטובוס וסירות, ממלון מוריה.",
+  "credit": "Willy Pragher, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat-_Blick_vom_Hotel_Moriah_auf_Palmenallee_und_das_Meer_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113449b.jpg"
+ },
+ {
+  "id": "535ed6326f",
+  "year": 2002,
+  "lat": 31.772,
+  "lon": 35.213,
+  "ratio": 1.512,
+  "place": "רחוב עזה, ירושלים",
+  "caption": "עצים ומכונית מכוסים שלג ברחביה.",
+  "credit": "Orrling, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rehavia.jpg"
+ },
+ {
+  "id": "61706c1d09",
+  "year": 1939,
+  "lat": 31.961,
+  "lon": 34.805,
+  "ratio": 1.405,
+  "place": "היקב בראשון לציון",
+  "caption": "פריקת סלי ענבים בפתח היקב, באוגוסט.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019710543/"
+ },
+ {
+  "id": "6fbcd71b02",
+  "year": 1952,
+  "lat": 32.975,
+  "lon": 35.514,
+  "ratio": 0.969,
+  "place": "הר כנען, צפת",
+  "caption": "הרי הגליל ממרפסת של מלון.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Canaan_(997008136013005171).jpg"
+ },
+ {
+  "id": "b0aab26bf7",
+  "year": 2024,
+  "lat": 31.8049,
+  "lon": 34.6379,
+  "ratio": 0.753,
+  "place": "כיכר הדייגים, אשדוד",
+  "caption": "פסל בכיכר ומגדל בבנייה, באוקטובר.",
+  "credit": "מקף־עברי, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%D7%9B%D7%99%D7%9B%D7%A8_%D7%94%D7%93%D7%99%D7%99%D7%92%D7%99%D7%9D_%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93,_%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8_2024_02.jpg"
+ }
+]

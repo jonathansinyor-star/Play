@@ -1,0 +1,67 @@
+[
+ {
+  "id": "6ec2b48158",
+  "year": 1964,
+  "lat": 32.9226,
+  "lon": 35.0706,
+  "ratio": 0.985,
+  "place": "מסגד אל־ג׳זאר, עכו",
+  "caption": "ילדים משחקים ליד הסביל, המזרקה העות׳מאנית המעוטרת.",
+  "credit": "Willem van de Poll, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Akko._Spelende_kinderen_bij_de_rijk_geornamenteerde_ombouw_van_de_bron_bij_de_in,_Bestanddeelnr_255-2520.jpg"
+ },
+ {
+  "id": "4ba440d1d4",
+  "year": 2011,
+  "lat": 31.7886,
+  "lon": 35.1999,
+  "ratio": 0.75,
+  "place": "גשר המיתרים, ירושלים",
+  "caption": "הגשר ומסילת הרכבת הקלה.",
+  "credit": "Leinad, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_Chords_Bridge_09.jpg"
+ },
+ {
+  "id": "70ab5ecdd1",
+  "year": 1934,
+  "lat": 32.068,
+  "lon": 34.77,
+  "ratio": 1.364,
+  "place": "תל אביב",
+  "caption": "חגיגות פורים בלילה, תחת שרשראות אור.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019706580/"
+ },
+ {
+  "id": "a1a23374fc",
+  "year": 1968,
+  "lat": 29.542,
+  "lon": 34.95,
+  "ratio": 1.552,
+  "place": "נמל אילת",
+  "caption": "הנמל ותעלת המרינה מהאוויר.",
+  "credit": "אוסף מוזיאון ההעפלה וחיל הים, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:PortEilat1968.jpg"
+ },
+ {
+  "id": "9dd5b5b7c9",
+  "year": 1998,
+  "lat": 32.088,
+  "lon": 34.816,
+  "ratio": 0.603,
+  "place": "רחוב ז׳בוטינסקי, רמת גן",
+  "caption": "הצומת עם רחוב בנימין.",
+  "credit": "Rakoon, נחתך, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jabotinsky-st-from-binyamin-st-1998.jpg"
+ }
+]

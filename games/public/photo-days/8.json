@@ -1,0 +1,67 @@
+[
+ {
+  "id": "76f7286a7e",
+  "year": 1958,
+  "lat": 29.547,
+  "lon": 34.9525,
+  "ratio": 1.426,
+  "place": "בסיס חיל הים, אילת",
+  "caption": "ספינת טורפדו בנמל קטן מתחת להרים.",
+  "credit": "ניר מאור, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:T-151EilatNBase.jpg"
+ },
+ {
+  "id": "f712b884c6",
+  "year": 1970,
+  "lat": 31.0689,
+  "lon": 35.0117,
+  "ratio": 1.5,
+  "place": "תחנת הרכבת, דימונה",
+  "caption": "נוסעים מחכים לרכבת שנכנסת לתחנה.",
+  "credit": "משה מילנר לעמ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:114237_dimona_train_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "487bee732c",
+  "year": 1936,
+  "lat": 32.0535,
+  "lon": 34.75,
+  "ratio": 1.406,
+  "place": "יפו",
+  "caption": "סירות עם ארגזי תפוזים בדרך אל האוניות שבלב הים.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019709020/"
+ },
+ {
+  "id": "f4dc3f450d",
+  "year": 2023,
+  "lat": 32.0827,
+  "lon": 34.7963,
+  "ratio": 1.331,
+  "place": "תחנת ארלוזורוב, תל אביב",
+  "caption": "הכניסה לתחנת הרכבת הקלה, מתחת למגדלים חדשים.",
+  "credit": "Assaf Yekuel, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_B_to_Arlosoroff_Light_Rail_Station_01.jpg"
+ },
+ {
+  "id": "b50161ab42",
+  "year": 1992,
+  "lat": 31.7722,
+  "lon": 35.2044,
+  "ratio": 1.306,
+  "place": "מוזיאון ישראל, ירושלים",
+  "caption": "המוזיאון בשלג, מהאוויר.",
+  "credit": "Moshe Milner, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_The_Israel_Museum_in_Jerusalem.jpg"
+ }
+]

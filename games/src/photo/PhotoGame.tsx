@@ -9,11 +9,11 @@ import { kmText, number } from '../core/format'
 import type { LatLon } from '../map/geo'
 import { CupLinks } from '../cup/CupLinks'
 import { goHome, openRooms, roomsReady } from '../room/address'
-import { photosFor, photoUrl } from './content'
+import { photoUrl, useDay } from './content'
 import { PhotoArchive, PhotoHelp } from './dialogs'
 import { GuessBoard } from './GuessBoard'
 import { PhotoResult, ScoreParts, yearsText } from './PhotoResult'
-import { loadGuesses, saveGuesses } from './progress'
+import { loadGuesses, saveGuesses, savePoints } from './progress'
 import { scorePhoto, squares, type PhotoGuess } from './scoring'
 import { StreetMap } from './StreetMap'
 
@@ -24,7 +24,7 @@ const COLOR = '#e8562e'
 export function PhotoGame() {
   const today = useMemo(() => dayNumber(), [])
   const [day, setDay] = useState(today)
-  const photos = photosFor(day)
+  const { photos, failed, retry } = useDay(day)
   const [guesses, setGuesses] = useState<PhotoGuess[]>(() => loadGuesses(today))
   const [phase, setPhase] = useState<Phase>(() => (loadGuesses(today).length >= 5 ? 'end' : 'guess'))
   const [pin, setPin] = useState<LatLon | null>(null)
@@ -34,26 +34,27 @@ export function PhotoGame() {
   const [menu, setMenu] = useState(false)
   const [toast, setToast] = useState('')
 
-  const scores = guesses.map((guess, i) => scorePhoto(guess, photos[i]))
+  const scores = photos ? guesses.map((guess, i) => scorePhoto(guess, photos[i])) : []
   const total = scores.reduce((sum, s) => sum + s.points, 0)
   const round = phase === 'guess' ? guesses.length : guesses.length - 1
-  const photo = photos[Math.min(4, round)]
+  const photo = photos?.[Math.min(4, round)]
 
   // The next photo is fetched early, so it is there when it is needed.
   useEffect(() => {
-    if (guesses.length < 4) new Image().src = photoUrl(photos[guesses.length + 1].id)
+    if (photos && guesses.length < 4) new Image().src = photoUrl(photos[guesses.length + 1].id)
   }, [guesses.length, photos])
 
   const guess = () => {
-    if (!pin || year === null) return
+    if (!photos || !pin || year === null) return
     const next = [...guesses, { ...pin, year }]
     setGuesses(next)
     saveGuesses(day, next)
     setPin(null)
     setYear(null)
     setPhase('result')
-    if (next.length === 5 && day === today)
-      setStats(recordDaily('photo', day, next.reduce((sum, g, i) => sum + scorePhoto(g, photos[i]).points, 0)))
+    const points = next.reduce((sum, g, i) => sum + scorePhoto(g, photos[i]).points, 0)
+    savePoints(day, points)
+    if (next.length === 5 && day === today) setStats(recordDaily('photo', day, points))
   }
   const next = () => setPhase(guesses.length >= 5 ? 'end' : 'guess')
 
@@ -104,8 +105,8 @@ export function PhotoGame() {
   }
 
   const pairs = useMemo(
-    () => ({ pairs: guesses.map((g, i) => ({ guess: { ...g, color: COLOR, label: String(i + 1) }, answer: photosFor(day)[i] })) }),
-    [guesses, day],
+    () => ({ pairs: photos ? guesses.map((g, i) => ({ guess: { ...g, color: COLOR, label: String(i + 1) }, answer: photos[i] })) : [] }),
+    [guesses, photos],
   )
   const entries = useMemo(() => (guesses[round] ? [{ key: 0, guess: guesses[round], color: COLOR }] : []), [guesses, round])
 
@@ -145,7 +146,22 @@ export function PhotoGame() {
         )}
       </header>
 
-      {phase === 'guess' && (
+      {!photos && !failed && (
+        <p className="loading" role="status">
+          טוענים את הצילומים…
+        </p>
+      )}
+      {failed && (
+        <div className="failed" role="alert">
+          <h2>הצילומים לא נטענו</h2>
+          <p>בדקו את החיבור לאינטרנט.</p>
+          <button className="primary" onClick={retry}>
+            נסו שוב
+          </button>
+        </div>
+      )}
+
+      {phase === 'guess' && photo && (
         <>
           <p className="photo-status">
             <span>
@@ -159,7 +175,7 @@ export function PhotoGame() {
         </>
       )}
 
-      {phase === 'result' && (
+      {phase === 'result' && photo && (
         <PhotoResult answer={photo} entries={entries}>
           <ScoreParts guess={guesses[round]} score={scores[round]} year={photo.year} />
           <button className="primary" onClick={next} autoFocus>
@@ -168,7 +184,7 @@ export function PhotoGame() {
         </PhotoResult>
       )}
 
-      {phase === 'end' && (
+      {phase === 'end' && photos && (
         <main className="photo-end">
           <section>
             <h2>

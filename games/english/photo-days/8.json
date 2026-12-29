@@ -1,0 +1,67 @@
+[
+ {
+  "id": "76f7286a7e",
+  "year": 1958,
+  "lat": 29.547,
+  "lon": 34.9525,
+  "ratio": 1.426,
+  "place": "Naval base, Eilat",
+  "caption": "A torpedo boat in a small harbour below the mountains.",
+  "credit": "Nir Maor, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:T-151EilatNBase.jpg"
+ },
+ {
+  "id": "f712b884c6",
+  "year": 1970,
+  "lat": 31.0689,
+  "lon": 35.0117,
+  "ratio": 1.5,
+  "place": "Railway station, Dimona",
+  "caption": "Passengers waiting as the train comes in.",
+  "credit": "Moshe Milner, Government Press Office, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:114237_dimona_train_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "487bee732c",
+  "year": 1936,
+  "lat": 32.0535,
+  "lon": 34.75,
+  "ratio": 1.406,
+  "place": "Jaffa",
+  "caption": "Boats carrying crates of oranges to the ships out at sea.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019709020/"
+ },
+ {
+  "id": "f4dc3f450d",
+  "year": 2023,
+  "lat": 32.0827,
+  "lon": 34.7963,
+  "ratio": 1.331,
+  "place": "Arlozorov station, Tel Aviv",
+  "caption": "The entrance to the light rail station, under new towers.",
+  "credit": "Assaf Yekuel, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_B_to_Arlosoroff_Light_Rail_Station_01.jpg"
+ },
+ {
+  "id": "b50161ab42",
+  "year": 1992,
+  "lat": 31.7722,
+  "lon": 35.2044,
+  "ratio": 1.306,
+  "place": "Israel Museum, Jerusalem",
+  "caption": "The museum in the snow, from the air.",
+  "credit": "Moshe Milner, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_The_Israel_Museum_in_Jerusalem.jpg"
+ }
+]

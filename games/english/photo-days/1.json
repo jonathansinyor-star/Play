@@ -1,0 +1,67 @@
+[
+ {
+  "id": "55ab81ef78",
+  "year": 1946,
+  "lat": 32.804,
+  "lon": 34.989,
+  "ratio": 1.41,
+  "place": "Haifa",
+  "caption": "View from Mount Carmel over the city, the port and the bay, in May.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019704294/"
+ },
+ {
+  "id": "b38eeb7eda",
+  "year": 1920,
+  "lat": 31.2405,
+  "lon": 34.788,
+  "ratio": 1.227,
+  "place": "Beersheba",
+  "caption": "Reception for High Commissioner Herbert Samuel, 16 November.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019700793/"
+ },
+ {
+  "id": "e0db4c6b0e",
+  "year": 1931,
+  "lat": 31.7785,
+  "lon": 35.23,
+  "ratio": 1.427,
+  "place": "Jerusalem",
+  "caption": "The airship Graf Zeppelin above the Old City, 11 April. The Mount of Olives is behind it.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019696219/"
+ },
+ {
+  "id": "d2da008995",
+  "year": 1939,
+  "lat": 31.955,
+  "lon": 34.785,
+  "ratio": 1.425,
+  "place": "Rishon LeZion",
+  "caption": "Grape harvest in the vineyards south-west of the town, in August.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019710531/"
+ },
+ {
+  "id": "148fcbeb8a",
+  "year": 1936,
+  "lat": 32.056,
+  "lon": 34.754,
+  "ratio": 1.297,
+  "place": "Jaffa",
+  "caption": "The new road along the sea, blocked with barbed wire during the Arab Revolt.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019708813/"
+ }
+]

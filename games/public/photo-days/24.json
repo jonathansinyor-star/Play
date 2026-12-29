@@ -1,0 +1,67 @@
+[
+ {
+  "id": "08c3d42451",
+  "year": 1969,
+  "lat": 32.701,
+  "lon": 34.982,
+  "ratio": 1.597,
+  "place": "עין הוד",
+  "caption": "סמטה ובית אבן בכפר האמנים שעל הכרמל.",
+  "credit": "Israel Press and Photo Agency (I.P.P.A.) photographer, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dan_Hadani_collection_(990044491660205171).jpg"
+ },
+ {
+  "id": "f80df73615",
+  "year": 1983,
+  "lat": 32.069,
+  "lon": 34.784,
+  "ratio": 1.633,
+  "place": "השוק הסיטונאי, תל אביב",
+  "caption": "אולמות שוק הירקות ומשאיות חונות, מלמעלה.",
+  "credit": "Tsevi Goldfarb, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_central_vegetable_market_in_Tel_Aviv_(FL45835328).jpg"
+ },
+ {
+  "id": "d191925467",
+  "year": 2011,
+  "lat": 31.7882,
+  "lon": 35.203,
+  "ratio": 1.333,
+  "place": "התחנה המרכזית, ירושלים",
+  "caption": "אנשים חוצים את רחוב יפו מול התחנה.",
+  "credit": "User:Mattes, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Israel_Batch_2_(109).JPG"
+ },
+ {
+  "id": "daf0aede94",
+  "year": 1989,
+  "lat": 31.2,
+  "lon": 35.3625,
+  "ratio": 1.333,
+  "place": "המרכז המסחרי, עין בוקק",
+  "caption": "מרכז קניות עם גג לבן משונן, על שפת ים המלח.",
+  "credit": "מיכאל גלעד, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ein_Bokek_commercial_center.jpg"
+ },
+ {
+  "id": "48462fea72",
+  "year": 2024,
+  "lat": 32.0115,
+  "lon": 34.7516,
+  "ratio": 1.331,
+  "place": "תחנת כ״ט בנובמבר, בת ים",
+  "caption": "תחנת הרכבת הקלה באמצע הרחוב.",
+  "credit": "Nizzan Cohen, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kaf-Tet_b%27November_Station.jpg"
+ }
+]

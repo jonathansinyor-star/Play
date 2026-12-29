@@ -1,0 +1,67 @@
+[
+ {
+  "id": "fc758eff89",
+  "year": 1979,
+  "lat": 32.8115,
+  "lon": 34.9985,
+  "ratio": 1.521,
+  "place": "רחוב הנביאים, חיפה",
+  "caption": "דוכן עיתונים, קונים ואוטובוס כחול.",
+  "credit": "Willy Pragher, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Haifa-_Gesch%C3%A4ftsstra%C3%9Fe_mit_Bus,_Ha-Nevi%27im,_Prophetenstra%C3%9Fe_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113021b.jpg"
+ },
+ {
+  "id": "5fb1e1ac57",
+  "year": 1995,
+  "lat": 29.5485,
+  "lon": 34.963,
+  "ratio": 1.501,
+  "place": "חוף המלונות, אילת",
+  "caption": "המלונות הגדולים לאורך החוף, מהאוויר.",
+  "credit": "Moshe Milner, Government Press Office, נחתך, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_General_View_of_Eilat.jpg"
+ },
+ {
+  "id": "3c7384dd92",
+  "year": 1957,
+  "lat": 31.7742,
+  "lon": 35.2213,
+  "ratio": 0.979,
+  "place": "בניין ימק״א, ירושלים",
+  "caption": "כיפות הבניין מאחורי ברושים, ברחוב המלך דוד.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997009157507105171.jpg"
+ },
+ {
+  "id": "0e632b7680",
+  "year": 2023,
+  "lat": 32.049,
+  "lon": 34.7575,
+  "ratio": 1.333,
+  "place": "קולנוע אלהמברה, יפו",
+  "caption": "הבניין הלבן בשדרות ירושלים, ומאחוריו הרכבת הקלה החדשה.",
+  "credit": "ברוך ניב, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:97602_the_light_rail_on_yerushalayim_boulevard_in_jaffa_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "7ca560b1bd",
+  "year": 1930,
+  "lat": 31.931,
+  "lon": 34.734,
+  "ratio": 1.382,
+  "place": "נבי רובין, דרומית ליפו",
+  "caption": "עיר האוהלים של החגיגה השנתית בחולות, בספטמבר.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019712726/"
+ }
+]

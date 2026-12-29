@@ -1,9 +1,11 @@
-import { copyFileSync, readFileSync } from 'node:fs'
+import { copyFileSync, cpSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import type { Plugin } from 'vite'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
+/** The photo game's days, with English names and captions. */
+const PHOTO_DAYS = 'english/photo-days'
 /** The street map with English names. */
 const MAP = 'english/map/israel.pmtiles'
 const HEBREW = /[\u0590-\u05ff]/
@@ -11,7 +13,6 @@ const HEBREW = /[\u0590-\u05ff]/
 /** Files with an English one of their own. */
 const SWAPS: Record<string, string> = {
   'src/map/days.json': 'english/days.json',
-  'src/photo/photos.json': 'english/photos.json',
   'src/golf/questions.txt': 'english/questions.txt',
   'src/golf/match.ts': 'english/match.ts',
   'src/golf/other.ts': 'english/other.ts',
@@ -71,10 +72,14 @@ export function english(): Plugin {
     configureServer(server) {
       server.middlewares.use((request, _, next) => {
         if (request.url?.startsWith('/map/israel.pmtiles')) request.url = `/${MAP}`
+        if (request.url?.startsWith('/photo-days/')) request.url = `/english${request.url}`
         next()
       })
     },
     configResolved: (config) => void (out = resolve(config.root, config.build.outDir)),
-    writeBundle: () => copyFileSync(`${ROOT}${MAP}`, `${out}/map/israel.pmtiles`),
+    writeBundle: () => {
+      copyFileSync(`${ROOT}${MAP}`, `${out}/map/israel.pmtiles`)
+      cpSync(`${ROOT}${PHOTO_DAYS}`, `${out}/photo-days`, { recursive: true })
+    },
   }
 }

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "13231437ec",
+  "year": 1965,
+  "lat": 33.2075,
+  "lon": 35.57,
+  "ratio": 0.811,
+  "place": "Kiryat Shmona",
+  "caption": "A football game on a hillside in the young town.",
+  "credit": "Unknown photographer, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:101998_kiryat_shmona_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "8e8f900591",
+  "year": 2015,
+  "lat": 32.029,
+  "lon": 34.822,
+  "ratio": 1.5,
+  "place": "Ariel Sharon Park",
+  "caption": "A green park on the former rubbish mountain at Hiriya.",
+  "credit": "arie tennbaum, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_45208_Park-Ariel_Sharon.JPG"
+ },
+ {
+  "id": "0bd6e5675a",
+  "year": 1996,
+  "lat": 31.04,
+  "lon": 35.37,
+  "ratio": 1.5,
+  "place": "Dead Sea Works, Sodom",
+  "caption": "Smoke above the factory in the desert.",
+  "credit": "Yaakov Saar, Government Press Office, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_The_Dead_Sea_works_in_Sodom.jpg"
+ },
+ {
+  "id": "06c9de3e1e",
+  "year": 1938,
+  "lat": 31.7766,
+  "lon": 35.2272,
+  "ratio": 1.35,
+  "place": "Jaffa Gate, Jerusalem",
+  "caption": "The gate shut, 17 October, during the Arab Revolt.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019709578/"
+ },
+ {
+  "id": "f616d29453",
+  "year": 1980,
+  "lat": 32.1045,
+  "lon": 34.808,
+  "ratio": 0.639,
+  "place": "Luna Park, Tel Aviv",
+  "caption": "The Ferris wheel above the falafel and ice cream stands.",
+  "credit": "Moshe Milner, Government Press Office, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Ferris_Wheel.jpg"
+ }
+]

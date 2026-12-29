@@ -1,0 +1,67 @@
+[
+ {
+  "id": "7770c25670",
+  "year": 2002,
+  "lat": 32.0695,
+  "lon": 34.77,
+  "ratio": 1.333,
+  "place": "כיכר מגן דוד, תל אביב",
+  "caption": "קהל בכניסה לשוק הכרמל, לפני שיפוץ הכיכר.",
+  "credit": "Sambach, ויקישיתוף",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Kikar_magen_david_before_renovation.jpg"
+ },
+ {
+  "id": "c12bef884c",
+  "year": 2013,
+  "lat": 30.8527,
+  "lon": 34.782,
+  "ratio": 1.333,
+  "place": "מדרשת בן־גוריון, הנגב",
+  "caption": "בית מלבני בוץ וגינה מדברית.",
+  "credit": "Xmidrashnik, ויקישיתוף",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%27adobe_house%27_at_Midreshet_Ben-Gurion.jpg"
+ },
+ {
+  "id": "1ad213ed9a",
+  "year": 1982,
+  "lat": 32.9195,
+  "lon": 35.0672,
+  "ratio": 1.5,
+  "place": "חומת הים, עכו",
+  "caption": "קפיצה לים מחומת העיר העתיקה.",
+  "credit": "שלמה רודד, ויקישיתוף",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:115840_acre_-_jumping_off_the_wall_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "83528aabc6",
+  "year": 1921,
+  "lat": 31.7795,
+  "lon": 35.2305,
+  "ratio": 1.312,
+  "place": "העיר העתיקה, ירושלים",
+  "caption": "שלג על הגגות, וכיפת הסלע באופק.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019691913/"
+ },
+ {
+  "id": "033410820c",
+  "year": 1964,
+  "lat": 31.6717,
+  "lon": 34.559,
+  "ratio": 1.5,
+  "place": "מגדל השעון, אשקלון",
+  "caption": "המגדל בכיכר שבמרכז העיר.",
+  "credit": "Moshe Pridan, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ashkelon_clock_tower_1964.jpg"
+ }
+]

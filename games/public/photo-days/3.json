@@ -1,0 +1,67 @@
+[
+ {
+  "id": "0651adcb22",
+  "year": 1950,
+  "lat": 32.0686,
+  "lon": 34.7685,
+  "ratio": 0.918,
+  "place": "שוק הכרמל, תל אביב",
+  "caption": "רחוב השוק מלמעלה, וסחורה פרושה על הקרקע.",
+  "credit": "Boris Carmi, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv-Yafo_997009323486305171.jpg"
+ },
+ {
+  "id": "91af961e14",
+  "year": 1995,
+  "lat": 31.7767,
+  "lon": 35.2277,
+  "ratio": 1.381,
+  "place": "שער יפו, ירושלים",
+  "caption": "חומת העיר ומגדל דוד מהשביל שבחוץ, בנובמבר.",
+  "credit": "Eric Van Hensbergen, ויקישיתוף",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Israel_17-11-1995_6.jpg"
+ },
+ {
+  "id": "5ca3d13db2",
+  "year": 1979,
+  "lat": 29.548,
+  "lon": 34.956,
+  "ratio": 1.509,
+  "place": "חוף אילת",
+  "caption": "גמל ליד סיטרואן דה שבו, ומאחוריהם המפרץ.",
+  "credit": "Willy Pragher, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat-_Kamel_und_2CV_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113456b.jpg"
+ },
+ {
+  "id": "f4e7297c70",
+  "year": 1927,
+  "lat": 32.806,
+  "lon": 35.011,
+  "ratio": 1.317,
+  "place": "ואדי רושמיה, חיפה",
+  "caption": "הגשר מעל הוואדי, בכניסה המזרחית לעיר.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019700494/"
+ },
+ {
+  "id": "050f337fa0",
+  "year": 2015,
+  "lat": 31.245,
+  "lon": 34.841,
+  "ratio": 1.5,
+  "place": "תל באר שבע",
+  "caption": "שרידי העיר העתיקה בקצה המדבר.",
+  "credit": "Mboesch, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel-beer-sheva-uebersicht.JPG"
+ }
+]

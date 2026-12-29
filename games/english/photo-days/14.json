@@ -1,0 +1,67 @@
+[
+ {
+  "id": "02a9bb660c",
+  "year": 2019,
+  "lat": 32.9082,
+  "lon": 35.6059,
+  "ratio": 1.333,
+  "place": "Tel Mutila, near Almagor",
+  "caption": "The memorial above the Sea of Galilee.",
+  "credit": "YoavR, Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:YR-TMM-08072019-8.jpg"
+ },
+ {
+  "id": "127c97fa13",
+  "year": 1994,
+  "lat": 29.577,
+  "lon": 34.9795,
+  "ratio": 1.477,
+  "place": "Arava crossing, north of Eilat",
+  "caption": "Balloons at the signing of the peace treaty with Jordan.",
+  "credit": "Yaakov Saar, Government Press Office, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Balloons_released_into_the_air_during_the_Israel-Jordan_Peace_Treaty.jpg"
+ },
+ {
+  "id": "7b1c465a98",
+  "year": 1950,
+  "lat": 31.7803,
+  "lon": 35.2167,
+  "ratio": 1.0,
+  "place": "Frumin House, Jerusalem",
+  "caption": "The building on King George Street that the Knesset used.",
+  "credit": "Benno Rothenberg, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_(997008136561705171).jpg"
+ },
+ {
+  "id": "1893ba3fba",
+  "year": 1979,
+  "lat": 32.0888,
+  "lon": 34.7707,
+  "ratio": 1.518,
+  "place": "Hilton Hotel, Tel Aviv",
+  "caption": "The hotel above Independence Park.",
+  "credit": "Willy Pragher, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv-_Hilton_Hotel,_Au%C3%9Fenansichten_von_Westen_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113078a.jpg"
+ },
+ {
+  "id": "f356b0709f",
+  "year": 1927,
+  "lat": 32.808,
+  "lon": 34.989,
+  "ratio": 1.261,
+  "place": "Haifa",
+  "caption": "The city and the bay from the slopes of the Carmel, before the large port was built.",
+  "credit": "Matson Collection, Library of Congress",
+  "license": "No known restrictions on publication",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019700506/"
+ }
+]

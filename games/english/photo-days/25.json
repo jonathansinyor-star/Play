@@ -1,0 +1,67 @@
+[
+ {
+  "id": "67ec2242d9",
+  "year": 2012,
+  "lat": 31.7755,
+  "lon": 35.2245,
+  "ratio": 1.333,
+  "place": "David's Village, Jerusalem",
+  "caption": "Stone houses near the Old City.",
+  "credit": "deror_avi, cropped, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_from_the_Hebrew_Union_College_Campus,_Jerusalem_P1190219.JPG"
+ },
+ {
+  "id": "55d21876ce",
+  "year": 1979,
+  "lat": 29.556,
+  "lon": 34.952,
+  "ratio": 1.542,
+  "place": "Eilat",
+  "caption": "A queue for the public telephones.",
+  "credit": "Willy Pragher, cropped, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Keine_Beschreibung_(Eilat-_Telefonzellen)_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113454.jpg"
+ },
+ {
+  "id": "f69dfcb234",
+  "year": 2009,
+  "lat": 31.815,
+  "lon": 35.023,
+  "ratio": 1.333,
+  "place": "Shaar HaGai",
+  "caption": "An old domed tomb beside the road to Jerusalem.",
+  "credit": "Bukvoed, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shaar-ha-Gai-makam-49.jpg"
+ },
+ {
+  "id": "4dab779499",
+  "year": 1974,
+  "lat": 32.056,
+  "lon": 34.7795,
+  "ratio": 1.653,
+  "place": "New Central Bus Station, Tel Aviv",
+  "caption": "The huge building site on Levinsky Street.",
+  "credit": "IPPA photographer, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_new_Tel_Aviv_Central_Bus_Station_is_under_construction_and_in_spite_of_the_many_dificulties,_some_progress_is_achieved_(FL45772528).jpg"
+ },
+ {
+  "id": "5617bc0255",
+  "year": 2019,
+  "lat": 31.3072,
+  "lon": 34.4899,
+  "ratio": 1.03,
+  "place": "Eshkol Park",
+  "caption": "The Ein Besor springs, lawns and palm trees.",
+  "credit": "Israel Preker, Wikimedia Commons",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_73870_the_springs_of_ein_besor.jpg"
+ }
+]

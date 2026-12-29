@@ -1,0 +1,67 @@
+[
+ {
+  "id": "768f17eba4",
+  "year": 1991,
+  "lat": 32.783,
+  "lon": 35.544,
+  "ratio": 1.311,
+  "place": "Tiberias",
+  "caption": "The hotels on the shore of the Sea of Galilee, from the air.",
+  "credit": "Moshe Milner, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Aerial_View_of_Tiberias_Hotel_Strip.jpg"
+ },
+ {
+  "id": "12b2db8816",
+  "year": 1978,
+  "lat": 32.0779,
+  "lon": 34.7741,
+  "ratio": 1.493,
+  "place": "Dizengoff Square, Tel Aviv",
+  "caption": "The new raised square, with a bus on the road below.",
+  "credit": "Danny Gotfried, Wikimedia Commons",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Building_the_new_circle_on_Dizengoff_street_in_Tel_Aviv_(FL46002922).jpg"
+ },
+ {
+  "id": "c89ee91fda",
+  "year": 1953,
+  "lat": 31.3745,
+  "lon": 34.3989,
+  "ratio": 1.706,
+  "place": "Kibbutz Kissufim",
+  "caption": "Tents and huts in a new kibbutz in the Negev.",
+  "credit": "Unknown photographer, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:100027_kissufim_-_kindergarden_1953_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "768dfa3a20",
+  "year": 1963,
+  "lat": 32.961,
+  "lon": 35.096,
+  "ratio": 1.561,
+  "place": "Kibbutz Lohamei HaGeta'ot",
+  "caption": "A memorial gathering by the old aqueduct. The original photo is black and white and was coloured later.",
+  "credit": "Jewish Agency, Wikimedia Commons",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:121098_kibbutz_lohamei_hagetaot_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "93e0918a8d",
+  "year": 2011,
+  "lat": 31.782,
+  "lon": 35.219,
+  "ratio": 1.5,
+  "place": "Zion Square, Jerusalem",
+  "caption": "The light rail tracks and the new Hamashbir store, in October.",
+  "credit": "Navot Miller, Wikimedia Commons",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zion_Square_Jerusalem_-_October_2011.jpg"
+ }
+]

@@ -269,6 +269,9 @@ ${score === 1 ? 'חבטה אחת' : `${score} חבטות`} בגומה עם פא�
 זה הניחוש שלי => That’s my guess
 
 # src/photo/PhotoGame.tsx
+טוענים את הצילומים… => Loading the photos…
+הצילומים לא נטענו => The photos did not load
+בדקו את החיבור לאינטרנט. => Check your internet connection.
 מקום ${squares => Place ${squares
 שנה ${squares => Year ${squares
 מתוך 50,000 => out of 50,000

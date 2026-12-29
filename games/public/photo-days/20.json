@@ -1,0 +1,67 @@
+[
+ {
+  "id": "c346cf82c4",
+  "year": 2015,
+  "lat": 31.45,
+  "lon": 34.508,
+  "ratio": 1.5,
+  "place": "בארות יצחק הישנה, הנגב",
+  "caption": "מגדל המים עם סימני הפגיעות, ליד קיבוץ עלומים.",
+  "credit": "Deror_avi, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beerot_Yitzhak_IMG_6948.JPG"
+ },
+ {
+  "id": "e924df0d1d",
+  "year": 1970,
+  "lat": 32.0605,
+  "lon": 34.7765,
+  "ratio": 1.468,
+  "place": "התחנה המרכזית הישנה, תל אביב",
+  "caption": "שורות של אוטובוסים ורציפים מלמעלה.",
+  "credit": "משה מילנר לעמ, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:114273_tel_aviv_PikiWiki_Israel.jpg"
+ },
+ {
+  "id": "7dc65dbff8",
+  "year": 1960,
+  "lat": 31.7815,
+  "lon": 35.2172,
+  "ratio": 1.481,
+  "place": "קולנוע תל אור, ירושלים",
+  "caption": "מוניות ומכוניות ליד הקולנוע ברחוב ההסתדרות.",
+  "credit": "Moshe Pridan, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Cinema_Tel-Or.jpg"
+ },
+ {
+  "id": "916ba1453e",
+  "year": 1953,
+  "lat": 32.9806,
+  "lon": 35.4403,
+  "ratio": 1.488,
+  "place": "הר מירון",
+  "caption": "קהל בל״ג בעומר ליד קבר רבי שמעון בר יוחאי.",
+  "credit": "Benno Rothenberg, ויקישיתוף",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Meron_(997008136857505171).jpg"
+ },
+ {
+  "id": "502a43d8c6",
+  "year": 2005,
+  "lat": 29.551,
+  "lon": 34.961,
+  "ratio": 1.333,
+  "place": "אילת",
+  "caption": "המלונות ליד הלגונה, ומאחוריהם הרי המדבר.",
+  "credit": "Tango7000, ויקישיתוף",
+  "license": "נחלת הכלל",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Eilat1.jpg"
+ }
+]

@@ -1,7 +1,8 @@
+import { useEffect, useState } from 'react'
 import { DayList, Dialog } from '../core/dialogs'
 import { number } from '../core/format'
 import { photosFor } from './content'
-import { loadGuesses } from './progress'
+import { loadGuesses, loadPoints, savePoints } from './progress'
 import { placePoints, scorePhoto, yearPoints } from './scoring'
 
 export function PhotoHelp({ onClose, onPrivacy }: { onClose: () => void; onPrivacy: () => void }) {
@@ -49,14 +50,28 @@ export function PhotoHelp({ onClose, onPrivacy }: { onClose: () => void; onPriva
 }
 
 export function PhotoArchive(props: { today: number; onPick: (day: number) => void; onClose: () => void }) {
+  const { today } = props
+  const [, refresh] = useState(0)
+  // Days that were played before the points were kept.
+  useEffect(() => {
+    for (let day = 1; day <= today; day++) {
+      const guesses = loadGuesses(day)
+      if (!guesses.length || loadPoints(day) !== null) continue
+      photosFor(day).then(
+        (photos) => {
+          savePoints(day, guesses.reduce((sum, g, i) => sum + scorePhoto(g, photos[i]).points, 0))
+          refresh((n) => n + 1)
+        },
+        () => {},
+      )
+    }
+  }, [today])
   return (
     <DayList
       {...props}
       empty="אלה הצילומים הראשונים. מחר הם יופיעו כאן."
       stateOf={(day) => {
-        const guesses = loadGuesses(day)
-        const photos = photosFor(day)
-        return { played: guesses.length, total: guesses.reduce((sum, g, i) => sum + scorePhoto(g, photos[i]).points, 0) }
+        return { played: loadGuesses(day).length, total: loadPoints(day) ?? 0 }
       }}
     />
   )

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "f6e4585e13",
+  "year": 1975,
+  "lat": 31.165,
+  "lon": 35.364,
+  "ratio": 1.5,
+  "place": "חוף עין זוהר, ים המלח",
+  "caption": "מתרחצים במים, ומאחוריהם מלון ומצוקים.",
+  "credit": "Moshe Milner, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_EIN_ZOHAR_BEACH.jpg"
+ },
+ {
+  "id": "ec69ac75e0",
+  "year": 1946,
+  "lat": 32.822,
+  "lon": 34.997,
+  "ratio": 1.407,
+  "place": "חיפה",
+  "caption": "תחנת הרכבת החדשה, ומאחוריה הנמל.",
+  "credit": "אוסף מטסון, ספריית הקונגרס",
+  "license": "ללא מגבלות פרסום ידועות",
+  "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats",
+  "source": "https://www.loc.gov/item/2019704295/"
+ },
+ {
+  "id": "2165dd430d",
+  "year": 1960,
+  "lat": 32.078,
+  "lon": 34.774,
+  "ratio": 1.5,
+  "place": "רחוב דיזנגוף, תל אביב",
+  "caption": "קונים ליד דוכן של כרטיסי ברכה לראש השנה.",
+  "credit": "Fritz Cohen, Government Press Office, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Rosh_Hashanah_Greeting_Cards_(1).jpg"
+ },
+ {
+  "id": "4880cc7ffc",
+  "year": 2015,
+  "lat": 31.2733,
+  "lon": 34.7795,
+  "ratio": 1.339,
+  "place": "אצטדיון טרנר, באר שבע",
+  "caption": "אצטדיון הכדורגל החדש, ריק.",
+  "credit": "Little Savage, ויקישיתוף",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Turner_Stadium_02.jpg"
+ },
+ {
+  "id": "563b3c6f75",
+  "year": 2009,
+  "lat": 31.7768,
+  "lon": 35.2255,
+  "ratio": 1.5,
+  "place": "ממילא, ירושלים",
+  "caption": "השכונה בלילה, ומעליה מנוף.",
+  "credit": "Adiel lo, ויקישיתוף",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mamila_area_by_night.JPG"
+ }
+]
